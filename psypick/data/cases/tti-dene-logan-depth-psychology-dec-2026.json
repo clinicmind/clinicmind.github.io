@@ -1,0 +1,73 @@
+{
+  "title_zh": "創傷治療之後，尋找生命意義：深度心理學與原型（Dené Logan）",
+  "title_en": "Where Trauma Therapy Meets Metaphysics: Depth Psychology, Archetype, and the Search for Meaning (Dené Logan)",
+  "summary_zh": "Trauma Therapist Institute 免費一小時臨床對話，Dené Logan 談深度心理學如何幫助已完成創傷治療、仍感未完成的個案，探討原型、儀式與意義追尋。",
+  "summary_en": "Free one-hour Clinical Conversation from the Trauma Therapist Institute: Dené Logan on what depth psychology offers trauma therapists when clients ask what their lives mean after symptoms improve.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "講者分享臨床經驗與深度心理學觀點，非研究證據。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "香港時間為凌晨 3:00–4:00；直播一週後設點播重溫。",
+  "verify_needed": true,
+  "verify_reason": "來源頁無標示發佈日期；免費、日期、報名連結已核實。",
+  "brief_zh": [
+    "深度心理學如何補充實證創傷治療",
+    "原型作為臨床語言，講出個案多年模式",
+    "儀式如何標記康復轉捩點"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "創傷治療",
+    "深度心理學",
+    "原型",
+    "意義"
+  ],
+  "population": [
+    "心理治療師",
+    "輔導員",
+    "臨床心理學家"
+  ],
+  "supervision_questions": [
+    "個案症狀好轉後問「我是誰」，你會點回應？",
+    "原型語言點樣幫個案講出重複模式？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Trauma Therapist Institute",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "未列明",
+    "language": "英文",
+    "event_date": "2026-12-02",
+    "deadline": "",
+    "audience_level": "執業治療師、助人專業人員及學生",
+    "topic": "深度心理學、原型、創傷治療",
+    "signup_url": "https://www.traumatherapistinstitute.com/where-trauma-therapy-meets-metaphysics-depth-psychology-archetype-and-the-search-for-meaning"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.traumatherapistinstitute.com/where-trauma-therapy-meets-metaphysics-depth-psychology-archetype-and-the-search-for-meaning",
+      "author_handle": "",
+      "author_name": "Trauma Therapist Institute",
+      "title": "Where Trauma Therapy Meets Metaphysics",
+      "content": "免費臨床對話，Dené Logan 主講深度心理學、原型與意義追尋。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-11-29T00:29:29+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "tti-dene-logan-depth-psychology-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "built for working clinicians."
+}

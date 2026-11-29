@@ -1,0 +1,73 @@
+{
+  "title_zh": "解鎖改變：免費動機式晤談入門課（Hillary Logan）",
+  "title_en": "Unlocking Change: A Free Motivational Interviewing Class (Hillary Logan)",
+  "summary_zh": "MI Center for Change 免費一小時直播，Hillary Logan 講解動機式晤談精神、十個常見迷思及 OARS 技巧，適合初學者或想溫故知新的助人專業人員。",
+  "summary_en": "Free one-hour live class from MI Center for Change: Hillary Logan on the spirit of motivational interviewing, ten common myths, and OARS skills for helping professionals.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓介紹，非研究證據；MI 本身有大量臨床試驗支持，見來源頁說明。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "香港時間為凌晨 2:00–3:00；CE 學分須全程出席直播及完成課後評估，錄影不設 CE。",
+  "verify_needed": true,
+  "verify_reason": "來源頁無標示發佈日期；免費、日期、報名連結已核實。",
+  "brief_zh": [
+    "MI 四個核心元素：同理、接納、合作、喚起",
+    "十個常見迷思",
+    "OARS：開放問題、肯定、反映、摘要"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "動機式晤談",
+    "MI",
+    "溝通技巧"
+  ],
+  "population": [
+    "輔導員",
+    "社工",
+    "心理學家",
+    "醫護人員"
+  ],
+  "supervision_questions": [
+    "邊啲個案最適合用 MI？邊啲情況唔適合？",
+    "你點樣分辨自己用緊 MI，定只係俾建議？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "MI Center for Change",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1 小時（須全程出席直播）",
+    "language": "英文",
+    "event_date": "2026-12-04",
+    "deadline": "2026-12-04 11:59 美東時間",
+    "audience_level": "助人專業人員（初學者至進階）",
+    "topic": "動機式晤談",
+    "signup_url": "https://www.micenterforchange.com/free-motivational-interviewing-class"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.micenterforchange.com/free-motivational-interviewing-class",
+      "author_handle": "",
+      "author_name": "MI Center for Change",
+      "title": "Free Motivational Interviewing Webinar",
+      "content": "免費一小時直播，Hillary Logan 主講動機式晤談入門。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-11-29T00:29:29+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "mi-center-motivational-interviewing-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Join us on December 4, 2026 from"
+}

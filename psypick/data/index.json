@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:30:30+00:00",
+  "generated_at": "2026-11-29T00:31:46+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,92 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "tti-dene-logan-depth-psychology-dec-2026",
+      "title_zh": "創傷治療之後，尋找生命意義：深度心理學與原型（Dené Logan）",
+      "title_en": "Where Trauma Therapy Meets Metaphysics: Depth Psychology, Archetype, and the Search for Meaning (Dené Logan)",
+      "summary_zh": "Trauma Therapist Institute 免費一小時臨床對話，Dené Logan 談深度心理學如何幫助已完成創傷治療、仍感未完成的個案，探討原型、儀式與意義追尋。",
+      "summary_en": "Free one-hour Clinical Conversation from the Trauma Therapist Institute: Dené Logan on what depth psychology offers trauma therapists when clients ask what their lives mean after symptoms improve.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "創傷治療",
+        "深度心理學",
+        "原型",
+        "意義"
+      ],
+      "first_seen_at": "2026-11-29T00:29:29+00:00",
+      "evidence_level": 0,
+      "population": [
+        "心理治療師",
+        "輔導員",
+        "臨床心理學家"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.traumatherapistinstitute.com",
+      "date": "2026-11-29T00:29:29+00:00",
+      "training": {
+        "provider": "Trauma Therapist Institute",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "未列明",
+        "language": "英文",
+        "event_date": "2026-12-02",
+        "deadline": ""
+      },
+      "deadline_soon": true
+    },
+    {
+      "slug": "mi-center-motivational-interviewing-dec-2026",
+      "title_zh": "解鎖改變：免費動機式晤談入門課（Hillary Logan）",
+      "title_en": "Unlocking Change: A Free Motivational Interviewing Class (Hillary Logan)",
+      "summary_zh": "MI Center for Change 免費一小時直播，Hillary Logan 講解動機式晤談精神、十個常見迷思及 OARS 技巧，適合初學者或想溫故知新的助人專業人員。",
+      "summary_en": "Free one-hour live class from MI Center for Change: Hillary Logan on the spirit of motivational interviewing, ten common myths, and OARS skills for helping professionals.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "動機式晤談",
+        "MI",
+        "溝通技巧"
+      ],
+      "first_seen_at": "2026-11-29T00:29:29+00:00",
+      "evidence_level": 0,
+      "population": [
+        "輔導員",
+        "社工",
+        "心理學家",
+        "醫護人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.micenterforchange.com",
+      "date": "2026-11-29T00:29:29+00:00",
+      "training": {
+        "provider": "MI Center for Change",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "1 小時（須全程出席直播）",
+        "language": "英文",
+        "event_date": "2026-12-04",
+        "deadline": "2026-12-04 11:59 美東時間"
+      },
+      "deadline_soon": true
+    },
     {
       "slug": "dbt-a-adult-outcomes-12-year-followup",
       "title_zh": "DBT-A 青少年治療 12 年後追蹤：成年期自傷較少，復元有望持續",
@@ -3288,7 +3374,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "postitulo.ichtp.cl",
       "date": "2026-11-17T23:27:04+00:00",
@@ -3302,7 +3388,7 @@
         "event_date": "2026-11-28",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "covid-19-caregiver-loss-children-mental-health-evidence-gap",
