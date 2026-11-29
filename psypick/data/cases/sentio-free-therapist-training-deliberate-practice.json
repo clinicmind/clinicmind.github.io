@@ -1,0 +1,74 @@
+{
+  "title_zh": "Sentio 免費治療師刻意練習資源庫：12 個治療模式",
+  "title_en": "Free Therapist Training Resources: Deliberate Practice Library Across 12 Therapy Models",
+  "summary_zh": "Sentio University 免費開放刻意練習資源庫，涵蓋 DBT、情緒聚焦治療等 12 個治療模式的完整錄影、結構化練習及臨床範本，另有督導、多元文化及 AI 培訓資源，全部免費自學。",
+  "summary_en": "Sentio University offers a free deliberate practice library covering 12 therapy models including DBT and emotion-focused therapy, with full recordings, structured exercises and clinical templates, plus supervision, multicultural and AI training resources, all free and self-paced.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓資源介紹頁，非研究；內容免費開放，模式包括 DBT、EFT 等 12 個治療取向。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "資源不屬學位課程，不計研究生學分；不提供 CE 學分；原頁無標示發佈日期。",
+  "verify_needed": true,
+  "verify_reason": "原頁無標示發佈日期",
+  "brief_zh": [
+    "12 個模式的刻意練習套裝（完整錄影、結構化練習、參考文獻、講者簡介），包括 DBT、情緒聚焦治療、EFT 伴侶治療、基模治療等",
+    "臨床範本工具包免費取用：EFT 伴侶治療、DBT（日記卡、連鎖分析）、督導紀錄等，附已填寫範例",
+    "另有督導及諮詢、多元文化取向、治療師個人議題（Person of the Therapist）及 AI 培訓資源"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "刻意練習",
+    "DBT",
+    "EFT",
+    "督導",
+    "免費資源"
+  ],
+  "population": [
+    "執業治療師",
+    "臨床督導",
+    "研究生"
+  ],
+  "supervision_questions": [
+    "刻意練習點樣放入督導時段？",
+    "邊個模式嘅練習最啱你目前嘅個案？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Sentio University",
+    "format": "線上自學（錄影及練習）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "無",
+    "language": "英文",
+    "event_date": "隨選",
+    "deadline": "",
+    "audience_level": "執業治療師、臨床督導、研究生",
+    "topic": "刻意練習：DBT、EFT 等 12 個治療模式",
+    "signup_url": "https://sentio.org/free-therapist-training"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://sentio.org/free-therapist-training",
+      "author_handle": "",
+      "author_name": "Sentio University",
+      "title": "Free Therapist Training Resources | Sentio University",
+      "content": "洛杉磯非營利機構 Sentio University 免費治療師培訓資源庫；開放取用，毋須報名。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-11-29T13:28:08+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "sentio-free-therapist-training-deliberate-practice",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Every resource on this page is free"
+}

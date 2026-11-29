@@ -1,0 +1,59 @@
+{
+  "title_zh": "單獨 DBT 技巧訓練治療邊緣人格障礙：系統性回顧與統合分析",
+  "title_en": "Stand-alone dialectical behavior therapy skills training for borderline personality disorder: A systematic review and meta-analysis",
+  "summary_zh": "系統性回顧與統合分析發現，單獨使用 DBT 技巧訓練小組治療成人邊緣人格障礙，症狀改善幅度大，保留率約七成，但證據以組內前後比較為主，異質性高。",
+  "summary_en": "A systematic review and meta-analysis found stand-alone DBT skills training groups for adults with borderline personality disorder were linked to large symptom reductions and about 71% retention, though evidence rests mainly on within-arm pre-post comparisons with substantial heterogeneity.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 4,
+  "evidence_note": "7 項研究納入回顧，5 項進入統合分析；結果以組內前後比較為主，異質性高，需更多直接對照試驗。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "主要是組內前後比較，非與對照組直接比較；異質性高，直接比較 DBT 技巧訓練與其他治療的證據仍不足。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "BPD 嚴重程度組內改善幅度大（d = -1.32，95% CI -1.99 至 -0.64）",
+    "抑鬱大幅下降（k = 4，d = -1.04，95% CI -1.33 至 -0.75）；整體精神病理中度下降（d = -0.73）",
+    "合併脫落率 29%（95% CI 23% 至 36%），即保留率約 71%"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "邊緣人格障礙",
+    "統合分析",
+    "技巧訓練"
+  ],
+  "population": [
+    "成人邊緣人格障礙患者"
+  ],
+  "supervision_questions": [
+    "只做技巧訓練、不用完整 DBT 時，哪些個案適合？",
+    "29% 脫落率對臨床安排有咩提示？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42275028/",
+      "author_handle": "",
+      "author_name": "Maria Arqueros 等，Personality Disorders: Theory, Research, and Treatment",
+      "title": "Stand-alone dialectical behavior therapy skills training for borderline personality disorder: A systematic review and meta-analysis",
+      "content": "2026 年 11 月刊，6 月 11 日網上首發；DBT 技巧訓練的症狀改善基準數據。",
+      "posted_at": "2026-06-11T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-11-29T13:28:08+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "stand-alone-dbt-skills-training-bpd-meta-analysis",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "large within-arm improvement (d = -1.32)"
+}

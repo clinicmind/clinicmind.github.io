@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:31:46+00:00",
+  "generated_at": "2026-11-29T13:28:08+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,80 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "stand-alone-dbt-skills-training-bpd-meta-analysis",
+      "title_zh": "單獨 DBT 技巧訓練治療邊緣人格障礙：系統性回顧與統合分析",
+      "title_en": "Stand-alone dialectical behavior therapy skills training for borderline personality disorder: A systematic review and meta-analysis",
+      "summary_zh": "系統性回顧與統合分析發現，單獨使用 DBT 技巧訓練小組治療成人邊緣人格障礙，症狀改善幅度大，保留率約七成，但證據以組內前後比較為主，異質性高。",
+      "summary_en": "A systematic review and meta-analysis found stand-alone DBT skills training groups for adults with borderline personality disorder were linked to large symptom reductions and about 71% retention, though evidence rests mainly on within-arm pre-post comparisons with substantial heterogeneity.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "DBT",
+        "邊緣人格障礙",
+        "統合分析",
+        "技巧訓練"
+      ],
+      "first_seen_at": "2026-11-29T13:28:08+00:00",
+      "evidence_level": 4,
+      "population": [
+        "成人邊緣人格障礙患者"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "pubmed.ncbi.nlm.nih.gov",
+      "date": "2026-06-11T00:00:00+00:00"
+    },
+    {
+      "slug": "sentio-free-therapist-training-deliberate-practice",
+      "title_zh": "Sentio 免費治療師刻意練習資源庫：12 個治療模式",
+      "title_en": "Free Therapist Training Resources: Deliberate Practice Library Across 12 Therapy Models",
+      "summary_zh": "Sentio University 免費開放刻意練習資源庫，涵蓋 DBT、情緒聚焦治療等 12 個治療模式的完整錄影、結構化練習及臨床範本，另有督導、多元文化及 AI 培訓資源，全部免費自學。",
+      "summary_en": "Sentio University offers a free deliberate practice library covering 12 therapy models including DBT and emotion-focused therapy, with full recordings, structured exercises and clinical templates, plus supervision, multicultural and AI training resources, all free and self-paced.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "刻意練習",
+        "DBT",
+        "EFT",
+        "督導",
+        "免費資源"
+      ],
+      "first_seen_at": "2026-11-29T13:28:08+00:00",
+      "evidence_level": 0,
+      "population": [
+        "執業治療師",
+        "臨床督導",
+        "研究生"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "sentio.org",
+      "date": "2026-11-29T13:28:08+00:00",
+      "training": {
+        "provider": "Sentio University",
+        "format": "線上自學（錄影及練習）",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "無",
+        "language": "英文",
+        "event_date": "隨選",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
     {
       "slug": "tti-dene-logan-depth-psychology-dec-2026",
       "title_zh": "創傷治療之後，尋找生命意義：深度心理學與原型（Dené Logan）",
