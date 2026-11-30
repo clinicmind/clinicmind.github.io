@@ -1,0 +1,59 @@
+{
+  "title_zh": "情緒聚焦治療在真實臨床環境的成效：實務研究網絡結果",
+  "title_en": "Effectiveness of emotion-focused therapy: Main results of a practice–research network study",
+  "summary_zh": "瑞士—德國情緒聚焦治療實務研究網絡研究 70 名來訪者，發現前後測效果小至中度，3 及 6 個月追蹤維持，治療師依從性良好至優秀。",
+  "summary_en": "A practice-research network study of emotion-focused therapy with 70 clients across Switzerland and Germany found small to medium pre-post effect sizes, maintained at 3- and 6-month follow-up, with good to excellent therapist adherence.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "瑞士—德國實務研究網絡，70 名不同精神障礙來訪者，前後測及 3、6 個月追蹤；效果小至中度，低於隨機對照試驗。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "無對照組，自然觀察設計，不能確立因果；樣本細；效果小於隨機對照試驗。",
+  "verify_needed": true,
+  "verify_reason": "原文頁只顯示 2026 年第 36 卷第 1 期，未見確切發佈日期",
+  "brief_zh": [
+    "70 名不同精神障礙來訪者，瑞士—德國 EFT 實務研究網絡",
+    "前後測各項結果小至中度效應（人際問題除外）；3 及 6 個月追蹤維持，人際問題反而進一步改善",
+    "治療師依從性良好至優秀"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "EFT",
+    "情緒聚焦治療",
+    "實務研究",
+    "治療成效"
+  ],
+  "population": [
+    "成年心理治療來訪者"
+  ],
+  "supervision_questions": [
+    "真實臨床環境的效果點樣同試驗結果比較？",
+    "邊類來訪者最適合 EFT？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://psycnet.apa.org/record/2025-76181-001",
+      "author_handle": "",
+      "author_name": "Kramer 等，Psychotherapy Research",
+      "title": "Effectiveness of emotion-focused therapy: Main results of a practice–research network study",
+      "content": "2026 年第 36 卷第 1 期；EFT 在私人執業環境的實務成效研究。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-11-30T13:34:30+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "eft-effectiveness-practice-research-network",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "small to medium effect sizes"
+}

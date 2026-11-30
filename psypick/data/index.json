@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:34:04+00:00",
+  "generated_at": "2026-11-30T13:34:31+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,171 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "dbt-skills-group-violence-reduction-incarcerated-adults-rct",
+      "title_zh": "DBT 技巧小組減低在囚人士暴力：隨機對照試驗",
+      "title_en": "Dialectical behavior therapy skills group and violence reduction: A randomized controlled trial exploring mechanisms of change in incarcerated adults",
+      "summary_zh": "一項針對 232 名在囚成年男性的隨機對照試驗發現，6 週 DBT 技巧小組在單變量分析中顯著減少在囚暴力（d = .31），但多變量路徑分析未達顯著；DBT 提升有效應對，但應對技巧未證實為中介變量。",
+      "summary_en": "A randomized controlled trial of a 6-week DBT skills group with 232 incarcerated adult men found reduced in-custody violence in univariate analyses (d = .31) but not in multivariable path analyses; DBT increased effective coping, though coping did not mediate the effect.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "DBT",
+        "暴力",
+        "在囚人士",
+        "隨機對照試驗",
+        "應對技巧"
+      ],
+      "first_seen_at": "2026-11-30T13:34:30+00:00",
+      "evidence_level": 3,
+      "population": [
+        "成年在囚男性"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "psycnet.apa.org",
+      "date": "2026-11-30T13:34:30+00:00"
+    },
+    {
+      "slug": "internet-plus-dbt-adolescent-nssi-rct",
+      "title_zh": "「互聯網＋」DBT 治療青少年非自殺式自傷：縱向隨機對照研究",
+      "title_en": "A Longitudinal Study on the Effectiveness of Dialectical Behavior Therapy Based on \"Internet Plus\" for Adolescent Non-Suicidal Self-Injury Intervention",
+      "summary_zh": "一項針對 74 名青少年自傷患者的隨機對照試驗發現，3 個月「互聯網＋」DBT 干預較標準心理干預顯著改善自傷頻率、抑鬱症狀及應對方式（p < 0.05）。",
+      "summary_en": "A randomized controlled trial with 74 adolescents who self-injure found a 3-month \"Internet Plus\" DBT intervention significantly improved self-injury frequency, depressive symptoms and coping strategies compared with standard psychological intervention (p < 0.05).",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "DBT",
+        "青少年",
+        "非自殺式自傷",
+        "線上治療",
+        "隨機對照試驗"
+      ],
+      "first_seen_at": "2026-11-30T13:34:30+00:00",
+      "evidence_level": 3,
+      "population": [
+        "青少年非自殺式自傷患者"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "pubmed.ncbi.nlm.nih.gov",
+      "date": "2026-11-30T13:34:30+00:00"
+    },
+    {
+      "slug": "eft-effectiveness-practice-research-network",
+      "title_zh": "情緒聚焦治療在真實臨床環境的成效：實務研究網絡結果",
+      "title_en": "Effectiveness of emotion-focused therapy: Main results of a practice–research network study",
+      "summary_zh": "瑞士—德國情緒聚焦治療實務研究網絡研究 70 名來訪者，發現前後測效果小至中度，3 及 6 個月追蹤維持，治療師依從性良好至優秀。",
+      "summary_en": "A practice-research network study of emotion-focused therapy with 70 clients across Switzerland and Germany found small to medium pre-post effect sizes, maintained at 3- and 6-month follow-up, with good to excellent therapist adherence.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "EFT",
+        "情緒聚焦治療",
+        "實務研究",
+        "治療成效"
+      ],
+      "first_seen_at": "2026-11-30T13:34:30+00:00",
+      "evidence_level": 2,
+      "population": [
+        "成年心理治療來訪者"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "psycnet.apa.org",
+      "date": "2026-11-30T13:34:30+00:00"
+    },
+    {
+      "slug": "anxious-body-existential-anxiety-meaning-depression",
+      "title_zh": "焦慮的身體：存在焦慮、意義體驗與抑鬱的跨文化研究",
+      "title_en": "The anxious body: a cross-cultural quantitative study",
+      "summary_zh": "一項涵蓋 97 個國家 1,217 名參加者的跨文化調查發現，存在焦慮及身體體驗連結中介意義體驗與抑鬱嚴重程度的關係，與他人連結則緩和兩者的負向關聯。",
+      "summary_en": "A cross-cultural survey of 1,217 participants from 97 countries found existential anxiety and connectedness with embodied experience mediated the relation between meaning experience and depression severity, with connectedness with others buffering the negative association.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "存在主義心理學",
+        "存在焦慮",
+        "意義",
+        "抑鬱",
+        "跨文化"
+      ],
+      "first_seen_at": "2026-11-30T13:34:30+00:00",
+      "evidence_level": 2,
+      "population": [
+        "成人一般人口"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "discovery.ucl.ac.uk",
+      "date": "2026-11-30T13:34:30+00:00"
+    },
+    {
+      "slug": "psychotherapy-networker-boundaries-self-care-ethics-dec-2026",
+      "title_zh": "界限、自我照顧與專業倫理：臨床策略免費全日培訓",
+      "title_en": "Boundaries, Self-Care, and Professional Ethics: Clinical Strategies to Prevent Burnout, Uphold Personal Values & Adhere to Ethical Guidelines",
+      "summary_zh": "Psychotherapy Networker 於 2026 年 12 月 28 日舉辦免費全日線上直播培訓，由 Adrianne Sturtevant 主講，內容涵蓋專業界限、倫理守則及治療師自我照顧以防 burnout；6.25 CE 學分需另付費。",
+      "summary_en": "Psychotherapy Networker offers a free full-day live online training on 28 December 2026 (11:00–19:00 ET) with Adrianne Sturtevant, LICSW, covering professional boundaries, ethics codes and therapist self-care to prevent burnout; 6.25 CE credits are a paid upgrade.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "專業倫理",
+        "界限",
+        "自我照顧",
+        "倦怠",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-11-30T13:34:30+00:00",
+      "evidence_level": 0,
+      "population": [
+        "心理健康專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "catalog.psychotherapynetworker.org",
+      "date": "2026-11-30T13:34:30+00:00",
+      "training": {
+        "provider": "Psychotherapy Networker",
+        "format": "線上直播",
+        "price": "免費（CE 學分另付 $89.99）",
+        "price_tier": "免費",
+        "ce_credits": "免費名額無；升級可獲 6.25 CE（另付費）",
+        "language": "英文",
+        "event_date": "2026-12-28",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
     {
       "slug": "allender-spiritual-formation-neuroscience-trauma-dec-2026",
       "title_zh": "免費網上講座：靈性塑造與創傷腦神經科學",

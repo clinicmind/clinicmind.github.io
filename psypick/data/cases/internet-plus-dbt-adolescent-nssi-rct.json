@@ -1,0 +1,60 @@
+{
+  "title_zh": "「互聯網＋」DBT 治療青少年非自殺式自傷：縱向隨機對照研究",
+  "title_en": "A Longitudinal Study on the Effectiveness of Dialectical Behavior Therapy Based on \"Internet Plus\" for Adolescent Non-Suicidal Self-Injury Intervention",
+  "summary_zh": "一項針對 74 名青少年自傷患者的隨機對照試驗發現，3 個月「互聯網＋」DBT 干預較標準心理干預顯著改善自傷頻率、抑鬱症狀及應對方式（p < 0.05）。",
+  "summary_en": "A randomized controlled trial with 74 adolescents who self-injure found a 3-month \"Internet Plus\" DBT intervention significantly improved self-injury frequency, depressive symptoms and coping strategies compared with standard psychological intervention (p < 0.05).",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "74 名青少年非自殺式自傷患者隨機分組，3 個月「互聯網＋」DBT 干預；自傷頻率、抑鬱症狀及應對方式顯著改善（p < 0.05）。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "樣本細（n=74），單一中心；摘要未報告效應值大小；線上干預的具體形式未詳述。",
+  "verify_needed": true,
+  "verify_reason": "原文頁只顯示 2026 年 1 月刊期，未見確切發佈日",
+  "brief_zh": [
+    "74 名青少年自傷患者，干預組 36 人、對照組 38 人，接受 3 個月「互聯網＋」DBT",
+    "干預組自傷頻率、抑鬱症狀及應對方式顯著改善（p < 0.05），與對照組有顯著差異",
+    "資助：武漢市衛健委及武漢市自然科學基金"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "青少年",
+    "非自殺式自傷",
+    "線上治療",
+    "隨機對照試驗"
+  ],
+  "population": [
+    "青少年非自殺式自傷患者"
+  ],
+  "supervision_questions": [
+    "線上 DBT 點樣處理青少年自傷的風險管理？",
+    "3 個月後效果能否維持？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41612736/",
+      "author_handle": "",
+      "author_name": "Ma Li 等，Suicide and Life-Threatening Behavior",
+      "title": "A Longitudinal Study on the Effectiveness of Dialectical Behavior Therapy Based on \"Internet Plus\" for Adolescent Non-Suicidal Self-Injury Intervention",
+      "content": "2026 年 1 月刊；武漢心理醫院團隊，線上 DBT 治療青少年自傷的隨機對照試驗。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-11-30T13:34:30+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "internet-plus-dbt-adolescent-nssi-rct",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "demonstrated significant improvements"
+}

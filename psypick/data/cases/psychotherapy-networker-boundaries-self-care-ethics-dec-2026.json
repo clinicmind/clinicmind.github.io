@@ -1,0 +1,72 @@
+{
+  "title_zh": "界限、自我照顧與專業倫理：臨床策略免費全日培訓",
+  "title_en": "Boundaries, Self-Care, and Professional Ethics: Clinical Strategies to Prevent Burnout, Uphold Personal Values & Adhere to Ethical Guidelines",
+  "summary_zh": "Psychotherapy Networker 於 2026 年 12 月 28 日舉辦免費全日線上直播培訓，由 Adrianne Sturtevant 主講，內容涵蓋專業界限、倫理守則及治療師自我照顧以防 burnout；6.25 CE 學分需另付費。",
+  "summary_en": "Psychotherapy Networker offers a free full-day live online training on 28 December 2026 (11:00–19:00 ET) with Adrianne Sturtevant, LICSW, covering professional boundaries, ethics codes and therapist self-care to prevent burnout; 6.25 CE credits are a paid upgrade.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "免費全日線上直播培訓，講者為持牌臨床社工 Adrianne Sturtevant；CE 學分需另付費升級。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "免費名額不包 CE 學分，6.25 CE 需另付費升級（按 Gu 指示，額外付費項目不參與）；美東時間 11:00–19:00，即香港時間 12 月 29 日 00:00–08:00。",
+  "verify_needed": true,
+  "verify_reason": "原頁無標示發佈日期",
+  "brief_zh": [
+    "2026 年 12 月 28 日（星期一）美東 11:00–19:00，全日線上直播，免費參加，報名後可看 3 日重播",
+    "內容：個人與專業界限、倫理守則（NASW、APA、ACA、AAMFT）、治療師自我照顧計劃、防 burnout",
+    "對象：輔導員、社工、心理學家、個案經理、治療師、婚姻家庭治療師等專業人員；CE 學分需另付 $89.99"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "專業倫理",
+    "界限",
+    "自我照顧",
+    "倦怠",
+    "免費培訓"
+  ],
+  "population": [
+    "心理健康專業人員"
+  ],
+  "supervision_questions": [
+    "邊啲界限警號最容易被忽略？",
+    "自我照顧點樣寫入督導計劃？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Psychotherapy Networker",
+    "format": "線上直播",
+    "price": "免費（CE 學分另付 $89.99）",
+    "price_tier": "免費",
+    "ce_credits": "免費名額無；升級可獲 6.25 CE（另付費）",
+    "language": "英文",
+    "event_date": "2026-12-28",
+    "deadline": "",
+    "audience_level": "心理健康專業人員（輔導員、社工、心理學家、治療師等）",
+    "topic": "專業倫理、界限設定、治療師自我照顧、防 burnout",
+    "signup_url": "https://catalog.psychotherapynetworker.org/sales/pn_s_150179_boundariesselfcare_organic-2758955/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://catalog.psychotherapynetworker.org/sales/pn_s_150179_boundariesselfcare_organic-2758955/",
+      "author_handle": "",
+      "author_name": "Psychotherapy Networker（講者 Adrianne Sturtevant, LICSW）",
+      "title": "Boundaries, Self-Care, and Professional Ethics",
+      "content": "Psychotherapy Networker 免費全日線上培訓；界限、自我照顧與專業倫理。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-11-30T13:34:30+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "psychotherapy-networker-boundaries-self-care-ethics-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Register Today — No Cost!"
+}

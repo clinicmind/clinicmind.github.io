@@ -1,0 +1,60 @@
+{
+  "title_zh": "焦慮的身體：存在焦慮、意義體驗與抑鬱的跨文化研究",
+  "title_en": "The anxious body: a cross-cultural quantitative study",
+  "summary_zh": "一項涵蓋 97 個國家 1,217 名參加者的跨文化調查發現，存在焦慮及身體體驗連結中介意義體驗與抑鬱嚴重程度的關係，與他人連結則緩和兩者的負向關聯。",
+  "summary_en": "A cross-cultural survey of 1,217 participants from 97 countries found existential anxiety and connectedness with embodied experience mediated the relation between meaning experience and depression severity, with connectedness with others buffering the negative association.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "97 個國家 1,217 名參加者橫斷面調查，路徑分析；存在焦慮及身體體驗連結中介意義體驗與抑鬱嚴重程度的關係。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "橫斷面設計，不能確立因果；自我報告調查；期刊刊登中（In press），以 UCL 紀錄為準。",
+  "verify_needed": true,
+  "verify_reason": "原文頁標示 In press，未見確切發佈日期",
+  "brief_zh": [
+    "97 個國家 1,217 名參加者（平均 42.56 歲）橫斷面調查",
+    "存在焦慮及身體體驗連結中介意義體驗與抑鬱嚴重程度的關係",
+    "與他人連結緩和意義體驗與抑鬱的負向關聯；文化差異未見顯著"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "存在主義心理學",
+    "存在焦慮",
+    "意義",
+    "抑鬱",
+    "跨文化"
+  ],
+  "population": [
+    "成人一般人口"
+  ],
+  "supervision_questions": [
+    "存在焦慮點樣放入抑鬱的個案概念化？",
+    "身體體驗（focusing）在治療中有咩位置？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10204771/",
+      "author_handle": "",
+      "author_name": "Pellens、Luyten 與 Vanhooren，Journal of Humanistic Psychology",
+      "title": "The anxious body: a cross-cultural quantitative study",
+      "content": "UCL 開放取用紀錄；存在焦慮、意義體驗與抑鬱的跨文化路徑分析。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-11-30T13:34:30+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "anxious-body-existential-anxiety-meaning-depression",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "the importance of existential anxiety"
+}

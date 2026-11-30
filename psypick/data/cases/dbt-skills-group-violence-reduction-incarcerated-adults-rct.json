@@ -1,0 +1,60 @@
+{
+  "title_zh": "DBT 技巧小組減低在囚人士暴力：隨機對照試驗",
+  "title_en": "Dialectical behavior therapy skills group and violence reduction: A randomized controlled trial exploring mechanisms of change in incarcerated adults",
+  "summary_zh": "一項針對 232 名在囚成年男性的隨機對照試驗發現，6 週 DBT 技巧小組在單變量分析中顯著減少在囚暴力（d = .31），但多變量路徑分析未達顯著；DBT 提升有效應對，但應對技巧未證實為中介變量。",
+  "summary_en": "A randomized controlled trial of a 6-week DBT skills group with 232 incarcerated adult men found reduced in-custody violence in univariate analyses (d = .31) but not in multivariable path analyses; DBT increased effective coping, though coping did not mediate the effect.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "232 名在囚成年男性隨機對照試驗，6 週 DBT 技巧小組；單變量分析有效，多變量路徑分析未達顯著。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "效果只在單變量分析顯著，多變量分析失效；樣本只限成年男性在囚人士，推廣至其他群體要小心；暴力數據屬自我報告。",
+  "verify_needed": true,
+  "verify_reason": "原文頁只標示 Advance online publication，未見確切發佈日期",
+  "brief_zh": [
+    "232 名在囚成年男性，129 人隨機分入 DBT 組，接受 6 週 DBT 技巧小組",
+    "單變量分析：DBT 組在囚暴力顯著減少（d = .31）；多變量路徑分析未達顯著（d < .10）",
+    "DBT 提升有效應對（d = .19–.23），但應對技巧未證實為效果的中介變量"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "暴力",
+    "在囚人士",
+    "隨機對照試驗",
+    "應對技巧"
+  ],
+  "population": [
+    "成年在囚男性"
+  ],
+  "supervision_questions": [
+    "技巧小組在監獄環境點樣落地？",
+    "點樣理解單變量與多變量結果不一致？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://psycnet.apa.org/psycarticles/2028-46199-001.pdf",
+      "author_handle": "",
+      "author_name": "McCarthy 與 Verona，Psychology of Violence",
+      "title": "Dialectical behavior therapy skills group and violence reduction: A randomized controlled trial exploring mechanisms of change in incarcerated adults",
+      "content": "2026 年網上首發；DBT 技巧小組在監獄環境的隨機對照試驗，檢視暴力減少及應對技巧中介作用。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-11-30T13:34:30+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "dbt-skills-group-violence-reduction-incarcerated-adults-rct",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "DBT increased effective coping"
+}
