@@ -1,0 +1,75 @@
+{
+  "title_zh": "免費網上講座：治療師讀書會的五個臨床啟示",
+  "title_en": "FREE: 5 Clinical Lessons From Our Therapist Book Clubs",
+  "summary_zh": "EngagedMinds Continuing Education 免費一小時網上講座。2026 年 12 月 10 日美東時間 12:00–13:00（港澳 12 月 11 日凌晨 1:00–2:00），創辦人 Erena DiGonis 以治療師讀書會的閱讀心得，分享五個可即時用於治療室的臨床啟示：應對、困難情緒、治療師自我照顧、神經系統覺察與療癒觀點。完成可獲 1 CE 學分。",
+  "summary_en": "A free one-hour live webinar from EngagedMinds Continuing Education on 10 December 2026, 12:00-1:00pm Eastern (1:00-2:00am Macau time on 11 December). Founder Erena DiGonis, LCSW-R, shares five clinical lessons from therapist book clubs that can be used in the therapy room: coping, difficult emotions, therapist self-care, nervous system awareness and healing perspectives. 1 CE credit available.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "主辦方課程列表及宣傳頁說明免費、日期、線上形式及報名方式",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "需經 EngagedMinds 平台報名；CE 學分認可機構為 CAMFT、NBCC、ASWB ACE 及 NYSED，本地認可情況未列明。",
+  "verify_needed": true,
+  "verify_reason": "來源頁無標示發佈日期；活動日期、免費、線上形式及報名連結已核實",
+  "brief_zh": [
+    "將讀書會的閱讀心得轉化為治療室實用技巧",
+    "學習應對困難情緒與自我照顧的方法",
+    "認識神經系統覺察在療癒中的角色"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "心理治療",
+    "讀書會",
+    "自我照顧",
+    "創傷",
+    "免費培訓"
+  ],
+  "population": [
+    "心理治療師",
+    "輔導員",
+    "社工",
+    "助人專業人員"
+  ],
+  "supervision_questions": [
+    "點樣將書本概念轉化為治療室即時可用的介入？",
+    "治療師自我照顧的討論，點樣帶入督導而不變成閒談？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "EngagedMinds Continuing Education",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1 CE 學分",
+    "language": "英文",
+    "event_date": "2026-12-10",
+    "deadline": "",
+    "audience_level": "治療師及心理健康專業人員",
+    "topic": "治療師讀書會臨床啟示",
+    "signup_url": "https://bit.ly/em-cltb"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://courses.engagedmindsce.com/courses/all?view=table",
+      "author_handle": "",
+      "author_name": "EngagedMinds Continuing Education",
+      "title": "FREE: 5 Clinical Lessons From Our Therapist Book Clubs",
+      "content": "免費一小時網上講座，將治療師讀書會的閱讀心得轉化為臨床啟示。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-11-30T00:34:04+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "engagedminds-5-clinical-lessons-therapist-book-clubs-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Clinical Insights for Therapists"
+}

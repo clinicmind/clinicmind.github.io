@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:28:08+00:00",
+  "generated_at": "2026-11-30T00:34:04+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,95 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "allender-spiritual-formation-neuroscience-trauma-dec-2026",
+      "title_zh": "免費網上講座：靈性塑造與創傷腦神經科學",
+      "title_en": "Spiritual Formation & The Neuroscience of Trauma (Free Webinar)",
+      "summary_zh": "The Allender Center 免費兩小時網上講座。2026 年 12 月 9 日美西時間 13:00–15:00（港澳 12 月 10 日凌晨 5:00–7:00），Dan Allender 博士與 Danielle Zurinsky 博士探討創傷如何影響大腦與身體、過去經驗如何塑造思想感受與關係，以及「更新心意」的意義。報名包括 24 小時重溫。",
+      "summary_en": "A free two-hour live webinar from The Allender Center on 9 December 2026, 1:00-3:00pm Pacific (5:00-7:00am Macau time on 10 December). Dr. Dan Allender and Dr. Danielle Zurinsky explore how trauma affects the brain and body, how past experiences shape thoughts, feelings and relationships, and what it means to renew the mind. Registration includes 24-hour replay access.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "創傷",
+        "腦神經科學",
+        "靈性",
+        "心理治療",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-11-30T00:34:04+00:00",
+      "evidence_level": 1,
+      "population": [
+        "心理治療師",
+        "輔導員",
+        "助人專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "theallendercenter.org",
+      "date": "2026-11-30T00:34:04+00:00",
+      "training": {
+        "provider": "The Allender Center",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "未列明",
+        "language": "英文",
+        "event_date": "2026-12-09",
+        "deadline": "2026-12-09"
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "engagedminds-5-clinical-lessons-therapist-book-clubs-dec-2026",
+      "title_zh": "免費網上講座：治療師讀書會的五個臨床啟示",
+      "title_en": "FREE: 5 Clinical Lessons From Our Therapist Book Clubs",
+      "summary_zh": "EngagedMinds Continuing Education 免費一小時網上講座。2026 年 12 月 10 日美東時間 12:00–13:00（港澳 12 月 11 日凌晨 1:00–2:00），創辦人 Erena DiGonis 以治療師讀書會的閱讀心得，分享五個可即時用於治療室的臨床啟示：應對、困難情緒、治療師自我照顧、神經系統覺察與療癒觀點。完成可獲 1 CE 學分。",
+      "summary_en": "A free one-hour live webinar from EngagedMinds Continuing Education on 10 December 2026, 12:00-1:00pm Eastern (1:00-2:00am Macau time on 11 December). Founder Erena DiGonis, LCSW-R, shares five clinical lessons from therapist book clubs that can be used in the therapy room: coping, difficult emotions, therapist self-care, nervous system awareness and healing perspectives. 1 CE credit available.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "心理治療",
+        "讀書會",
+        "自我照顧",
+        "創傷",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-11-30T00:34:04+00:00",
+      "evidence_level": 1,
+      "population": [
+        "心理治療師",
+        "輔導員",
+        "社工",
+        "助人專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "courses.engagedmindsce.com",
+      "date": "2026-11-30T00:34:04+00:00",
+      "training": {
+        "provider": "EngagedMinds Continuing Education",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "1 CE 學分",
+        "language": "英文",
+        "event_date": "2026-12-10",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
     {
       "slug": "stand-alone-dbt-skills-training-bpd-meta-analysis",
       "title_zh": "單獨 DBT 技巧訓練治療邊緣人格障礙：系統性回顧與統合分析",
@@ -586,7 +675,7 @@
         "event_date": "2026-12-09",
         "deadline": "2026-12-07"
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "is-psychomotor-retardation-associated-with-treatment-respons",
