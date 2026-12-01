@@ -67,5 +67,11 @@
   "tier": "live",
   "deadline_soon": false,
   "related": [],
-  "evidence_quote": "FREE 6-HOUR LIVE POLYVAGAL THEORY"
+  "evidence_quote": "FREE 6-HOUR LIVE POLYVAGAL THEORY",
+  "poster": {
+    "src": "posters/how-to-apply-polyvagal-theory-with-trauma-clients.svg",
+    "alt": "免費培訓海報：啡色水獺做治療師攞筆記簿、奶白貓做個案，標題「多重迷走神經理論：創傷個案四個介入」，12月3日線上直播",
+    "style": "watercolor",
+    "made": "2026-12-01"
+  }
 }

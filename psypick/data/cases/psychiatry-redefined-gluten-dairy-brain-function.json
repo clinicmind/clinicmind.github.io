@@ -64,5 +64,11 @@
   "tier": "live",
   "deadline_soon": false,
   "related": [],
-  "evidence_quote": "no fee associated with participation"
+  "evidence_quote": "no fee associated with participation",
+  "poster": {
+    "src": "posters/psychiatry-redefined-gluten-dairy-brain-function.svg",
+    "alt": "免費培訓海報：奶白貓睇書學食物與腦功能，標題「麩質、乳製品點樣影響腦功能？」，12月4日線上直播",
+    "style": "watercolor",
+    "made": "2026-12-01"
+  }
 }
