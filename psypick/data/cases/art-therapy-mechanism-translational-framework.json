@@ -1,0 +1,60 @@
+{
+  "title_zh": "以機制為本的轉化框架釐清心理健康領域的藝術治療",
+  "title_en": "Clarifying art therapy in mental health through a mechanism-informed translational framework",
+  "summary_zh": "這篇觀點文章釐清藝術治療作為受規管專業的定位，把它與廣義藝術健康活動及社會處方區分開來。作者提出五個假設的轉變機制，包括創意自我表達、具身經驗、外化與具體化、象徵與隱喻，以及關係調諧，並建議以可觀察的治療中指標來驗證這些機制。",
+  "summary_en": "A Perspective clarifying art therapy as a regulated profession and proposing five hypothesized mechanisms of change—creative self-expression, embodiment, externalization, symbolism and metaphor, and relational attunement—to guide translational research.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 0,
+  "evidence_note": "觀點文章，提出概念框架及五個假設機制，無新實證數據；機制有待實證檢驗。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "機制屬假設性質，未經實證確立；不宜向讀者呈現為已證實的療效機制。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "區分藝術治療、藝術健康活動及社會處方三者，避免概念混淆。",
+    "五個機制可轉化為治療中可觀察的行為、關係及情感指標。",
+    "框架旨在推動跨學科研究及臨床轉化。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "藝術治療",
+    "轉變機制",
+    "觀點文章",
+    "創意藝術治療",
+    "心理治療"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "在藝術治療督導中，如何觀察及記錄關係調諧等機制的治療中表現？",
+    "如何向服務使用者解釋藝術治療與一般藝術活動的分別？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.nature.com/articles/s44220-026-00754-x",
+      "author_handle": "",
+      "author_name": "Nature Mental Health",
+      "title": "Clarifying art therapy in mental health through a mechanism-informed translational framework",
+      "content": "這篇觀點文章釐清藝術治療作為受規管專業的定位，把它與廣義藝術健康活動及社會處方區分開來。作者提出五個假設的轉變機制，包括創意自我表達、具身經驗、外化與具體化、象徵與隱喻，以及關係調諧，並建議以可觀察的治療中指標來驗證這些機制。",
+      "posted_at": "2026-11-26T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T01:19:52+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "art-therapy-mechanism-translational-framework",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "five hypothesized mechanisms of change"
+}

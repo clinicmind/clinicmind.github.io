@@ -1,0 +1,68 @@
+{
+  "title_zh": "把支援者帶進飲食失調治療：為何支援者在治療中有其位置",
+  "title_en": "Recovery Beyond the Walls: Why Support People Belong in Eating Disorder Treatment",
+  "summary_zh": "一小時免費直播繼續教育講座，指導臨床工作者如何以實證為本的方式，決定何時、讓誰、以何種方式讓支援者參與飲食失調治療。報名經 TPN.health，需免費開設 TPN 帳戶。",
+  "summary_en": "A free one-hour live CE webinar guiding clinicians on when, whom and how to involve support people in eating disorder treatment. Registration runs via TPN.health and needs a free TPN account.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "免費繼續教育講座；學分時數未在頁面註明，需查 TPN 頁面。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "報名需開設免費 TPN 帳戶，留給 Gu 自行處理；學分時數未註明。",
+  "verify_needed": true,
+  "verify_reason": "原頁無發布日期；活動日期、費用已核實；報名需開設免費 TPN 帳戶，留給 Gu 自行處理",
+  "brief_zh": [
+    "免費一小時飲食失調講座，學習如何讓家屬及支援者有效參與治療。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "飲食失調",
+    "家屬支援",
+    "CE"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "如何判斷支援者參與治療的時機？",
+    "支援者參與如何與家庭為本治療（FBT）配合？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "The Emily Program（講者 Krista Crotty, LMFT, PsyD）",
+    "format": "線上直播（1 小時）",
+    "price": "Free",
+    "price_tier": "免費",
+    "ce_credits": "",
+    "language": "英文",
+    "event_date": "2026-12-07",
+    "deadline": "",
+    "audience_level": "專業人士",
+    "topic": "飲食失調治療、支援者參與",
+    "signup_url": "http://app.tpn.health/education/recovery-beyond-the-walls-why-support-people-belong-in-eating-dis-fd36cc64"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://emilyprogram.com/professional-support/student-training/continuing-education/",
+      "author_handle": "",
+      "author_name": "The Emily Program",
+      "title": "Recovery Beyond the Walls: Why Support People Belong in Eating Disorder Treatment",
+      "content": "一小時免費直播繼續教育講座，指導臨床工作者如何以實證為本的方式，決定何時、讓誰、以何種方式讓支援者參與飲食失調治療。報名經 TPN.health，需免費開設 TPN 帳戶。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-01T01:19:52+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "emily-program-support-people-eating-disorder-treatment",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "ask questions in real-time"
+}

@@ -1,0 +1,61 @@
+{
+  "title_zh": "跨診斷情緒聚焦治療對抑鬱與焦慮症狀的療效：準實驗研究",
+  "title_en": "Efficacy of Transdiagnostic Emotion-Focused Therapy in the Treatment of Depression and Anxiety Symptoms: A Quasi-Experimental Study",
+  "summary_zh": "40 名有抑鬱焦慮症狀的大學生接受 12 至 16 節遙距跨診斷情緒聚焦治療（EFT-T），治療前設 4 週等候期作對照。治療後各項指標均有大幅改善，6 個月及 12 個月跟進時效果大致維持。",
+  "summary_en": "Teletherapy-delivered transdiagnostic EFT produced large pre-post improvements in 40 university students with depression and anxiety, largely maintained at 6- and 12-month follow-up.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "準實驗設計，設 4 週等候期對照，n=40，無隨機分組。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "樣本小（n=40），無隨機對照，結果未必推及一般成人或嚴重個案。",
+  "verify_needed": true,
+  "verify_reason": "Wiley 原頁被擋（403），以 IFP 轉載摘要核實；期刊名以 Trinity College Dublin 學者頁確認",
+  "brief_zh": [
+    "首批評估遙距 EFT-T 的研究之一。",
+    "樣本為大學生臨床群體，12–16 節。",
+    "6 個月及 12 個月跟進效果維持。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "EFT",
+    "情緒聚焦治療",
+    "跨診斷",
+    "遙距治療",
+    "抑鬱",
+    "焦慮"
+  ],
+  "population": [
+    "大專生"
+  ],
+  "supervision_questions": [
+    "遙距形式如何影響 EFT 體驗性技術的運用？",
+    "等候期對照能否排除自然緩解？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/capr.70234",
+      "author_handle": "",
+      "author_name": "Counselling and Psychotherapy Research",
+      "title": "Efficacy of Transdiagnostic Emotion-Focused Therapy in the Treatment of Depression and Anxiety Symptoms: A Quasi-Experimental Study",
+      "content": "40 名有抑鬱焦慮症狀的大學生接受 12 至 16 節遙距跨診斷情緒聚焦治療（EFT-T），治療前設 4 週等候期作對照。治療後各項指標均有大幅改善，6 個月及 12 個月跟進時效果大致維持。",
+      "posted_at": "2026-11-18T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T01:19:52+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "eft-transdiagnostic-depression-anxiety-quasi-experimental",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "The EFT-T showed large pre–post changes"
+}

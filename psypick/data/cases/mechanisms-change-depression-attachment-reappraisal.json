@@ -1,0 +1,61 @@
+{
+  "title_zh": "抑鬱症治療的轉變機制：依附、再評價與抑制的角色",
+  "title_en": "Mechanisms of Change in the Treatment of Depression: On the Role of Attachment, Reappraisal and Suppression",
+  "summary_zh": "對 198 名嚴重抑鬱症住院病人的隨機臨床試驗作二次分析，比較基模治療與認知行為治療。結果顯示依附、表達抑制與認知再評價並不預測其後症狀變化，亦不中介治療效果；反而是症狀減輕後，再評價與抑制才隨之改善。",
+  "summary_en": "A secondary analysis of an RCT (n=198 inpatients with severe depression) found attachment, suppression and reappraisal did not predict or mediate symptom change; instead, symptom reduction preceded improvements in reappraisal and suppression.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "隨機臨床試驗二次分析，n=198，貝葉斯隨機截距交叉滯後模型。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "二次分析、住院嚴重個案，未必推及門診輕中度抑鬱；機制量度為自陳量表。",
+  "verify_needed": true,
+  "verify_reason": "Wiley 原頁被擋（403），以 IFP 轉載摘要核實；研究內容以阿姆斯特丹大學新聞頁佐證",
+  "brief_zh": [
+    "機制變項不中介療效，挑戰「先改機制、後減症狀」的假設。",
+    "症狀減輕先行，機制改善隨後。",
+    "基模治療與 CBT 在機制上無差異。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "抑鬱症",
+    "轉變機制",
+    "基模治療",
+    "CBT",
+    "依附",
+    "情緒調節"
+  ],
+  "population": [
+    "成人"
+  ],
+  "supervision_questions": [
+    "若機制改善是症狀減輕的結果，治療焦點應如何調整？",
+    "「何時介入」比「用何介入」更重要嗎？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/cpp.70345",
+      "author_handle": "",
+      "author_name": "Clinical Psychology & Psychotherapy",
+      "title": "Mechanisms of Change in the Treatment of Depression: On the Role of Attachment, Reappraisal and Suppression",
+      "content": "對 198 名嚴重抑鬱症住院病人的隨機臨床試驗作二次分析，比較基模治療與認知行為治療。結果顯示依附、表達抑制與認知再評價並不預測其後症狀變化，亦不中介治療效果；反而是症狀減輕後，再評價與抑制才隨之改善。",
+      "posted_at": "2026-11-20T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T01:19:52+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "mechanisms-change-depression-attachment-reappraisal",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "they do not mediate treatment effects"
+}

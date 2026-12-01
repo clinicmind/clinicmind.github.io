@@ -1,0 +1,61 @@
+{
+  "title_zh": "心理治療中的生成式人工智能：多國心理健康專業人員開放式問卷回應的質性分析",
+  "title_en": "Generative artificial intelligence in psychotherapy: a multicountry qualitative analysis of mental health professionals' open-text survey responses",
+  "summary_zh": "研究分析 354 名來自 25 個國家的心理健康專業人員的自由文字回應，是首個同類多國質性分析。四大主題包括：治療關係至上、只接受有條件的臨床及行政用途、對潛在傷害的憂慮，以及培訓與管治嚴重落後。受訪者接受 AI 用於文件撰寫及心理教育，但對直接治療工作有明顯保留。",
+  "summary_en": "Qualitative analysis of free-text responses from 354 mental health professionals in 25 countries. Clinicians accept GenAI for documentation and psychoeducation but resist direct therapeutic work, citing the irreplaceable therapeutic relationship.",
+  "category": "AI 與倫理",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "質性主題分析，樣本為便利抽樣，共 766 名受訪者中的 354 人提供實質回應；結果反映觀點分佈，不宜推論為盛行率。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "便利抽樣，留言者年齡較大、非城市執業者較多，結果未必代表全體從業者；質性研究不提供效果量。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "治療關係被視為不可取代，AI 無法複製關係中具身及共創的層面。",
+    "文件、心理教育及報告撰寫獲接納，直接治療工作則受保留。",
+    "憂慮包括保密、弱勢病人風險、依賴及從業者技能退化。",
+    "培訓、專業指引及監管框架明顯落後於實際應用。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "生成式 AI",
+    "心理治療",
+    "治療關係",
+    "質性研究",
+    "專業人員觀點"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "督導中如何與受督導者討論 AI 工具的使用界線，特別是直接治療用途？",
+    "機構應如何補上 AI 能力培訓及倫理指引的缺口？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13783030/",
+      "author_handle": "",
+      "author_name": "BMJ Mental Health",
+      "title": "Generative artificial intelligence in psychotherapy: a multicountry qualitative analysis of mental health professionals' open-text survey responses",
+      "content": "研究分析 354 名來自 25 個國家的心理健康專業人員的自由文字回應，是首個同類多國質性分析。四大主題包括：治療關係至上、只接受有條件的臨床及行政用途、對潛在傷害的憂慮，以及培訓與管治嚴重落後。受訪者接受 AI 用於文件撰寫及心理教育，但對直接治療工作有明顯保留。",
+      "posted_at": "2026-11-17T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T01:19:52+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "generative-ai-psychotherapy-multicountry-qualitative",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "AI cannot replicate the relational"
+}

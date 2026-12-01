@@ -1,0 +1,68 @@
+{
+  "title_zh": "麩質、乳製品與腦功能網上研討會",
+  "title_en": "Gluten, Dairy & Brain Function Webinar",
+  "summary_zh": "一小時免費網上研討會，探討食物來源的外啡肽（casomorphin、gliadorphin）對腦功能的可能影響，以及相關實驗室檢測的臨床應用。提供 1.0 CE 學分（包括 APA 心理學家學分），對象為醫護及心理健康臨床人員。",
+  "summary_en": "A free one-hour webinar on food-derived exorphins (casomorphin and gliadorphin), their potential effects on brain function, and emerging laboratory testing. Offers 1.0 CE credit including APA credit for psychologists.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "經認證的繼續教育活動；內容涉及功能性精神醫學，證據仍在發展中。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "內容推廣 DHA Laboratories 的檢測，講者披露與 Pure Encapsulations 的關係；外啡肽假說證據仍有限，宜審慎看待。",
+  "verify_needed": true,
+  "verify_reason": "原頁無發布日期；活動日期、費用、學分已核實",
+  "brief_zh": [
+    "免費一小時 CE 講座，探討麩質與乳製品衍生肽對腦功能的影響。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "營養精神醫學",
+    "腸腦連結",
+    "CE"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "外啡肽研究現況如何？",
+    "何時應考慮飲食因素在精神症狀中的角色？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Psychiatry Redefined / HMP Education（講者 James Greenblatt, MD）",
+    "format": "線上直播（1 小時）",
+    "price": "Free",
+    "price_tier": "免費",
+    "ce_credits": "1.00 CE credits（包括 APA 心理學家學分）",
+    "language": "英文",
+    "event_date": "2026-12-03",
+    "deadline": "",
+    "audience_level": "專業人士",
+    "topic": "營養精神醫學、腸腦連結",
+    "signup_url": "https://www.psychiatryredefined.org/webinar-gluten-dairy-and-brain-function-greenblatt-december-2026/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.psychiatryredefined.org/webinar-gluten-dairy-and-brain-function-greenblatt-december-2026/",
+      "author_handle": "",
+      "author_name": "Psychiatry Redefined / HMP Education",
+      "title": "Gluten, Dairy & Brain Function Webinar",
+      "content": "一小時免費網上研討會，探討食物來源的外啡肽（casomorphin、gliadorphin）對腦功能的可能影響，以及相關實驗室檢測的臨床應用。提供 1.0 CE 學分（包括 APA 心理學家學分），對象為醫護及心理健康臨床人員。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-01T01:19:52+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "psychiatry-redefined-gluten-dairy-brain-function",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "no fee associated with participation"
+}

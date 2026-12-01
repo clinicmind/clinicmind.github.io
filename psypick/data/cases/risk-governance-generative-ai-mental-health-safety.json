@@ -1,0 +1,63 @@
+{
+  "title_zh": "生成式 AI 心理健康支援的風險管治：多輪對話安全架構",
+  "title_en": "Risk governance for generative AI mental health support: a multi-turn safety architecture",
+  "summary_zh": "研究團隊提出一個可攜式的模型外安全管治架構，結合情境風險偵測、推理驗證及按既定流程生成回應，處理多輪心理健康對話中不斷變化的風險。現有安全方法多只偵測風險，甚少規範模型在風險演變時如何回應。",
+  "summary_en": "A portable, model-external safety governance architecture combining contextual risk detection, reasoning-based verification and protocol-guided responses for multi-turn mental health conversations.",
+  "category": "AI 與倫理",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "架構開發及評估研究，以合成對話作測試，非真實臨床對話；屬前期驗證。",
+  "ethics_flags": [
+    "利益衝突：部分作者受僱於贊助研究的 Sword Health"
+  ],
+  "psych_concepts": [],
+  "caution": "大部分作者受僱於贊助研究的 Sword Health，存在利益衝突；評估用合成對話，未經真實求助者驗證，不可視為臨床安全保證。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "架構分三層：偵測風險、驗證推理、按流程生成回應。",
+    "針對現有安全機制只偵測、不規範回應的缺口。",
+    "設計為模型外、可攜式，可套用於不同大型語言模型。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "生成式 AI",
+    "風險管治",
+    "對話安全",
+    "自殺風險",
+    "數碼心理健康"
+  ],
+  "population": [
+    "一般大眾",
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "AI 支援工具在多輪對話中偵測到風險升級時，應如何決定何時轉介真人？",
+    "機構採用第三方 AI 心理健康工具前，應要求哪些安全驗證證據？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.nature.com/articles/s41746-026-03510-8",
+      "author_handle": "",
+      "author_name": "npj Digital Medicine",
+      "title": "Risk governance for generative AI mental health support: a multi-turn safety architecture",
+      "content": "研究團隊提出一個可攜式的模型外安全管治架構，結合情境風險偵測、推理驗證及按既定流程生成回應，處理多輪心理健康對話中不斷變化的風險。現有安全方法多只偵測風險，甚少規範模型在風險演變時如何回應。",
+      "posted_at": "2026-11-27T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T01:19:52+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "risk-governance-generative-ai-mental-health-safety",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "protocol-guided response generation"
+}

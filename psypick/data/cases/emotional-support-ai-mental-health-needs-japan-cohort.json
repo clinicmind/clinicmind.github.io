@@ -1,0 +1,60 @@
+{
+  "title_zh": "心理健康需求與情感支援人工智能的使用",
+  "title_en": "Mental Health Needs and Emotional-Support Artificial Intelligence Use",
+  "summary_zh": "日本兩波縱向調查（6,852 名無固定求醫途徑的成年人）發現，心理健康需求愈高，定期用生成式 AI 尋求情感支援的比例愈高：低需求組 4.6%，高需求組 16.3%，兼有嚴重困擾與精神疾病者 20.7%。調整後高需求組的使用率為低需求組的 2.61 倍。作者強調結果不代表 AI 有療效或安全，而是未被滿足需求的標記。",
+  "summary_en": "In a Japanese two-wave cohort of 6,852 adults without a usual source of care, regular emotional-support AI use rose with mental-health need — 4.6% at lower need versus 20.7% with both severe distress and illness — a marker of unmet need, not evidence AI is therapeutic.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "縱向隊列研究，觀察性設計；自我報告數據，非概率網上樣本，未評估 AI 對話內容或安全性。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "日本樣本，未必適用於其他地區；單一題項量度 AI 使用；不能推論因果。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "需求愈高，定期用 AI 尋求情感支援愈普遍。",
+    "調整後比率：高需求組 2.61 倍（95% CI 1.89–3.61）。",
+    "有固定求醫途徑的 6,424 人亦見相同趨勢。",
+    "作者建議由非臨床 AI 使用轉介至真人支援。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "情感支援 AI",
+    "未滿足需求",
+    "日本",
+    "隊列研究"
+  ],
+  "population": [
+    "成人"
+  ],
+  "supervision_questions": [
+    "如何把「用 AI 傾訴」視為轉介契機，而非直接批評來談者的選擇？",
+    "對於無固定求醫途徑的人，臨床服務應如何設計低門檻入口？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.44315",
+      "author_handle": "",
+      "author_name": "JAMA Network Open",
+      "title": "Mental Health Needs and Emotional-Support Artificial Intelligence Use",
+      "content": "日本兩波縱向調查（6,852 名無固定求醫途徑的成年人）發現，心理健康需求愈高，定期用生成式 AI 尋求情感支援的比例愈高：低需求組 4.6%，高需求組 16.3%，兼有嚴重困擾與精神疾病者 20.7%。調整後高需求組的使用率為低需求組的 2.61 倍。作者強調結果不代表 AI 有療效或安全，而是未被滿足需求的標記。",
+      "posted_at": "2026-11-17T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T01:19:52+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "emotional-support-ai-mental-health-needs-japan-cohort",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "more common at each higher need level"
+}

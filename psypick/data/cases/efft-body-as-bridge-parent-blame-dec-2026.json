@@ -1,0 +1,69 @@
+{
+  "title_zh": "身體為橋：以身體覺察拆解內化的父母自責",
+  "title_en": "The Body as Bridge: Dismantling Internalized Parent-Blame Through Embodied Awareness",
+  "summary_zh": "免費每月小組系列，逢每月第二個星期一美東時間中午舉行，每次 50–60 分鐘。主題為以身體覺察拆解父母內化的自責，靈感來自 Resmaa Menakem 的身體取向療癒。對象為已有 EFFT 訓練的健康及心理健康專業人員。",
+  "summary_en": "A free monthly group series on the second Monday of each month, 50–60 minutes, using embodied awareness to dismantle internalized parent-blame. For health and mental health professionals with prior EFFT training.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "免費同儕／專業社群活動，非正式學分課程；十二月場次日期由「每月第二個星期一」規則推算。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "十二月場次日期（2026-12-14）由頁面「每月第二個星期一」規則推算，未見獨立場次頁；參加者需已有 EFFT 訓練。",
+  "verify_needed": true,
+  "verify_reason": "原頁無發布日期；十二月場次日期由頁面「每月第二個星期一」規則推算，未見獨立場次頁",
+  "brief_zh": [
+    "免費每月 EFFT 社群小組，以身體覺察處理父母自責，十二月場次為 12 月 14 日。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "EFFT",
+    "情緒聚焦家庭治療",
+    "身體覺察",
+    "父母自責"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "身體覺察如何幫助父母放下自責？",
+    "如何在 EFFT 會談中引入身體取向工作？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "International Institute for Emotion-Focused Family Therapy（Adele Lafrance, PhD, C. Psych）",
+    "format": "線上小組（50–60 分鐘，每月一次）",
+    "price": "FREE",
+    "price_tier": "免費",
+    "ce_credits": "",
+    "language": "英文",
+    "event_date": "2026-12-14",
+    "deadline": "",
+    "audience_level": "專業人士（需已有 EFFT 訓練）",
+    "topic": "EFFT、身體覺察",
+    "signup_url": "https://efftinternational.org/events/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://efftinternational.org/events/",
+      "author_handle": "",
+      "author_name": "International Institute for Emotion-Focused Family Therapy",
+      "title": "The Body as Bridge: Dismantling Internalized Parent-Blame Through Embodied Awareness",
+      "content": "免費每月小組系列，逢每月第二個星期一美東時間中午舉行，每次 50–60 分鐘。主題為以身體覺察拆解父母內化的自責，靈感來自 Resmaa Menakem 的身體取向療癒。對象為已有 EFFT 訓練的健康及心理健康專業人員。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-01T01:19:52+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "efft-body-as-bridge-parent-blame-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Join monthly or drop-in"
+}

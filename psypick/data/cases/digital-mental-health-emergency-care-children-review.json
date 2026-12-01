@@ -1,0 +1,61 @@
+{
+  "title_zh": "在兒童及青少年急症護理環境中推行數碼心理健康介入措施：系統綜述",
+  "title_en": "Implementing Digital Mental Health Interventions for Children and Young People in Emergency Care Settings: Systematic Review",
+  "summary_zh": "這篇系統綜述納入 13 項研究，評估數碼心理健康介入措施在兒童及青少年急症環境中的可接受性、適切性、可行性及成本效益。遙距精神科診療與結構化跟進電話最受接納，兒童及青少年重視切合年齡的設計及與醫護人員保持聯繫。",
+  "summary_en": "A systematic review of 13 studies on digital mental health interventions for children and young people in emergency care. Telepsychiatry and structured follow-up calls were broadly acceptable; feasibility and cost-effectiveness varied.",
+  "category": "臨床實務",
+  "kind": "research",
+  "evidence_level": 4,
+  "evidence_note": "系統綜述，納入 13 項研究，共 1,495 名病人；可接受性等結果屬事後追加的次級分析，非原先預設結果。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "納入研究只有 13 項，成本效益證據薄弱；事後追加結果須謹慎解讀，不宜直接推論為急症室常規做法。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "13 項研究中，遙距精神科診療及跟進電話的接受度最高。",
+    "電子認知行為治療較適合已有治療經驗的青少年；有暴力行為史者，短訊介入效果有限。",
+    "醫護人員擔心需要專人協助的介入會增加工作量。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "數碼心理健康",
+    "兒童及青少年",
+    "急症護理",
+    "系統綜述",
+    "遙距治療"
+  ],
+  "population": [
+    "兒童青少年",
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "在急症室引入數碼介入時，如何確保危機個案仍得到即時人手支援？",
+    "如何按青少年年齡及過往治療經驗，選擇合適的數碼介入形式？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://mental.jmir.org/2026/1/e90489",
+      "author_handle": "",
+      "author_name": "JMIR Mental Health",
+      "title": "Implementing Digital Mental Health Interventions for Children and Young People in Emergency Care Settings: Systematic Review",
+      "content": "這篇系統綜述納入 13 項研究，評估數碼心理健康介入措施在兒童及青少年急症環境中的可接受性、適切性、可行性及成本效益。遙距精神科診療與結構化跟進電話最受接納，兒童及青少年重視切合年齡的設計及與醫護人員保持聯繫。",
+      "posted_at": "2026-11-26T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T01:19:52+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "digital-mental-health-emergency-care-children-review",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "DMHIs were broadly acceptable"
+}

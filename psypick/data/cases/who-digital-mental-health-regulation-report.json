@@ -1,0 +1,60 @@
+{
+  "title_zh": "數碼心理健康科技規管知識社群報告：平衡創新、安全與信任",
+  "title_en": "Report of the Knowledge Community on Digital Mental Health Technology Regulation: balancing innovation, safety and trust",
+  "summary_zh": "WHO 歐洲區聯同英國 MHRA 召集知識社群，探討數碼心理健康科技（包括 AI 驅動軟件）的規管。報告指出，現行醫療器材框架假設產品靜態，與持續更新的心理健康軟件本質不符；建議按比例、按風險、面向未來的規管方式，包括軟件變更規管與上市後監察。",
+  "summary_en": "A WHO/Europe report with MHRA input argues current medical-device frameworks assume static products and fit poorly with adaptive, AI-enabled mental-health software, calling for proportionate, risk-based regulation and post-market surveillance.",
+  "category": "AI 與倫理",
+  "kind": "practice",
+  "evidence_level": 0,
+  "evidence_note": "持份者對話綜合報告（52 頁），非規管指引，觀點不代表 WHO 正式立場。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "報告明言不是規管指引；參與者為自願參與的持份者，非代表性樣本。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "AI 心理健康軟件持續更新，傳統器材規管難以覆蓋。",
+    "探討預定變更控制計劃與上市後監察。",
+    "Wellcome 資助項目，英國 MHRA 參與。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "WHO",
+    "數碼心理健康",
+    "AI 規管",
+    "醫療軟件",
+    "MHRA"
+  ],
+  "population": [
+    "一般大眾"
+  ],
+  "supervision_questions": [
+    "向案主推薦心理健康應用程式前，應查核哪些規管與證據？",
+    "軟件更新後療效證據是否仍然有效？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.who.int/europe/publications/i/item/WHO-EURO-2026-13725-53499-83994",
+      "author_handle": "",
+      "author_name": "World Health Organization Regional Office for Europe",
+      "title": "Report of the Knowledge Community on Digital Mental Health Technology Regulation: balancing innovation, safety and trust",
+      "content": "WHO 歐洲區聯同英國 MHRA 召集知識社群，探討數碼心理健康科技（包括 AI 驅動軟件）的規管。報告指出，現行醫療器材框架假設產品靜態，與持續更新的心理健康軟件本質不符；建議按比例、按風險、面向未來的規管方式，包括軟件變更規管與上市後監察。",
+      "posted_at": "2026-11-25T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T01:19:52+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "who-digital-mental-health-regulation-report",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "balancing innovation, user safety"
+}

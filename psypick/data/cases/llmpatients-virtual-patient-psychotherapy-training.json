@@ -1,0 +1,61 @@
+{
+  "title_zh": "LLMPatients：用於多節心理治療訓練的可解釋大型語言模型虛擬病人平台",
+  "title_en": "LLMPatients: an interpretable LLM-based virtual patient platform for multi-session psychotherapy training",
+  "summary_zh": "LLMPatients 是一個開源平台，以大型語言模型模擬病人，供心理治療學生進行 11 節的訓練。每位虛擬病人按 PDM-2 架構設定可解釋的臨床檔案，具備隨對話演變的情感狀態及跨節記憶；每節結束後，平台會指出治療師可能的失誤，供導師討論。初步評估顯示可用性高，但對學習成效的影響尚未測試。",
+  "summary_en": "An open-source platform simulating virtual patients across an 11-session psychotherapy training pathway, with interpretable PDM-2 profiles, persistent memory and post-session misstep feedback. Usability was high; learning effects remain untested.",
+  "category": "臨床實務",
+  "kind": "product",
+  "evidence_level": 2,
+  "evidence_note": "平台開發及可行性評估，樣本小（15 名學生、2 名導師）；失誤偵測誤報率高，須由導師覆核；學習成效未經測試。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "失誤偵測誤報率約四成，絕不可直接用作評核；模擬病人不等同真實病人，作者亦明言不確立臨床有效性。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "11 節連續訓練，虛擬病人具備持續記憶及情感狀態演變。",
+    "30 條 11 節軌跡中，連續性測試通過 85/90 項。",
+    "失誤偵測能找出 131/150 項預設錯誤，但亦誤標 62/150 項恰當回應。",
+    "學習成效尚未測試，只證明技術可行。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "虛擬病人",
+    "大型語言模型",
+    "心理治療訓練",
+    "督導",
+    "PDM-2"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "如何在督導中使用虛擬病人練習，同時避免學生把模擬互動誤當真實臨床經驗？",
+    "自動失誤提示應如何結合導師判斷，而非取代督導討論？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1920920/full",
+      "author_handle": "",
+      "author_name": "Frontiers in Digital Health",
+      "title": "LLMPatients: an interpretable LLM-based virtual patient platform for multi-session psychotherapy training",
+      "content": "LLMPatients 是一個開源平台，以大型語言模型模擬病人，供心理治療學生進行 11 節的訓練。每位虛擬病人按 PDM-2 架構設定可解釋的臨床檔案，具備隨對話演變的情感狀態及跨節記憶；每節結束後，平台會指出治療師可能的失誤，供導師討論。初步評估顯示可用性高，但對學習成效的影響尚未測試。",
+      "posted_at": "2026-11-25T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T01:19:52+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "llmpatients-virtual-patient-psychotherapy-training",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "mean System Usability Scale score 90/100"
+}

@@ -1,0 +1,61 @@
+{
+  "title_zh": "大型語言模型在心理健康領域：臨床前景、人為因素與推行挑戰的範圍綜述",
+  "title_en": "Large Language Models (LLMs) in Mental Health: Scoping Review of Clinical Promise, Human Factors, and Implementation Challenges",
+  "summary_zh": "這篇範圍綜述綜合 241 份文獻，描繪大型語言模型在心理健康臨床應用的證據全貌。隨機對照試驗多數只見輕微或無組間差異，非對照研究的效果較大，但不能歸因於模型本身。作者指出，證據基礎仍處早期階段，效果受推行情境、披露方式及使用者信任等因素影響。",
+  "summary_en": "A scoping review of 241 sources mapping LLM applications in mental health care. RCTs mostly show modest or null effects; the evidence base is early-stage and highly context-dependent.",
+  "category": "AI 與倫理",
+  "kind": "research",
+  "evidence_level": 4,
+  "evidence_note": "範圍綜述（PRISMA-ScR），納入 241 份文獻；未做研究層面的偏差風險評估，亦無預先註冊方案。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "綜述涵蓋預印本與商業部署文獻，證據異質性高；篩選過程曾用 LLM 輔助，雖有人手覆核，仍需留意篩選偏差。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "隨機對照試驗的效果多屬輕微或無差異，與非對照研究的較大效果形成對比。",
+    "披露 AI 身份的實驗顯示，使用者對同理心的評價會下降。",
+    "作者建議優先做設計嚴謹的長期試驗，並建立人為監督的管治框架。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "大型語言模型",
+    "生成式 AI",
+    "範圍綜述",
+    "治療聯盟",
+    "AI 倫理"
+  ],
+  "population": [
+    "一般大眾",
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "向求助者披露 AI 身份時，如何維持治療聯盟而不削弱信任？",
+    "在什麼情境下，LLM 工具可作為輔助，而非取代人際治療？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://mental.jmir.org/2026/1/e101785",
+      "author_handle": "",
+      "author_name": "JMIR Mental Health",
+      "title": "Large Language Models (LLMs) in Mental Health: Scoping Review of Clinical Promise, Human Factors, and Implementation Challenges",
+      "content": "這篇範圍綜述綜合 241 份文獻，描繪大型語言模型在心理健康臨床應用的證據全貌。隨機對照試驗多數只見輕微或無組間差異，非對照研究的效果較大，但不能歸因於模型本身。作者指出，證據基礎仍處早期階段，效果受推行情境、披露方式及使用者信任等因素影響。",
+      "posted_at": "2026-11-27T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T01:19:52+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "llm-mental-health-scoping-review-241-sources",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "effects are often modest"
+}

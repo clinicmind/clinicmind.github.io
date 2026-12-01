@@ -1,0 +1,60 @@
+{
+  "title_zh": "「Therapy Sessions」：以音樂打破年輕人尋求治療的障礙",
+  "title_en": "Therapy Sessions: New campaign uses music to break down barriers to therapy for young adults",
+  "summary_zh": "BACP 聯同音樂人 NOAHFINNCE 與 Pip Millett 推出 Therapy Sessions 宣傳活動，鼓勵 18 至 29 歲年輕人尋求註冊治療師協助。隨活動進行的調查（n=1,000）顯示，37% 年輕人以社交媒體尋求情緒支援，23% 曾用聊天機械人，只有 25% 會考慮找治療師；近半（49%）不知道任何人都可以自稱治療師。",
+  "summary_en": "BACP's music-led campaign for 18–29-year-olds is backed by a survey (n=1,000) finding 23% have used chatbots for emotional support, only 25% would consider a therapist, and 49% do not know anyone can call themselves a therapist.",
+  "category": "AI 與倫理",
+  "kind": "practice",
+  "evidence_level": 2,
+  "evidence_note": "宣傳活動附帶問卷調查，非同行評審研究；調查方法細節未在頁面列出。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "調查為活動宣傳的一部分，抽樣與問卷設計細節不明；數字宜作趨勢參考，不宜作盛行率引用。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "23% 年輕人曾用 AI 聊天機械人作情緒支援。",
+    "只有 25% 會考慮找治療師。",
+    "BACP 強調 AI 與社交媒體不能取代註冊專業人員。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "BACP",
+    "年輕人",
+    "AI 聊天機械人",
+    "求助行為",
+    "治療師註冊"
+  ],
+  "population": [
+    "成人"
+  ],
+  "supervision_questions": [
+    "案主以聊天機械人作情緒支援時，如何在治療中談論這習慣？",
+    "如何向公眾解釋「治療師」在英國並非受保護職銜？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.bacp.co.uk/news/news-from-bacp/2026/24-november-therapy-sessions-new-campaign-uses-music-to-break-down-barriers-to-therapy-for-young-adults/",
+      "author_handle": "",
+      "author_name": "British Association for Counselling and Psychotherapy (BACP)",
+      "title": "Therapy Sessions: New campaign uses music to break down barriers to therapy for young adults",
+      "content": "BACP 聯同音樂人 NOAHFINNCE 與 Pip Millett 推出 Therapy Sessions 宣傳活動，鼓勵 18 至 29 歲年輕人尋求註冊治療師協助。隨活動進行的調查（n=1,000）顯示，37% 年輕人以社交媒體尋求情緒支援，23% 曾用聊天機械人，只有 25% 會考慮找治療師；近半（49%）不知道任何人都可以自稱治療師。",
+      "posted_at": "2026-11-24T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T01:19:52+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "bacp-therapy-sessions-young-adults-music",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "anyone can call themselves a therapist"
+}

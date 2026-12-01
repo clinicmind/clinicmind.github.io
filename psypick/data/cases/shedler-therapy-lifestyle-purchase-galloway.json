@@ -1,0 +1,61 @@
+{
+  "title_zh": "治療只是生活方式消費嗎？我與 Scott Galloway 的對話",
+  "title_en": "Is Therapy Just a Lifestyle Purchase? My Conversation with Scott Galloway",
+  "summary_zh": "Shedler 與 Scott Galloway 對談，區分真正的心理治療與「治療文化」：前者在兩個人之間的房間裡發生，後者是 30 秒至 3 分鐘的短片內容，販賣自我診斷、界限、依戀風格等術語。對談亦指出並非所有人都需要治療，並非所有人生問題都是治療問題，並重申 AI 不能取代心理治療。",
+  "summary_en": "Shedler and Galloway distinguish real psychotherapy — happening in a room between two people — from 'therapy culture,' short-form content selling self-diagnosis and therapy-speak, and restate that AI cannot substitute for psychotherapy.",
+  "category": "臨床實務",
+  "kind": "practice",
+  "evidence_level": 0,
+  "evidence_note": "播客對談文字稿，屬評論性質，非實證內容。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "屬個人評論；Galloway 的「生活方式消費」比喻具挑釁性，引用時應保留原意。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "真治療與治療內容類型之別。",
+    "治療被過度推銷為萬靈丹。",
+    "經濟困苦未必是心理治療問題。",
+    "AI 不能取代治療關係。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "心理治療",
+    "治療文化",
+    "Scott Galloway",
+    "AI"
+  ],
+  "population": [
+    "臨床工作者",
+    "一般大眾"
+  ],
+  "supervision_questions": [
+    "來談者受網上「治療語言」影響而帶著自我診斷求診時，如何既尊重其語言，又回到臨床評估？",
+    "如何判斷一個問題是否適合用心理治療處理？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://jonathanshedler.substack.com/p/is-therapy-just-a-lifestyle-purchase",
+      "author_handle": "",
+      "author_name": "Jonathan Shedler",
+      "title": "Is Therapy Just a Lifestyle Purchase? My Conversation with Scott Galloway",
+      "content": "Shedler 與 Scott Galloway 對談，區分真正的心理治療與「治療文化」：前者在兩個人之間的房間裡發生，後者是 30 秒至 3 分鐘的短片內容，販賣自我診斷、界限、依戀風格等術語。對談亦指出並非所有人都需要治療，並非所有人生問題都是治療問題，並重申 AI 不能取代心理治療。",
+      "posted_at": "2026-11-30T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T01:19:52+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "shedler-therapy-lifestyle-purchase-galloway",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "happens in a room between two people"
+}

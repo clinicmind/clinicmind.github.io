@@ -1,0 +1,59 @@
+{
+  "title_zh": "沒有個案概念化，心理治療等於盲目飛行",
+  "title_en": "Without Case Formulation, Psychotherapy Is Flying Blind",
+  "summary_zh": "個案概念化把來談者表面的問題連結到背後的心理過程，成為治療方向。概念化是治療師的工作假設，須以日常語言與來談者分享，邀請對方修正，直至雙方達成共識。概念化是動態的，隨治療進展不斷修訂。文中以一段治療初期對話示範如何共同建立概念化與工作同盟。",
+  "summary_en": "Case formulation links presenting problems to underlying psychological processes and gives therapy direction; it is a shared, revisable working hypothesis co-built with the patient, illustrated with an early-session dialogue.",
+  "category": "臨床實務",
+  "kind": "practice",
+  "evidence_level": 0,
+  "evidence_note": "臨床教學文章，屬專家經驗分享，非實證研究。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "教學性質，例子為示範對話，非真實個案。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "概念化須同時符合來談者經驗與治療師的心理學理解。",
+    "以日常語言分享，邀請修正。",
+    "概念化動態演變。",
+    "示範對話：放大痛苦、輕視被接納的經驗，如何維持抑鬱感受。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "個案概念化",
+    "心理治療",
+    "心理動力治療"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "督導中如何檢查受督者的個案概念化是否真正指導治療，還是只流於文件？",
+    "當來談者不同意概念化時，治療師應如何處理？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://jonathanshedler.substack.com/p/without-case-formulation-psychotherapy",
+      "author_handle": "",
+      "author_name": "Jonathan Shedler",
+      "title": "Without Case Formulation, Psychotherapy Is Flying Blind",
+      "content": "個案概念化把來談者表面的問題連結到背後的心理過程，成為治療方向。概念化是治療師的工作假設，須以日常語言與來談者分享，邀請對方修正，直至雙方達成共識。概念化是動態的，隨治療進展不斷修訂。文中以一段治療初期對話示範如何共同建立概念化與工作同盟。",
+      "posted_at": "2026-11-16T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T01:19:52+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "shedler-case-formulation-psychotherapy-blind",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "A case formulation links a patient's"
+}

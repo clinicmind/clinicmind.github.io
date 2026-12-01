@@ -1,0 +1,68 @@
+{
+  "title_zh": "從哀傷理論到實際支援：八步正念哀傷系統簡介",
+  "title_en": "From Grief Theory to Real-World Support",
+  "summary_zh": "90 分鐘免費直播培訓，介紹八步正念哀傷系統，結合哀傷研究、正念、自我慈悲與身體取向支援。對象為哀傷專業人員，亦會介紹其付費認證課程，培訓本身為實質教學。",
+  "summary_en": "A free 90-minute live training introducing the 8-Step Mindfulness & Grief System, combining grief research, mindfulness, self-compassion and body-based support. Aimed at grief professionals; the paid certification is also previewed.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "實質教學為主，但包含付費認證課程介紹；頁面未提學分。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "部分內容為付費認證課程宣傳；頁面未註明學分。",
+  "verify_needed": true,
+  "verify_reason": "原頁無發布日期；活動日期、費用已核實",
+  "brief_zh": [
+    "免費 90 分鐘哀傷實務培訓，學習正念哀傷系統的八個步驟。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "哀傷",
+    "正念",
+    "自我慈悲"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "正念與身體取向技巧如何配合不同哀傷階段？",
+    "何時應轉介至複雜性哀傷治療？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Heather Stang / Mindfulness & Grief Institute",
+    "format": "線上直播（90 分鐘）",
+    "price": "Free",
+    "price_tier": "免費",
+    "ce_credits": "",
+    "language": "英文",
+    "event_date": "2026-12-09",
+    "deadline": "",
+    "audience_level": "專業人士",
+    "topic": "哀傷輔導、正念",
+    "signup_url": "https://heatherstang.com/grief-training/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://heatherstang.com/grief-training/",
+      "author_handle": "",
+      "author_name": "Heather Stang, MA, C-IAYT（Mindfulness & Grief Institute）",
+      "title": "From Grief Theory to Real-World Support",
+      "content": "90 分鐘免費直播培訓，介紹八步正念哀傷系統，結合哀傷研究、正念、自我慈悲與身體取向支援。對象為哀傷專業人員，亦會介紹其付費認證課程，培訓本身為實質教學。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-01T01:19:52+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "heather-stang-grief-theory-real-world-support",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Free 90 minutes Live Q&A"
+}
