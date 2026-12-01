@@ -1,0 +1,72 @@
+{
+  "title_zh": "擴闊臨床工具箱：功能精神醫學入門（James Greenblatt 免費網上講座）",
+  "title_en": "Expand Your Clinical Toolkit: Functional Psychiatry Introduction (James Greenblatt)",
+  "summary_zh": "精神科醫生 James Greenblatt 博士免費 60 分鐘網上講座，介紹功能精神醫學如何以營養、代謝、基因、荷爾蒙等角度補足常規治療，為病人制定個人化方案。報名即獲錄影連結。",
+  "summary_en": "Free 60-minute webinar with psychiatrist Dr James Greenblatt on how functional psychiatry complements conventional care, using nutritional, metabolic, genetic and hormonal angles to build personalised plans. Recording link sent to all registrants.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓頁面（Psychiatry Redefined；2026 年 12 月 13 日美東時間 19:30；免費；經原頁核實；線上直播；1 小時）",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "錄影只免費開放兩星期，之後收費 $19。海報 QR 指向活動頁，Zoom 報名連結在頁內。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "講者：James Greenblatt 博士（精神科醫生、Psychiatry Redefined 創辦人）",
+    "內容：功能精神醫學點樣以營養、發炎、荷爾蒙、腸道與基因角度補足常規治療，為病人制定個人化方案",
+    "日期：2026 年 12 月 13 日（星期日）19:30（美東時間）；香港／澳門時間 12 月 14 日（星期一）早上 8:30–9:30",
+    "費用：免費，全程線上直播，60 分鐘；報名即獲錄影連結；全程英語；須預先報名"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "功能精神醫學",
+    "精神科",
+    "個人化治療",
+    "免費培訓"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "病人跟足常規治療都未好轉，幾時值得查生物因素？",
+    "功能精神醫學嘅證據強度點樣評估，先至唔會過度承諾？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Psychiatry Redefined",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "未列明",
+    "language": "英文",
+    "event_date": "2026-12-13",
+    "deadline": "",
+    "audience_level": "精神健康專業人員",
+    "topic": "功能精神醫學",
+    "signup_url": "https://www.psychiatryredefined.org/webinar-expand-your-clinical-toolkit-transform-your-practice-december-13/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.psychiatryredefined.org/webinar-expand-your-clinical-toolkit-transform-your-practice-december-13/",
+      "author_handle": "",
+      "author_name": "Psychiatry Redefined",
+      "title": "Expand Your Clinical Toolkit. Transform Your Practice Webinar",
+      "content": "免費網上講座活動頁",
+      "posted_at": "2026-12-13T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T00:26:58+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "psychiatry-redefined-clinical-toolkit-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Enrollment Fee: FREE"
+}

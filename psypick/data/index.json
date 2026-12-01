@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:34:31+00:00",
+  "generated_at": "2026-12-01T00:26:58+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,88 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "diana-hill-ai-in-therapy-dec-2026",
+      "title_zh": "治療中的 AI：我點用、點唔用（Diana Hill 免費網上講座）",
+      "title_en": "AI in Therapy: How I Use It, and How I Don't (Diana Hill)",
+      "summary_zh": "臨床心理學家 Diana Hill 博士免費 60 分鐘網上講座，分享佢點樣用 AI 處理行政同寫作、邊啲工作絕對唔交畀 AI，同埋即場示範。對象為治療師及教練。",
+      "summary_en": "Free 60-minute online session with clinical psychologist Dr Diana Hill on how she uses AI for admin and writing, what she never hands to AI, and a live demo. For therapists and coaches.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "AI 與心理治療",
+        "治療師實務",
+        "私隱與倫理",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-01T00:26:58+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.drdianahill.com",
+      "date": "2026-12-04T00:00:00+00:00",
+      "training": {
+        "provider": "Dr. Diana Hill",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "未列明",
+        "language": "英文",
+        "event_date": "2026-12-04",
+        "deadline": ""
+      },
+      "deadline_soon": true
+    },
+    {
+      "slug": "psychiatry-redefined-clinical-toolkit-dec-2026",
+      "title_zh": "擴闊臨床工具箱：功能精神醫學入門（James Greenblatt 免費網上講座）",
+      "title_en": "Expand Your Clinical Toolkit: Functional Psychiatry Introduction (James Greenblatt)",
+      "summary_zh": "精神科醫生 James Greenblatt 博士免費 60 分鐘網上講座，介紹功能精神醫學如何以營養、代謝、基因、荷爾蒙等角度補足常規治療，為病人制定個人化方案。報名即獲錄影連結。",
+      "summary_en": "Free 60-minute webinar with psychiatrist Dr James Greenblatt on how functional psychiatry complements conventional care, using nutritional, metabolic, genetic and hormonal angles to build personalised plans. Recording link sent to all registrants.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "功能精神醫學",
+        "精神科",
+        "個人化治療",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-01T00:26:58+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.psychiatryredefined.org",
+      "date": "2026-12-13T00:00:00+00:00",
+      "training": {
+        "provider": "Psychiatry Redefined",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "未列明",
+        "language": "英文",
+        "event_date": "2026-12-13",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
     {
       "slug": "dbt-skills-group-violence-reduction-incarcerated-adults-rct",
       "title_zh": "DBT 技巧小組減低在囚人士暴力：隨機對照試驗",
@@ -724,7 +806,7 @@
         "event_date": "2026-12-08",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "dbt-skills-emdr-bpd-trauma-feasibility-rct",
@@ -1785,7 +1867,7 @@
         "event_date": "2026-12-08",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "conversational-agents-for-depression-and-anxiety-meta-analys",
@@ -1969,7 +2051,7 @@
         "event_date": "2026-12-08",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "dbt-skills-training-13-week-nssi-multicentre-rct",
@@ -4617,7 +4699,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "www.octc.co.uk",
       "date": "2026-11-13T13:30:36+00:00",
@@ -4631,7 +4713,7 @@
         "event_date": "2026-11-30",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "youth-caregiver-discordance-psychiatric-diagnosis-clinical-p",

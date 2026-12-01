@@ -1,0 +1,72 @@
+{
+  "title_zh": "治療中的 AI：我點用、點唔用（Diana Hill 免費網上講座）",
+  "title_en": "AI in Therapy: How I Use It, and How I Don't (Diana Hill)",
+  "summary_zh": "臨床心理學家 Diana Hill 博士免費 60 分鐘網上講座，分享佢點樣用 AI 處理行政同寫作、邊啲工作絕對唔交畀 AI，同埋即場示範。對象為治療師及教練。",
+  "summary_en": "Free 60-minute online session with clinical psychologist Dr Diana Hill on how she uses AI for admin and writing, what she never hands to AI, and a live demo. For therapists and coaches.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓報名頁（Dr Diana Hill；免費；60 分鐘；對象為治療師及教練；舉行時間以講者本人 IG 帖文 2026-11-25、11-28、11-29 為準：12 月 4 日星期五中午 12:00 美西時間）",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "香港時間為凌晨 4:00–5:00。呢場係「The Future of Therapy」免費系列第一場，12 月 11 日及 18 日仲有另外兩場。舉行時間以講者本人 IG 帖文為準，報名頁未以文字列出時間。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "講者：Diana Hill 博士（臨床心理學家、ACT 治療師）",
+    "內容：佢點用 AI 處理行政同寫作、私隱底線（邊啲工作絕對唔交畀 AI）、真實例子即場示範",
+    "日期：2026 年 12 月 4 日（星期五）中午 12:00（美西時間）；香港／澳門時間 12 月 5 日（星期六）凌晨 4:00–5:00",
+    "費用：免費，全程線上直播，60 分鐘；全程英語；須預先報名"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "AI 與心理治療",
+    "治療師實務",
+    "私隱與倫理",
+    "免費培訓"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "AI 幫手之前，治療師要先諗清楚邊啲判斷唔可以外判？",
+    "點樣向個案交代 AI 喺治療流程入面嘅角色？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Dr. Diana Hill",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "未列明",
+    "language": "英文",
+    "event_date": "2026-12-04",
+    "deadline": "",
+    "audience_level": "治療師及教練",
+    "topic": "AI 在心理治療中的應用",
+    "signup_url": "https://www.drdianahill.com/futureoftherapy"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.drdianahill.com/futureoftherapy",
+      "author_handle": "",
+      "author_name": "Dr. Diana Hill",
+      "title": "The Future of Therapy",
+      "content": "免費網上講座系列報名頁",
+      "posted_at": "2026-12-04T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T00:26:58+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "diana-hill-ai-in-therapy-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Three free webinars for therapists"
+}
