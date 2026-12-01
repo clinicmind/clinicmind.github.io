@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:19:52+00:00",
+  "generated_at": "2026-12-01T03:13:09+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,88 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "diana-hill-ai-in-therapy-dec-2026",
+      "title_zh": "治療中的 AI：我點用、點唔用（Diana Hill 免費網上講座）",
+      "title_en": "AI in Therapy: How I Use It, and How I Don't (Diana Hill)",
+      "summary_zh": "臨床心理學家 Diana Hill 博士免費 60 分鐘網上講座，分享佢點樣用 AI 處理行政同寫作、邊啲工作絕對唔交畀 AI，同埋即場示範。對象為治療師及教練。",
+      "summary_en": "Free 60-minute online session with clinical psychologist Dr Diana Hill on how she uses AI for admin and writing, what she never hands to AI, and a live demo. For therapists and coaches.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "AI 與心理治療",
+        "治療師實務",
+        "私隱與倫理",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-01T00:26:58+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.drdianahill.com",
+      "date": "2026-12-04T00:00:00+00:00",
+      "training": {
+        "provider": "Dr. Diana Hill",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "未列明",
+        "language": "英文",
+        "event_date": "2026-12-04",
+        "deadline": ""
+      },
+      "deadline_soon": true
+    },
+    {
+      "slug": "psychiatry-redefined-clinical-toolkit-dec-2026",
+      "title_zh": "擴闊臨床工具箱：功能精神醫學入門（James Greenblatt 免費網上講座）",
+      "title_en": "Expand Your Clinical Toolkit: Functional Psychiatry Introduction (James Greenblatt)",
+      "summary_zh": "精神科醫生 James Greenblatt 博士免費 60 分鐘網上講座，介紹功能精神醫學如何以營養、代謝、基因、荷爾蒙等角度補足常規治療，為病人制定個人化方案。報名即獲錄影連結。",
+      "summary_en": "Free 60-minute webinar with psychiatrist Dr James Greenblatt on how functional psychiatry complements conventional care, using nutritional, metabolic, genetic and hormonal angles to build personalised plans. Recording link sent to all registrants.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "功能精神醫學",
+        "精神科",
+        "個人化治療",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-01T00:26:58+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.psychiatryredefined.org",
+      "date": "2026-12-13T00:00:00+00:00",
+      "training": {
+        "provider": "Psychiatry Redefined",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "未列明",
+        "language": "英文",
+        "event_date": "2026-12-13",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
     {
       "slug": "llm-mental-health-scoping-review-241-sources",
       "title_zh": "大型語言模型在心理健康領域：臨床前景、人為因素與推行挑戰的範圍綜述",
@@ -737,7 +819,13 @@
         "event_date": "2026-12-03",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": true,
+      "poster": {
+        "src": "posters/psychiatry-redefined-gluten-dairy-brain-function.svg",
+        "alt": "免費培訓海報：奶白貓睇書學食物與腦功能，標題「麩質、乳製品點樣影響腦功能？」，12月4日線上直播",
+        "style": "watercolor",
+        "made": "2026-12-01"
+      }
     },
     {
       "slug": "efft-body-as-bridge-parent-blame-dec-2026",
@@ -2244,7 +2332,13 @@
         "event_date": "2026-12-03",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": true,
+      "poster": {
+        "src": "posters/how-to-apply-polyvagal-theory-with-trauma-clients.svg",
+        "alt": "免費培訓海報：啡色水獺做治療師攞筆記簿、奶白貓做個案，標題「多重迷走神經理論：創傷個案四個介入」，12月3日線上直播",
+        "style": "watercolor",
+        "made": "2026-12-01"
+      }
     },
     {
       "slug": "hkps-acting-at-work-acceptance-and-commitment-approach-in-i",
