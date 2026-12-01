@@ -1,0 +1,60 @@
+{
+  "title_zh": "蘇格拉底遇上核安全：以腦波感測比較三種 AI 學習互動策略",
+  "title_en": "Socrates went Nuclear: Comparing Interaction Strategies for AI systems in a Learning Context using Brain Sensing",
+  "summary_zh": "MIT Media Lab Fluid Interfaces 團隊比較三種 AI 學習互動設計：無限制聊天機械人、只給提示不給答案的「蘇格拉底模式」，以及按腦波認知投入即時調節難度的適應式導師系統。50 名參加者學習核安全知識：無限制模式的即時學習增益最高（p<.03，d>0.80），但使用模式分析顯示多屬直接取答案，未必是深層學習；適應式模式的腦波認知投入顯著較高（p=.018）。",
+  "summary_en": "Researchers at MIT Media Lab's Fluid Interfaces group compared three designs for user-AI interaction in learning: an unrestricted conversational bot, a pedagogically constrained Socratic bot that gives hints without final answers, and a non-conversational adaptive tutor adjusting difficulty from brain-signal cognitive engagement. Fifty participants learned nuclear safety protocols. The unrestricted chatbot produced higher immediate learning gains (p<.03, d>0.80), but usage patterns suggested direct answer retrieval rather than deeper learning; the adaptive condition generated significantly higher EEG engagement (p=.018).",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "HAI 2026 同儕審查會議論文（ACM，DOI: 10.1145/3841580.3841620）；50 名參加者的三條件對照實驗，以 Muse 腦波頭帶量度認知投入；學習成果只測即時後測。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "樣本僅 50 人、單一學科（核安全知識）、只測即時後測；「學習增益」不等於長期保留或理解。腦波投入以消費級 Muse 頭帶量度，精度有限，不宜過度演繹。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "無限制 AI 的即時測驗增益最高，但多屬直接取答案",
+    "蘇格拉底式提示組參加者逐漸退出思考",
+    "按腦波調節難度的系統帶來最高認知投入"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "AI與學習",
+    "腦機介面",
+    "MIT Media Lab",
+    "認知投入"
+  ],
+  "population": [
+    "教育心理學家",
+    "輔導員",
+    "教師"
+  ],
+  "supervision_questions": [
+    "若學生或個案以 AI 完成學習或反思練習，你會如何分辨「做到」與「學到」？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.media.mit.edu/publications/socrates-went-nuclear-comparing-interaction-strategies-for-ai-systems-in-a-learning-context-using-brain-sensing/",
+      "author_handle": "",
+      "author_name": "Deffarges, Kosmyna & Maes / MIT Media Lab (HAI 2026)",
+      "title": "Socrates went Nuclear: Comparing Interaction Strategies for AI systems in a Learning Context using Brain Sensing",
+      "content": "MIT Media Lab Fluid Interfaces 團隊比較三種 AI 學習互動設計：無限制聊天機械人、只給提示不給答案的「蘇格拉底模式」，以及按腦波認知投入即時調節難度的適應式導師系統。50 名參加者學習核安全知識：無限制模式的即時學習增益最高（p<.03，d>0.80），但使用模式分析顯示多屬直接取答案，未必是深層學習；適應式模式的腦波認知投入顯著較高（p=.018）。",
+      "posted_at": "2026-11-16T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T13:59:14+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "socrates-went-nuclear-comparing-interaction-strategies-for-a",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Students are adopting LLMs at scale."
+}

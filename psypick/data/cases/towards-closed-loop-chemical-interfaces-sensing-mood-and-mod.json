@@ -1,0 +1,62 @@
+{
+  "title_zh": "邁向閉環化學介面：以穿戴系統感測情緒並調節生理",
+  "title_en": "Towards Closed-Loop Chemical Interfaces: Sensing Mood and Modulating Physiology Through Wearable Systems",
+  "summary_zh": "MIT Media Lab Fluid Interfaces 的碩士研究提出「閉環化學介面」：穿戴裝置先感測使用者當下狀態，再經皮遞送物質調節生理。感測方面，個人化模型以 7 天每小時生態瞬時評估，從平價智能手錶解碼六個 BRUMS 情緒維度（包括抑鬱、緊張、憤怒）；另一研究在手機使用前預測使用者事後會否後悔（N=21，1,445 次使用，AUC=.740）。遞送方面，載有 100 mg 咖啡因的超聲波裝置在雙盲研究出現心血管差異訊號（p=0.025，d=1.48）。論文同時討論心理私隱、同意與依賴的倫理治理。",
+  "summary_en": "An MIT Media Lab master's thesis (Kye Shimizu, supervised by Pattie Maes) advances closed-loop chemical interfaces: wearables that sense a user's momentary state and modulate physiology through transdermal substance delivery. Personalized models trained on 7 days of hourly ecological momentary assessment decode six BRUMS mood dimensions (including depression and tension) from a low-cost smartwatch; a companion study predicts pre-session whether users will later regret a smartphone session (N=21, 1,445 sessions, AUC=.740). A double-blind study of a sonophoresis device with a 100 mg caffeine reservoir found measurable cardiovascular differences (p=0.025, d=1.48). The thesis also analyses ethics and governance of physiological actuation, mental privacy, consent and dependency.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "MIT 媒體藝術與科學碩士論文（2026 年 9 月，指導教授 Pattie Maes），非同儕審查期刊論文；含三項人體／實境研究，樣本小（N=21、N=26），閉環系統尚未真正接通。",
+  "ethics_flags": [
+    "經皮遞送物質的同意與依賴風險",
+    "心理私隱"
+  ],
+  "psych_concepts": [],
+  "caution": "碩士論文，未經同儕審查；樣本細、效應屬早期訊號。經皮遞送物質涉及同意、依賴與安全風險，離臨床應用甚遠，切勿視為治療方法。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "智能手錶可解碼六個情緒維度，包括抑鬱與緊張",
+    "可在手機使用前預測事後後悔（AUC=.740）",
+    "經皮遞送咖啡因的雙盲研究出現生理效應訊號"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "情感運算",
+    "穿戴裝置",
+    "MIT Media Lab",
+    "情緒感測"
+  ],
+  "population": [
+    "臨床心理師",
+    "數碼心理健康研究者"
+  ],
+  "supervision_questions": [
+    "若穿戴裝置能自動因應情緒向身體遞送物質，臨床上的知情同意與自主應如何把關？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.media.mit.edu/publications/towards-closed-loop-chemical-interfaces-sensing-mood-and-modulating-physiology-through-wearable-systems/",
+      "author_handle": "",
+      "author_name": "Kye Shimizu / MIT Media Lab",
+      "title": "Towards Closed-Loop Chemical Interfaces: Sensing Mood and Modulating Physiology Through Wearable Systems",
+      "content": "MIT Media Lab Fluid Interfaces 的碩士研究提出「閉環化學介面」：穿戴裝置先感測使用者當下狀態，再經皮遞送物質調節生理。感測方面，個人化模型以 7 天每小時生態瞬時評估，從平價智能手錶解碼六個 BRUMS 情緒維度（包括抑鬱、緊張、憤怒）；另一研究在手機使用前預測使用者事後會否後悔（N=21，1,445 次使用，AUC=.740）。遞送方面，載有 100 mg 咖啡因的超聲波裝置在雙盲研究出現心血管差異訊號（p=0.025，d=1.48）。論文同時討論心理私隱、同意與依賴的倫理治理。",
+      "posted_at": "2026-08-19T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T13:59:14+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "towards-closed-loop-chemical-interfaces-sensing-mood-and-mod",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "can now both detect and predict mood"
+}

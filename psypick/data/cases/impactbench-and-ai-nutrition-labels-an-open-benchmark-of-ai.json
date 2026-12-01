@@ -1,0 +1,60 @@
+{
+  "title_zh": "ImpactBench 與 AI 營養標籤：量度 AI 對人類福祉影響的開放基準",
+  "title_en": "ImpactBench and AI Nutrition Labels: an open benchmark of AI's impact on human wellbeing",
+  "summary_zh": "MIT Media Lab「Advancing Humans with AI」（AHA）計劃聯同 UC Berkeley Haas、USC Marshall Neely Center 與 Psychology of Technology Institute，於 2026 年 10 月 7 日推出 ImpactBench：以 800 項指標、26 套專家基準，評測前沿 AI 模型對人類心理、自主性與福祉的影響，並把結果轉化為消費者可讀的「AI 營養標籤」。初步結果顯示，所有受測模型「避免傷害」的表現都優於「主動促進人類蓬勃」，而支援使用者學習與能動性是最弱一環。",
+  "summary_en": "The MIT Media Lab's Advancing Humans with AI (AHA) program, with UC Berkeley Haas, USC Marshall's Neely Center and the Psychology of Technology Institute, launched ImpactBench on 7 October 2026: an open framework evaluating frontier AI models across 800 metrics and 26 expert benchmarks for their impact on human psychology, autonomy and wellbeing, translated into consumer-facing AI Nutrition Labels. Early signals: every model tested performed better at avoiding harm than at actively promoting human flourishing, and supporting users' learning and agency was the weakest category.",
+  "category": "AI 與倫理",
+  "kind": "product",
+  "evidence_level": 1,
+  "evidence_note": "MIT Media Lab 官方發布（2026-10-07 新聞稿）；由 80 多位、40 多間機構的專家參與建構，團隊曾做五次獨立穩健性檢查；屬框架發布與初步訊號，非同儕審查論文。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "屬框架發布與初步測試結果，非同儕審查研究；標籤評級會隨基準更新而變，不宜視為個別系統安全性的定論。基準由研究團隊牽頭建構，其獨立性仍待外界驗證。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "以 800 項指標、26 套基準，量度 AI 對心理、身體與社會福祉的影響",
+    "結果轉化為「AI 營養標籤」，讓公眾一眼比較不同模型的影響",
+    "初步發現：模型較擅長避免傷害，支援學習與能動性最弱"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "AI倫理",
+    "MIT Media Lab",
+    "AI與福祉",
+    "評測基準"
+  ],
+  "population": [
+    "臨床心理師",
+    "輔導員",
+    "AI 使用者"
+  ],
+  "supervision_questions": [
+    "當個案日常使用 AI 聊天工具時，你會如何與他討論這些工具對其情緒、思考與自主性的影響？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.media.mit.edu/posts/researchers-launch-ai/",
+      "author_handle": "",
+      "author_name": "MIT Media Lab",
+      "title": "Researchers Launch AI Nutrition Labels, A New Tool Measuring AI's Impact on Human Wellbeing",
+      "content": "MIT Media Lab「Advancing Humans with AI」（AHA）計劃聯同 UC Berkeley Haas、USC Marshall Neely Center 與 Psychology of Technology Institute，於 2026 年 10 月 7 日推出 ImpactBench：以 800 項指標、26 套專家基準，評測前沿 AI 模型對人類心理、自主性與福祉的影響，並把結果轉化為消費者可讀的「AI 營養標籤」。初步結果顯示，所有受測模型「避免傷害」的表現都優於「主動促進人類蓬勃」，而支援使用者學習與能動性是最弱一環。",
+      "posted_at": "2026-10-07T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T13:59:14+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "impactbench-and-ai-nutrition-labels-an-open-benchmark-of-ai",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "ImpactBench asks what AI does to people"
+}
