@@ -141,7 +141,7 @@
      "session": ""
     }
    ],
-   "last_checked": "2026-10-04"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "apcpc-2026",
@@ -170,7 +170,7 @@
    "verify_needed": true,
    "verify_notes": "只核對到日期、地點與報名截止；講者與主題未核對；學術與商業性質需進一步判斷。",
    "speakers": [],
-   "last_checked": "2026-10-04"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "hkps-annual-2026",
@@ -233,7 +233,7 @@
     }
    ],
    "verify_notes": "",
-   "last_checked": "2026-10-04"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "appa-2026",
@@ -312,7 +312,7 @@
      "note": "「台灣心理學會會長」一職只見於 APPA 徵稿海報的敘述，搜尋結果中未能獨立證實；他的個別代表作未逐項核對。"
     }
    ],
-   "last_checked": "2026-10-04"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "iacapap-2026",
@@ -341,7 +341,7 @@
    "verify_needed": true,
    "verify_notes": "只從第三方會議資訊頁取得日期與地點；官方網站、講者與費用未核對。",
    "speakers": [],
-   "last_checked": "2026-10-04"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "apa-2026",
@@ -532,7 +532,7 @@
     }
    ],
    "verify_notes": "",
-   "last_checked": "2026-10-04"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "eabp-2026",
@@ -565,7 +565,7 @@
    "verify_needed": true,
    "verify_notes": "工作坊講者與主題講者官網摘要未列；Bodynamic 工作坊的資訊取自搜尋結果的議程頁標題。",
    "speakers": [],
-   "last_checked": "2026-10-04"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "istss-2026",
@@ -657,7 +657,7 @@
     }
    ],
    "verify_notes": "",
-   "last_checked": "2026-10-04"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "waimh-2026",
@@ -690,7 +690,7 @@
    "verify_needed": true,
    "verify_notes": "全體大會講者名單未能從官方頁面取得。 2026-10-05：會議將於 10/6 結束，本週後轉入「已結束」。",
    "speakers": [],
-   "last_checked": "2026-10-05"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "ncpc-sg-2026",
@@ -851,7 +851,7 @@
      "note": "與心理專業無直接關係；在議程中的角色待查證。"
     }
    ],
-   "last_checked": "2026-10-05"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "camh-18-2026",
@@ -880,7 +880,7 @@
    "verify_needed": true,
    "verify_notes": "官網只列日期與地點；主題、報告人、費用、報名連結皆未載明；另一個「第十屆學術年會」（10/25–27）與本會議的關係待查證；官網對自動抓取回應 403，資料是經 WebFetch 取得的摘要。",
    "speakers": [],
-   "last_checked": "2026-10-05"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "tpa-65-2026",
@@ -914,7 +914,7 @@
    "verify_needed": true,
    "verify_notes": "官網未列主講者與費用。",
    "speakers": [],
-   "last_checked": "2026-10-05"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "isps-us-2026",
@@ -946,7 +946,7 @@
    "verify_needed": true,
    "verify_notes": "主講者名單及費用未核對；請到 Sched 議程頁確認。",
    "speakers": [],
-   "last_checked": "2026-10-05"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "hkps-dcop-20th-2026",
@@ -1011,7 +1011,7 @@
      "note": "據 SAGE 作者頁與 Karnac 書目核對。"
     }
    ],
-   "last_checked": "2026-10-05"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "ncpc-hk-2026",
@@ -1215,7 +1215,7 @@
      "note": "作品屬平台、播客與培訓，並非學術論著；2022 獎項據 SBS 報導的敘述。"
     }
    ],
-   "last_checked": "2026-10-05"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "abct-2026",
@@ -1250,7 +1250,7 @@
    "verify_needed": true,
    "verify_notes": "主講者、費用與軌道清單未能從官網摘要取得；各軌道描述屬依會議性質的概括，非逐項核對。",
    "speakers": [],
-   "last_checked": "2026-10-05"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "twcpa-2026",
@@ -1283,7 +1283,7 @@
    "verify_needed": true,
    "verify_notes": "日期、地點、主題取自搜尋結果摘要（官網首頁僅見主題橫幅，未見日期、講者與費用），請到官網最新公告核對。",
    "speakers": [],
-   "last_checked": "2026-10-05"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "trauma-free-childhood-summit-2026",
@@ -1377,7 +1377,7 @@
      "note": "職銜與場次取自大會官方頁，2026-11-11 查核。"
     }
    ],
-   "last_checked": "2026-11-11"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "tandmr-annual-conference-2026",
@@ -1411,7 +1411,7 @@
    "verify_notes": "費用、講者名單與報名截止日頁面未列明；詳情見年會專區。",
    "speakers": [],
    "deadline": "",
-   "last_checked": "2026-11-06"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "hong-kong-neurodiversity-conference-2026",
@@ -1448,7 +1448,7 @@
     "John J-H Kim"
    ],
    "deadline": "",
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "analytical-psychology-chinese-culture-11th-2026",
@@ -1487,7 +1487,7 @@
     "Murray Stein"
    ],
    "deadline": "",
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "cpsy-school-2026",
@@ -1517,7 +1517,7 @@
    "verify_needed": true,
    "verify_notes": "資料只來自第三方會議資訊站「會議通」，沒有查到學會官方頁面，地點、主題、費用皆未知；請以學會官方通知為準。",
    "speakers": [],
-   "last_checked": "2026-10-05"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "child-mind-shoulders-of-giants-2026",
@@ -1592,7 +1592,7 @@
      "note": "身份取自大會官方頁，2026-11-14 查核。"
     }
    ],
-   "last_checked": "2026-11-14"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "international-conference-on-adhd-2026",
@@ -1623,7 +1623,7 @@
    "verify_notes": "官網資訊頁未列具體費用與報名截止日（只見分級定價說明）；直接報名連結未確認。",
    "speakers": [],
    "deadline": "",
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "taaanz-group-conference-2026",
@@ -1659,7 +1659,7 @@
     "Jr-Earn Lam"
    ],
    "deadline": "",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "iocdf-online-bdd-conference-2026",
@@ -1690,7 +1690,7 @@
    "verify_notes": "官網頁面未列費用；會議頁為 JS 重型頁面，只抽到時間，日期與內容由 IOCDF 活動日曆及 2026 會議贊助簡介佐證。",
    "speakers": [],
    "deadline": "",
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "taiwan-resilience-forum-train-5-2026",
@@ -1724,7 +1724,7 @@
    "verify_notes": "",
    "speakers": [],
    "deadline": "",
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "evolution-of-psychotherapy-2026",
@@ -1970,7 +1970,7 @@
      "note": "實務工作者；未找到同行評審出版物。"
     }
    ],
-   "last_checked": "2026-10-05"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "scap-2026-singapore",
@@ -2006,7 +2006,7 @@
     "Yow Wei Quin"
    ],
    "deadline": "",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "cosrt-50th-anniversary-conference-2026",
@@ -2043,7 +2043,7 @@
     "Leila Frodsham"
    ],
    "deadline": "",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "new-imago-forum-2026-trust",
@@ -2078,7 +2078,7 @@
     "Josh Cohen"
    ],
    "deadline": "",
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "tsap-jung-2026",
@@ -2109,7 +2109,7 @@
    "verify_needed": true,
    "verify_notes": "實踐大學公告頁當時無法開啟（503），日期與主題取自搜尋結果摘要；地點、講者名單、費用、報名方式未核對。",
    "speakers": [],
-   "last_checked": "2026-10-05"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "midas-ai-mental-health-2026",
@@ -2141,7 +2141,7 @@
    ],
    "verify_needed": true,
    "verify_notes": "官方頁面（midas.umich.edu）抓取遭 403，日期、場地、講者與小組成員取自搜尋結果摘要；費用與完整議程未核對。",
-   "last_checked": "2026-10-05",
+   "last_checked": "2026-12-01",
    "speakers": [
     {
      "name": "Vaile Wright",
@@ -2247,7 +2247,7 @@
    ],
    "verify_needed": true,
    "verify_notes": "日期、場地已於官方頁核對；費用、報名截止、議程與講者官網未列（費用頁 /prices/ 404），待補。",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-01",
    "speakers": []
   },
   {
@@ -2276,7 +2276,7 @@
    ],
    "verify_needed": true,
    "verify_notes": "日期、場地已於官方頁核對；費用、報名截止、議程與講者官網未列，待補。",
-   "last_checked": "2026-10-11",
+   "last_checked": "2026-12-01",
    "speakers": []
   },
   {
@@ -2311,7 +2311,7 @@
    "verify_needed": true,
    "verify_notes": "主辦單位在原頁未具名，講者披露多與PESI有關，故暫列PESI並標示待核；早鳥截止日原頁未標明。",
    "speakers": [],
-   "last_checked": "2026-10-30"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "hkmfta-10th-anniversary-conference-2026",
@@ -2355,7 +2355,7 @@
      "note": "僅主題演講講者已核對，其他工作坊講者見原頁。"
     }
    ],
-   "last_checked": "2026-10-30"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "bgca-90th-anniversary-conference-2026",
@@ -2387,7 +2387,7 @@
    "verify_notes": "",
    "speakers": [],
    "deadline": "2026-11-21",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "pingtung-multicultural-counselling-conference-2026",
@@ -2418,7 +2418,7 @@
    "verify_notes": "費用及一般聽眾報名截止日未見公布；所開頁面為學校轉知公告，非主辦方自家頁面。",
    "speakers": [],
    "deadline": "",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-01"
   },
   {
    "slug": "taclip-alzheimer-clinical-neuropsychology-seminar-2026",
@@ -2450,7 +2450,7 @@
    "verify_notes": "",
    "speakers": [],
    "deadline": "",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-01"
   }
  ]
 }
