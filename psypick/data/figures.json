@@ -3263,7 +3263,368 @@
    "checked": "2026-11-27",
    "tier": "B",
    "verify_needed": false
+  },
+  {
+   "person": "sam-altman",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+   "platform": "web",
+   "page_date": "2026-11-30",
+   "kind": "文章",
+   "summary_zh": "Altman 與 Brockman 聯署發表網誌文章，主張為超級智能設下隨安全信心而變的上限，跨越每個能力門檻前須先證明有足夠保障；並披露 OpenAI 曾於 9 月暫停最強模型訓練作安全工作。",
+   "quote_en": "We would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future.",
+   "topics": [
+    "超級智能",
+    "AI 安全",
+    "行業標準"
+   ],
+   "evidence_quote": "people remain in control of the future",
+   "checked": "2026-12-01",
+   "tier": "A",
+   "verify_needed": false
+  },
+  {
+   "person": "sam-altman",
+   "url": "https://www.cnbctv18.com/technology/as-chatgpt-turns-4-sam-altman-sounds-a-note-of-caution-over-ais-next-phase-19908508.htm",
+   "platform": "web",
+   "page_date": "2026-11-30",
+   "kind": "貼文",
+   "summary_zh": "ChatGPT 推出四週年之際，Altman 在 X 發文稱對未來四年既興奮亦比四年前更多保留，強調發展須設限以確保人類保持控制。",
+   "quote_en": "I'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control.",
+   "topics": [
+    "ChatGPT",
+    "AI 安全"
+   ],
+   "evidence_quote": "with more reservations",
+   "checked": "2026-12-01",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "dario-amodei",
+   "url": "https://www.moneycontrol.com/artificial-intelligence/anthropic-delays-next-model-training-by-at-least-six-weeks-plans-speed-limit-on-ai-improving-itself-dario-amodei-article-14092142.html/amp",
+   "platform": "web",
+   "page_date": "2026-11-30",
+   "kind": "文章",
+   "summary_zh": "Amodei 發表《We Must Pace the Frontier, Part 2》，宣布下一個前沿模型預訓練由 11 月推遲至少六週至 2027 年 1 月，以加強權重安全與對齊；另試行 14 天等候期，並倡議立法設 60 至 90 天等候期及政府叫停權。",
+   "quote_en": "We undertook it proactively, to hold ourselves to a higher standard of safety.",
+   "topics": [
+    "AI 安全",
+    "前沿模型",
+    "立法"
+   ],
+   "evidence_quote": "We undertook it proactively",
+   "checked": "2026-12-01",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "demis-hassabis",
+   "url": "https://x.com/demishassabis/status/2126802664591958209",
+   "platform": "x",
+   "page_date": "2026-11-28",
+   "kind": "貼文",
+   "summary_zh": "回應 Musk 的 KarenBench 提議，Hassabis 提出設一種「hall monitor」型 AI，專責監察 AI／超級智能群體，確保其不越界。",
+   "quote_en": "Yes, as we discussed, I think a 'hall monitor'-type AI would be very useful in the mix to help keep track of an AI/SI swarm and to ensure it stays within bounds.",
+   "topics": [
+    "AI 監督",
+    "超級智能"
+   ],
+   "evidence_quote": "to ensure it stays within bounds",
+   "checked": "2026-12-01",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "elon-musk",
+   "url": "https://x.com/elonmusk/status/2126787897961648383",
+   "platform": "x",
+   "page_date": "2026-11-28",
+   "kind": "貼文",
+   "summary_zh": "Musk 提議設立 KarenBench 基準，量度超級智能有多「說教／管束」，屬 AI 監督的新觀點。",
+   "quote_en": "Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.",
+   "topics": [
+    "AI 評測",
+    "超級智能"
+   ],
+   "evidence_quote": "Something we should probably measure.",
+   "checked": "2026-12-01",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "aravind-srinivas",
+   "url": "https://x.com/AravSrinivas/status/2126731322123227495",
+   "platform": "x",
+   "page_date": "2026-11-28",
+   "kind": "貼文",
+   "summary_zh": "Srinivas 展示多智能體協作模式：以 Fable 5.2 為統籌、Gemini Neon 為子智能體，建成可在瀏覽器遊玩的珠峰生存遊戲 8848，總成本約 1,160 美元。",
+   "quote_en": "Perplexity in multi-agent effort mode, with Fable 5.2 as orchestrator and Gemini Neon subagents, built 8848, a survival game on Everest that you can play in your browser. Total cost: about $1,160 in multi-agent mode.",
+   "topics": [
+    "多智能體",
+    "Perplexity"
+   ],
+   "evidence_quote": "about $1,160 in multi-agent mode",
+   "checked": "2026-12-01",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "aravind-srinivas",
+   "url": "https://tickline.news/story/2026-11-28-perplexity-teammates-automation-runs-up-27x-in-three-weeks.html",
+   "platform": "web",
+   "page_date": "2026-11-28",
+   "kind": "貼文",
+   "summary_zh": "Srinivas 披露 Teammates 外部用戶自動化執行次數自推出三週以來增長 27 倍，近 10 日佔 9 倍；訴訟律所成增長最快垂直領域之一。",
+   "quote_en": "automation runs by external users are up 27x since launch day (9x of that in the last 10 days)",
+   "topics": [
+    "Perplexity",
+    "自動化"
+   ],
+   "evidence_quote": "up 27x since launch day",
+   "checked": "2026-12-01",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "esther-perel",
+   "url": "https://www.estherperel.com/podcasts/do-i-need-to-forgive-my-ex-to-move-on",
+   "platform": "web",
+   "page_date": "2026-11-30",
+   "kind": "訪談",
+   "summary_zh": "新一集 Esther Callings 探討寬恕與前行：來電者難以放下舊關係帶來的羞恥與自責；Esther 指出，自我關懷、而非等待對方了結，才是帶著自由進入新一段關係的關鍵。",
+   "quote_en": "self-compassion—not closure from another person—may be the final step",
+   "topics": [
+    "寬恕",
+    "自我關懷",
+    "伴侶關係"
+   ],
+   "evidence_quote": "Just weeks before her wedding, a woman",
+   "checked": "2026-12-01",
+   "tier": "A",
+   "verify_needed": false
+  },
+  {
+   "person": "laurie-santos",
+   "url": "https://www.drlauriesantos.com/happiness-lab-with-dr-laurie-santos-podcast/episodes",
+   "platform": "web",
+   "page_date": "2026-11-30",
+   "kind": "訪談",
+   "summary_zh": "新一集《The Happiness Lab》：Santos 重訪與心理學家 Lara Aknin 的對談，講述研究顯示把錢花在別人身上，比花在自己身上更能提升心情，並探討慷慨為何令人快樂。",
+   "quote_en": "But research shows you can get an even bigger mood boost when you spend that money on someone else entirely.",
+   "topics": [
+    "幸福感",
+    "慷慨",
+    "金錢"
+   ],
+   "evidence_quote": "Spend Money on Someone Else",
+   "checked": "2026-12-01",
+   "tier": "A",
+   "verify_needed": false
+  },
+  {
+   "person": "paul-gilbert",
+   "url": "https://www.instagram.com/p/DgXaazHDWUC/",
+   "platform": "instagram",
+   "page_date": "2026-11-30",
+   "kind": "演講",
+   "summary_zh": "南安普敦大學 Mindful Medical Society 公布，Gilbert 將於 12 月 1 日 17:30 主講「Clinical Compassion」講座，可現場或線上參加，對象為照顧者、醫護專業人員及學生。",
+   "quote_en": "Professor Paul Gilbert OBE on 01/12/2026 at 17:30",
+   "topics": [
+    "慈悲聚焦治療",
+    "演講"
+   ],
+   "evidence_quote": "Clinical Compassion",
+   "checked": "2026-12-01",
+   "tier": "B",
+   "verify_needed": false
+  },
+  {
+   "person": "jensen-huang",
+   "url": "https://agihunt.info/en/p/1a2274ce83283b5ea4408949560",
+   "platform": "x",
+   "page_date": "2026-11-29",
+   "kind": "訪談",
+   "summary_zh": "黃仁勳在斯德哥爾摩接受 AI 博主 kimmonismus 專訪，反駁 AI 末日論調，稱 NVIDIA 是無限畫布；完整訪問尚未發布，僅見預告貼文引述。",
+   "quote_en": "Do car makers remind you every day that the car will kill lots of people? Do airlines tell you every day the plane could crash?",
+   "topics": [
+    "AI 末日論",
+    "NVIDIA"
+   ],
+   "evidence_quote": "Do car makers remind you every day",
+   "checked": "2026-12-01",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "yann-lecun",
+   "url": "https://ai-dev.deeplearning.ai/agenda/world-models-and-what-comes-after-llms",
+   "platform": "web",
+   "page_date": "2026-11-30",
+   "kind": "訪談",
+   "summary_zh": "楊立昆在紐約 AI Dev 大會與吳恩達對談，討論現有模型極限、世界模型與規劃、開放模型的角色，以及開發者仍需具備的技能。",
+   "quote_en": "Andrew Ng and Yann LeCun discuss where AI research is heading and what it means for developers",
+   "topics": [
+    "世界模型",
+    "開放模型"
+   ],
+   "evidence_quote": "World models and what comes after LLMs",
+   "checked": "2026-12-01",
+   "tier": "B",
+   "verify_needed": false
+  },
+  {
+   "person": "andrew-ng",
+   "url": "https://ai-dev.deeplearning.ai/agenda/opening-keynote-the-ai-engineering-skills-map",
+   "platform": "web",
+   "page_date": "2026-11-30",
+   "kind": "演講",
+   "summary_zh": "吳恩達在紐約 AI Dev 大會發表開幕主題演講，提出 AI 工程技能地圖，把用 AI 開發分成四個技能領域，說明團隊常在哪裡卡住，以及從原型到生產系統的路徑。",
+   "quote_en": "The AI Engineering Skills Map breaks the job of building with AI into four skill areas, from software engineering fundamentals to building and deploying agentic applications.",
+   "topics": [
+    "AI 工程",
+    "技能"
+   ],
+   "evidence_quote": "The AI Engineering Skills Map",
+   "checked": "2026-12-01",
+   "tier": "B",
+   "verify_needed": false
+  },
+  {
+   "person": "sebastian-raschka",
+   "url": "https://agihunt.info/en/p/1a224739383cb534edba99d9407",
+   "platform": "x",
+   "page_date": "2026-11-29",
+   "kind": "貼文",
+   "summary_zh": "Raschka 指出 Google 在 2026 年出現令人意外的轉向，正式為開放模型推廣監督式微調與蒸餾，稱此舉對生態系是淨正面，並附上實作筆記本。",
+   "quote_en": "Google is formally promoting supervised fine-tuning and distillation for open models",
+   "topics": [
+    "開放模型",
+    "蒸餾"
+   ],
+   "evidence_quote": "Google is formally promoting supervised",
+   "checked": "2026-12-01",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "clement-delangue",
+   "url": "https://agihunt.info/en/p/1a2220fc8428654018bd0ef092f",
+   "platform": "x",
+   "page_date": "2026-11-28",
+   "kind": "貼文",
+   "summary_zh": "德朗格回應 Google 官方推廣蒸餾的做法，稱蒸餾對 AI 是好事且健康，是少數能限制權力、能力與財富過度集中的力量，並樂見 Google 推廣。",
+   "quote_en": "Distillation is good and healthy in AI. It's one of the few things limiting extreme concentration of power, capabilities and wealth (and very similar to how AI companies got successful distilling the web). Great to see Google promoting it!",
+   "topics": [
+    "蒸餾",
+    "開放模型"
+   ],
+   "evidence_quote": "Distillation is good and healthy in AI.",
+   "checked": "2026-12-01",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "nathan-lambert",
+   "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+   "platform": "web",
+   "page_date": "2026-11-30",
+   "kind": "文章",
+   "summary_zh": "Lambert 整理近期三場演講的錄影與投影片，談後訓練研究的最新方向與開放模型的現況，指出後訓練與開放模型愈來愈交織，並列出六個未被充分研究的題目。",
+   "quote_en": "Overall, post-training and open models are becoming more intertwined, as the ownership of intelligence and post-training more efficient models in specialized domains are becoming core offerings of the open model economy.",
+   "topics": [
+    "後訓練",
+    "開放模型"
+   ],
+   "evidence_quote": "post-training and open models",
+   "checked": "2026-12-01",
+   "tier": "A",
+   "verify_needed": false
+  },
+  {
+   "person": "simon-willison",
+   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "platform": "web",
+   "page_date": "2026-11-29",
+   "kind": "訪談",
+   "summary_zh": "Willison 二度上 Lenny's Podcast，談程式代理普及後軟體工程的變化：打字寫程式的能力正在式微，但判斷、取捨與安全仍是工程師的責任；他亦認為代理缺乏能動性，人類的適應力使他不懼 AI 接管。",
+   "quote_en": "The one thing I don't think agents have is agency. That I still think is a uniquely human trait, where you think about your position in the world and what you want to change about the world, and why you want to change it, and you go and you get things going.",
+   "topics": [
+    "程式代理",
+    "軟體工程"
+   ],
+   "evidence_quote": "The only one that's sort of fading away",
+   "checked": "2026-12-01",
+   "tier": "A",
+   "verify_needed": false
+  },
+  {
+   "person": "ethan-mollick",
+   "url": "https://oneusefulthing.org/p/the-organizational-ai-gap",
+   "platform": "web",
+   "page_date": "2026-12-01",
+   "kind": "文章",
+   "summary_zh": "Mollick 在 One Useful Thing 發表長文，指出 2 至 3 人的小團隊用 AI 後生產力達 10 至 100 倍，卻造成組織張力，因為 AI 仍是單人技術，缺乏多人協作的組織設計，並提出多玩家 AI 的四象限框架。",
+   "quote_en": "AI is still a single-player technology, so three people in a room can do the work of a department",
+   "topics": [
+    "AI 與組織",
+    "生產力"
+   ],
+   "evidence_quote": "AI is still a single-player technology",
+   "checked": "2026-12-01",
+   "tier": "A",
+   "verify_needed": false
+  },
+  {
+   "person": "simon-willison",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "platform": "web",
+   "page_date": "2026-11-28",
+   "kind": "文章",
+   "summary_zh": "Willison 指出 2026 下半年前沿模型在視覺推理與設計上大幅進步，用程式碼生成圖片比專用圖像模型更易編輯，適合製作可解釋圖表、海報與遊戲素材。",
+   "quote_en": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning",
+   "topics": [
+    "AI 圖像",
+    "視覺推理"
+   ],
+   "evidence_quote": "An interesting trend in frontier LLMs",
+   "checked": "2026-12-01",
+   "tier": "A",
+   "verify_needed": false
+  },
+  {
+   "person": "yann-lecun",
+   "url": "https://www.linkedin.com/posts/yann-lecun_spacexs-2-trillion-bet-has-a-physics-problem-activity-7532462339988619264-JoXu",
+   "platform": "web",
+   "page_date": "2026-11-28",
+   "kind": "貼文",
+   "summary_zh": "LeCun 在 LinkedIn 發文質疑太空數據中心的可行性，計算一個 120kW GPU 機架在軌道上需約 1,000 平方米太陽能板及 100 平方米散熱器，五年營運成本約為地面 10 倍。",
+   "quote_en": "Space is cold, but space is really bad at cooling things.",
+   "topics": [
+    "太空數據中心",
+    "AI 基建"
+   ],
+   "evidence_quote": "Space is cold, but space is really bad",
+   "checked": "2026-12-01",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "clement-delangue",
+   "url": "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted",
+   "platform": "web",
+   "page_date": "2026-11-30",
+   "kind": "產品發布",
+   "summary_zh": "Hugging Face 發布 Inkling-2-Mini 的 Pi 適配器，準確率不變而效率提升，1 小時時限下 Terminal-Bench 2.1 由 44.2% 升至 56.9%，工具調用與輸出 token 大幅減少；Delangue 同日在 X 宣布此發布。",
+   "quote_en": "Same accuracy, with much less work.",
+   "topics": [
+    "開源模型",
+    "Pi"
+   ],
+   "evidence_quote": "Same accuracy, with much less work.",
+   "checked": "2026-12-01",
+   "tier": "B",
+   "verify_needed": true
   }
  ],
- "updated": "2026-11-27"
+ "updated": "2026-12-01"
 }
