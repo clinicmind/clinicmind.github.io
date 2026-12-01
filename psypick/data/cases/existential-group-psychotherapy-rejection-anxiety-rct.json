@@ -1,0 +1,61 @@
+{
+  "title_zh": "存在主義團體心理治療減低精神障礙共病物質使用者的被拒感與焦慮：實驗研究",
+  "title_en": "Effectiveness of existential group psychotherapy in reducing perceived rejection and anxiety among individuals with psychiatric disorders and comorbid substance use disorder: an experimental study",
+  "summary_zh": "伊朗 Razi 精神科醫院 60 名精神障礙共病物質使用障礙住院病人，隨機分派至存在主義團體心理治療組或對照組（各 30 人）。治療組的被拒感與焦慮顯著下降（P<0.01），兩個月跟進時仍維持。",
+  "summary_en": "Sixty inpatients with psychiatric disorders and comorbid substance use disorder at Razi Psychiatric Hospital, Iran, were randomised to existential group psychotherapy (n=30) or a control group (n=30). Perceived rejection and anxiety fell significantly in the therapy group (P<0.01), maintained at two-month follow-up.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "隨機對照試驗（隨機數字表分組），N=60，單一地點、方便抽樣；摘要未列效應量；試驗已註冊（IRCT20230411057882N1）。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "單一醫院、方便抽樣、樣本只有 60 人；摘要未列效應量與組間差異數字，推論至其他文化與門診場景宜謹慎。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "60 名精神障礙共病物質使用障礙住院病人，方便抽樣、隨機數字表分派，實驗組與對照組各 30 人",
+    "量度：被拒感量表、DASS-21 焦慮分量表；治療完成後兩個月再評估",
+    "實驗組被拒感與焦慮顯著下降（P<0.01）"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "存在主義心理學",
+    "團體治療",
+    "焦慮",
+    "物質使用",
+    "共病",
+    "隨機對照試驗"
+  ],
+  "population": [
+    "精神障礙共病物質使用障礙住院病人"
+  ],
+  "supervision_questions": [
+    "存在主義團體治療如何處理共病物質使用者的被拒感，而不只處理焦慮症狀？",
+    "單一文化樣本的結果，轉用到本地服務時要留意哪些差異？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42421126/",
+      "author_handle": "",
+      "author_name": "BMC Psychology",
+      "title": "Effectiveness of existential group psychotherapy in reducing perceived rejection and anxiety among individuals with psychiatric disorders and comorbid substance use disorder: an experimental study",
+      "content": "伊朗 Razi 精神科醫院 60 名精神障礙共病物質使用障礙住院病人，隨機分派至存在主義團體心理治療組或對照組（各 30 人）。治療組的被拒感與焦慮顯著下降（P<0.01），兩個月跟進時仍維持。",
+      "posted_at": "2026-07-09T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T13:25:14+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "existential-group-psychotherapy-rejection-anxiety-rct",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "perceived rejection and anxiety"
+}

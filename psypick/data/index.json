@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:13:09+00:00",
+  "generated_at": "2026-12-01T13:25:15+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,166 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "dbt-st-insular-activity-nssi-rct",
+      "title_zh": "DBT 技巧訓練改善抑鬱共病自傷青少年的症狀與腦島活動：隨機對照試驗",
+      "title_en": "Insular spontaneous activity changes after dialectical behavior therapy skills training for depressed patients with non-suicidal self-injury: a randomized controlled trial",
+      "summary_zh": "評估者盲法多中心隨機對照試驗（n=80）：13 週 DBT 技巧訓練對照社交支援小組，治療抑鬱共病非自殺式自傷。青少年組（13–17 歲）自傷行為與抑鬱症狀改善幅度大，右腦島低頻振幅與左腦島局部一致性同步下降。",
+      "summary_en": "Assessor-masked multicentre RCT (n=80) of 13-week DBT skills training versus social support group therapy for major depression with non-suicidal self-injury. Adolescents (13-17) showed large improvements in NSSI behaviour and depressive symptoms, with reduced spontaneous activity in the insula.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "DBT",
+        "自傷",
+        "抑鬱",
+        "青少年",
+        "腦影像",
+        "隨機對照試驗"
+      ],
+      "first_seen_at": "2026-12-01T13:25:14+00:00",
+      "evidence_level": 3,
+      "population": [
+        "青少年",
+        "抑鬱共病非自殺式自傷患者"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "visualize.jove.com",
+      "date": "2026-06-05T00:00:00+00:00"
+    },
+    {
+      "slug": "eft-emotion-cascade-chair-work-self-criticism",
+      "title_zh": "情緒級聯：以情緒序列強化椅子工作、減低自我批評",
+      "title_en": "Emotion cascade: Harnessing emotional sequences to enhance chair work interventions and reduce self-criticism",
+      "summary_zh": "19 名高自我批評者接受 10–12 節情緒聚焦治療。會談中先出現原發性適應不良情緒、再轉向原發性適應情緒的「轉化序列」，能預測治療後及 3 個月跟進時自我批評下降，並中介治療師聚焦情緒的回應對抑鬱與自我批評的影響。",
+      "summary_en": "Nineteen highly self-critical clients received 10-12 sessions of emotion-focused therapy. Experiencing a primary maladaptive emotion followed by a primary adaptive emotion in session (the transformational sequence) predicted reductions in self-criticism at post-treatment and 3-month follow-up, and mediated the effect of therapist emotion-focused responses.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "EFT",
+        "情緒聚焦治療",
+        "自我批評",
+        "椅子工作",
+        "歷程研究"
+      ],
+      "first_seen_at": "2026-12-01T13:25:14+00:00",
+      "evidence_level": 2,
+      "population": [
+        "高自我批評成人"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "psycnet.apa.org",
+      "date": "2026-12-01T13:25:14+00:00"
+    },
+    {
+      "slug": "eft-hp-daily-reflections-qualitative",
+      "title_zh": "挺身而癒：助人專業 EFT 訓練中每日反思的質性分析",
+      "title_en": "Standing up heals: A qualitative analysis of participants' daily reflections from Emotion-Focused Training for Helping Professions (EFT-HP)",
+      "summary_zh": "225 名助人專業人員參加 14 天網上 EFT-HP 訓練（146 人完成至少 9 天），7,307 個每日反思編碼單位顯示：自我批評由第 1 天 14.3% 跌至第 14 天 3.9%，威脅系統由 35.4% 跌至 7.0%，自我慈悲與安撫系統持續處於主導。",
+      "summary_en": "In a 14-day online Emotion-Focused Training for Helping Professions (N=225; 146 completers), 7,307 coded daily reflection units showed self-criticism falling from 14.3% on Day 1 to 3.9% on Day 14, and the threat system falling from 35.4% to 7.0%, with self-compassion and soothing sustained throughout.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "EFT",
+        "助人專業",
+        "自我慈悲",
+        "自我批評",
+        "compassion fatigue",
+        "質性研究"
+      ],
+      "first_seen_at": "2026-12-01T13:25:14+00:00",
+      "evidence_level": 2,
+      "population": [
+        "助人專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "journals.plos.org",
+      "date": "2026-10-29T00:00:00+00:00"
+    },
+    {
+      "slug": "existential-group-psychotherapy-rejection-anxiety-rct",
+      "title_zh": "存在主義團體心理治療減低精神障礙共病物質使用者的被拒感與焦慮：實驗研究",
+      "title_en": "Effectiveness of existential group psychotherapy in reducing perceived rejection and anxiety among individuals with psychiatric disorders and comorbid substance use disorder: an experimental study",
+      "summary_zh": "伊朗 Razi 精神科醫院 60 名精神障礙共病物質使用障礙住院病人，隨機分派至存在主義團體心理治療組或對照組（各 30 人）。治療組的被拒感與焦慮顯著下降（P<0.01），兩個月跟進時仍維持。",
+      "summary_en": "Sixty inpatients with psychiatric disorders and comorbid substance use disorder at Razi Psychiatric Hospital, Iran, were randomised to existential group psychotherapy (n=30) or a control group (n=30). Perceived rejection and anxiety fell significantly in the therapy group (P<0.01), maintained at two-month follow-up.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "存在主義心理學",
+        "團體治療",
+        "焦慮",
+        "物質使用",
+        "共病",
+        "隨機對照試驗"
+      ],
+      "first_seen_at": "2026-12-01T13:25:14+00:00",
+      "evidence_level": 3,
+      "population": [
+        "精神障礙共病物質使用障礙住院病人"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "pubmed.ncbi.nlm.nih.gov",
+      "date": "2026-07-09T00:00:00+00:00"
+    },
+    {
+      "slug": "spirit-existential-spiritual-emotion-regulation-qualitative",
+      "title_zh": "治療中觸及存在、靈性與宗教主題時的情緒調節",
+      "title_en": "\"So Much Comes Up\": Emotion Regulation in Psychotherapy Addressing Existential, Spiritual and Religious Themes",
+      "summary_zh": "荷蘭住院式 SPIRIT-CBT 治療中，118 份個案評估表與 19 個半結構訪談顯示：觸及意義、靈性或宗教主題時，個案會用基於意義的再評價、連結、反思與正向重聚等調節策略，也有情緒緊張與壓抑；敘事處理、觀點轉換、意義建構與社會歸屬感是背後的調節機制。",
+      "summary_en": "In Dutch inpatient SPIRIT-CBT, 118 client evaluation forms and 19 semi-structured interviews showed that addressing meaning-in-life, spirituality or religion evoked emotion-regulation strategies such as MSR-based reappraisal, connectedness, reflection and positive refocusing, alongside emotional tension and suppression; narrative processing, perspective shifting, sense-making and social belonging were the underlying mechanisms.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "存在主義心理學",
+        "靈性",
+        "情緒調節",
+        "意義",
+        "質性研究",
+        "住院治療"
+      ],
+      "first_seen_at": "2026-12-01T13:25:14+00:00",
+      "evidence_level": 2,
+      "population": [
+        "住院精神健康服務個案"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "pubmed.ncbi.nlm.nih.gov",
+      "date": "2026-04-30T00:00:00+00:00"
+    },
     {
       "slug": "diana-hill-ai-in-therapy-dec-2026",
       "title_zh": "治療中的 AI：我點用、點唔用（Diana Hill 免費網上講座）",

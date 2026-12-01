@@ -1,0 +1,60 @@
+{
+  "title_zh": "情緒級聯：以情緒序列強化椅子工作、減低自我批評",
+  "title_en": "Emotion cascade: Harnessing emotional sequences to enhance chair work interventions and reduce self-criticism",
+  "summary_zh": "19 名高自我批評者接受 10–12 節情緒聚焦治療。會談中先出現原發性適應不良情緒、再轉向原發性適應情緒的「轉化序列」，能預測治療後及 3 個月跟進時自我批評下降，並中介治療師聚焦情緒的回應對抑鬱與自我批評的影響。",
+  "summary_en": "Nineteen highly self-critical clients received 10-12 sessions of emotion-focused therapy. Experiencing a primary maladaptive emotion followed by a primary adaptive emotion in session (the transformational sequence) predicted reductions in self-criticism at post-treatment and 3-month follow-up, and mediated the effect of therapist emotion-focused responses.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "小型歷程研究（N=19），無對照組；以會談錄像編碼情緒序列，預測治療後及跟進成效。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "樣本只有 19 人，無對照組，結果屬探索性質，不宜推論為椅子工作的因果療效。",
+  "verify_needed": true,
+  "verify_reason": "原頁只列期刊卷期（Psychotherapy Research 2026, 36(1)），無確切發佈日期",
+  "brief_zh": [
+    "19 名高自我批評者，接受 10–12 節 EFT；第 6–12 節會談前 10 分鐘及隨後椅子工作均有編碼",
+    "原發性適應不良情緒及「轉化序列」（適應不良隨後出現適應情緒）能預測治療後自我批評下降，轉化序列亦能預測跟進時改善",
+    "治療師聚焦情緒的回應對抑鬱與自我批評的影響，由轉化序列中介"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "EFT",
+    "情緒聚焦治療",
+    "自我批評",
+    "椅子工作",
+    "歷程研究"
+  ],
+  "population": [
+    "高自我批評成人"
+  ],
+  "supervision_questions": [
+    "椅子工作中如何辨認個案由原發性適應不良情緒轉向適應情緒的時刻？",
+    "治療師聚焦情緒的回應，怎樣配合情緒序列才最有助轉化？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://psycnet.apa.org/record/2025-81611-001",
+      "author_handle": "",
+      "author_name": "Psychotherapy Research",
+      "title": "Emotion cascade: Harnessing emotional sequences to enhance chair work interventions and reduce self-criticism",
+      "content": "19 名高自我批評者接受 10–12 節情緒聚焦治療。會談中先出現原發性適應不良情緒、再轉向原發性適應情緒的「轉化序列」，能預測治療後及 3 個月跟進時自我批評下降，並中介治療師聚焦情緒的回應對抑鬱與自我批評的影響。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-01T13:25:14+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "eft-emotion-cascade-chair-work-self-criticism",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "predicts therapeutic outcomes"
+}

@@ -1,0 +1,62 @@
+{
+  "title_zh": "挺身而癒：助人專業 EFT 訓練中每日反思的質性分析",
+  "title_en": "Standing up heals: A qualitative analysis of participants' daily reflections from Emotion-Focused Training for Helping Professions (EFT-HP)",
+  "summary_zh": "225 名助人專業人員參加 14 天網上 EFT-HP 訓練（146 人完成至少 9 天），7,307 個每日反思編碼單位顯示：自我批評由第 1 天 14.3% 跌至第 14 天 3.9%，威脅系統由 35.4% 跌至 7.0%，自我慈悲與安撫系統持續處於主導。",
+  "summary_en": "In a 14-day online Emotion-Focused Training for Helping Professions (N=225; 146 completers), 7,307 coded daily reflection units showed self-criticism falling from 14.3% on Day 1 to 3.9% on Day 14, and the threat system falling from 35.4% to 7.0%, with self-compassion and soothing sustained throughout.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "質性縱向研究，N=225（完成者 146 人），7,307 個反思編碼單位；三個理論框架套用於同一批反思資料，匯聚屬分析性三角驗證而非獨立確認。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "質性研究，無對照組，不能證明訓練成效；三個框架套用於同一批資料，匯聚不等於獨立確認；編碼有 AI 輔助。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "225 名助人專業人員（88.0% 女性，平均 38.7 歲）參加 14 天網上 EFT-HP；主要分析 146 名完成者",
+    "自我批評由第 1 天 14.3% 跌至第 14 天 3.9%（相對減幅 73%）；自我慈悲是最常見類別（17.9%），第 13 天達高峰 30.8%",
+    "威脅系統由 35.4% 跌至 7.0%（相對減幅 80%）；安撫系統整體最常見（31.8%）",
+    "作者聲明無利益衝突；資助來自斯洛伐克科學基金 VEGA 及歐盟 NextGenerationEU，資助方無參與研究設計與發表"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "EFT",
+    "助人專業",
+    "自我慈悲",
+    "自我批評",
+    "compassion fatigue",
+    "質性研究"
+  ],
+  "population": [
+    "助人專業人員"
+  ],
+  "supervision_questions": [
+    "督導中如何留意受督者的自我批評與自我保護（堅定憤怒）是否同步出現，而不只停留於自我慈悲？",
+    "助人專業人員的 compassion fatigue 預防，可否借用 EFT-HP 的每日反思做法？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0354851",
+      "author_handle": "",
+      "author_name": "PLOS ONE",
+      "title": "Standing up heals: A qualitative analysis of participants' daily reflections from Emotion-Focused Training for Helping Professions (EFT-HP)",
+      "content": "225 名助人專業人員參加 14 天網上 EFT-HP 訓練（146 人完成至少 9 天），7,307 個每日反思編碼單位顯示：自我批評由第 1 天 14.3% 跌至第 14 天 3.9%，威脅系統由 35.4% 跌至 7.0%，自我慈悲與安撫系統持續處於主導。",
+      "posted_at": "2026-10-29T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T13:25:14+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "eft-hp-daily-reflections-qualitative",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "toward soothing and self-compassion"
+}

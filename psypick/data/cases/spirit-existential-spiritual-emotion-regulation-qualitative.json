@@ -1,0 +1,61 @@
+{
+  "title_zh": "治療中觸及存在、靈性與宗教主題時的情緒調節",
+  "title_en": "\"So Much Comes Up\": Emotion Regulation in Psychotherapy Addressing Existential, Spiritual and Religious Themes",
+  "summary_zh": "荷蘭住院式 SPIRIT-CBT 治療中，118 份個案評估表與 19 個半結構訪談顯示：觸及意義、靈性或宗教主題時，個案會用基於意義的再評價、連結、反思與正向重聚等調節策略，也有情緒緊張與壓抑；敘事處理、觀點轉換、意義建構與社會歸屬感是背後的調節機制。",
+  "summary_en": "In Dutch inpatient SPIRIT-CBT, 118 client evaluation forms and 19 semi-structured interviews showed that addressing meaning-in-life, spirituality or religion evoked emotion-regulation strategies such as MSR-based reappraisal, connectedness, reflection and positive refocusing, alongside emotional tension and suppression; narrative processing, perspective shifting, sense-making and social belonging were the underlying mechanisms.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "質性研究，118 份評估表＋19 個訪談，荷蘭單一住院治療場景（SPIRIT-CBT）；資助來自 ZonMw。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "質性研究，荷蘭單一住院場景，樣本以基督教背景精神健康服務為主，推論至其他信仰與文化背景宜謹慎。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "分析 118 份個案評估表及 19 個半結構訪談，主題分析法",
+    "個案的調節策略包括：基於意義／靈性／宗教的再評價、連結、反思、正向重聚；同時亦有情緒緊張與壓抑",
+    "訪談顯示治療促進敘事處理、觀點轉換、意義建構與社會歸屬感等調節機制"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "存在主義心理學",
+    "靈性",
+    "情緒調節",
+    "意義",
+    "質性研究",
+    "住院治療"
+  ],
+  "population": [
+    "住院精神健康服務個案"
+  ],
+  "supervision_questions": [
+    "個案談及靈性或宗教主題而情緒升溫時，治療師如何分辨是調節機制正在啟動，還是壓抑正在發生？",
+    "督導中如何協助治療師安放自己對存在與靈性主題的反應？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42193564/",
+      "author_handle": "",
+      "author_name": "Behavioral Sciences",
+      "title": "\"So Much Comes Up\": Emotion Regulation in Psychotherapy Addressing Existential, Spiritual and Religious Themes",
+      "content": "荷蘭住院式 SPIRIT-CBT 治療中，118 份個案評估表與 19 個半結構訪談顯示：觸及意義、靈性或宗教主題時，個案會用基於意義的再評價、連結、反思與正向重聚等調節策略，也有情緒緊張與壓抑；敘事處理、觀點轉換、意義建構與社會歸屬感是背後的調節機制。",
+      "posted_at": "2026-04-30T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T13:25:14+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "spirit-existential-spiritual-emotion-regulation-qualitative",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "sense-making, and social belonging"
+}

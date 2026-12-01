@@ -1,0 +1,63 @@
+{
+  "title_zh": "DBT 技巧訓練改善抑鬱共病自傷青少年的症狀與腦島活動：隨機對照試驗",
+  "title_en": "Insular spontaneous activity changes after dialectical behavior therapy skills training for depressed patients with non-suicidal self-injury: a randomized controlled trial",
+  "summary_zh": "評估者盲法多中心隨機對照試驗（n=80）：13 週 DBT 技巧訓練對照社交支援小組，治療抑鬱共病非自殺式自傷。青少年組（13–17 歲）自傷行為與抑鬱症狀改善幅度大，右腦島低頻振幅與左腦島局部一致性同步下降。",
+  "summary_en": "Assessor-masked multicentre RCT (n=80) of 13-week DBT skills training versus social support group therapy for major depression with non-suicidal self-injury. Adolescents (13-17) showed large improvements in NSSI behaviour and depressive symptoms, with reduced spontaneous activity in the insula.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "評估者盲法多中心隨機對照試驗，n=80；青少年亞組效應量大（自傷 d=-1.24，抑鬱 d=-1.61），但研究期間未追蹤藥物變化，腦影像改變可能受藥物混雜影響。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "研究期間未追蹤藥物變化，藥物對腦影像改變的混雜影響不能排除；青少年亞組人數未在摘要列明，解讀宜謹慎。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "80 名抑鬱共病非自殺式自傷患者，隨機分派至 13 週 DBT 技巧訓練或社交支援小組，每週一次",
+    "青少年組（13–17 歲）：DBT-ST 自傷行為改善 d=-1.24，抑鬱症狀改善 d=-1.61",
+    "DBT-ST 組右腦島低頻振幅下降（F=11.85，p=0.003，d=0.93），左腦島局部一致性下降（F=18.48，p<0.001，d=1.24）",
+    "抑鬱改善幅度與右腦島低頻振幅下降相關（r=0.694，p=0.038）"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "自傷",
+    "抑鬱",
+    "青少年",
+    "腦影像",
+    "隨機對照試驗"
+  ],
+  "population": [
+    "青少年",
+    "抑鬱共病非自殺式自傷患者"
+  ],
+  "supervision_questions": [
+    "青少年自傷個案接受 DBT 技巧訓練時，如何同時監察藥物變化對症狀與腦影像的影響？",
+    "腦島活動改變可否作為 DBT 技巧訓練療效的輔助指標，還是目前只宜視為探索性發現？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://visualize.jove.com/42243789-insular-spontaneous-activity-changes-after-dialectical-behavior-therapy-skills-training-for-depressed-patients-with-non-suicidal-self-injury-a-randomized-controlled-trial",
+      "author_handle": "",
+      "author_name": "JoVE",
+      "title": "Insular spontaneous activity changes after dialectical behavior therapy skills training for depressed patients with non-suicidal self-injury: a randomized controlled trial",
+      "content": "評估者盲法多中心隨機對照試驗（n=80）：13 週 DBT 技巧訓練對照社交支援小組，治療抑鬱共病非自殺式自傷。青少年組（13–17 歲）自傷行為與抑鬱症狀改善幅度大，右腦島低頻振幅與左腦島局部一致性同步下降。",
+      "posted_at": "2026-06-05T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-01T13:25:14+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "dbt-st-insular-activity-nssi-rct",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "both intervention groups were effective"
+}
