@@ -1,0 +1,61 @@
+{
+  "title_zh": "青少年邊緣人格障礙心理治療的療效：系統回顧與統合分析",
+  "title_en": "Efficacy of psychological interventions for adolescents with borderline personality disorder: a systematic review and meta-analysis",
+  "summary_zh": "納入 12 項隨機對照試驗（844 名青少年）的統合分析顯示，心理治療對青少年 BPD 症狀與情緒調節困難只有小幅改善，且未達臨床顯著門檻；對抑鬱症狀與生活質素無顯著效果，療效在追蹤期逐漸減弱。",
+  "summary_en": "A meta-analysis of 12 RCTs (844 adolescents) found psychological interventions produced only small improvements in adolescent BPD symptoms and emotion regulation, below clinically meaningful thresholds, with no effect on depressive symptoms or quality of life, and gains eroding over follow-up.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 4,
+  "evidence_note": "PRISMA 2020，PROSPERO 註冊；12 項 RCT，844 名 12–18 歲青少年；BPD 嚴重程度 SMD -0.27",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "效應量小，作者明言未達臨床顯著門檻；各介入模式的亞組分析受單一研究限制，未能可靠比較；通訊作者任職澳門城市大學，本地讀者或感興趣，但不構成背書。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "12 項 RCT，844 名青少年（平均 15.8 歲，81% 女性），介入包括 DBT-A、MBT-A 等",
+    "BPD 症狀嚴重程度 SMD -0.27，情緒調節困難 SMD -0.26，一般精神病理 SMD -0.34",
+    "抑鬱症狀與生活質素無顯著效果；12–36 個月追蹤顯示療效逐漸減弱"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "辯證行為治療",
+    "邊緣人格障礙",
+    "青少年",
+    "心理治療",
+    "統合分析"
+  ],
+  "population": [
+    "12–18 歲邊緣人格障礙青少年"
+  ],
+  "supervision_questions": [
+    "效應量小但統計顯著時，如何與青少年及其家長討論治療期望？",
+    "療效隨追蹤減弱，維持介入應如何設計？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1833555/full",
+      "author_handle": "",
+      "author_name": "Cai M 等，Frontiers in Psychiatry",
+      "title": "Efficacy of psychological interventions for adolescents with borderline personality disorder: a systematic review and meta-analysis",
+      "content": "納入 12 項隨機對照試驗（844 名青少年）的統合分析顯示，心理治療對青少年 BPD 症狀與情緒調節困難只有小幅改善，且未達臨床顯著門檻；對抑鬱症狀與生活質素無顯著效果，療效在追蹤期逐漸減弱。",
+      "posted_at": "2026-06-11T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-02T13:28:50+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "adolescent-bpd-psychological-interventions-meta-analysis",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "small significant effects"
+}

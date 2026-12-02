@@ -1,0 +1,61 @@
+{
+  "title_zh": "DBT 改善邊緣人格障礙患者的抑鬱與憤怒表達：系統回顧與統合分析",
+  "title_en": "Effect of dialectical behavior therapy on affective symptoms in borderline personality disorder: a systematic review and meta-analysis",
+  "summary_zh": "標準 DBT 對成年邊緣人格障礙患者的抑鬱症狀有中度改善作用（SMD -0.59）；對憤怒表達亦有改善，但經保守統計調整後不再顯著。證據來自 7 項對照試驗的統合分析，異質性高。",
+  "summary_en": "Standard DBT moderately reduced depressive symptoms (SMD -0.59) in adults with borderline personality disorder, with a similar direction for anger expression that lost significance under conservative adjustment. Evidence from a meta-analysis of seven controlled trials with high heterogeneity.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 4,
+  "evidence_note": "納入 7 項對照試驗；抑鬱 SMD -0.59（95% CI -1.02 至 -0.16，p=0.007）；異質性高（I²=80.5%）",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "異質性高（I² 超過 80%），只納入 7 項試驗，統計檢定力有限；憤怒表達的改善經保守調整後不再顯著；作者呼籲以更大規模多中心隨機對照試驗確認。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "納入 7 項對照試驗（8 週至 12 個月，門診與社區場景）",
+    "抑鬱症狀：SMD -0.59（95% CI -1.02 至 -0.16，p=0.007）",
+    "憤怒表達：SMD -0.738，但經 Knapp-Hartung 調整後不再顯著（p=0.110）"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "辯證行為治療",
+    "邊緣人格障礙",
+    "抑鬱",
+    "憤怒表達",
+    "統合分析"
+  ],
+  "population": [
+    "成年邊緣人格障礙患者"
+  ],
+  "supervision_questions": [
+    "異質性這麼高時，統合分析的合併效應量還可信嗎？如何向個案說明？",
+    "DBT 改善抑鬱的效果，是否足以支持以 DBT 作為 BPD 伴抑鬱的首選？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41819776/",
+      "author_handle": "",
+      "author_name": "Yaling Li 等，Psychiatry Research",
+      "title": "Effect of dialectical behavior therapy on affective symptoms in borderline personality disorder: A systematic review and meta-analysis",
+      "content": "標準 DBT 對成年邊緣人格障礙患者的抑鬱症狀有中度改善作用（SMD -0.59）；對憤怒表達亦有改善，但經保守統計調整後不再顯著。證據來自 7 項對照試驗的統合分析，異質性高。",
+      "posted_at": "2026-02-26T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-02T13:28:50+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "dbt-affective-symptoms-bpd-meta-analysis",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "moderate statically significant"
+}

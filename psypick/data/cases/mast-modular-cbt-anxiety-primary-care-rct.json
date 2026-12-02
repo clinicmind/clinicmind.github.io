@@ -1,0 +1,61 @@
+{
+  "title_zh": "基層醫療模組化跨診斷認知行為治療治焦慮：隨機對照試驗",
+  "title_en": "Randomized controlled trial of a modular, transdiagnostic, cognitive-behavioral anxiety intervention versus primary care behavioral health treatment as usual",
+  "summary_zh": "在兩間退伍軍人醫療系統進行的多中心隨機對照試驗（N=167）比較模組化焦慮技巧訓練（MAST）與基層常規行為健康治療：16 週主要結果兩組無差異，兩組焦慮與抑鬱均有改善；28 週追蹤時 MAST 組焦慮損害進一步減輕。",
+  "summary_en": "A multisite RCT (N=167) in two Veterans Health Administration systems compared Modular Anxiety Skills Training (MAST) with primary care behavioral health treatment as usual: no between-group difference at 16 weeks, with both groups improving; at 28-week follow-up the MAST group showed further reduction in anxiety-related impairment.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "多中心隨機對照試驗，N=167；16 週主要結果兩組無差異",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "樣本主要為男性退伍軍人，推廣至其他群體有限；主要結果為陰性，28 週的額外改善屬次要結果；抑鬱嚴重程度的調節作用屬事後分析，需前瞻性驗證；資助為美國退伍軍人事務部，作者聲明無利益衝突。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "N=167（70% 男性，89% 白人，平均 51 歲），兩間退伍軍人醫療系統基層醫療",
+    "16 週：兩組焦慮嚴重程度與損害均顯著改善，效應量 0.21–0.61，組間無差異",
+    "28 週追蹤：改善維持，MAST 組焦慮損害進一步顯著減輕；基線抑鬱較重者對 MAST 反應較佳（事後分析）"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "認知行為治療",
+    "焦慮",
+    "基層醫療",
+    "跨診斷",
+    "隨機對照試驗"
+  ],
+  "population": [
+    "基層醫療焦慮患者",
+    "退伍軍人"
+  ],
+  "supervision_questions": [
+    "主要結果陰性但追蹤有差異時，如何判斷一個介入是否值得採用？",
+    "基層醫療推行簡短模組化 CBT，督導上要注意哪些實施因素？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42413627/",
+      "author_handle": "",
+      "author_name": "Robyn L. Shepardson 等，Journal of Affective Disorders",
+      "title": "Randomized controlled trial of a modular, transdiagnostic, cognitive-behavioral anxiety intervention versus primary care behavioral health treatment as usual",
+      "content": "在兩間退伍軍人醫療系統進行的多中心隨機對照試驗（N=167）比較模組化焦慮技巧訓練（MAST）與基層常規行為健康治療：16 週主要結果兩組無差異，兩組焦慮與抑鬱均有改善；28 週追蹤時 MAST 組焦慮損害進一步減輕。",
+      "posted_at": "2026-07-07T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-02T13:28:50+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "mast-modular-cbt-anxiety-primary-care-rct",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "no differences by condition"
+}

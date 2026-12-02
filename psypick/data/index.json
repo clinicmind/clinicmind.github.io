@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:20:26+00:00",
+  "generated_at": "2026-12-02T13:28:51+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,136 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "dbt-affective-symptoms-bpd-meta-analysis",
+      "title_zh": "DBT 改善邊緣人格障礙患者的抑鬱與憤怒表達：系統回顧與統合分析",
+      "title_en": "Effect of dialectical behavior therapy on affective symptoms in borderline personality disorder: a systematic review and meta-analysis",
+      "summary_zh": "標準 DBT 對成年邊緣人格障礙患者的抑鬱症狀有中度改善作用（SMD -0.59）；對憤怒表達亦有改善，但經保守統計調整後不再顯著。證據來自 7 項對照試驗的統合分析，異質性高。",
+      "summary_en": "Standard DBT moderately reduced depressive symptoms (SMD -0.59) in adults with borderline personality disorder, with a similar direction for anger expression that lost significance under conservative adjustment. Evidence from a meta-analysis of seven controlled trials with high heterogeneity.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "DBT",
+        "辯證行為治療",
+        "邊緣人格障礙",
+        "抑鬱",
+        "憤怒表達",
+        "統合分析"
+      ],
+      "first_seen_at": "2026-12-02T13:28:50+00:00",
+      "evidence_level": 4,
+      "population": [
+        "成年邊緣人格障礙患者"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "pubmed.ncbi.nlm.nih.gov",
+      "date": "2026-02-26T00:00:00+00:00"
+    },
+    {
+      "slug": "dbt-mbt-ifs-bpd-comorbid-depression-anxiety-review",
+      "title_zh": "DBT、心理化治療與內在家庭系統治療對伴隨抑鬱或焦慮的邊緣人格障礙：系統回顧",
+      "title_en": "A systematic review of dialectical behaviour therapy, mentalisation-based treatment and internal family systems therapy for borderline personality disorder with comorbid depression and/or anxiety",
+      "summary_zh": "納入 12 項研究的系統回顧發現，DBT 與心理化治療能顯著減輕邊緣人格障礙伴抑鬱或焦慮患者的症狀、情緒與人際困難及衝動行為，並減少急診求診；未找到任何 IFS 治療此共病人群的研究。",
+      "summary_en": "A systematic review of 12 studies found DBT and mentalisation-based treatment significantly reduced BPD, depressive and anxious symptoms, emotional and interpersonal difficulties and impulsive behaviours, and cut emergency visits; no studies of IFS for this comorbid group were found.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "DBT",
+        "辯證行為治療",
+        "心理化治療",
+        "內在家庭系統治療",
+        "邊緣人格障礙",
+        "抑鬱",
+        "焦慮",
+        "系統回顧"
+      ],
+      "first_seen_at": "2026-12-02T13:28:50+00:00",
+      "evidence_level": 4,
+      "population": [
+        "伴隨抑鬱或焦慮的邊緣人格障礙患者"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "pubmed.ncbi.nlm.nih.gov",
+      "date": "2026-01-05T00:00:00+00:00"
+    },
+    {
+      "slug": "adolescent-bpd-psychological-interventions-meta-analysis",
+      "title_zh": "青少年邊緣人格障礙心理治療的療效：系統回顧與統合分析",
+      "title_en": "Efficacy of psychological interventions for adolescents with borderline personality disorder: a systematic review and meta-analysis",
+      "summary_zh": "納入 12 項隨機對照試驗（844 名青少年）的統合分析顯示，心理治療對青少年 BPD 症狀與情緒調節困難只有小幅改善，且未達臨床顯著門檻；對抑鬱症狀與生活質素無顯著效果，療效在追蹤期逐漸減弱。",
+      "summary_en": "A meta-analysis of 12 RCTs (844 adolescents) found psychological interventions produced only small improvements in adolescent BPD symptoms and emotion regulation, below clinically meaningful thresholds, with no effect on depressive symptoms or quality of life, and gains eroding over follow-up.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "DBT",
+        "辯證行為治療",
+        "邊緣人格障礙",
+        "青少年",
+        "心理治療",
+        "統合分析"
+      ],
+      "first_seen_at": "2026-12-02T13:28:50+00:00",
+      "evidence_level": 4,
+      "population": [
+        "12–18 歲邊緣人格障礙青少年"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.frontiersin.org",
+      "date": "2026-06-11T00:00:00+00:00"
+    },
+    {
+      "slug": "mast-modular-cbt-anxiety-primary-care-rct",
+      "title_zh": "基層醫療模組化跨診斷認知行為治療治焦慮：隨機對照試驗",
+      "title_en": "Randomized controlled trial of a modular, transdiagnostic, cognitive-behavioral anxiety intervention versus primary care behavioral health treatment as usual",
+      "summary_zh": "在兩間退伍軍人醫療系統進行的多中心隨機對照試驗（N=167）比較模組化焦慮技巧訓練（MAST）與基層常規行為健康治療：16 週主要結果兩組無差異，兩組焦慮與抑鬱均有改善；28 週追蹤時 MAST 組焦慮損害進一步減輕。",
+      "summary_en": "A multisite RCT (N=167) in two Veterans Health Administration systems compared Modular Anxiety Skills Training (MAST) with primary care behavioral health treatment as usual: no between-group difference at 16 weeks, with both groups improving; at 28-week follow-up the MAST group showed further reduction in anxiety-related impairment.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "認知行為治療",
+        "焦慮",
+        "基層醫療",
+        "跨診斷",
+        "隨機對照試驗"
+      ],
+      "first_seen_at": "2026-12-02T13:28:50+00:00",
+      "evidence_level": 3,
+      "population": [
+        "基層醫療焦慮患者",
+        "退伍軍人"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "pubmed.ncbi.nlm.nih.gov",
+      "date": "2026-07-07T00:00:00+00:00"
+    },
     {
       "slug": "ecare-executive-function-children-dec-2026",
       "title_zh": "免費 6 小時直播：兒童執行功能大師班（Lynne Kenney）",

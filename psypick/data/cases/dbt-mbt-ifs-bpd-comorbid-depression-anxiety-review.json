@@ -1,0 +1,63 @@
+{
+  "title_zh": "DBT、心理化治療與內在家庭系統治療對伴隨抑鬱或焦慮的邊緣人格障礙：系統回顧",
+  "title_en": "A systematic review of dialectical behaviour therapy, mentalisation-based treatment and internal family systems therapy for borderline personality disorder with comorbid depression and/or anxiety",
+  "summary_zh": "納入 12 項研究的系統回顧發現，DBT 與心理化治療能顯著減輕邊緣人格障礙伴抑鬱或焦慮患者的症狀、情緒與人際困難及衝動行為，並減少急診求診；未找到任何 IFS 治療此共病人群的研究。",
+  "summary_en": "A systematic review of 12 studies found DBT and mentalisation-based treatment significantly reduced BPD, depressive and anxious symptoms, emotional and interpersonal difficulties and impulsive behaviours, and cut emergency visits; no studies of IFS for this comorbid group were found.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 4,
+  "evidence_note": "PRISMA 系統回顧，納入 12 項研究；DBT 與 MBT 有效，IFS 無研究",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "樣本小、多為女性、研究設計混雜、缺乏追蹤數據，結果宜謹慎解讀；簡短 DBT 介入對難以承諾 12 個月療程的求助者可能更實際，但證據仍有限。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "納入 12 項研究，只收確診共病抑鬱或焦慮障礙的 BPD 研究",
+    "DBT 與 MBT：BPD 及抑鬱／焦慮症狀、情緒人際困難、衝動行為均顯著減輕，急診求診次數減少",
+    "IFS：未找到任何治療 BPD 伴抑鬱／焦慮的研究"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "辯證行為治療",
+    "心理化治療",
+    "內在家庭系統治療",
+    "邊緣人格障礙",
+    "抑鬱",
+    "焦慮",
+    "系統回顧"
+  ],
+  "population": [
+    "伴隨抑鬱或焦慮的邊緣人格障礙患者"
+  ],
+  "supervision_questions": [
+    "BPD 伴抑鬱／焦慮時，DBT 與心理化治療應如何選擇？",
+    "IFS 在此共病人群完全缺乏研究，督導時如何處理求助者對 IFS 的期望？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41519105/",
+      "author_handle": "",
+      "author_name": "Brandi Francis 等，Journal of Psychiatric Research",
+      "title": "A systematic review of dialectical behaviour therapy, mentalisation-based treatment and internal family systems therapy for borderline personality disorder with comorbid depression and/or anxiety",
+      "content": "納入 12 項研究的系統回顧發現，DBT 與心理化治療能顯著減輕邊緣人格障礙伴抑鬱或焦慮患者的症狀、情緒與人際困難及衝動行為，並減少急診求診；未找到任何 IFS 治療此共病人群的研究。",
+      "posted_at": "2026-01-05T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-02T13:28:50+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "dbt-mbt-ifs-bpd-comorbid-depression-anxiety-review",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "demonstrated significant reductions"
+}
