@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:25:15+00:00",
+  "generated_at": "2026-12-02T00:26:06+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,189 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "ecare-executive-function-children-dec-2026",
+      "title_zh": "免費 6 小時直播：兒童執行功能大師班（Lynne Kenney）",
+      "title_en": "Free 6-Hour Live Masterclass: Children's Executive Function with Lynne Kenney",
+      "summary_zh": "eCare Behavioral Health Institute 免費 6 小時直播大師班，2026 年 12 月 10 日美東時間 10:00–17:30 線上舉行（港澳 12 月 10 日 23:00 至 12 月 11 日 06:30），由 Lynne Kenney 博士主講，講解先共調後自控、節奏認知動作任務，協助兒童建立執行功能及自我調節能力。",
+      "summary_en": "A free 6-hour live masterclass from eCare Behavioral Health Institute on 10 December 2026, 10:00am-5:30pm Eastern (23:00 Macau time on 10 December to 06:30 on 11 December), led by Lynne Kenney, PsyD. It teaches co-regulation first, then rhythmic cognitive-motor activities for children's executive function and self-regulation, with a daily schedule parents and teachers can use.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "兒童執行功能",
+        "自我調節",
+        "共調",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-02T00:26:06+00:00",
+      "evidence_level": 1,
+      "population": [
+        "心理治療師",
+        "臨床心理學家",
+        "社工",
+        "輔導員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "webinar.ecarebehavioralinstitute.com",
+      "date": "2026-12-02T00:26:06+00:00",
+      "training": {
+        "provider": "eCare Behavioral Health Institute",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "免費座位不包 CE 學分；Premium Pass 可獲 6 CE",
+        "language": "英文",
+        "event_date": "2026-12-10",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "switchboard-adapting-interventions-newcomers-dec-2026",
+      "title_zh": "免費線上研討會：為新來家庭調適介入方案（Switchboard × CARRE）",
+      "title_en": "Free Webinar: Adapting Interventions, Programs, and Resources to Meet Newcomers' Needs",
+      "summary_zh": "Switchboard 免費 90 分鐘線上研討會，2026 年 12 月 17 日美東時間 09:30–11:00 舉行（港澳 12 月 17 日 22:30 至 12 月 18 日 00:00），按 CARRE 工具包講解五步調適實證介入方案，配合新來兒童、青少年及家庭需要，另分享六招令調適更易更平。",
+      "summary_en": "A free 90-minute online webinar from Switchboard on 17 December 2026, 9:30-11:00am Eastern (22:30 Macau time on 17 December to 00:00 on 18 December). Based on the CARRE toolkit, it walks through five steps for adapting evidence-based interventions for newcomer children, youth and families, plus six strategies to make adaptation easier and cheaper.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "新來家庭",
+        "介入方案調適",
+        "文化回應",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-02T00:26:06+00:00",
+      "evidence_level": 1,
+      "population": [
+        "前線實務工作者",
+        "督導",
+        "項目管理人員",
+        "社工"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.switchboardta.org",
+      "date": "2026-12-02T00:26:06+00:00",
+      "training": {
+        "provider": "Switchboard",
+        "format": "線上研討會",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "未列明",
+        "language": "英文",
+        "event_date": "2026-12-17",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "impactbench-and-ai-nutrition-labels-an-open-benchmark-of-ai",
+      "title_zh": "ImpactBench 與 AI 營養標籤：量度 AI 對人類福祉影響的開放基準",
+      "title_en": "ImpactBench and AI Nutrition Labels: an open benchmark of AI's impact on human wellbeing",
+      "summary_zh": "MIT Media Lab「Advancing Humans with AI」（AHA）計劃聯同 UC Berkeley Haas、USC Marshall Neely Center 與 Psychology of Technology Institute，於 2026 年 10 月 7 日推出 ImpactBench：以 800 項指標、26 套專家基準，評測前沿 AI 模型對人類心理、自主性與福祉的影響，並把結果轉化為消費者可讀的「AI 營養標籤」。初步結果顯示，所有受測模型「避免傷害」的表現都優於「主動促進人類蓬勃」，而支援使用者學習與能動性是最弱一環。",
+      "summary_en": "The MIT Media Lab's Advancing Humans with AI (AHA) program, with UC Berkeley Haas, USC Marshall's Neely Center and the Psychology of Technology Institute, launched ImpactBench on 7 October 2026: an open framework evaluating frontier AI models across 800 metrics and 26 expert benchmarks for their impact on human psychology, autonomy and wellbeing, translated into consumer-facing AI Nutrition Labels. Early signals: every model tested performed better at avoiding harm than at actively promoting human flourishing, and supporting users' learning and agency was the weakest category.",
+      "category": "AI 與倫理",
+      "kind": "product",
+      "model_names": [],
+      "tags": [
+        "AI倫理",
+        "MIT Media Lab",
+        "AI與福祉",
+        "評測基準"
+      ],
+      "first_seen_at": "2026-12-01T13:59:14+00:00",
+      "evidence_level": 1,
+      "population": [
+        "臨床心理師",
+        "輔導員",
+        "AI 使用者"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.media.mit.edu",
+      "date": "2026-10-07T00:00:00+00:00"
+    },
+    {
+      "slug": "socrates-went-nuclear-comparing-interaction-strategies-for-a",
+      "title_zh": "蘇格拉底遇上核安全：以腦波感測比較三種 AI 學習互動策略",
+      "title_en": "Socrates went Nuclear: Comparing Interaction Strategies for AI systems in a Learning Context using Brain Sensing",
+      "summary_zh": "MIT Media Lab Fluid Interfaces 團隊比較三種 AI 學習互動設計：無限制聊天機械人、只給提示不給答案的「蘇格拉底模式」，以及按腦波認知投入即時調節難度的適應式導師系統。50 名參加者學習核安全知識：無限制模式的即時學習增益最高（p<.03，d>0.80），但使用模式分析顯示多屬直接取答案，未必是深層學習；適應式模式的腦波認知投入顯著較高（p=.018）。",
+      "summary_en": "Researchers at MIT Media Lab's Fluid Interfaces group compared three designs for user-AI interaction in learning: an unrestricted conversational bot, a pedagogically constrained Socratic bot that gives hints without final answers, and a non-conversational adaptive tutor adjusting difficulty from brain-signal cognitive engagement. Fifty participants learned nuclear safety protocols. The unrestricted chatbot produced higher immediate learning gains (p<.03, d>0.80), but usage patterns suggested direct answer retrieval rather than deeper learning; the adaptive condition generated significantly higher EEG engagement (p=.018).",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "AI與學習",
+        "腦機介面",
+        "MIT Media Lab",
+        "認知投入"
+      ],
+      "first_seen_at": "2026-12-01T13:59:14+00:00",
+      "evidence_level": 3,
+      "population": [
+        "教育心理學家",
+        "輔導員",
+        "教師"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.media.mit.edu",
+      "date": "2026-11-16T00:00:00+00:00"
+    },
+    {
+      "slug": "towards-closed-loop-chemical-interfaces-sensing-mood-and-mod",
+      "title_zh": "邁向閉環化學介面：以穿戴系統感測情緒並調節生理",
+      "title_en": "Towards Closed-Loop Chemical Interfaces: Sensing Mood and Modulating Physiology Through Wearable Systems",
+      "summary_zh": "MIT Media Lab Fluid Interfaces 的碩士研究提出「閉環化學介面」：穿戴裝置先感測使用者當下狀態，再經皮遞送物質調節生理。感測方面，個人化模型以 7 天每小時生態瞬時評估，從平價智能手錶解碼六個 BRUMS 情緒維度（包括抑鬱、緊張、憤怒）；另一研究在手機使用前預測使用者事後會否後悔（N=21，1,445 次使用，AUC=.740）。遞送方面，載有 100 mg 咖啡因的超聲波裝置在雙盲研究出現心血管差異訊號（p=0.025，d=1.48）。論文同時討論心理私隱、同意與依賴的倫理治理。",
+      "summary_en": "An MIT Media Lab master's thesis (Kye Shimizu, supervised by Pattie Maes) advances closed-loop chemical interfaces: wearables that sense a user's momentary state and modulate physiology through transdermal substance delivery. Personalized models trained on 7 days of hourly ecological momentary assessment decode six BRUMS mood dimensions (including depression and tension) from a low-cost smartwatch; a companion study predicts pre-session whether users will later regret a smartphone session (N=21, 1,445 sessions, AUC=.740). A double-blind study of a sonophoresis device with a 100 mg caffeine reservoir found measurable cardiovascular differences (p=0.025, d=1.48). The thesis also analyses ethics and governance of physiological actuation, mental privacy, consent and dependency.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "情感運算",
+        "穿戴裝置",
+        "MIT Media Lab",
+        "情緒感測"
+      ],
+      "first_seen_at": "2026-12-01T13:59:14+00:00",
+      "evidence_level": 2,
+      "population": [
+        "臨床心理師",
+        "數碼心理健康研究者"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "www.media.mit.edu",
+      "date": "2026-08-19T00:00:00+00:00"
+    },
     {
       "slug": "dbt-st-insular-activity-nssi-rct",
       "title_zh": "DBT 技巧訓練改善抑鬱共病自傷青少年的症狀與腦島活動：隨機對照試驗",
@@ -899,7 +1082,7 @@
         "event_date": "2026-12-09",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "emily-program-support-people-eating-disorder-treatment",
@@ -1235,7 +1418,7 @@
         "event_date": "2026-12-09",
         "deadline": "2026-12-09"
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "engagedminds-5-clinical-lessons-therapist-book-clubs-dec-2026",
@@ -1927,7 +2110,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "www.beonesexhealth.com",
       "date": "2026-12-01T00:00:00+00:00",
@@ -1941,7 +2124,7 @@
         "event_date": "2026-12-01",
         "deadline": ""
       },
-      "deadline_soon": true,
+      "deadline_soon": false,
       "poster": {
         "src": "posters/heguang-sex-counselling-first-lesson-reopening.svg",
         "alt": "免費培訓海報：奶白貓專心讀書，標題「當心理師遇見性：首堂課特別開放」，12月1日 Zoom 線上",
@@ -3042,7 +3225,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "equip.health",
       "date": "2026-11-23T00:45:00+00:00",
@@ -3056,7 +3239,7 @@
         "event_date": "2026-12-01",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "fasd-informed-care-striving-for-equity-webinar",
@@ -3909,7 +4092,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "thepsychhive.com",
       "date": "2026-11-19T01:14:44+00:00",
@@ -3923,7 +4106,7 @@
         "event_date": "2026-12-01",
         "deadline": ""
       },
-      "deadline_soon": true,
+      "deadline_soon": false,
       "poster": {
         "src": "posters/psych-hive-managing-admin-without-burnout-webinar.svg",
         "alt": "免費培訓海報：奶白貓在書桌前寫進度筆記，標題「進度筆記寫到攰？低負荷行政系統」，12月1日線上直播",
@@ -5446,7 +5629,7 @@
         "event_date": "2026-12-09",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "physical-activity-adolescent-brain-structure-mental-health-a",
@@ -8100,7 +8283,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "www.pesi.com",
       "date": "2026-10-30T00:00:00+00:00",
@@ -8114,7 +8297,7 @@
         "event_date": "2026-12-01",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "ncue-neuropsychodynamic-art-therapy-group-supervision-worksh",

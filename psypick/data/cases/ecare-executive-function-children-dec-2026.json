@@ -1,0 +1,74 @@
+{
+  "title_zh": "免費 6 小時直播：兒童執行功能大師班（Lynne Kenney）",
+  "title_en": "Free 6-Hour Live Masterclass: Children's Executive Function with Lynne Kenney",
+  "summary_zh": "eCare Behavioral Health Institute 免費 6 小時直播大師班，2026 年 12 月 10 日美東時間 10:00–17:30 線上舉行（港澳 12 月 10 日 23:00 至 12 月 11 日 06:30），由 Lynne Kenney 博士主講，講解先共調後自控、節奏認知動作任務，協助兒童建立執行功能及自我調節能力。",
+  "summary_en": "A free 6-hour live masterclass from eCare Behavioral Health Institute on 10 December 2026, 10:00am-5:30pm Eastern (23:00 Macau time on 10 December to 06:30 on 11 December), led by Lynne Kenney, PsyD. It teaches co-regulation first, then rhythmic cognitive-motor activities for children's executive function and self-regulation, with a daily schedule parents and teachers can use.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "主辦方活動頁說明免費、日期、線上形式及報名方式",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "免費座位不包 CE 學分及錄影重溫，兩者需另購 Premium Pass；頁面下方 FAQ 區仍顯示上一場 12 月 8 日雙相情緒課程內容，未更新，以頁頂 12 月 10 日場次為準。",
+  "verify_needed": true,
+  "verify_reason": "來源頁無標示發佈日期；活動日期、免費、線上形式及報名連結已核實",
+  "brief_zh": [
+    "共調先行：先幫小朋友返到平靜，再教自控策略",
+    "節奏任務：注意力、工作記憶、反應抑制跟住節拍練",
+    "即用技巧：每次 2–7 分鐘，直接放入現有治療流程"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "兒童執行功能",
+    "自我調節",
+    "共調",
+    "免費培訓"
+  ],
+  "population": [
+    "心理治療師",
+    "臨床心理學家",
+    "社工",
+    "輔導員"
+  ],
+  "supervision_questions": [
+    "小朋友識講策略但嬲嗰陣用唔到，點樣用共調幫佢返到可用狀態？",
+    "點樣將 2–7 分鐘節奏任務放入現有治療流程而不打亂原有取向？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "eCare Behavioral Health Institute",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "免費座位不包 CE 學分；Premium Pass 可獲 6 CE",
+    "language": "英文",
+    "event_date": "2026-12-10",
+    "deadline": "",
+    "audience_level": "與兒童工作的持牌精神健康專業人員",
+    "topic": "兒童執行功能與自我調節",
+    "signup_url": "https://webinar.ecarebehavioralinstitute.com/december-10th-2026-webinar"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://webinar.ecarebehavioralinstitute.com/december-10th-2026-webinar",
+      "author_handle": "",
+      "author_name": "eCare Behavioral Health Institute",
+      "title": "Free Webinar: Children's Executive Function Masterclass",
+      "content": "免費 6 小時兒童執行功能直播大師班，講解共調、節奏認知動作任務及日常練習。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-02T00:26:06+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "ecare-executive-function-children-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Registration is free"
+}

@@ -1,0 +1,74 @@
+{
+  "title_zh": "免費線上研討會：為新來家庭調適介入方案（Switchboard × CARRE）",
+  "title_en": "Free Webinar: Adapting Interventions, Programs, and Resources to Meet Newcomers' Needs",
+  "summary_zh": "Switchboard 免費 90 分鐘線上研討會，2026 年 12 月 17 日美東時間 09:30–11:00 舉行（港澳 12 月 17 日 22:30 至 12 月 18 日 00:00），按 CARRE 工具包講解五步調適實證介入方案，配合新來兒童、青少年及家庭需要，另分享六招令調適更易更平。",
+  "summary_en": "A free 90-minute online webinar from Switchboard on 17 December 2026, 9:30-11:00am Eastern (22:30 Macau time on 17 December to 00:00 on 18 December). Based on the CARRE toolkit, it walks through five steps for adapting evidence-based interventions for newcomer children, youth and families, plus six strategies to make adaptation easier and cheaper.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "主辦方活動頁說明免費、日期、線上研討會形式及對象",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "活動以美國新來者服務脈絡為例，部分制度背景未必直接適用於港澳；建議事先閱讀 CARRE 工具包。",
+  "verify_needed": true,
+  "verify_reason": "來源頁無標示發佈日期；活動日期、免費、線上形式及對象已核實",
+  "brief_zh": [
+    "五步調適：決定介入方案要保留咩、改咩、翻譯咩",
+    "六招慳力：令調適更易、更平，唔使大改都啱用",
+    "即場練習：帶自己的方案來試做，仲有即時問答"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "新來家庭",
+    "介入方案調適",
+    "文化回應",
+    "免費培訓"
+  ],
+  "population": [
+    "前線實務工作者",
+    "督導",
+    "項目管理人員",
+    "社工"
+  ],
+  "supervision_questions": [
+    "一個為本地家庭設計的介入方案，邊啲核心成分一定要保留，邊啲可以因應新來家庭改？",
+    "點樣喺有限時間及人手下，用低成本方式調適一個現成方案？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Switchboard",
+    "format": "線上研討會",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "未列明",
+    "language": "英文",
+    "event_date": "2026-12-17",
+    "deadline": "",
+    "audience_level": "前線實務工作者、督導及項目管理人員",
+    "topic": "新來家庭介入方案調適",
+    "signup_url": "https://www.switchboardta.org/events/adapting-interventions-programs-and-resources-to-meet-newcomers-needs/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.switchboardta.org/events/adapting-interventions-programs-and-resources-to-meet-newcomers-needs/",
+      "author_handle": "",
+      "author_name": "Switchboard",
+      "title": "Adapting Interventions, Programs, and Resources to Meet Newcomers' Needs",
+      "content": "免費 90 分鐘線上研討會，教五步調適實證介入方案以配合新來兒童、青少年及家庭。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-02T00:26:06+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "switchboard-adapting-interventions-newcomers-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Tickets: 0 USD"
+}
