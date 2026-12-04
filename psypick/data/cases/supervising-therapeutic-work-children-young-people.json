@@ -1,0 +1,72 @@
+{
+  "title_zh": "督導兒童及青少年治療工作（心理動力取向）",
+  "title_en": "Supervising Therapeutic Work with Children and Young People",
+  "summary_zh": "Tavistock 督導課程，以心理動力取向探討兒童及青少年治療工作的臨床督導。八節每月一次，2027 年 1 月 22 日至 7 月 16 日逢星期五上午 Zoom 遙距授課，不設錄影。對象為正擔任或準備擔任督導角色的資深心理健康從業員。",
+  "summary_en": "Tavistock CPD course on clinical supervision of therapeutic work with children and young people from a psychodynamic perspective. Eight monthly sessions, 22 January-16 July 2027, Friday mornings via Zoom, not recorded. For experienced practitioners undertaking or preparing for a supervisory role.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓課程；原頁列明八節日期、Zoom 遙距授課、不設錄影及對象；學費未在原頁列明，報名須電郵查詢。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "學費不明，須電郵查詢；不設錄影，缺席無法補看；報名方式為電郵而非網上表格。",
+  "verify_needed": true,
+  "verify_reason": "原頁未列發布日期與學費；報名須電郵查詢。",
+  "brief_zh": [
+    "八節每月一次，2027-01-22 至 2027-07-16，逢星期五 09:15-11:45（英國時間），Zoom 遙距授課，不設錄影。",
+    "導師 Louise O'Dwyer（兒童及青少年心理治療師）；對象包括學校輔導員、兒童及青少年心理治療師、輔導心理學家、CAMHS 從業員、教育心理學家。",
+    "學費未在原頁列明，報名須電郵 CPDEvents@Tavi-Port.nhs.uk，名額有限。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "督導",
+    "兒童及青少年心理治療",
+    "心理動力",
+    "CAMHS",
+    "線上培訓"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "心理動力督導中，如何分辨督導關係內的移情與被督導者個案帶來的平行歷程？",
+    "督導者在組織壓力下，如何同時守住倫理責任與對被督導者的涵容？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Tavistock Education and Training",
+    "format": "線上（Zoom 直播，不設錄影）",
+    "price": "",
+    "price_tier": "",
+    "ce_credits": "",
+    "language": "英語",
+    "event_date": "2027-01-22",
+    "deadline": "",
+    "audience_level": "資深專業人員（督導／準督導）",
+    "topic": "兒童及青少年治療工作的臨床督導",
+    "signup_url": "https://tavistockeducation.ac.uk/courses/supervising-therapeutic-work-with-children-and-young-people-cpd67/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://tavistockeducation.ac.uk/courses/supervising-therapeutic-work-with-children-and-young-people-cpd67/",
+      "author_handle": "",
+      "author_name": "Tavistock Education and Training",
+      "title": "Supervising Therapeutic Work with Children and Young People",
+      "content": "Tavistock 督導課程，以心理動力取向探討兒童及青少年治療工作的臨床督導。八節每月一次，2027 年 1 月 22 日至 7 月 16 日逢星期五上午 Zoom 遙距授課，不設錄影。對象為正擔任或準備擔任督導角色的資深心理健康從業員。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-04T01:15:07+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "supervising-therapeutic-work-children-young-people",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "There will be eight monthly sessions."
+}

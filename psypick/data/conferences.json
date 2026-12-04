@@ -2451,6 +2451,74 @@
    "speakers": [],
    "deadline": "",
    "last_checked": "2026-12-01"
+  },
+  {
+   "slug": "ceyou-6th-annual-winter-conference-2027",
+   "name_zh": "CEYou! 第六屆冬季會議 2027",
+   "name_en": "6th Annual Winter Conference, January 2027, CEYou!",
+   "start": "2027-01-13",
+   "end": "2027-01-14",
+   "city": "線上",
+   "country": "美國",
+   "region": "北美",
+   "format": "線上",
+   "language": "英語",
+   "organizer": "CEYou!",
+   "fee_text": "",
+   "url": "https://ceyou.org/6th-annual-winter-conference-january-2027/",
+   "register_url": "https://ceyou.org/6th-annual-winter-conference-january-2027/",
+   "venue": "線上",
+   "summary_zh": "美國持續進修機構 CEYou! 主辦的兩日網上會議，2027 年 1 月 13 至 14 日舉行。每天設多個平行工作坊，每節 3 小時，每節可獲 3 個持續進修學分。主題包括創傷與失落、IFS 結合 CBT、AI 聊天機械人與臨床工作、兒童青少年焦慮的動機式訪談與暴露療法、產後抑鬱、臨床督導、移民及難民個案工作等。",
+   "themes": [
+    "持續進修",
+    "創傷",
+    "督導",
+    "AI 與臨床"
+   ],
+   "interest_zh": "兩日網上持續進修會議，每節工作坊 3 個 CE 學分，主題涵蓋創傷、AI 與臨床倫理、兒童青少年焦慮、產後心理健康、督導及文化議題。",
+   "domains": [
+    "臨床心理"
+   ],
+   "verify_needed": true,
+   "verify_notes": "官方頁面未顯示收費、報名截止日及報名連結；CE 學分主要適用於美國執業要求，香港／澳門讀者報名前宜先確認學分認可。",
+   "speakers": [],
+   "deadline": "",
+   "last_checked": "2026-12-04"
+  },
+  {
+   "slug": "western-canadian-mental-health-education-summit-day-two-2026",
+   "name_zh": "西加拿大精神健康與教育峰會（第二天）2026",
+   "name_en": "The Western Canadian Mental Health & Education Summit, Day Two, 2026",
+   "start": "2026-12-08",
+   "end": "2026-12-08",
+   "city": "線上",
+   "country": "加拿大",
+   "region": "北美",
+   "format": "線上",
+   "language": "英語",
+   "organizer": "Jack Hirose & Associates",
+   "fee_text": "169 CAD",
+   "url": "https://webinars.jackhirose.com/product/edmonton-education-summit-day-two/",
+   "register_url": "https://webinars.jackhirose.com/product/edmonton-education-summit-day-two/",
+   "venue": "線上",
+   "summary_zh": "加拿大 Jack Hirose & Associates 主辦的峰會第二天，2026 年 12 月 8 日舉行，提供網上直播，錄影及課程內容可按需收看至 2027 年 1 月 17 日。當天兩個工作坊：Denise Nowicki 主講「以優勢為本理解自閉症譜系障礙」，Robert T. Muller 主講「以依附為本的治療關係策略處理困難創傷個案」。收費 169 加元。",
+   "themes": [
+    "自閉症",
+    "創傷",
+    "依附"
+   ],
+   "interest_zh": "一日網上直播峰會，兩個工作坊分別講授自閉症優勢視角及創傷治療中的依附關係策略，附證書，錄影可收看至 2027 年 1 月 17 日。",
+   "domains": [
+    "臨床心理"
+   ],
+   "verify_needed": true,
+   "verify_notes": "頁面無發布日期；CE 學分數未在頁面列明；按需收看期限後不設延期。",
+   "speakers": [
+    "Denise Nowicki",
+    "Robert T. Muller"
+   ],
+   "deadline": "",
+   "last_checked": "2026-12-04"
   }
  ]
 }

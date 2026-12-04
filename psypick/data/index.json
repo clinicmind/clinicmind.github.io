@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:30:59+00:00",
+  "generated_at": "2026-12-04T01:40:06+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,122 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "supervising-therapeutic-work-children-young-people",
+      "title_zh": "督導兒童及青少年治療工作（心理動力取向）",
+      "title_en": "Supervising Therapeutic Work with Children and Young People",
+      "summary_zh": "Tavistock 督導課程，以心理動力取向探討兒童及青少年治療工作的臨床督導。八節每月一次，2027 年 1 月 22 日至 7 月 16 日逢星期五上午 Zoom 遙距授課，不設錄影。對象為正擔任或準備擔任督導角色的資深心理健康從業員。",
+      "summary_en": "Tavistock CPD course on clinical supervision of therapeutic work with children and young people from a psychodynamic perspective. Eight monthly sessions, 22 January-16 July 2027, Friday mornings via Zoom, not recorded. For experienced practitioners undertaking or preparing for a supervisory role.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "督導",
+        "兒童及青少年心理治療",
+        "心理動力",
+        "CAMHS",
+        "線上培訓"
+      ],
+      "first_seen_at": "2026-12-04T01:15:07+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "tavistockeducation.ac.uk",
+      "date": "2026-12-04T01:15:07+00:00",
+      "training": {
+        "provider": "Tavistock Education and Training",
+        "format": "線上（Zoom 直播，不設錄影）",
+        "price": "",
+        "price_tier": "",
+        "ce_credits": "",
+        "language": "英語",
+        "event_date": "2027-01-22",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "reconnect-eft-transforming-addiction-dec-2026",
+      "title_zh": "以情緒取向治療改造成癮：依附、連結與 EFT（2026 年 12 月線上課程）",
+      "title_en": "Transforming Addiction Through Attachment, Connection and EFT - Online Training Dec 2026",
+      "summary_zh": "四節線上課程，以情緒取向治療（Sue Johnson 學派）處理成癮問題，從依附與連結角度介入。2026 年 12 月 8、10、15、17 日香港時間晚上 7 時半至 10 時半，以廣東話於 Zoom 進行，完成可獲 ICEEFT 修業證書。",
+      "summary_en": "Four-session online course using Emotionally Focused Therapy (Sue Johnson school) for addiction, working through attachment and connection. Held 8, 10, 15 and 17 December 2026, 19:30-22:30 Hong Kong time, in Cantonese on Zoom. An ICEEFT certificate of completion is awarded.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "情緒取向治療",
+        "EFT",
+        "成癮",
+        "依附",
+        "線上培訓"
+      ],
+      "first_seen_at": "2026-12-04T01:15:07+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.reconnecteft.com",
+      "date": "2026-12-04T01:15:07+00:00",
+      "training": {
+        "provider": "Reconnect with EFT",
+        "format": "線上（Zoom）",
+        "price": "",
+        "price_tier": "",
+        "ce_credits": "",
+        "language": "廣東話",
+        "event_date": "2026-12-08",
+        "deadline": ""
+      },
+      "deadline_soon": true
+    },
+    {
+      "slug": "anna-freud-milburn-review-we-know-what-works",
+      "title_zh": "Milburn 檢討報告評論：我們知道什麼有效——政府現在必須投資",
+      "title_en": "The Milburn Review: We Know What Works - Now Government Must Invest in It",
+      "summary_zh": "Anna Freud 署理行政總裁 Claire Evans 評論英國 Milburn 青年與工作檢討報告，肯定報告以需求而非診斷作支援基礎、設立早期支援中心及兒童心理健康輪候時間標準等方向，並指出改革成敗繫於持續投資與跨部門協作，特別要保障殘疾與神經發展差異青年。",
+      "summary_en": "Anna Freud Acting CEO Claire Evans responds to the UK Milburn review of young people and work, welcoming needs-based support, Early Support Hubs and waiting-time standards for children's mental health, and arguing reform will only succeed with sustained investment and cross-sector working, especially protecting disabled and neurodivergent young people.",
+      "category": "臨床實務",
+      "kind": "practice",
+      "model_names": [],
+      "tags": [
+        "青年心理健康",
+        "政策",
+        "預防",
+        "早期支援",
+        "英國"
+      ],
+      "first_seen_at": "2026-12-04T01:15:07+00:00",
+      "evidence_level": 0,
+      "population": [
+        "兒童青少年",
+        "臨床工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.annafreud.org",
+      "date": "2026-12-03T00:00:00+00:00"
+    },
     {
       "slug": "ecare-regret-guilt-shame-dec-2026",
       "title_zh": "免費線上培訓：後悔、內疚與羞恥——喪親個案的分辨與治療（Christina Zampitella）",

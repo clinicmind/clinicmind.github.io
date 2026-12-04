@@ -1,0 +1,61 @@
+{
+  "title_zh": "Milburn 檢討報告評論：我們知道什麼有效——政府現在必須投資",
+  "title_en": "The Milburn Review: We Know What Works - Now Government Must Invest in It",
+  "summary_zh": "Anna Freud 署理行政總裁 Claire Evans 評論英國 Milburn 青年與工作檢討報告，肯定報告以需求而非診斷作支援基礎、設立早期支援中心及兒童心理健康輪候時間標準等方向，並指出改革成敗繫於持續投資與跨部門協作，特別要保障殘疾與神經發展差異青年。",
+  "summary_en": "Anna Freud Acting CEO Claire Evans responds to the UK Milburn review of young people and work, welcoming needs-based support, Early Support Hubs and waiting-time standards for children's mental health, and arguing reform will only succeed with sustained investment and cross-sector working, especially protecting disabled and neurodivergent young people.",
+  "category": "臨床實務",
+  "kind": "practice",
+  "evidence_level": 0,
+  "evidence_note": "機構署理行政總裁評論文章，屬政策評論而非實證研究。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "本文為機構評論，非實證研究；Milburn 報告屬獨立檢討，建議未必成為政府政策，引用時須說明。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "報告肯定以需求而非診斷作支援基礎、早期支援中心及兒童心理健康輪候時間標準。",
+    "作者認為改革關鍵在持續投資，而非再開新一輪短暫計劃；並要求政府在 2027 年開支檢討中全額撥款。",
+    "特別關注殘疾與神經發展差異青年：支援措施須先到位，經濟支援改革才可推行。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "青年心理健康",
+    "政策",
+    "預防",
+    "早期支援",
+    "英國"
+  ],
+  "population": [
+    "兒童青少年",
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "在制度改革討論中，臨床工作者如何把個別青年的聲音帶進政策層面？",
+    "當服務資源緊絀時，如何在實務中守住預防與早期支援的優先次序？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.annafreud.org/news/the-milburn-review-we-know-what-works-now-government-must-invest-in-it/",
+      "author_handle": "",
+      "author_name": "Claire Evans（Anna Freud 署理行政總裁）",
+      "title": "The Milburn review: we know what works - now government must invest in it",
+      "content": "Anna Freud 署理行政總裁 Claire Evans 評論英國 Milburn 青年與工作檢討報告，肯定報告以需求而非診斷作支援基礎、設立早期支援中心及兒童心理健康輪候時間標準等方向，並指出改革成敗繫於持續投資與跨部門協作，特別要保障殘疾與神經發展差異青年。",
+      "posted_at": "2026-12-03T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-04T01:15:07+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "anna-freud-milburn-review-we-know-what-works",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "We welcome the review's recognition"
+}

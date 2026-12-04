@@ -1,0 +1,72 @@
+{
+  "title_zh": "以情緒取向治療改造成癮：依附、連結與 EFT（2026 年 12 月線上課程）",
+  "title_en": "Transforming Addiction Through Attachment, Connection and EFT - Online Training Dec 2026",
+  "summary_zh": "四節線上課程，以情緒取向治療（Sue Johnson 學派）處理成癮問題，從依附與連結角度介入。2026 年 12 月 8、10、15、17 日香港時間晚上 7 時半至 10 時半，以廣東話於 Zoom 進行，完成可獲 ICEEFT 修業證書。",
+  "summary_en": "Four-session online course using Emotionally Focused Therapy (Sue Johnson school) for addiction, working through attachment and connection. Held 8, 10, 15 and 17 December 2026, 19:30-22:30 Hong Kong time, in Cantonese on Zoom. An ICEEFT certificate of completion is awarded.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓課程；主辦方課程頁一手來源；費用與講者姓名原頁未列。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "原頁未列費用與講者姓名；報名須填寫個人資料作收據與證書用途，報名前請細閱主辦方私隱聲明。成癮介入屬臨床專業範疇，須在具督導的執業框架內應用。",
+  "verify_needed": true,
+  "verify_reason": "原頁無發布日期；費用與講者姓名未列，須向主辦方核實。",
+  "brief_zh": [
+    "四節課，2026 年 12 月 8、10、15、17 日，香港時間 19:30-22:30。",
+    "全程線上 Zoom，以廣東話授課。",
+    "完成可獲 ICEEFT 修業證書；報名表須填職業與機構，顯示以專業助人者為對象。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "情緒取向治療",
+    "EFT",
+    "成癮",
+    "依附",
+    "線上培訓"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "成癮個案的依附創傷與情緒歷程，如何在 EFT 架構下評估與排序介入重點？",
+    "線上授課的示範與練習，如何轉化為面對面治療室內的實務操作？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Reconnect with EFT",
+    "format": "線上（Zoom）",
+    "price": "",
+    "price_tier": "",
+    "ce_credits": "",
+    "language": "廣東話",
+    "event_date": "2026-12-08",
+    "deadline": "",
+    "audience_level": "專業助人者（報名表須填職業與機構）",
+    "topic": "情緒取向治療與成癮",
+    "signup_url": "https://www.reconnecteft.com/eft2026"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.reconnecteft.com/eft2026",
+      "author_handle": "",
+      "author_name": "Reconnect with EFT",
+      "title": "EFTaddiction | Reconnect with EFT",
+      "content": "四節線上課程，以情緒取向治療（Sue Johnson 學派）處理成癮問題，從依附與連結角度介入。2026 年 12 月 8、10、15、17 日香港時間晚上 7 時半至 10 時半，以廣東話於 Zoom 進行，完成可獲 ICEEFT 修業證書。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-04T01:15:07+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "reconnect-eft-transforming-addiction-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Date: Dec. 8, 10, 15, 17, 2026"
+}
