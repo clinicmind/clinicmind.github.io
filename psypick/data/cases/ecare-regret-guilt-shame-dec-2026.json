@@ -1,0 +1,74 @@
+{
+  "title_zh": "免費線上培訓：後悔、內疚與羞恥——喪親個案的分辨與治療（Christina Zampitella）",
+  "title_en": "Free Webinar: Regret, Guilt & Shame — Telling Them Apart in Grieving Clients (Christina Zampitella)",
+  "summary_zh": "eCare 免費 6 小時線上培訓，2026 年 12 月 29 日美東時間 10:00–17:30（港澳 12 月 29 日 23:00 至 12 月 30 日 06:30），由 Christina Zampitella 博士主講，教治療師分辨喪親個案身上的後悔、內疚與羞恥，並整合成一個治療方案。",
+  "summary_en": "A free 6-hour live webinar from eCare on 29 December 2026, 10:00 AM-5:30 PM ET (23:00 Macau time to 06:30 next day), led by Christina Zampitella, PsyD, FT. It teaches therapists to tell regret, guilt and shame apart in grieving clients and build one integrative treatment plan.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "主辦方活動頁說明免費、日期、線上形式及對象",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "免費座位不包 CE 學分及錄影；6 CE 及終身錄影需另購 Premium Pass。內容不包括危機介入或風險評估。",
+  "verify_needed": true,
+  "verify_reason": "來源頁無標示發佈日期；活動日期、免費、線上形式及報名連結已核實",
+  "brief_zh": [
+    "分清三者：後悔、內疚、羞恥各自有咩唔同",
+    "個案概念化：六個角度整合成一個治療方案",
+    "實用技巧：按個案經驗揀介入方法"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "哀傷治療",
+    "內疚",
+    "羞恥",
+    "免費培訓"
+  ],
+  "population": [
+    "心理治療師",
+    "輔導員",
+    "心理學家",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "個案同時帶住後悔、內疚同羞恥，點樣判斷邊種感受主導？",
+    "三種感受撈埋一齊時，治療方案應該點樣排序？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "eCare Behavioral Health Institute",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "免費座位不包 CE；6 CE 需另購 Premium Pass",
+    "language": "英文",
+    "event_date": "2026-12-29",
+    "deadline": "",
+    "audience_level": "與喪親個案工作的治療師、輔導員、心理學家及精神健康專業人員",
+    "topic": "喪親個案的後悔、內疚與羞恥",
+    "signup_url": "https://webinar.ecarebehavioralinstitute.com/december-29th-2026-webinar-a"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://webinar.ecarebehavioralinstitute.com/december-29th-2026-webinar-a",
+      "author_handle": "",
+      "author_name": "eCare Behavioral Health Institute",
+      "title": "Free Webinar: Regret, Guilt & Shame Webinar",
+      "content": "免費 6 小時線上培訓，講解喪親個案的後悔、內疚與羞恥分辨及治療方案。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-04T00:30:58+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "ecare-regret-guilt-shame-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Registration is free"
+}

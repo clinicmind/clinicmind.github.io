@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:28:51+00:00",
+  "generated_at": "2026-12-04T00:30:59+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,50 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "ecare-regret-guilt-shame-dec-2026",
+      "title_zh": "免費線上培訓：後悔、內疚與羞恥——喪親個案的分辨與治療（Christina Zampitella）",
+      "title_en": "Free Webinar: Regret, Guilt & Shame — Telling Them Apart in Grieving Clients (Christina Zampitella)",
+      "summary_zh": "eCare 免費 6 小時線上培訓，2026 年 12 月 29 日美東時間 10:00–17:30（港澳 12 月 29 日 23:00 至 12 月 30 日 06:30），由 Christina Zampitella 博士主講，教治療師分辨喪親個案身上的後悔、內疚與羞恥，並整合成一個治療方案。",
+      "summary_en": "A free 6-hour live webinar from eCare on 29 December 2026, 10:00 AM-5:30 PM ET (23:00 Macau time to 06:30 next day), led by Christina Zampitella, PsyD, FT. It teaches therapists to tell regret, guilt and shame apart in grieving clients and build one integrative treatment plan.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "哀傷治療",
+        "內疚",
+        "羞恥",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-04T00:30:58+00:00",
+      "evidence_level": 1,
+      "population": [
+        "心理治療師",
+        "輔導員",
+        "心理學家",
+        "精神健康專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "webinar.ecarebehavioralinstitute.com",
+      "date": "2026-12-04T00:30:58+00:00",
+      "training": {
+        "provider": "eCare Behavioral Health Institute",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "免費座位不包 CE；6 CE 需另購 Premium Pass",
+        "language": "英文",
+        "event_date": "2026-12-29",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
     {
       "slug": "dbt-affective-symptoms-bpd-meta-analysis",
       "title_zh": "DBT 改善邊緣人格障礙患者的抑鬱與憤怒表達：系統回顧與統合分析",
@@ -283,7 +327,7 @@
         "event_date": "2026-12-10",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "switchboard-adapting-interventions-newcomers-dec-2026",
@@ -1278,7 +1322,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "www.psychiatryredefined.org",
       "date": "2026-12-01T01:19:52+00:00",
@@ -1292,7 +1336,7 @@
         "event_date": "2026-12-03",
         "deadline": ""
       },
-      "deadline_soon": true,
+      "deadline_soon": false,
       "poster": {
         "src": "posters/psychiatry-redefined-gluten-dairy-brain-function.svg",
         "alt": "免費培訓海報：奶白貓睇書學食物與腦功能，標題「麩質、乳製品點樣影響腦功能？」，12月4日線上直播",
@@ -1593,7 +1637,7 @@
         "event_date": "2026-12-10",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "stand-alone-dbt-skills-training-bpd-meta-analysis",
@@ -1696,7 +1740,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "www.traumatherapistinstitute.com",
       "date": "2026-11-29T00:29:29+00:00",
@@ -1710,7 +1754,7 @@
         "event_date": "2026-12-02",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "mi-center-motivational-interviewing-dec-2026",
@@ -1909,7 +1953,7 @@
         "event_date": "2026-12-11",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "sarah-peyton-killing-the-field-dec-2026",
@@ -2012,7 +2056,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "edbta.eu",
       "date": "2026-11-23T00:00:00+00:00",
@@ -2026,7 +2070,7 @@
         "event_date": "2026-12-02",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "through-our-eyes-children-trauma-osu-dec-2026",
@@ -2791,7 +2835,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "webinar.ecarebehavioralinstitute.com",
       "date": "2026-11-24T00:00:00+00:00",
@@ -2805,7 +2849,7 @@
         "event_date": "2026-12-03",
         "deadline": ""
       },
-      "deadline_soon": true,
+      "deadline_soon": false,
       "poster": {
         "src": "posters/how-to-apply-polyvagal-theory-with-trauma-clients.svg",
         "alt": "免費培訓海報：啡色水獺做治療師攞筆記簿、奶白貓做個案，標題「多重迷走神經理論：創傷個案四個介入」，12月3日線上直播",
@@ -3590,7 +3634,7 @@
         "event_date": "2026-12-10",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "mind-body-expressive-therapies-nervous-system-trauma-webinar",
@@ -3839,7 +3883,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "cme-learning.brown.edu",
       "date": "2026-11-21T00:27:58+00:00",
@@ -3853,7 +3897,7 @@
         "event_date": "2026-12-02",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "transdiagnostic-eft-teletherapy-depression-anxiety-quasi-experimental",
