@@ -64,5 +64,11 @@
   "tier": "live",
   "deadline_soon": false,
   "related": [],
-  "evidence_quote": "ask questions in real-time"
+  "evidence_quote": "ask questions in real-time",
+  "poster": {
+    "src": "posters/emily-program-support-people-eating-disorder-treatment.svg",
+    "alt": "免費培訓海報：啡色水獺做治療師攞筆記簿、奶白貓做個案，標題「把支援者帶進飲食失調治療」，12月8日線上直播",
+    "style": "playmobil",
+    "made": "2026-12-04"
+  }
 }

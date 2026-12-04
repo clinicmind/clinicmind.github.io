@@ -64,5 +64,11 @@
   "tier": "live",
   "deadline_soon": false,
   "related": [],
-  "evidence_quote": "Free 90 minutes Live Q&A"
+  "evidence_quote": "Free 90 minutes Live Q&A",
+  "poster": {
+    "src": "posters/heather-stang-grief-theory-real-world-support.svg",
+    "alt": "免費培訓海報：啡色水獺同奶白貓一齊靜坐正念，標題「從哀傷理論到實際支援」，12月10日線上直播",
+    "style": "playmobil",
+    "made": "2026-12-04"
+  }
 }
