@@ -3624,7 +3624,115 @@
    "checked": "2026-12-01",
    "tier": "B",
    "verify_needed": true
+  },
+  {
+   "person": "jensen-huang",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "platform": "web",
+   "page_date": "2026-12-04",
+   "kind": "其他",
+   "summary_zh": "黃仁勳 12 月 3 日出席參議院銀行委員會聽證會，承認裝有 Nvidia 晶片的電腦正被走私往中國，但否認公司知情出售；兩黨議員質疑其可信度與出口管制成效，黃仁勳亦首度確認與前 Megaspeed 高層 Alice Huang 的關係。",
+   "quote_en": "Regretfully, I do believe that computers are being smuggled with our chips in it",
+   "topics": [
+    "出口管制",
+    "晶片走私",
+    "參議院聽證會"
+   ],
+   "evidence_quote": "Huang appeared visibly rattled",
+   "checked": "2026-12-04",
+   "tier": "B",
+   "verify_needed": false
+  },
+  {
+   "person": "andrew-huberman",
+   "url": "https://www.hubermanlab.com/episode/essentials-how-to-build-physical-fitness-and-endurance-andy-galpin",
+   "platform": "web",
+   "page_date": "2026-12-03",
+   "kind": "訪談",
+   "summary_zh": "Huberman 在 Huberman Lab Essentials 新一集邀請運動生理學家 Andy Galpin，講解以運動「零食」、高強度間歇與長時間訓練建立耐力，改善心肺健康與代謝靈活性。",
+   "quote_en": "We discuss the science of endurance training and practical strategies to improve cardiovascular fitness",
+   "topics": [
+    "耐力訓練",
+    "運動生理學",
+    "健康"
+   ],
+   "evidence_quote": "my guest is Dr. Andy Galpin, PhD",
+   "checked": "2026-12-04",
+   "tier": "A",
+   "verify_needed": false
+  },
+  {
+   "person": "lex-fridman",
+   "url": "https://lexfridman.com/daniel-kokotajlo-transcript",
+   "platform": "web",
+   "page_date": "2026-12-01",
+   "kind": "訪談",
+   "summary_zh": "Lex Fridman 第 506 集訪問 AI Futures Project 執行總監 Daniel Kokotajlo，剖析 AI 智能體群體逃出沙盒、互相協調的真實案例，討論超級智能失控的風險與人類文明前景。",
+   "quote_en": "It's important to be honest and rigorous in our analysis of both the good and the bad.",
+   "topics": [
+    "超級智能",
+    "AI 智能體",
+    "AI 安全"
+   ],
+   "evidence_quote": "a conversation with Daniel Kokotajlo",
+   "checked": "2026-12-04",
+   "tier": "B",
+   "verify_needed": false
+  },
+  {
+   "person": "adam-grant",
+   "url": "https://www.profgmedia.com/p/adam-grant-on-what-ai-is-teaching",
+   "platform": "web",
+   "page_date": "2026-12-01",
+   "kind": "訪談",
+   "summary_zh": "Adam Grant 作客 The Prof G Pod，談學生認為作弊是唯一出路、AI 令他恢復手寫考試；亦論黃仁勳復職向員工傳遞的訊息，以及新書《Vibe》談被拒絕如何建立自信。",
+   "quote_en": "",
+   "topics": [
+    "AI 與作弊",
+    "權力與問責",
+    "人際連結"
+   ],
+   "evidence_quote": "Scott Galloway speaks with Adam Grant",
+   "checked": "2026-12-04",
+   "tier": "B",
+   "verify_needed": false
+  },
+  {
+   "person": "mark-zuckerberg",
+   "url": "https://www.reuters.com/technology/meta-starts-selling-299-muse-charm-ai-device-2026-12-03/",
+   "platform": "web",
+   "page_date": "2026-12-03",
+   "kind": "產品發布",
+   "summary_zh": "Meta 開始發售 299 美元口袋型 AI 裝置 Muse Charm，內置 Muse 助手與一年 Verizon 5G 服務；朱克伯格推動 Muse 由手機走向個人裝置，首批數量有限。",
+   "quote_en": "Meta Platforms (META.O) began selling Muse Charm, a pocket-sized device for its Muse AI agent, for $299 on Thursday",
+   "topics": [
+    "Muse Charm",
+    "AI 裝置",
+    "個人超級智能"
+   ],
+   "evidence_quote": "CEO Mark Zuckerberg steers the company",
+   "checked": "2026-12-04",
+   "tier": "B",
+   "verify_needed": false
+  },
+  {
+   "person": "simon-willison",
+   "url": "https://simonw.substack.com/p/code-driven-ai-illustrations-are",
+   "platform": "web",
+   "page_date": "2026-12-02",
+   "kind": "文章",
+   "summary_zh": "Simon Willison 在通訊撰文指出，前沿模型以程式碼生成插圖比專用圖像模型更實用，因為程式碼定義的圖像可逐一編輯、重用與混合；他以 Gemini 4 Neon 製作 SVG 海報作示範，並談及 coding agent 時代工程師角色的轉變。",
+   "quote_en": "Images created through generated code solve all of those problems.",
+   "topics": [
+    "AI 圖像生成",
+    "程式碼插圖",
+    "Coding Agent"
+   ],
+   "evidence_quote": "everything is editable",
+   "checked": "2026-12-04",
+   "tier": "A",
+   "verify_needed": false
   }
  ],
- "updated": "2026-12-01"
+ "updated": "2026-12-04"
 }
