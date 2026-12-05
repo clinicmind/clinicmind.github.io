@@ -1,0 +1,73 @@
+{
+  "title_zh": "免費線上講座：從進修到實務——功能精神醫學（Mariela Podolski）",
+  "title_en": "Free Webinar: From Fellowship to Practice — Functional Psychiatry in Everyday Care (Mariela Podolski)",
+  "summary_zh": "Psychiatry Redefined 免費 1 小時線上講座，2026 年 12 月 15 日美東時間 19:00（港澳 12 月 16 日 08:00–09:00），由 Mariela Podolski 醫生主講，以真實病人個案示範進修訓練如何改變臨床思維與治療選擇。",
+  "summary_en": "A free 1-hour live webinar from Psychiatry Redefined on 15 December 2026, 7:00 pm ET (08:00-09:00 Macau time, 16 December), led by Mariela Podolski, MD. Using real patient cases, it shows how fellowship training changed her clinical thinking and treatment choices.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "主辦方活動頁說明免費、日期、線上形式及對象",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "免費參加；報名後可收錄影重溫連結，公開重溫免費兩星期，之後收費 US$19。講座以推廣進修課程為背景，內容仍以病人個案教學為主。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無註明發佈日期",
+  "brief_zh": [
+    "個案示範：進修訓練如何改變臨床思維",
+    "根源進路：功能精神醫學的實證做法",
+    "起步指引：唔使大改實務，逐步整合"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "功能精神醫學",
+    "精神科",
+    "免費培訓"
+  ],
+  "population": [
+    "精神科醫生",
+    "心理治療師",
+    "輔導員",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "進修訓練改變臨床決定時，點樣分辨係證據定係課程框架嘅影響？",
+    "功能精神醫學的根源進路，點樣同現有實務整合而不偏離病人需要？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Psychiatry Redefined",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "無",
+    "language": "英文",
+    "event_date": "2026-12-15",
+    "deadline": "",
+    "audience_level": "精神科醫生、心理治療師、輔導員及精神健康專業人員",
+    "topic": "功能精神醫學：由進修到實務",
+    "signup_url": "https://www.psychiatryredefined.org/webinar-from-fellowship-to-practice-dec-2026-mariela-podolski-md/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.psychiatryredefined.org/webinar-from-fellowship-to-practice-dec-2026-mariela-podolski-md/",
+      "author_handle": "",
+      "author_name": "Psychiatry Redefined",
+      "title": "From Fellowship to Practice Webinar | Psychiatry Redefined",
+      "content": "免費 1 小時線上講座，以病人個案示範進修訓練對臨床實務的影響。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-05T00:35:39+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "psychiatry-redefined-fellowship-practice-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Enrollment Fee: FREE"
+}

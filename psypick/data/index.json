@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:40:06+00:00",
+  "generated_at": "2026-12-05T00:35:39+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,49 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "psychiatry-redefined-fellowship-practice-dec-2026",
+      "title_zh": "免費線上講座：從進修到實務——功能精神醫學（Mariela Podolski）",
+      "title_en": "Free Webinar: From Fellowship to Practice — Functional Psychiatry in Everyday Care (Mariela Podolski)",
+      "summary_zh": "Psychiatry Redefined 免費 1 小時線上講座，2026 年 12 月 15 日美東時間 19:00（港澳 12 月 16 日 08:00–09:00），由 Mariela Podolski 醫生主講，以真實病人個案示範進修訓練如何改變臨床思維與治療選擇。",
+      "summary_en": "A free 1-hour live webinar from Psychiatry Redefined on 15 December 2026, 7:00 pm ET (08:00-09:00 Macau time, 16 December), led by Mariela Podolski, MD. Using real patient cases, it shows how fellowship training changed her clinical thinking and treatment choices.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "功能精神醫學",
+        "精神科",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-05T00:35:39+00:00",
+      "evidence_level": 1,
+      "population": [
+        "精神科醫生",
+        "心理治療師",
+        "輔導員",
+        "精神健康專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.psychiatryredefined.org",
+      "date": "2026-12-05T00:35:39+00:00",
+      "training": {
+        "provider": "Psychiatry Redefined",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "無",
+        "language": "英文",
+        "event_date": "2026-12-15",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
     {
       "slug": "supervising-therapeutic-work-children-young-people",
       "title_zh": "督導兒童及青少年治療工作（心理動力取向）",
@@ -769,7 +812,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "www.drdianahill.com",
       "date": "2026-12-04T00:00:00+00:00",
@@ -783,7 +826,7 @@
         "event_date": "2026-12-04",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "psychiatry-redefined-clinical-toolkit-dec-2026",
@@ -1372,7 +1415,13 @@
         "event_date": "2026-12-09",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": true,
+      "poster": {
+        "src": "posters/heather-stang-grief-theory-real-world-support.svg",
+        "alt": "免費培訓海報：啡色水獺同奶白貓一齊靜坐正念，標題「從哀傷理論到實際支援」，12月10日線上直播",
+        "style": "playmobil",
+        "made": "2026-12-04"
+      }
     },
     {
       "slug": "emily-program-support-people-eating-disorder-treatment",
@@ -1412,7 +1461,13 @@
         "event_date": "2026-12-07",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": true,
+      "poster": {
+        "src": "posters/emily-program-support-people-eating-disorder-treatment.svg",
+        "alt": "免費培訓海報：啡色水獺做治療師攞筆記簿、奶白貓做個案，標題「把支援者帶進飲食失調治療」，12月8日線上直播",
+        "style": "playmobil",
+        "made": "2026-12-04"
+      }
     },
     {
       "slug": "psychiatry-redefined-gluten-dairy-brain-function",
@@ -1899,7 +1954,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "www.micenterforchange.com",
       "date": "2026-11-29T00:29:29+00:00",
@@ -1913,7 +1968,7 @@
         "event_date": "2026-12-04",
         "deadline": "2026-12-04 11:59 美東時間"
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "dbt-a-adult-outcomes-12-year-followup",
@@ -3310,7 +3365,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "www.revolverecovery.com",
       "date": "2026-11-24T00:30:00+00:00",
@@ -3324,7 +3379,7 @@
         "event_date": "2026-12-04",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "ecare-bipolar-overlap-masterclass",
@@ -3365,7 +3420,13 @@
         "event_date": "2026-12-08",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": true,
+      "poster": {
+        "src": "posters/ecare-bipolar-overlap-masterclass.svg",
+        "alt": "免費培訓海報：啡色水獺講解、奶白貓攞筆記簿聆聽，標題「躁鬱重疊診斷：分得清先治得準」，12月8日線上直播",
+        "style": "playmobil",
+        "made": "2026-12-04"
+      }
     },
     {
       "slug": "dbt-skills-training-13-week-nssi-multicentre-rct",
@@ -4204,7 +4265,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "www.seasonsclinicalinstitute.com",
       "date": "2026-11-20T00:40:00+00:00",
@@ -4218,7 +4279,7 @@
         "event_date": "2026-12-04",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "infant-facial-expressions-emotion-prototypes",
