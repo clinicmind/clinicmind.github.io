@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:35:39+00:00",
+  "generated_at": "2026-12-05T02:24:21+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,49 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "ecare-rethinking-dsm-5-tr-dec-2026",
+      "title_zh": "免費線上培訓：重思 DSM-5-TR——診斷框架點樣變（Gregory Neimeyer）",
+      "title_en": "Free Webinar: Rethinking the DSM-5-TR — How ICD-11, RDoC & HiTOP Are Reshaping Diagnosis (Gregory Neimeyer)",
+      "summary_zh": "eCare 免費 6 小時線上培訓，2026 年 12 月 17 日美東時間 10:00–17:30（港澳 12 月 17 日 23:00 至 12 月 18 日 06:30），由 Gregory Neimeyer 博士主講，講解 DSM-5-TR 最新準則、ICD-11 與維度模型的分歧，以及用結構化評估工具做個案配方與治療計劃。",
+      "summary_en": "A free 6-hour live webinar from eCare on 17 December 2026, 10:00 AM-5:30 PM ET (23:00 Macau time to 06:30 next day), led by Gregory Neimeyer, PhD. It covers the latest DSM-5-TR criteria, where ICD-11 and dimensional models part ways with it, and how to use structured assessment tools for case formulation and treatment planning.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "DSM-5-TR",
+        "診斷評估",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-05T02:24:21+00:00",
+      "evidence_level": 1,
+      "population": [
+        "臨床心理學家",
+        "心理治療師",
+        "輔導員",
+        "精神健康專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "webinar.ecarebehavioralinstitute.com",
+      "date": "2026-12-05T02:24:21+00:00",
+      "training": {
+        "provider": "eCare Behavioral Health Institute",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "免費座位不包 CE；6 CE 需另購 Premium Pass",
+        "language": "英文",
+        "event_date": "2026-12-17",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
     {
       "slug": "psychiatry-redefined-fellowship-practice-dec-2026",
       "title_zh": "免費線上講座：從進修到實務——功能精神醫學（Mariela Podolski）",
