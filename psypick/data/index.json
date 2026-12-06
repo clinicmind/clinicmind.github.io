@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:24:21+00:00",
+  "generated_at": "2026-12-06T00:31:03+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,49 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "pesi-family-estrangement-workshop-jan-2027",
+      "title_zh": "免費線上培訓：家庭疏離與斷聯——臨床修復工作坊（Joshua Coleman）",
+      "title_en": "Free Virtual Workshop: Family Estrangement — Clinical Strategies for Cutoffs, No Contact, and Broken Connection (Joshua Coleman)",
+      "summary_zh": "PESI 免費全日線上培訓，2027 年 1 月 7 日美中時間 9:00–17:00（港澳 1 月 7 日 23:00 至 1 月 8 日 07:00），由 Joshua Coleman 博士主講，連同 Nedra Glover Tawwab、Kristina Scharp、Lori Gottlieb 三位嘉賓，講解家庭疏離評估、ERT 和解治療模式及個案應用。",
+      "summary_en": "A free full-day virtual workshop from PESI on 7 January 2027, 9:00 AM-5:00 PM CT (23:00 Macau time to 07:00 next day), led by Joshua Coleman, PhD, with guests Nedra Glover Tawwab, Kristina Scharp and Lori Gottlieb. It covers assessing family estrangement, the Estrangement Reconciliation Therapy (ERT) model and case applications.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "家庭治療",
+        "家庭疏離",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-06T00:31:02+00:00",
+      "evidence_level": 1,
+      "population": [
+        "心理治療師",
+        "輔導員",
+        "社工",
+        "精神健康專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.pesi.com",
+      "date": "2026-12-06T00:31:02+00:00",
+      "training": {
+        "provider": "PESI",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "免費座位不包 CE；CE 及書籍需另購",
+        "language": "英文",
+        "event_date": "2027-01-07",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
     {
       "slug": "ecare-rethinking-dsm-5-tr-dec-2026",
       "title_zh": "免費線上培訓：重思 DSM-5-TR——診斷框架點樣變（Gregory Neimeyer）",
@@ -910,7 +953,7 @@
         "event_date": "2026-12-13",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "llm-mental-health-scoping-review-241-sources",
@@ -2591,7 +2634,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "www.instagram.com",
       "date": "2026-11-23T00:00:00+00:00",
@@ -2605,7 +2648,7 @@
         "event_date": "2026-12-05",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "re-process-trauma-therapy-ptsd-psychosis-rct",

@@ -1,0 +1,73 @@
+{
+  "title_zh": "免費線上培訓：家庭疏離與斷聯——臨床修復工作坊（Joshua Coleman）",
+  "title_en": "Free Virtual Workshop: Family Estrangement — Clinical Strategies for Cutoffs, No Contact, and Broken Connection (Joshua Coleman)",
+  "summary_zh": "PESI 免費全日線上培訓，2027 年 1 月 7 日美中時間 9:00–17:00（港澳 1 月 7 日 23:00 至 1 月 8 日 07:00），由 Joshua Coleman 博士主講，連同 Nedra Glover Tawwab、Kristina Scharp、Lori Gottlieb 三位嘉賓，講解家庭疏離評估、ERT 和解治療模式及個案應用。",
+  "summary_en": "A free full-day virtual workshop from PESI on 7 January 2027, 9:00 AM-5:00 PM CT (23:00 Macau time to 07:00 next day), led by Joshua Coleman, PhD, with guests Nedra Glover Tawwab, Kristina Scharp and Lori Gottlieb. It covers assessing family estrangement, the Estrangement Reconciliation Therapy (ERT) model and case applications.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "主辦方活動頁說明免費、日期、線上形式及對象",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "免費座位不包 CE 學分及書籍；CE 及書籍需另購。登記後可免費重溫 3 日。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無註明發佈日期",
+  "brief_zh": [
+    "疏離評估：分辨疏離與一般衝突，評估重聯可行性",
+    "和解治療：ERT 實務路線圖，動機晤談與依附工具",
+    "專家對談：三位嘉賓分享，個案示範與倫理考量"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "家庭治療",
+    "家庭疏離",
+    "免費培訓"
+  ],
+  "population": [
+    "心理治療師",
+    "輔導員",
+    "社工",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "點樣分辨家庭疏離同一般家庭衝突？",
+    "幾時唔應該推動家人重聯？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "PESI",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "免費座位不包 CE；CE 及書籍需另購",
+    "language": "英文",
+    "event_date": "2027-01-07",
+    "deadline": "",
+    "audience_level": "處理家庭關係、親子疏離個案的心理治療師、輔導員、社工及精神健康專業人員",
+    "topic": "家庭疏離、斷聯、ERT 和解治療",
+    "signup_url": "https://www.pesi.com/sales/pbh_c_151082_familyestrangements_organic-2647139/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.pesi.com/sales/pbh_c_151082_familyestrangements_organic-2647139/",
+      "author_handle": "",
+      "author_name": "PESI",
+      "title": "FREE LIVE EVENT! | Family Estrangements and Cutoffs",
+      "content": "免費全日線上工作坊，講解家庭疏離評估與 ERT 和解治療模式。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-06T00:31:02+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "pesi-family-estrangement-workshop-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Register Today — No Cost!"
+}
