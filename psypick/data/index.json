@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:31:03+00:00",
+  "generated_at": "2026-12-07T13:27:22+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,104 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "couple-therapy-models-empirical-support-review-2026",
+      "title_zh": "伴侶治療實證基礎再檢驗：沒有任何模式達「強力支持」標準",
+      "title_en": "Empirically Supported Couple Therapy Models for Couple Relationship Distress: A Replication and Update",
+      "summary_zh": "以美國心理學會 Chambless 標準重檢 40 項研究，發現沒有任何伴侶治療模式達到「強力實證支持」；七個模式（包括情緒聚焦治療）只達「中度支持」，主因是樣本太小及缺乏獨立重複驗證。",
+      "summary_en": "Replicating Baucom et al. (1998) with the APA Chambless criteria across 40 studies, no couple therapy model met the standard for strong empirical support; seven models, including emotionally focused therapy, showed only modest support, mainly due to small samples and lack of independent replication.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "伴侶治療",
+        "情緒聚焦治療",
+        "實證支持治療",
+        "系統性回顧"
+      ],
+      "first_seen_at": "2026-12-07T13:27:22+00:00",
+      "evidence_level": 4,
+      "population": [
+        "伴侶",
+        "臨床心理學家",
+        "婚姻家庭治療師"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "pmc.ncbi.nlm.nih.gov",
+      "date": "2026-08-14T00:00:00+00:00"
+    },
+    {
+      "slug": "efct-attachment-behavior-spanish-speaking-couples-rct",
+      "title_zh": "情緒聚焦伴侶治療改變依附行為：西語伴侶隨機對照試驗",
+      "title_en": "Attachment Behavior Change Following Emotionally Focused Couple Therapy: A Randomized Controlled Trial With Spanish-Speaking Couples",
+      "summary_zh": "70 對西語伴侶隨機分派接受情緒聚焦伴侶治療或等候名單，分析 68 對；依附行為（可及性、回應性、投入度）變化只在女性對伴侶的觀感上達顯著，依附行為改善預測關係適應改善。",
+      "summary_en": "In 70 Spanish-speaking couples randomized to EFCT or wait-list (68 analyzed), changes in perceived secure attachment behaviors (accessibility, responsiveness, engagement) were significant only in women's perceptions of their partners; gains in secure attachment behaviors predicted better dyadic adjustment.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "情緒聚焦治療",
+        "伴侶治療",
+        "依附",
+        "隨機對照試驗"
+      ],
+      "first_seen_at": "2026-12-07T13:27:22+00:00",
+      "evidence_level": 3,
+      "population": [
+        "伴侶",
+        "臨床心理學家",
+        "婚姻家庭治療師"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "pmc.ncbi.nlm.nih.gov",
+      "date": "2026-09-23T00:00:00+00:00"
+    },
+    {
+      "slug": "efct-sexual-dissatisfaction-spanish-speaking-couples-rct",
+      "title_zh": "情緒聚焦伴侶治療減輕西語伴侶性不滿：隨機對照試驗",
+      "title_en": "Romantic Attachment and Sexual Dissatisfaction Among Spanish-Speaking Couples: A Randomized Controlled Trial of Emotionally Focused Couple Therapy",
+      "summary_zh": "同一 E(f)FECTS 試驗的另一結果：70 對西語伴侶接受 EFCT 後，性不滿整體輕微但顯著下降；依附焦慮與迴避愈高，性不滿愈高。",
+      "summary_en": "A second outcome paper from the same E(f)FECTS trial: EFCT was associated with a small but statistically significant overall reduction in sexual dissatisfaction among 70 Spanish-speaking couples; higher attachment anxiety and avoidance were linked to greater sexual dissatisfaction.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "情緒聚焦治療",
+        "伴侶治療",
+        "性不滿",
+        "依附",
+        "隨機對照試驗"
+      ],
+      "first_seen_at": "2026-12-07T13:27:22+00:00",
+      "evidence_level": 3,
+      "population": [
+        "伴侶",
+        "臨床心理學家",
+        "婚姻家庭治療師",
+        "性治療師"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "pubmed.ncbi.nlm.nih.gov",
+      "date": "2026-11-26T00:00:00+00:00"
+    },
     {
       "slug": "pesi-family-estrangement-workshop-jan-2027",
       "title_zh": "免費線上培訓：家庭疏離與斷聯——臨床修復工作坊（Joshua Coleman）",
@@ -1461,7 +1559,7 @@
         "event_date": "2026-12-14",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "heather-stang-grief-theory-real-world-support",
@@ -1640,7 +1738,7 @@
         "event_date": "2026-12-14",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "dbt-skills-group-violence-reduction-incarcerated-adults-rct",
@@ -2605,7 +2703,7 @@
         "event_date": "2026-12-14",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "divit-mindspace-therapists-emotional-compass-webinar",

@@ -1,0 +1,64 @@
+{
+  "title_zh": "情緒聚焦伴侶治療減輕西語伴侶性不滿：隨機對照試驗",
+  "title_en": "Romantic Attachment and Sexual Dissatisfaction Among Spanish-Speaking Couples: A Randomized Controlled Trial of Emotionally Focused Couple Therapy",
+  "summary_zh": "同一 E(f)FECTS 試驗的另一結果：70 對西語伴侶接受 EFCT 後，性不滿整體輕微但顯著下降；依附焦慮與迴避愈高，性不滿愈高。",
+  "summary_en": "A second outcome paper from the same E(f)FECTS trial: EFCT was associated with a small but statistically significant overall reduction in sexual dissatisfaction among 70 Spanish-speaking couples; higher attachment anxiety and avoidance were linked to greater sexual dissatisfaction.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "隨機對照試驗，70 對伴侶；與 JMFT 依附行為論文同一試驗、不同結果指標",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "效果屬「輕微」；性不滿只用一個分量表量度；樣本只限西語異性伴侶、輕至中度困擾；性別分層結果屬探索性質，宜謹慎解讀。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "70 對西語伴侶隨機分派 EFCT（8–20 節）或等候名單，用 MSI-R 性分量表重複量度性不滿",
+    "EFCT 組性不滿整體輕微但顯著下降；治療效果男女無顯著差異",
+    "依附焦慮與迴避愈高，性不滿愈高（組間差異及逐節波動皆然）",
+    "作者建議結合針對性功能與溝通的介入，或可進一步改善效果"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "情緒聚焦治療",
+    "伴侶治療",
+    "性不滿",
+    "依附",
+    "隨機對照試驗"
+  ],
+  "population": [
+    "伴侶",
+    "臨床心理學家",
+    "婚姻家庭治療師",
+    "性治療師"
+  ],
+  "supervision_questions": [
+    "伴侶主訴性不滿時，點樣分辨係依附議題、性功能議題，定兩者兼有？",
+    "EFCT 框架內點樣加入針對性溝通的介入，而唔偏離模式？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43096166/",
+      "author_handle": "",
+      "author_name": "Journal of Sex & Marital Therapy",
+      "title": "Romantic Attachment and Sexual Dissatisfaction Among Spanish-Speaking Couples: A Randomized Controlled Trial of Emotionally Focused Couple Therapy",
+      "content": "E(f)FECTS 試驗第二篇結果論文：EFCT 輕微但顯著減輕性不滿。",
+      "posted_at": "2026-11-26T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-07T13:27:22+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "efct-sexual-dissatisfaction-spanish-speaking-couples-rct",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "small but statistically significant"
+}

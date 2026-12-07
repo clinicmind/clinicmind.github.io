@@ -1,0 +1,62 @@
+{
+  "title_zh": "情緒聚焦伴侶治療改變依附行為：西語伴侶隨機對照試驗",
+  "title_en": "Attachment Behavior Change Following Emotionally Focused Couple Therapy: A Randomized Controlled Trial With Spanish-Speaking Couples",
+  "summary_zh": "70 對西語伴侶隨機分派接受情緒聚焦伴侶治療或等候名單，分析 68 對；依附行為（可及性、回應性、投入度）變化只在女性對伴侶的觀感上達顯著，依附行為改善預測關係適應改善。",
+  "summary_en": "In 70 Spanish-speaking couples randomized to EFCT or wait-list (68 analyzed), changes in perceived secure attachment behaviors (accessibility, responsiveness, engagement) were significant only in women's perceptions of their partners; gains in secure attachment behaviors predicted better dyadic adjustment.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "隨機對照試驗，68 對伴侶完成分析；同一 E(f)FECTS 試驗的依附行為結果（另一篇論文報告性不滿結果）",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "樣本只限輕至中度關係困擾的西語異性伴侶；依附行為用自陳量表（BARE），非觀察評分；性別分層結果屬探索性質。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "70 對來自阿根廷、哥斯達黎加、危地馬拉、墨西哥、西班牙的伴侶，隨機分派 EFCT（平均 18.8 節）或等候名單",
+    "用 BARE 量表量度可及性、回應性、投入度；顯著變化只見於女性對伴侶的觀感",
+    "自己及伴侶觀感的安全依附行為增加，顯著預測關係適應（DAS）改善",
+    "首個非英語情境的 EFCT 依附結果隨機對照試驗"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "情緒聚焦治療",
+    "伴侶治療",
+    "依附",
+    "隨機對照試驗"
+  ],
+  "population": [
+    "伴侶",
+    "臨床心理學家",
+    "婚姻家庭治療師"
+  ],
+  "supervision_questions": [
+    "點樣向伴侶解釋「依附行為」改變（可及、回應、投入）同關係滿意度的關係？",
+    "非英語文化情境下應用 EFCT，要留意啲咩文化適應？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13598901/",
+      "author_handle": "",
+      "author_name": "Journal of Marital and Family Therapy",
+      "title": "Attachment Behavior Change Following Emotionally Focused Couple Therapy: A Randomized Controlled Trial With Spanish-Speaking Couples",
+      "content": "E(f)FECTS 試驗：EFCT 改變西語伴侶的依附行為，首個非英語情境 RCT。",
+      "posted_at": "2026-09-23T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-07T13:27:22+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "efct-attachment-behavior-spanish-speaking-couples-rct",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "some changes in attachment behaviors"
+}

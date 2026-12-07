@@ -1,0 +1,61 @@
+{
+  "title_zh": "伴侶治療實證基礎再檢驗：沒有任何模式達「強力支持」標準",
+  "title_en": "Empirically Supported Couple Therapy Models for Couple Relationship Distress: A Replication and Update",
+  "summary_zh": "以美國心理學會 Chambless 標準重檢 40 項研究，發現沒有任何伴侶治療模式達到「強力實證支持」；七個模式（包括情緒聚焦治療）只達「中度支持」，主因是樣本太小及缺乏獨立重複驗證。",
+  "summary_en": "Replicating Baucom et al. (1998) with the APA Chambless criteria across 40 studies, no couple therapy model met the standard for strong empirical support; seven models, including emotionally focused therapy, showed only modest support, mainly due to small samples and lack of independent replication.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 4,
+  "evidence_note": "系統性回顧：40 項合資格研究，按 APA Chambless 標準評級",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "這是「按 Chambless 標準評級」的結果，不等於「伴侶治療無效」；中度支持仍代表有療效證據，只是未達該標準的最高級別。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "1998 年 Baucom 等人評估的翻版更新，用同一套 APA Chambless 標準重檢 40 項合資格研究",
+    "沒有任何模式達「強力支持」；七個模式達「中度支持」：行為、認知行為、情緒聚焦、Gottman、整合行為、洞察取向、策略模式",
+    "最常見限制是樣本不足及缺乏獨立重複驗證；作者建議改用 Tolin 標準（結合統合分析、重視臨床顯著性）再評估"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "伴侶治療",
+    "情緒聚焦治療",
+    "實證支持治療",
+    "系統性回顧"
+  ],
+  "population": [
+    "伴侶",
+    "臨床心理學家",
+    "婚姻家庭治療師"
+  ],
+  "supervision_questions": [
+    "向求助伴侶解釋「中度支持」與「強力支持」分別時，點樣講先唔會令佢哋以為治療無效？",
+    "揀治療模式時，實證等級與伴侶個別需要之間點樣取捨？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13474905/",
+      "author_handle": "",
+      "author_name": "Journal of Marital and Family Therapy",
+      "title": "Empirically Supported Couple Therapy Models for Couple Relationship Distress: A Replication and Update",
+      "content": "伴侶治療模式實證等級的全面再評估：EFT 等七個模式只達中度支持。",
+      "posted_at": "2026-08-14T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-07T13:27:22+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "couple-therapy-models-empirical-support-review-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Seven models demonstrated modest support"
+}
