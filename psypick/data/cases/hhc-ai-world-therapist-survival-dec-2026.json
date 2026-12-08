@@ -1,0 +1,71 @@
+{
+  "title_zh": "AI 世界，治療師生存指南",
+  "title_en": "How to Survive as a Therapist in an AI World",
+  "summary_zh": "免費一小時網上 CPD，兩位講者分享 AI 點樣幫治療師處理預約、行政與草稿，慳返時間做治療工作。",
+  "summary_en": "Free one-hour live CPD: how AI can help therapists with bookings, admin and drafting scripts, saving time for therapy work.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "主辦方活動頁說明免費、日期、線上形式及對象",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "免費參加包括出席證書及可下載手冊；Zoom 連結經 Luma 報名後發送。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "AI 喺預約、行政與草稿上嘅實用例子",
+    "邊啲工作留返俾人，邊啲可以交俾 AI"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "AI 與心理治療",
+    "治療師實務",
+    "CPD"
+  ],
+  "population": [
+    "心理治療師",
+    "輔導員",
+    "催眠治療師"
+  ],
+  "supervision_questions": [
+    "你嘅實務邊啲行政工作最適合交俾 AI？",
+    "用 AI 草擬文案時，點樣守住保密與專業判斷？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "HHC Training & Supervision",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1 小時 CPD",
+    "language": "英文",
+    "event_date": "2026-12-16",
+    "deadline": "",
+    "audience_level": "治療師及催眠治療師",
+    "topic": "AI 與心理治療實務",
+    "signup_url": "https://luma.com/3qgwpa2w"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://luma.com/3qgwpa2w",
+      "author_handle": "",
+      "author_name": "HHC Training & Supervision",
+      "title": "FREE CPD- How to survive as a therapist in the AI World.",
+      "content": "免費一小時網上 CPD：AI 點樣幫治療師慳時間。",
+      "posted_at": "2026-12-03T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-07T00:32:41+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "hhc-ai-world-therapist-survival-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "free, live one-hour CPD session"
+}

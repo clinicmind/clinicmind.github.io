@@ -1,0 +1,72 @@
+{
+  "title_zh": "免費網上培訓：改變對話——引發之後點樣用（ATTC）",
+  "title_en": "Change Talk, What to Do Once You've Evoked It",
+  "summary_zh": "ATTC 免費兩小時網上培訓，講解動機式晤談中點樣引發「改變對話」，以及對話出現之後點樣運用，推動個案改變。",
+  "summary_en": "Free two-hour ATTC webinar on motivational interviewing: how to evoke change talk and, once it appears, how to use it to build motivation for behaviour change.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "Eventbrite 活動頁說明免費、日期、線上形式及報名連結",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "須全程出席、開鏡頭並積極參與，先可獲出席證書；學分適用紐約州 OASAS，本地認可請自行核實。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無標示發佈日期；活動日期、免費、線上形式及報名連結已核實",
+  "brief_zh": [
+    "改變對話係動機式晤談推動改變嘅引擎",
+    "專注引發之後嘅功夫：對話出現後點樣接住用"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "動機式晤談",
+    "改變對話",
+    "成癮治療"
+  ],
+  "population": [
+    "治療師",
+    "輔導員",
+    "社工",
+    "成癮專業人員"
+  ],
+  "supervision_questions": [
+    "個案講出改變對話之後，你通常點樣回應？有冇試過無意中撳熄佢？",
+    "點樣分辨真係改變對話，定係只係迎合治療師嘅說話？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Northeast & Caribbean ATTC",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "2 小時（紐約州 OASAS：CASAC／CPP／CPS）",
+    "language": "英文",
+    "event_date": "2026-12-11",
+    "deadline": "",
+    "audience_level": "使用動機式晤談的治療師、輔導員、社工及成癮專業人員",
+    "topic": "動機式晤談：改變對話的引發與運用",
+    "signup_url": "https://www.eventbrite.com/e/change-talk-what-to-do-once-youve-evoked-it-tickets-2005050633419"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.eventbrite.com/e/change-talk-what-to-do-once-youve-evoked-it-tickets-2005050633419",
+      "author_handle": "",
+      "author_name": "Northeast & Caribbean ATTC",
+      "title": "Change Talk, What to Do Once You've Evoked It",
+      "content": "免費兩小時網上培訓，講解動機式晤談中改變對話嘅引發與運用。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-08T00:33:14+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "attc-change-talk-motivational-interviewing-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Free webinar via Zoom!"
+}

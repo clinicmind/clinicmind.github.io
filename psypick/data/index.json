@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:27:22+00:00",
+  "generated_at": "2026-12-08T00:33:15+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,136 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "bbrf-iep-neurobehavioral-adaptation-dec-2026",
+      "title_zh": "免費網上研討會：個別化教育計劃點樣設計先啱用（BBRF）",
+      "title_en": "School as a Platform for Neurobehavioral Adaptation: Getting the Individualized Education Plan Right",
+      "summary_zh": "BBRF 免費網上研討會，由 Jeffrey Borenstein 博士及兒童精神科醫生 John Constantino 博士主講，講解點樣用精準醫學思維設計個別化教育計劃，配合每個學生嘅需要。",
+      "summary_en": "Free BBRF webinar on designing Individualized Education Plans (IEPs) that fit each student's needs, using precision-medicine thinking; led by Jeffrey Borenstein and child psychiatrist John Constantino.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "個別化教育計劃",
+        "IEP",
+        "學校心理健康",
+        "兒童及青少年"
+      ],
+      "first_seen_at": "2026-12-08T00:33:14+00:00",
+      "evidence_level": 1,
+      "population": [
+        "教師",
+        "學校輔導員",
+        "臨床心理學家",
+        "心理治療師",
+        "教育專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "bbrfoundation.org",
+      "date": "2026-12-08T00:33:14+00:00",
+      "training": {
+        "provider": "Brain & Behavior Research Foundation",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "未列明",
+        "language": "英文",
+        "event_date": "2026-12-10",
+        "deadline": ""
+      },
+      "deadline_soon": true
+    },
+    {
+      "slug": "attc-change-talk-motivational-interviewing-dec-2026",
+      "title_zh": "免費網上培訓：改變對話——引發之後點樣用（ATTC）",
+      "title_en": "Change Talk, What to Do Once You've Evoked It",
+      "summary_zh": "ATTC 免費兩小時網上培訓，講解動機式晤談中點樣引發「改變對話」，以及對話出現之後點樣運用，推動個案改變。",
+      "summary_en": "Free two-hour ATTC webinar on motivational interviewing: how to evoke change talk and, once it appears, how to use it to build motivation for behaviour change.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "動機式晤談",
+        "改變對話",
+        "成癮治療"
+      ],
+      "first_seen_at": "2026-12-08T00:33:14+00:00",
+      "evidence_level": 1,
+      "population": [
+        "治療師",
+        "輔導員",
+        "社工",
+        "成癮專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.eventbrite.com",
+      "date": "2026-12-08T00:33:14+00:00",
+      "training": {
+        "provider": "Northeast & Caribbean ATTC",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "2 小時（紐約州 OASAS：CASAC／CPP／CPS）",
+        "language": "英文",
+        "event_date": "2026-12-11",
+        "deadline": ""
+      },
+      "deadline_soon": true
+    },
+    {
+      "slug": "hhc-ai-world-therapist-survival-dec-2026",
+      "title_zh": "AI 世界，治療師生存指南",
+      "title_en": "How to Survive as a Therapist in an AI World",
+      "summary_zh": "免費一小時網上 CPD，兩位講者分享 AI 點樣幫治療師處理預約、行政與草稿，慳返時間做治療工作。",
+      "summary_en": "Free one-hour live CPD: how AI can help therapists with bookings, admin and drafting scripts, saving time for therapy work.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "AI 與心理治療",
+        "治療師實務",
+        "CPD"
+      ],
+      "first_seen_at": "2026-12-07T00:32:41+00:00",
+      "evidence_level": 1,
+      "population": [
+        "心理治療師",
+        "輔導員",
+        "催眠治療師"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "luma.com",
+      "date": "2026-12-03T00:00:00+00:00",
+      "training": {
+        "provider": "HHC Training & Supervision",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "1 小時 CPD",
+        "language": "英文",
+        "event_date": "2026-12-16",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
     {
       "slug": "couple-therapy-models-empirical-support-review-2026",
       "title_zh": "伴侶治療實證基礎再檢驗：沒有任何模式達「強力支持」標準",
@@ -336,7 +466,7 @@
         "event_date": "2026-12-15",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "supervising-therapeutic-work-children-young-people",
@@ -1631,7 +1761,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "emilyprogram.com",
       "date": "2026-12-01T01:19:52+00:00",
@@ -1645,7 +1775,7 @@
         "event_date": "2026-12-07",
         "deadline": ""
       },
-      "deadline_soon": true,
+      "deadline_soon": false,
       "poster": {
         "src": "posters/emily-program-support-people-eating-disorder-treatment.svg",
         "alt": "免費培訓海報：啡色水獺做治療師攞筆記簿、奶白貓做個案，標題「把支援者帶進飲食失調治療」，12月8日線上直播",
@@ -2543,7 +2673,7 @@
         "event_date": "2026-12-15",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "sensory-over-responsivity-children-anxiety-autism",
@@ -3816,7 +3946,7 @@
         "event_date": "2026-12-15",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "dbt-vs-schema-therapy-bpd-boots-rct",

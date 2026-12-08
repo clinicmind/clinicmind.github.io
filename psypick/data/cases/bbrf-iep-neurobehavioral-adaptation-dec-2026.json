@@ -1,0 +1,74 @@
+{
+  "title_zh": "免費網上研討會：個別化教育計劃點樣設計先啱用（BBRF）",
+  "title_en": "School as a Platform for Neurobehavioral Adaptation: Getting the Individualized Education Plan Right",
+  "summary_zh": "BBRF 免費網上研討會，由 Jeffrey Borenstein 博士及兒童精神科醫生 John Constantino 博士主講，講解點樣用精準醫學思維設計個別化教育計劃，配合每個學生嘅需要。",
+  "summary_en": "Free BBRF webinar on designing Individualized Education Plans (IEPs) that fit each student's needs, using precision-medicine thinking; led by Jeffrey Borenstein and child psychiatrist John Constantino.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "主辦方活動頁說明日期與線上形式；免費由 BBRF 新聞稿確認",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "活動全長未列明，詳見報名頁；內容以美國學校制度為主，本地應用請自行對照。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無標示發佈日期；活動日期、免費、線上形式及報名連結已核實",
+  "brief_zh": [
+    "學校係學童成長最大嘅槓桿，有時比心理治療或藥物更關鍵",
+    "借鑑精準醫學思維，為每個學生設計配合需要嘅 IEP"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "個別化教育計劃",
+    "IEP",
+    "學校心理健康",
+    "兒童及青少年"
+  ],
+  "population": [
+    "教師",
+    "學校輔導員",
+    "臨床心理學家",
+    "心理治療師",
+    "教育專業人員"
+  ],
+  "supervision_questions": [
+    "學生嘅 IEP 目標，點樣先算真正配合佢嘅需要，而唔係文件上合格？",
+    "學校、家庭同臨床人員之間，點樣分工先令 IEP 落實到每日課堂？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Brain & Behavior Research Foundation",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "未列明",
+    "language": "英文",
+    "event_date": "2026-12-10",
+    "deadline": "",
+    "audience_level": "教師、學校輔導員、臨床及教育專業人員",
+    "topic": "個別化教育計劃（IEP）、學校心理健康",
+    "signup_url": "https://bbrfoundation.org/event/school-platform-neurobehavioral-adaptation-getting-individualized-education-plan-right"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://bbrfoundation.org/event/school-platform-neurobehavioral-adaptation-getting-individualized-education-plan-right",
+      "author_handle": "",
+      "author_name": "Brain & Behavior Research Foundation",
+      "title": "School as a Platform for Neurobehavioral Adaptation: Getting the Individualized Education Plan Right",
+      "content": "免費網上研討會，講解個別化教育計劃點樣配合學生獨特需要。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-08T00:33:14+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "bbrf-iep-neurobehavioral-adaptation-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Register HERE for this free event"
+}
