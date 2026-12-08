@@ -70,5 +70,11 @@
   "tier": "live",
   "deadline_soon": false,
   "related": [],
-  "evidence_quote": "Registration is free"
+  "evidence_quote": "Registration is free",
+  "poster": {
+    "src": "posters/erp-ocd-catherine-pittman-dec-2026.svg",
+    "alt": "免費培訓海報：奶白貓行上三級樓梯、水獺攞筆記簿鼓勵，標題「ERP 治療 OCD：補返遺失的兩塊拼圖」，12月15日線上直播",
+    "style": "playmobil",
+    "made": "2026-12-08"
+  }
 }

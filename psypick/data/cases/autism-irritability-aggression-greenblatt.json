@@ -70,5 +70,11 @@
   "tier": "live",
   "deadline_soon": false,
   "related": [],
-  "evidence_quote": "Enrollment Fee: FREE"
+  "evidence_quote": "Enrollment Fee: FREE",
+  "poster": {
+    "src": "posters/autism-irritability-aggression-greenblatt.svg",
+    "alt": "免費培訓海報：奶白貓睇食物圖書、水獺攞住一籃蔬果，標題「自閉症的易怒與攻擊行為」，12月15日線上直播",
+    "style": "playmobil",
+    "made": "2026-12-08"
+  }
 }

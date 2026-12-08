@@ -65,5 +65,11 @@
   "tier": "live",
   "deadline_soon": false,
   "related": [],
-  "evidence_quote": "Register for FREE Today!"
+  "evidence_quote": "Register for FREE Today!",
+  "poster": {
+    "src": "posters/pesi-grief-treatment-toolbox-dec-2026.svg",
+    "alt": "免費培訓海報：啡色水獺攞筆記簿做治療師、奶白貓做個案，桌上有紙巾盒，標題「哀傷治療工具箱：六十多種介入方法」，12月14日線上直播",
+    "style": "playmobil",
+    "made": "2026-12-08"
+  }
 }
