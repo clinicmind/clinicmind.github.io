@@ -1,0 +1,60 @@
+{
+  "title_zh": "病人用 AI 尋求心理支援，臨床醫生應如何應對",
+  "title_en": "What to do when patients use AI for mental health support",
+  "summary_zh": "Healio 就一項發表於《Cyberpsychology, Behavior, and Social Networking》的研究訪問 Jacobson 與 Hariprasad。研究發現三分之一生成式 AI 用戶曾用 AI 尋求心理支援，高困擾用戶中近半如此，依附焦慮亦為預測因素。兩位受訪者建議臨床醫生主動、不帶批判地詢問病人 AI 使用情況，把聊天機械人定位為反思與記錄工具而非危機計劃，並區分專為心理健康設計的產品與通用聊天機械人。",
+  "summary_en": "Healio interviewed Nicholas Jacobson and Ravi Hariprasad about a study in Cyberpsychology, Behavior, and Social Networking finding one in three generative AI users had sought mental health support from AI, nearly half among highly distressed users. They advise clinicians to ask about AI use proactively and without judgement, frame chatbots as reflection and journaling tools rather than crisis plans, and distinguish purpose-built mental health products from general chatbots.",
+  "category": "臨床實務",
+  "kind": "practice",
+  "evidence_level": 0,
+  "evidence_note": "專業媒體訪談，引述同行評審橫斷面研究（Shoval 等，2026）。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "專業媒體訪談，非原始研究；引述的研究為橫斷面調查，未能確立因果。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "三分之一 AI 用戶用 AI 求心理支援，高困擾群組近半。",
+    "通用聊天機械人未經心理健康測試，或會產生有害回應；專用產品（如 Therabot 試驗）則有較高症狀改善率。",
+    "建議問法如問補充劑一樣：不帶批判，假設答案是肯定的；病人分享聊天機械人內容時，應視為臨床資料處理。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "AI 聊天機械人",
+    "臨床實務",
+    "病人安全",
+    "Nicholas Jacobson",
+    "Therabot"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "下次會談中，如何自然地問出來訪者有否用 AI 尋求心理支援？",
+    "來訪者把聊天機械人當作危機計劃時，應如何回應？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.healio.com/news/psychiatry/20261203/qa-what-to-do-when-patients-use-ai-for-mental-health-support",
+      "author_handle": "",
+      "author_name": "Healio（受訪：Nicholas C. Jacobson、Ravi Hariprasad）",
+      "title": "What to do when patients use AI for mental health support",
+      "content": "Healio 就一項發表於《Cyberpsychology, Behavior, and Social Networking》的研究訪問 Jacobson 與 Hariprasad。研究發現三分之一生成式 AI 用戶曾用 AI 尋求心理支援，高困擾用戶中近半如此，依附焦慮亦為預測因素。兩位受訪者建議臨床醫生主動、不帶批判地詢問病人 AI 使用情況，把聊天機械人定位為反思與記錄工具而非危機計劃，並區分專為心理健康設計的產品與通用聊天機械人。",
+      "posted_at": "2026-12-03T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-08T01:18:57+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "healio-jacobson-patients-ai-mental-health-support",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "I ask patients about chatbot use now"
+}

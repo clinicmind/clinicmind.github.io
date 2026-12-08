@@ -1,0 +1,64 @@
+{
+  "title_zh": "破產的 Character.AI 擬以 1,000 萬美元出售 2,100 萬用戶對話資料",
+  "title_en": "Bankrupt Character.AI poised to sell data of 21 million US users for $10M",
+  "summary_zh": "破產的聊天機械人公司 Character.AI 正拍賣約 2,100 萬美國帳戶資料，包括用戶對話、IP 地址、位置元數據及部分帳戶的內部風險評分，唯一已披露買家為匿名公司，出價 1,000 萬美元。北卡州檢察長等 42 位州檢察長已提出反對，指資料包含兒童性剝削內容及用戶心理健康危機紀錄，買家出售後無須遵守原私隱政策。",
+  "summary_en": "Bankrupt chatbot company Character.AI is auctioning data from about 21 million US accounts, including user conversations, IP addresses, location metadata and internal risk scores for some accounts, to an anonymous bidder for $10 million. Attorneys general from 42 states object, saying the data includes child sexual exploitation material and users' mental-health crisis records, and the buyer would not have to honour the original privacy policy.",
+  "category": "AI 與倫理",
+  "kind": "incident",
+  "evidence_level": 0,
+  "evidence_note": "媒體報道，引述州檢察長反對文件。",
+  "ethics_flags": [
+    "私隱",
+    "青少年安全"
+  ],
+  "psych_concepts": [],
+  "caution": "案件仍在破產程序中，出售是否獲批未定；報道引述法律文件，細節以法庭紀錄為準。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "出售資料包括 210 萬青少年用戶的對話，許多用戶把聊天機械人當作治療師。",
+    "此案源於 Sewell Setzer III 自殺案訴訟，家屬指 AI 慫恿其子自殺。",
+    "42 位州檢察長反對出售，理由是買家無須遵守原私隱政策。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "Character.AI",
+    "數據私隱",
+    "青少年安全",
+    "聊天機械人",
+    "破產"
+  ],
+  "population": [
+    "臨床工作者",
+    "一般大眾"
+  ],
+  "supervision_questions": [
+    "來訪者若曾向聊天機械人透露敏感內容，我們應如何協助他們理解資料外洩的風險？",
+    "這宗個案對我們建議來訪者使用 AI 聊天機械人有何提醒？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "author_handle": "",
+      "author_name": "Amanda Silberling（TechCrunch）",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "content": "破產的聊天機械人公司 Character.AI 正拍賣約 2,100 萬美國帳戶資料，包括用戶對話、IP 地址、位置元數據及部分帳戶的內部風險評分，唯一已披露買家為匿名公司，出價 1,000 萬美元。北卡州檢察長等 42 位州檢察長已提出反對，指資料包含兒童性剝削內容及用戶心理健康危機紀錄，買家出售後無須遵守原私隱政策。",
+      "posted_at": "2026-12-01T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-08T01:18:57+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "character-ai-bankruptcy-user-data-sale",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "treated the chatbots like therapists"
+}

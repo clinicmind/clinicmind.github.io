@@ -1,0 +1,63 @@
+{
+  "title_zh": "針對嚴重精神疾病社交功能的混合式手機介入：開放試驗",
+  "title_en": "Context-aware blended mobile intervention for social functioning in serious mental illness: open trial",
+  "summary_zh": "24 週混合式介入 mSITE 結合 8 節面對面認知行為治療與手機應用程式，以被動感應按情境推送練習。46 名思覺失調患者參與，87% 完成全程，平均每週使用應用程式約 11 次。社交功能、孤獨感、失樂、陽性症狀及抑鬱均有中等效應改善，效果在第 18 週達高峰並維持至第 24 週。",
+  "summary_en": "The 24-week blended intervention mSITE combined eight face-to-face CBT sessions with a mobile app that used passive sensing to push CBT exercises in context. Of 46 participants with schizophrenia, 87% completed the programme; social functioning, loneliness, anhedonia, positive symptoms and depression all improved with moderate effects.",
+  "category": "臨床實務",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "開放試驗，無對照組，n = 46。",
+  "ethics_flags": [
+    "私隱"
+  ],
+  "psych_concepts": [],
+  "caution": "開放試驗，無對照組；樣本只有 46 人，療效有待隨機對照試驗確認。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "保留率高、接受度好，顯示嚴重精神疾病患者能持續使用混合式數碼治療。",
+    "針對孤獨及社交退縮這類較少被介入的目標，效果令人鼓舞。",
+    "開放試驗、無對照組，療效仍需隨機對照試驗確認。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "嚴重精神疾病",
+    "思覺失調",
+    "社交功能",
+    "孤獨",
+    "混合式治療",
+    "手機應用程式"
+  ],
+  "population": [
+    "成人"
+  ],
+  "supervision_questions": [
+    "混合式介入中，面對面環節與手機推送各自扮演什麼角色？",
+    "被動感應收集位置與語音資料，如何與來訪者討論知情同意？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://mental.jmir.org/2026/1/e96238",
+      "author_handle": "",
+      "author_name": "Eric Granholm 等（JMIR Mental Health）",
+      "title": "Context-Aware Blended Mobile Intervention for Social Functioning in Serious Mental Illness: Open Trial",
+      "content": "24 週混合式介入 mSITE 結合 8 節面對面認知行為治療與手機應用程式，以被動感應按情境推送練習。46 名思覺失調患者參與，87% 完成全程，平均每週使用應用程式約 11 次。社交功能、孤獨感、失樂、陽性症狀及抑鬱均有中等效應改善，效果在第 18 週達高峰並維持至第 24 週。",
+      "posted_at": "2026-12-03T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-08T01:18:57+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "msite-blended-mobile-intervention-smi-open-trial",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Retention rates were excellent"
+}

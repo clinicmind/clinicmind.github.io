@@ -1,0 +1,60 @@
+{
+  "title_zh": "個人化行動政策改善前沿 AI 聊天機械人的心理健康安全",
+  "title_en": "Personalized action policies improve the mental-health safety of frontier AI chatbots",
+  "summary_zh": "在 3,000 段模擬對話中，15 個聊天機械人與 750 名模擬使用者互動。只提供使用者的心理檔案並無改善安全性；加入通用行動政策可減少令人憂慮的回應並提升治療質素，再進一步個人化政策，效果再提升。研究提出以個人化行動政策作為改善心理健康對話安全的實際方法。",
+  "summary_en": "In 3,000 simulated conversations between 15 chatbots and 750 simulated users, giving the chatbot only a user psychological profile did not improve safety; adding a general action policy reduced concerning responses and improved therapeutic quality, and personalizing the policy improved it further.",
+  "category": "AI 與倫理",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "模擬對話實驗研究，3,000 段模擬對話；預印本，未經同行評審。",
+  "ethics_flags": [
+    "病人安全"
+  ],
+  "psych_concepts": [],
+  "caution": "預印本，未經同行評審；模擬使用者對話，非真實臨床數據。",
+  "verify_needed": true,
+  "verify_reason": "預印本，未經同行評審；頁面同時載有 2026-12-03 及 Published 2026-12-04 兩個日期；模擬對話，非真實臨床數據。",
+  "brief_zh": [
+    "單純告訴聊天機械人使用者的心理狀況並不足夠，甚至輕微降低治療質素。",
+    "通用行動政策已大幅減少不當回應（Δ = −0.90），個人化政策再進一步改善（Δ = −0.27）。",
+    "全部為模擬對話，未涉及真實使用者，現實效果仍待驗證。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "AI 聊天機械人",
+    "心理健康安全",
+    "個人化",
+    "模擬研究"
+  ],
+  "population": [
+    "一般大眾"
+  ],
+  "supervision_questions": [
+    "來訪者使用的聊天機械人若有「行動政策」這類安全設計，我們應如何向來訪者解釋其限制？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.psyarxiv.org/preprint/whg45/v1",
+      "author_handle": "",
+      "author_name": "Veith Weilnhammer 等（PsyArXiv 預印本）",
+      "title": "Personalized action policies improve the mental-health safety of frontier AI chatbots",
+      "content": "在 3,000 段模擬對話中，15 個聊天機械人與 750 名模擬使用者互動。只提供使用者的心理檔案並無改善安全性；加入通用行動政策可減少令人憂慮的回應並提升治療質素，再進一步個人化政策，效果再提升。研究提出以個人化行動政策作為改善心理健康對話安全的實際方法。",
+      "posted_at": "2026-12-03T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-08T01:18:57+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "personalized-action-policies-ai-chatbot-safety",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "reduced concerning chatbot behavior"
+}

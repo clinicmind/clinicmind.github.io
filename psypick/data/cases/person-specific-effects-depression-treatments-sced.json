@@ -1,0 +1,59 @@
+{
+  "title_zh": "抑鬱治療效果因人而異：單一個案實驗設計研究的系統綜述與統合分析",
+  "title_en": "Person-specific effects of depression treatments: systematic review and meta-analysis of single-case experimental design studies",
+  "summary_zh": "綜合 59 項單一個案實驗設計研究，其中 47 項為心理治療研究、共 244 人、3,870 個數據點。心理治療在個人層面對抑鬱有顯著效果，但人與人之間的療效差異很大，且未找到能解釋差異的調節變項。結果支持治療個人化的方向，但目前仍未能指出哪些病人特徵可預測療效。",
+  "summary_en": "Across 59 single-case experimental design studies (47 psychotherapy studies, 244 people, 3,870 data points), psychotherapy showed significant person-level effects on depression, but effects varied widely between individuals and no moderating variable explained the differences.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 4,
+  "evidence_note": "單一個案實驗設計研究的系統綜述與統合分析；預印本，未經同行評審。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "預印本，未經同行評審；結論只適用於研究層面，臨床應用要等進一步驗證。",
+  "verify_needed": true,
+  "verify_reason": "預印本，未經同行評審。",
+  "brief_zh": [
+    "心理治療在個人層面確實有效（b = −0.61），但人與人之間差異大。",
+    "未找到顯著的調節變項，個人化治療的預測指標仍是未解問題。",
+    "樣本包括較多共病患者，比一般隨機對照試驗更貼近真實臨床情況。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "抑鬱",
+    "心理治療",
+    "個人化治療",
+    "單一個案設計",
+    "統合分析"
+  ],
+  "population": [
+    "成人"
+  ],
+  "supervision_questions": [
+    "平均療效顯著但個人差異大，對我們評估個別來訪者的進展有何提醒？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.psyarxiv.org/preprint/tweqr/v2",
+      "author_handle": "",
+      "author_name": "Lea Schumacher 等（PsyArXiv 預印本）",
+      "title": "Person-specific effects of depression treatments: A systematic review and meta-analysis of single-case experimental design studies",
+      "content": "綜合 59 項單一個案實驗設計研究，其中 47 項為心理治療研究、共 244 人、3,870 個數據點。心理治療在個人層面對抑鬱有顯著效果，但人與人之間的療效差異很大，且未找到能解釋差異的調節變項。結果支持治療個人化的方向，但目前仍未能指出哪些病人特徵可預測療效。",
+      "posted_at": "2026-11-29T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-08T01:18:57+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "person-specific-effects-depression-treatments-sced",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "effects vary between individuals"
+}

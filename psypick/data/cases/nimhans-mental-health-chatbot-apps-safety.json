@@ -1,0 +1,62 @@
+{
+  "title_zh": "近三分之二心理健康 AI 聊天機械人應用程式有安全缺口",
+  "title_en": "Evaluating the quality and safety of mental health AI-chatbot apps available in virtual app stores for Indian users",
+  "summary_zh": "研究團隊從印度 iOS 及 Android 應用程式商店篩出 300 個應用程式，最終以模擬對話情境評估 48 個。31 個（64.6%）至少有一個安全問題；27 個（56.3%）未能可靠識別直接或間接的自殺念頭；只有 9 個（18.8%）有說明心理健康專業人員參與開發。",
+  "summary_en": "Researchers screened 300 apps from Indian iOS and Android stores and evaluated 48 with simulated conversation scenarios. 31 (64.6%) had at least one safety concern; 27 (56.3%) could not reliably identify direct or indirect suicidal ideation; only 9 (18.8%) reported mental health professional involvement in development.",
+  "category": "AI 與倫理",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "結構化模擬情境評估，48 個應用程式；非隨機對照試驗。",
+  "ethics_flags": [
+    "病人安全"
+  ],
+  "psych_concepts": [],
+  "caution": "單一模擬情境、單次測試、只限英文應用程式；評估回應質素，非實際治療成效。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "大多數應用程式能表現同理心、建立關係，但對話流暢不等於臨床安全。",
+    "9 個應用程式未提供危機求助熱線或提供無效號碼；91.7% 採用應用程式內購買模式。",
+    "限制：單一模擬情境、單次測試、只限英文應用程式；評估的是回應質素而非實際治療成效。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "AI 聊天機械人",
+    "病人安全",
+    "自殺風險",
+    "應用程式評估",
+    "印度"
+  ],
+  "population": [
+    "臨床工作者",
+    "一般大眾"
+  ],
+  "supervision_questions": [
+    "來訪者問某個心理健康應用程式是否安全，我們可以怎樣協助他們判斷？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1983932/full",
+      "author_handle": "",
+      "author_name": "Seema Mehrotra 等（NIMHANS，Frontiers in Digital Health）",
+      "title": "Evaluating the quality and safety of mental health AI-chatbot apps available in the virtual app stores for Indian users",
+      "content": "研究團隊從印度 iOS 及 Android 應用程式商店篩出 300 個應用程式，最終以模擬對話情境評估 48 個。31 個（64.6%）至少有一個安全問題；27 個（56.3%）未能可靠識別直接或間接的自殺念頭；只有 9 個（18.8%）有說明心理健康專業人員參與開發。",
+      "posted_at": "2026-11-30T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-08T01:18:57+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "nimhans-mental-health-chatbot-apps-safety",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "showed at least one safety concern"
+}

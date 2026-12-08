@@ -1,0 +1,63 @@
+{
+  "title_zh": "英國調查：用 AI 聊天機械人求心理支援者一年內由 37% 升至 46%",
+  "title_en": "Mental Health UK report: AI chatbot use for mental health support rises from 37% to 46% in a year",
+  "summary_zh": "Mental Health UK 第二份 AI 簡報顯示，英國用 AI 聊天機械人支援心理健康者由 2025 年 37% 升至 2026 年 46%。66% 用戶稱有幫助，4% 稱有害；近半人曾向聊天機械人透露從未向他人說過的事。嚴重精神疾病患者使用率更高（61%），但有害比例亦加倍（8%）。",
+  "summary_en": "Mental Health UK's second AI briefing shows UK use of AI chatbots for mental health support rose from 37% in 2025 to 46% in 2026. 66% of users found them helpful and 4% harmful; nearly half had told a chatbot something they had never told anyone. Use was higher (61%) among people with severe mental illness, as was harm (8%).",
+  "category": "AI 與倫理",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "橫斷面民調，2026 年 10 月 21–26 日，2,000 名 16 歲以上英國代表性樣本；非同行評審研究。",
+  "ethics_flags": [
+    "病人安全"
+  ],
+  "psych_concepts": [],
+  "caution": "橫斷面民調，非同行評審研究；自述數據，未能確立因果。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "通用聊天機械人主導，用戶由 66% 升至 74%；專為心理健康設計的聊天機械人由 29% 跌至 24%。",
+    "高風險使用普遍：17% 用戶曾在精神危機時使用，13% 曾就自殺念頭求助。",
+    "77% 公眾認為聊天機械人應先經獨立測試證明安全；機構呼籲獨立測試、保障措施及更強證據基礎。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "AI 聊天機械人",
+    "英國",
+    "民調",
+    "心理健康支援",
+    "病人安全"
+  ],
+  "population": [
+    "一般大眾",
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "近半用戶向聊天機械人透露從未向人說過的事，這對治療中的自我揭露有何啟示？",
+    "如何在初次會談中不帶批判地詢問來訪者的 AI 使用情況？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://mentalhealth-uk.org/news-and-insights/mental-health-uks-report-reveals-sharp-rise-in-ai-use-for-mental-health-support/",
+      "author_handle": "",
+      "author_name": "Mental Health UK（民調由 Censuswide 進行）",
+      "title": "Mental Health UK's report reveals sharp rise in AI use for mental health support",
+      "content": "Mental Health UK 第二份 AI 簡報顯示，英國用 AI 聊天機械人支援心理健康者由 2025 年 37% 升至 2026 年 46%。66% 用戶稱有幫助，4% 稱有害；近半人曾向聊天機械人透露從未向他人說過的事。嚴重精神疾病患者使用率更高（61%），但有害比例亦加倍（8%）。",
+      "posted_at": "2026-12-01T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-08T01:18:57+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "mental-health-uk-ai-chatbot-use-report-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "from 37% last year to 46% this year"
+}

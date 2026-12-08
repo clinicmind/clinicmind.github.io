@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:33:15+00:00",
+  "generated_at": "2026-12-08T01:18:58+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,386 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "icbt-children-adolescents-meta-analysis-2026",
+      "title_zh": "兒童及青少年常見精神障礙的網上認知行為治療：系統綜述與統合分析",
+      "title_en": "Internet-based CBT for common mental disorders in children and adolescents: systematic review and meta-analysis of RCTs",
+      "summary_zh": "綜合 25 項隨機對照試驗、1,773 名 6 至 19 歲兒童及青少年，網上認知行為治療整體顯著減輕常見精神障礙症狀。有人導引的網上治療對焦慮及抑鬱均有效；無人導引的模式對抑鬱未達顯著效果。強迫症及創傷後壓力症的證據仍不足，只有各一項研究。",
+      "summary_en": "Across 25 RCTs with 1,773 children and adolescents aged 6–19, internet-based CBT significantly reduced symptoms of common mental disorders. Guided iCBT worked for both anxiety and depression, while unguided iCBT showed no significant effect on depression. Evidence for OCD and PTSD remains sparse.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "網上 CBT",
+        "兒童及青少年",
+        "焦慮",
+        "抑鬱",
+        "統合分析"
+      ],
+      "first_seen_at": "2026-12-08T01:18:57+00:00",
+      "evidence_level": 4,
+      "population": [
+        "兒童青少年"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.nature.com",
+      "date": "2026-11-27T00:00:00+00:00"
+    },
+    {
+      "slug": "person-specific-effects-depression-treatments-sced",
+      "title_zh": "抑鬱治療效果因人而異：單一個案實驗設計研究的系統綜述與統合分析",
+      "title_en": "Person-specific effects of depression treatments: systematic review and meta-analysis of single-case experimental design studies",
+      "summary_zh": "綜合 59 項單一個案實驗設計研究，其中 47 項為心理治療研究、共 244 人、3,870 個數據點。心理治療在個人層面對抑鬱有顯著效果，但人與人之間的療效差異很大，且未找到能解釋差異的調節變項。結果支持治療個人化的方向，但目前仍未能指出哪些病人特徵可預測療效。",
+      "summary_en": "Across 59 single-case experimental design studies (47 psychotherapy studies, 244 people, 3,870 data points), psychotherapy showed significant person-level effects on depression, but effects varied widely between individuals and no moderating variable explained the differences.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "抑鬱",
+        "心理治療",
+        "個人化治療",
+        "單一個案設計",
+        "統合分析"
+      ],
+      "first_seen_at": "2026-12-08T01:18:57+00:00",
+      "evidence_level": 4,
+      "population": [
+        "成人"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.psyarxiv.org",
+      "date": "2026-11-29T00:00:00+00:00"
+    },
+    {
+      "slug": "personalized-action-policies-ai-chatbot-safety",
+      "title_zh": "個人化行動政策改善前沿 AI 聊天機械人的心理健康安全",
+      "title_en": "Personalized action policies improve the mental-health safety of frontier AI chatbots",
+      "summary_zh": "在 3,000 段模擬對話中，15 個聊天機械人與 750 名模擬使用者互動。只提供使用者的心理檔案並無改善安全性；加入通用行動政策可減少令人憂慮的回應並提升治療質素，再進一步個人化政策，效果再提升。研究提出以個人化行動政策作為改善心理健康對話安全的實際方法。",
+      "summary_en": "In 3,000 simulated conversations between 15 chatbots and 750 simulated users, giving the chatbot only a user psychological profile did not improve safety; adding a general action policy reduced concerning responses and improved therapeutic quality, and personalizing the policy improved it further.",
+      "category": "AI 與倫理",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "AI 聊天機械人",
+        "心理健康安全",
+        "個人化",
+        "模擬研究"
+      ],
+      "first_seen_at": "2026-12-08T01:18:57+00:00",
+      "evidence_level": 2,
+      "population": [
+        "一般大眾"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "www.psyarxiv.org",
+      "date": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "slug": "msite-blended-mobile-intervention-smi-open-trial",
+      "title_zh": "針對嚴重精神疾病社交功能的混合式手機介入：開放試驗",
+      "title_en": "Context-aware blended mobile intervention for social functioning in serious mental illness: open trial",
+      "summary_zh": "24 週混合式介入 mSITE 結合 8 節面對面認知行為治療與手機應用程式，以被動感應按情境推送練習。46 名思覺失調患者參與，87% 完成全程，平均每週使用應用程式約 11 次。社交功能、孤獨感、失樂、陽性症狀及抑鬱均有中等效應改善，效果在第 18 週達高峰並維持至第 24 週。",
+      "summary_en": "The 24-week blended intervention mSITE combined eight face-to-face CBT sessions with a mobile app that used passive sensing to push CBT exercises in context. Of 46 participants with schizophrenia, 87% completed the programme; social functioning, loneliness, anhedonia, positive symptoms and depression all improved with moderate effects.",
+      "category": "臨床實務",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "嚴重精神疾病",
+        "思覺失調",
+        "社交功能",
+        "孤獨",
+        "混合式治療",
+        "手機應用程式"
+      ],
+      "first_seen_at": "2026-12-08T01:18:57+00:00",
+      "evidence_level": 2,
+      "population": [
+        "成人"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "mental.jmir.org",
+      "date": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "slug": "mit-sleep-breathing-antidepressant-biomarker",
+      "title_zh": "以睡眠呼吸偵測抗抑鬱藥服用的非侵入式 AI 生物標記",
+      "title_en": "Non-invasive AI biomarker for detecting antidepressant exposure and supporting remote adherence monitoring",
+      "summary_zh": "MIT 團隊以 Transformer 模型分析單晚睡眠呼吸波形，偵測是否服用抗抑鬱藥。模型在 62,606 晚、20,013 人的六個數據集上達 AUROC 0.84，涵蓋 11 種抗抑鬱藥，具劑量反應，且在未見過的數據集上達 0.87。呼吸可由穿戴裝置或非接觸式無線感應器收集，目標是遙距、被動地監察服藥依從性。",
+      "summary_en": "An MIT team used a Transformer model to detect antidepressant use from a single night of sleep breathing waveforms. Validated on 62,606 nights from 20,013 people across six datasets, the biomarker reached AUROC 0.84 across 11 antidepressants, with dose response and 0.87 on an unseen dataset.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "MIT",
+        "抗抑鬱藥",
+        "服藥依從性",
+        "睡眠呼吸",
+        "AI 生物標記",
+        "數碼心理健康"
+      ],
+      "first_seen_at": "2026-12-08T01:18:57+00:00",
+      "evidence_level": 2,
+      "population": [
+        "成人"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "www.nature.com",
+      "date": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "slug": "apa-center-behavioral-science-ai",
+      "title_zh": "美國心理學會成立行為科學與 AI 中心，四大 AI 公司任創始支持者",
+      "title_en": "APA launches Center for Behavioral Science and AI, backed by Anthropic, Google, Microsoft and OpenAI",
+      "summary_zh": "APA 宣布成立行為科學與 AI 中心，把心理科學轉化為可測試的 AI 系統行為規範，以及給家長、教育工作者、政策制定者的實務指引。Anthropic、Google、Microsoft、OpenAI 為創始支持者，各出資每年 100 萬美元、為期三年；首要工作是青少年安全與福祉，其後是 AI 與職場、AI 與老化。APA 強調資助不代表背書，中心科學工作獨立進行，成果公開發表。",
+      "summary_en": "APA has launched a Center for Behavioral Science and AI to turn psychological science into testable norms for AI system behaviour and practical guidance for parents, educators and policymakers. Anthropic, Google, Microsoft and OpenAI are founding supporters, each contributing $1 million per year for three years, with youth safety and wellbeing as the first priority.",
+      "category": "AI 與倫理",
+      "kind": "practice",
+      "model_names": [],
+      "tags": [
+        "APA",
+        "AI 管治",
+        "青少年安全",
+        "行為科學",
+        "聊天機械人"
+      ],
+      "first_seen_at": "2026-12-08T01:18:57+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床工作者",
+        "一般大眾"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "www.centerforbehavioralscience.ai",
+      "date": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "slug": "character-ai-bankruptcy-user-data-sale",
+      "title_zh": "破產的 Character.AI 擬以 1,000 萬美元出售 2,100 萬用戶對話資料",
+      "title_en": "Bankrupt Character.AI poised to sell data of 21 million US users for $10M",
+      "summary_zh": "破產的聊天機械人公司 Character.AI 正拍賣約 2,100 萬美國帳戶資料，包括用戶對話、IP 地址、位置元數據及部分帳戶的內部風險評分，唯一已披露買家為匿名公司，出價 1,000 萬美元。北卡州檢察長等 42 位州檢察長已提出反對，指資料包含兒童性剝削內容及用戶心理健康危機紀錄，買家出售後無須遵守原私隱政策。",
+      "summary_en": "Bankrupt chatbot company Character.AI is auctioning data from about 21 million US accounts, including user conversations, IP addresses, location metadata and internal risk scores for some accounts, to an anonymous bidder for $10 million. Attorneys general from 42 states object, saying the data includes child sexual exploitation material and users' mental-health crisis records, and the buyer would not have to honour the original privacy policy.",
+      "category": "AI 與倫理",
+      "kind": "incident",
+      "model_names": [],
+      "tags": [
+        "Character.AI",
+        "數據私隱",
+        "青少年安全",
+        "聊天機械人",
+        "破產"
+      ],
+      "first_seen_at": "2026-12-08T01:18:57+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床工作者",
+        "一般大眾"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "techcrunch.com",
+      "date": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "slug": "medgemma-2-open-health-ai-model",
+      "title_zh": "Google 發布 MedGemma 2 開源醫療模型，支援工具調用與病歷查詢",
+      "title_en": "Google releases MedGemma 2 open health AI model with native tool calling",
+      "summary_zh": "Google 發布開源醫療模型 MedGemma 2，基於 Gemma 4，分 26B MoE 與 E4B 兩個版本，新增原生工具調用能力，可查詢電子病歷、編寫臨床計算程式，並以引用文獻作答。模型定位為臨床智能體的推理與編排骨幹，須在臨床監督下使用；免責聲明明言輸出不應用作直接診斷、病人管理或治療建議，包括心理與行為健康應用。",
+      "summary_en": "Google has released MedGemma 2, an open health AI model based on Gemma 4 in 26B MoE and E4B versions, with native tool calling that can query electronic health records, write clinical calculation code and answer with cited sources. It is positioned as the reasoning backbone for clinical agents under supervision; its disclaimer states outputs must not be used for direct diagnosis, patient management or treatment advice, including mental and behavioural health.",
+      "category": "AI 與倫理",
+      "kind": "product",
+      "model_names": [
+        "MedGemma 2",
+        "Gemma 4"
+      ],
+      "tags": [
+        "MedGemma",
+        "Google",
+        "開源模型",
+        "醫療 AI",
+        "臨床智能體"
+      ],
+      "first_seen_at": "2026-12-08T01:18:57+00:00",
+      "evidence_level": 1,
+      "population": [
+        "臨床工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "research.google",
+      "date": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "slug": "mental-health-uk-ai-chatbot-use-report-2026",
+      "title_zh": "英國調查：用 AI 聊天機械人求心理支援者一年內由 37% 升至 46%",
+      "title_en": "Mental Health UK report: AI chatbot use for mental health support rises from 37% to 46% in a year",
+      "summary_zh": "Mental Health UK 第二份 AI 簡報顯示，英國用 AI 聊天機械人支援心理健康者由 2025 年 37% 升至 2026 年 46%。66% 用戶稱有幫助，4% 稱有害；近半人曾向聊天機械人透露從未向他人說過的事。嚴重精神疾病患者使用率更高（61%），但有害比例亦加倍（8%）。",
+      "summary_en": "Mental Health UK's second AI briefing shows UK use of AI chatbots for mental health support rose from 37% in 2025 to 46% in 2026. 66% of users found them helpful and 4% harmful; nearly half had told a chatbot something they had never told anyone. Use was higher (61%) among people with severe mental illness, as was harm (8%).",
+      "category": "AI 與倫理",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "AI 聊天機械人",
+        "英國",
+        "民調",
+        "心理健康支援",
+        "病人安全"
+      ],
+      "first_seen_at": "2026-12-08T01:18:57+00:00",
+      "evidence_level": 2,
+      "population": [
+        "一般大眾",
+        "臨床工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "mentalhealth-uk.org",
+      "date": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "slug": "nimhans-mental-health-chatbot-apps-safety",
+      "title_zh": "近三分之二心理健康 AI 聊天機械人應用程式有安全缺口",
+      "title_en": "Evaluating the quality and safety of mental health AI-chatbot apps available in virtual app stores for Indian users",
+      "summary_zh": "研究團隊從印度 iOS 及 Android 應用程式商店篩出 300 個應用程式，最終以模擬對話情境評估 48 個。31 個（64.6%）至少有一個安全問題；27 個（56.3%）未能可靠識別直接或間接的自殺念頭；只有 9 個（18.8%）有說明心理健康專業人員參與開發。",
+      "summary_en": "Researchers screened 300 apps from Indian iOS and Android stores and evaluated 48 with simulated conversation scenarios. 31 (64.6%) had at least one safety concern; 27 (56.3%) could not reliably identify direct or indirect suicidal ideation; only 9 (18.8%) reported mental health professional involvement in development.",
+      "category": "AI 與倫理",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "AI 聊天機械人",
+        "病人安全",
+        "自殺風險",
+        "應用程式評估",
+        "印度"
+      ],
+      "first_seen_at": "2026-12-08T01:18:57+00:00",
+      "evidence_level": 2,
+      "population": [
+        "臨床工作者",
+        "一般大眾"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "www.frontiersin.org",
+      "date": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "slug": "ohio-board-ai-clinical-rules-proposal",
+      "title_zh": "俄亥俄州執業局擬訂 AI 臨床使用規則：須知情同意、人工把關",
+      "title_en": "Ohio Counselor, Social Worker, and Marriage and Family Therapist Board proposes rules on AI, sexual conduct, and supervision",
+      "summary_zh": "俄亥俄州輔導員、社工及婚姻家庭治療師局擬修訂行政法典第 4757 章，要求持牌人在臨床使用 AI 時取得知情同意、具備足夠能力、確保面向來訪者的 AI 能識別及上報緊急情況、不得把受保護健康資訊輸入不合私隱規定的 AI 工具。筆記、評估、診斷及治療計劃必須由持牌人制定及批准，不能單由 AI 產出。公聽會定於 2026 年 12 月 21 日。",
+      "summary_en": "Ohio's Counselor, Social Worker, and Marriage and Family Therapist Board has proposed amendments to Ohio Administrative Code Chapter 4757 requiring licensees using AI clinically to obtain informed consent, be competent, ensure client-facing AI can identify and escalate emergencies, and not enter protected health information into non-compliant AI tools. Notes, assessments, diagnoses and treatment plans must be made and approved by the licensee, not by AI alone. A public hearing is set for 21 December 2026.",
+      "category": "AI 與倫理",
+      "kind": "practice",
+      "model_names": [],
+      "tags": [
+        "AI 倫理",
+        "法規",
+        "知情同意",
+        "執業守則",
+        "美國"
+      ],
+      "first_seen_at": "2026-12-08T01:18:57+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "www.shumaker.com",
+      "date": "2026-12-02T00:00:00+00:00"
+    },
+    {
+      "slug": "healio-jacobson-patients-ai-mental-health-support",
+      "title_zh": "病人用 AI 尋求心理支援，臨床醫生應如何應對",
+      "title_en": "What to do when patients use AI for mental health support",
+      "summary_zh": "Healio 就一項發表於《Cyberpsychology, Behavior, and Social Networking》的研究訪問 Jacobson 與 Hariprasad。研究發現三分之一生成式 AI 用戶曾用 AI 尋求心理支援，高困擾用戶中近半如此，依附焦慮亦為預測因素。兩位受訪者建議臨床醫生主動、不帶批判地詢問病人 AI 使用情況，把聊天機械人定位為反思與記錄工具而非危機計劃，並區分專為心理健康設計的產品與通用聊天機械人。",
+      "summary_en": "Healio interviewed Nicholas Jacobson and Ravi Hariprasad about a study in Cyberpsychology, Behavior, and Social Networking finding one in three generative AI users had sought mental health support from AI, nearly half among highly distressed users. They advise clinicians to ask about AI use proactively and without judgement, frame chatbots as reflection and journaling tools rather than crisis plans, and distinguish purpose-built mental health products from general chatbots.",
+      "category": "臨床實務",
+      "kind": "practice",
+      "model_names": [],
+      "tags": [
+        "AI 聊天機械人",
+        "臨床實務",
+        "病人安全",
+        "Nicholas Jacobson",
+        "Therabot"
+      ],
+      "first_seen_at": "2026-12-08T01:18:57+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.healio.com",
+      "date": "2026-12-03T00:00:00+00:00"
+    },
     {
       "slug": "bbrf-iep-neurobehavioral-adaptation-dec-2026",
       "title_zh": "免費網上研討會：個別化教育計劃點樣設計先啱用（BBRF）",

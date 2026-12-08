@@ -1,0 +1,64 @@
+{
+  "title_zh": "以睡眠呼吸偵測抗抑鬱藥服用的非侵入式 AI 生物標記",
+  "title_en": "Non-invasive AI biomarker for detecting antidepressant exposure and supporting remote adherence monitoring",
+  "summary_zh": "MIT 團隊以 Transformer 模型分析單晚睡眠呼吸波形，偵測是否服用抗抑鬱藥。模型在 62,606 晚、20,013 人的六個數據集上達 AUROC 0.84，涵蓋 11 種抗抑鬱藥，具劑量反應，且在未見過的數據集上達 0.87。呼吸可由穿戴裝置或非接觸式無線感應器收集，目標是遙距、被動地監察服藥依從性。",
+  "summary_en": "An MIT team used a Transformer model to detect antidepressant use from a single night of sleep breathing waveforms. Validated on 62,606 nights from 20,013 people across six datasets, the biomarker reached AUROC 0.84 across 11 antidepressants, with dose response and 0.87 on an unseen dataset.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "回顧性多中心驗證研究，非隨機試驗；六個數據集、62,606 晚。",
+  "ethics_flags": [
+    "私隱",
+    "知情同意"
+  ],
+  "psych_concepts": [],
+  "caution": "回顧性研究，未能確立因果；只作輔助訊號，不能取代臨床判斷；涉及敏感健康資料的私隱問題。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "單晚呼吸已可分辨服藥與否，具劑量反應，縱向個案亦能追蹤開始、減量及停藥。",
+    "回顧性研究，服藥標籤來自紀錄及自述，未能確立因果；只提供二元判斷，未能分辨劑量及時機。",
+    "從睡房呼吸推斷敏感健康行為，涉及私隱問題，作者強調須經明確知情同意，只作輔助訊號。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "MIT",
+    "抗抑鬱藥",
+    "服藥依從性",
+    "睡眠呼吸",
+    "AI 生物標記",
+    "數碼心理健康"
+  ],
+  "population": [
+    "成人"
+  ],
+  "supervision_questions": [
+    "被動監察服藥依從性，會如何影響治療關係中的信任？",
+    "這類生物標記在臨床上應用前，還需要什麼驗證？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.nature.com/articles/s41551-026-01830-4",
+      "author_handle": "",
+      "author_name": "Ali Mirzazadeh、Dina Katabi 等（MIT CSAIL，Nature Biomedical Engineering）",
+      "title": "Non-invasive AI biomarker for detecting antidepressant exposure and supporting remote adherence monitoring",
+      "content": "MIT 團隊以 Transformer 模型分析單晚睡眠呼吸波形，偵測是否服用抗抑鬱藥。模型在 62,606 晚、20,013 人的六個數據集上達 AUROC 0.84，涵蓋 11 種抗抑鬱藥，具劑量反應，且在未見過的數據集上達 0.87。呼吸可由穿戴裝置或非接觸式無線感應器收集，目標是遙距、被動地監察服藥依從性。",
+      "posted_at": "2026-12-01T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-08T01:18:57+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "mit-sleep-breathing-antidepressant-biomarker",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "62,606 nights from 20,013 individuals"
+}

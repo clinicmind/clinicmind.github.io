@@ -1,0 +1,60 @@
+{
+  "title_zh": "兒童及青少年常見精神障礙的網上認知行為治療：系統綜述與統合分析",
+  "title_en": "Internet-based CBT for common mental disorders in children and adolescents: systematic review and meta-analysis of RCTs",
+  "summary_zh": "綜合 25 項隨機對照試驗、1,773 名 6 至 19 歲兒童及青少年，網上認知行為治療整體顯著減輕常見精神障礙症狀。有人導引的網上治療對焦慮及抑鬱均有效；無人導引的模式對抑鬱未達顯著效果。強迫症及創傷後壓力症的證據仍不足，只有各一項研究。",
+  "summary_en": "Across 25 RCTs with 1,773 children and adolescents aged 6–19, internet-based CBT significantly reduced symptoms of common mental disorders. Guided iCBT worked for both anxiety and depression, while unguided iCBT showed no significant effect on depression. Evidence for OCD and PTSD remains sparse.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 4,
+  "evidence_note": "系統綜述與統合分析，25 項隨機對照試驗、1,773 人。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "證據確定性低；無人導引模式不宜單獨取代有人跟進的治療。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "綜合 25 項隨機對照試驗、1,773 名 6–19 歲兒童及青少年，整體效應 SMD = −0.62。",
+    "有人導引的網上 CBT：抑鬱 SMD = −0.75、焦慮 SMD = −0.49。",
+    "無人導引模式對抑鬱未達顯著效果；強迫症及創傷後壓力症各只有一項研究。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "網上 CBT",
+    "兒童及青少年",
+    "焦慮",
+    "抑鬱",
+    "統合分析"
+  ],
+  "population": [
+    "兒童青少年"
+  ],
+  "supervision_questions": [
+    "在什麼情況下可以考慮把網上 CBT 作為輔助，而非取代面對面治療？",
+    "如何向家長解釋有人導引與無人導引網上治療的效果差異？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.nature.com/articles/s41398-026-04581-7",
+      "author_handle": "",
+      "author_name": "Liu 等（Translational Psychiatry）",
+      "title": "Internet-based cognitive behavioral therapy for common mental disorders in children and adolescents: a systematic review and meta-analysis of randomized controlled trials",
+      "content": "綜合 25 項隨機對照試驗、1,773 名 6 至 19 歲兒童及青少年，網上認知行為治療整體顯著減輕常見精神障礙症狀。有人導引的網上治療對焦慮及抑鬱均有效；無人導引的模式對抑鬱未達顯著效果。強迫症及創傷後壓力症的證據仍不足，只有各一項研究。",
+      "posted_at": "2026-11-27T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-08T01:18:57+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "icbt-children-adolescents-meta-analysis-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "iCBT significantly reduced symptoms"
+}

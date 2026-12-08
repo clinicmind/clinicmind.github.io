@@ -1,0 +1,62 @@
+{
+  "title_zh": "Google 發布 MedGemma 2 開源醫療模型，支援工具調用與病歷查詢",
+  "title_en": "Google releases MedGemma 2 open health AI model with native tool calling",
+  "summary_zh": "Google 發布開源醫療模型 MedGemma 2，基於 Gemma 4，分 26B MoE 與 E4B 兩個版本，新增原生工具調用能力，可查詢電子病歷、編寫臨床計算程式，並以引用文獻作答。模型定位為臨床智能體的推理與編排骨幹，須在臨床監督下使用；免責聲明明言輸出不應用作直接診斷、病人管理或治療建議，包括心理與行為健康應用。",
+  "summary_en": "Google has released MedGemma 2, an open health AI model based on Gemma 4 in 26B MoE and E4B versions, with native tool calling that can query electronic health records, write clinical calculation code and answer with cited sources. It is positioned as the reasoning backbone for clinical agents under supervision; its disclaimer states outputs must not be used for direct diagnosis, patient management or treatment advice, including mental and behavioural health.",
+  "category": "AI 與倫理",
+  "kind": "product",
+  "evidence_level": 1,
+  "evidence_note": "Google 官方發布；基準只公布相對 Gemma 4 的提升，未公布絕對分數。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "開源模型不等於可直接臨床使用；免責聲明排除心理健康直接應用。",
+  "verify_needed": true,
+  "verify_reason": "原頁未顯示發布日期，日期 2026-12-03 由 Google DeepMind 官方 X 帖及多家報道交叉確認。",
+  "brief_zh": [
+    "兩個版本：26B MoE（醫院伺服器）與 E4B（手機及離線工作站）。",
+    "工具調用、病歷查詢、臨床計算、引用出處為四大新能力。",
+    "基準測試僅公布相對 Gemma 4 的提升，未公布絕對分數；免責聲明明確排除直接臨床應用，包括心理健康。"
+  ],
+  "brief_en": [],
+  "model_names": [
+    "MedGemma 2",
+    "Gemma 4"
+  ],
+  "tags": [
+    "MedGemma",
+    "Google",
+    "開源模型",
+    "醫療 AI",
+    "臨床智能體"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "若機構考慮引入這類開源醫療模型，臨床人員應參與哪些把關？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "author_handle": "",
+      "author_name": "Fereshteh Mahvar、Maddie Traverse（Google Research）",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "content": "Google 發布開源醫療模型 MedGemma 2，基於 Gemma 4，分 26B MoE 與 E4B 兩個版本，新增原生工具調用能力，可查詢電子病歷、編寫臨床計算程式，並以引用文獻作答。模型定位為臨床智能體的推理與編排骨幹，須在臨床監督下使用；免責聲明明言輸出不應用作直接診斷、病人管理或治療建議，包括心理與行為健康應用。",
+      "posted_at": "2026-12-03T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-08T01:18:57+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "medgemma-2-open-health-ai-model",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "MedGemma 2 brings native tool calling"
+}

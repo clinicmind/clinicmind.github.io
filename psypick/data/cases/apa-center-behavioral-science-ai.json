@@ -1,0 +1,62 @@
+{
+  "title_zh": "美國心理學會成立行為科學與 AI 中心，四大 AI 公司任創始支持者",
+  "title_en": "APA launches Center for Behavioral Science and AI, backed by Anthropic, Google, Microsoft and OpenAI",
+  "summary_zh": "APA 宣布成立行為科學與 AI 中心，把心理科學轉化為可測試的 AI 系統行為規範，以及給家長、教育工作者、政策制定者的實務指引。Anthropic、Google、Microsoft、OpenAI 為創始支持者，各出資每年 100 萬美元、為期三年；首要工作是青少年安全與福祉，其後是 AI 與職場、AI 與老化。APA 強調資助不代表背書，中心科學工作獨立進行，成果公開發表。",
+  "summary_en": "APA has launched a Center for Behavioral Science and AI to turn psychological science into testable norms for AI system behaviour and practical guidance for parents, educators and policymakers. Anthropic, Google, Microsoft and OpenAI are founding supporters, each contributing $1 million per year for three years, with youth safety and wellbeing as the first priority.",
+  "category": "AI 與倫理",
+  "kind": "practice",
+  "evidence_level": 0,
+  "evidence_note": "APA 官方公告，非研究。",
+  "ethics_flags": [
+    "利益衝突"
+  ],
+  "psych_concepts": [],
+  "caution": "資助來自受規管對象，需留意獨立性；中心剛成立，實務指引尚未發布。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "四間 AI 公司各每年 100 萬美元、共三年資助 APA 新中心。",
+    "中心首要任務為青少年安全與福祉，其後為 AI 與職場、AI 與老齡化。",
+    "APA 強調資助不代表背書，中心科學工作獨立，成果公開。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "APA",
+    "AI 管治",
+    "青少年安全",
+    "行為科學",
+    "聊天機械人"
+  ],
+  "population": [
+    "臨床工作者",
+    "一般大眾"
+  ],
+  "supervision_questions": [
+    "當 AI 公司資助心理學會的研究中心，我們應如何評估其指引的可信度？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.centerforbehavioralscience.ai/apa-brings-psychological-science-to-the-decisions-shaping-ai",
+      "author_handle": "",
+      "author_name": "美國心理學會（APA）",
+      "title": "APA brings psychological science to the decisions shaping AI",
+      "content": "APA 宣布成立行為科學與 AI 中心，把心理科學轉化為可測試的 AI 系統行為規範，以及給家長、教育工作者、政策制定者的實務指引。Anthropic、Google、Microsoft、OpenAI 為創始支持者，各出資每年 100 萬美元、為期三年；首要工作是青少年安全與福祉，其後是 AI 與職場、AI 與老化。APA 強調資助不代表背書，中心科學工作獨立進行，成果公開發表。",
+      "posted_at": "2026-12-03T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-08T01:18:57+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "apa-center-behavioral-science-ai",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Preventing harm is the floor."
+}

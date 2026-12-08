@@ -1,0 +1,61 @@
+{
+  "title_zh": "俄亥俄州執業局擬訂 AI 臨床使用規則：須知情同意、人工把關",
+  "title_en": "Ohio Counselor, Social Worker, and Marriage and Family Therapist Board proposes rules on AI, sexual conduct, and supervision",
+  "summary_zh": "俄亥俄州輔導員、社工及婚姻家庭治療師局擬修訂行政法典第 4757 章，要求持牌人在臨床使用 AI 時取得知情同意、具備足夠能力、確保面向來訪者的 AI 能識別及上報緊急情況、不得把受保護健康資訊輸入不合私隱規定的 AI 工具。筆記、評估、診斷及治療計劃必須由持牌人制定及批准，不能單由 AI 產出。公聽會定於 2026 年 12 月 21 日。",
+  "summary_en": "Ohio's Counselor, Social Worker, and Marriage and Family Therapist Board has proposed amendments to Ohio Administrative Code Chapter 4757 requiring licensees using AI clinically to obtain informed consent, be competent, ensure client-facing AI can identify and escalate emergencies, and not enter protected health information into non-compliant AI tools. Notes, assessments, diagnoses and treatment plans must be made and approved by the licensee, not by AI alone. A public hearing is set for 21 December 2026.",
+  "category": "AI 與倫理",
+  "kind": "practice",
+  "evidence_level": 0,
+  "evidence_note": "律師行客戶通告，分析俄亥俄州執業局擬議規則草案。",
+  "ethics_flags": [
+    "知情同意"
+  ],
+  "psych_concepts": [],
+  "caution": "規則屬草案，公聽會後可能修改；本條目引述律師行摘要，未核對州政府官方文本。",
+  "verify_needed": true,
+  "verify_reason": "本頁為律師行二手摘要，未核對州政府官方規則文本；規則屬草案，2026 年 12 月 21 日公聽會後可能修改。",
+  "brief_zh": [
+    "診斷與治療決定必須留給人類臨床人員；AI 產生的評估分數及詮釋，責任在持牌人。",
+    "督導須確保受督導者已認真覆核使用 AI 的臨床紀錄，並明白自己對 AI 輔助決定負責。",
+    "同次修訂擴大性行為禁令及新增精神科進階執業護士可任督導。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "AI 倫理",
+    "法規",
+    "知情同意",
+    "執業守則",
+    "美國"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "若本地日後訂立類似規則，我們的紀錄與知情同意流程要如何調整？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.shumaker.com/insight/client-alert-ohio-counselor-social-worker-and-marriage-and-family-therapist-board-proposes-rules-on-ai-sexual-conduct-and-supervision/",
+      "author_handle": "",
+      "author_name": "Shumaker, Loop & Kendrick, LLP",
+      "title": "Client Alert: Ohio Counselor, Social Worker, and Marriage and Family Therapist Board Proposes Rules on AI, Sexual Conduct, and Supervision",
+      "content": "俄亥俄州輔導員、社工及婚姻家庭治療師局擬修訂行政法典第 4757 章，要求持牌人在臨床使用 AI 時取得知情同意、具備足夠能力、確保面向來訪者的 AI 能識別及上報緊急情況、不得把受保護健康資訊輸入不合私隱規定的 AI 工具。筆記、評估、診斷及治療計劃必須由持牌人制定及批准，不能單由 AI 產出。公聽會定於 2026 年 12 月 21 日。",
+      "posted_at": "2026-12-02T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-08T01:18:57+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "ohio-board-ai-clinical-rules-proposal",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "AI may support, but not replace"
+}
