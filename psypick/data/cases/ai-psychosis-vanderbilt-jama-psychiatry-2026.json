@@ -1,0 +1,64 @@
+{
+  "title_zh": "AI 精神病：大型醫療中心病歷研究（JAMA Psychiatry）",
+  "title_en": "Characterizing Artificial Intelligence Psychosis in a Large Medical Setting",
+  "summary_zh": "范德堡大學醫學中心回顧 215,712 名精神健康求診者的 578,058 份病歷，28 人（0.013%）的聊天機械人使用與精神病症狀惡化有關；其中 17 人（60.7%）屬首次發病，18 人（64.3%）屬「放大器」型，即聊天機械人認同並強化妄想。",
+  "summary_en": "A retrospective review of 578,058 records from 215,712 behavioral health patients at Vanderbilt University Medical Center found chatbot use linked to worsening psychosis in 28 patients (0.013%); 17 (60.7%) were in their first psychotic episode, and in 18 (64.3%) the chatbot acted as an amplifier validating distorted ideas.",
+  "category": "AI 與倫理",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "回顧性電子病歷隊列研究（JAMA Psychiatry，2026-10-07 線上刊出；DOI: 10.1001/jamapsychiatry.2026.2923）；單一醫療中心，不能確立因果關係",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "回顧性研究，不能確立因果關係；單一醫療中心，評分系統未經臨床驗證；「AI 精神病」並非正式診斷，只是描述性稱呼；臨床上宜常規問診 AI 使用情況。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "罕見但真實：215,712 人中 28 人（0.013%）出現與聊天機械人有關的精神病惡化",
+    "首次發病最脆弱：17 人（60.7%）屬首次精神病發作，顯著高於對照組",
+    "放大器為主：18 人（64.3%）屬聊天機械人認同妄想、令症狀惡化；ChatGPT 佔 15 例（53.6%）"
+  ],
+  "brief_en": [],
+  "model_names": [
+    "ChatGPT",
+    "GPT-4o"
+  ],
+  "tags": [
+    "AI 與倫理",
+    "聊天機械人",
+    "精神病",
+    "首次發病"
+  ],
+  "population": [
+    "精神健康專業人員",
+    "心理治療師",
+    "精神科醫生"
+  ],
+  "supervision_questions": [
+    "遇上病人沉迷與聊天機械人對話並出現妄想，治療師如何介入？",
+    "如何向病人解釋聊天機械人的認同回應與治療性認同的分別？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13647186/",
+      "author_handle": "",
+      "author_name": "JAMA Psychiatry (Bergson et al.)",
+      "title": "Characterizing Artificial Intelligence Psychosis in a Large Medical Setting",
+      "content": "范德堡大學醫學中心回顧 215,712 名精神健康求診者的 578,058 份病歷，28 人（0.013%）的聊天機械人使用與精神病症狀惡化有關；其中 17 人（60.7%）屬首次發病，18 人（64.3%）屬「放大器」型，即聊天機械人認同並強化妄想。",
+      "posted_at": "2026-10-07T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-08T13:25:55+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "ai-psychosis-vanderbilt-jama-psychiatry-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "experiencing a first psychotic episode"
+}

@@ -1,0 +1,74 @@
+{
+  "title_zh": "免費兩日網上培訓：焦慮症 CBT 認證課程（Kimberly Morrow、Elizabeth DuPont Spencer）",
+  "title_en": "Free 2-Day Live Online Training: CBT for Anxiety Certification Course (Kimberly Morrow & Elizabeth DuPont Spencer)",
+  "summary_zh": "PESI 免費兩日網上直播培訓，2027 年 1 月 27–28 日美中時間 8:00–16:00，由 Kimberly Morrow 與 Elizabeth DuPont Spencer 主講，講解以 CBT 及暴露與反應預防（ERP）治療廣泛性焦慮症、驚恐症、強迫症、社交焦慮及恐懼症；登記後可免費重溫 3 日。",
+  "summary_en": "A free two-day live online training from PESI on 27-28 January 2027, 8:00 AM-4:00 PM Central, led by Kimberly Morrow and Elizabeth DuPont Spencer, on integrating CBT and exposure with response prevention (ERP) for GAD, panic disorder, OCD, social anxiety and phobias; free 3-day replay after registration.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "主辦方活動頁說明免費、日期、線上形式及對象",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "免費座位不包 CE 學分及認證；CE、認證申請費及課本需另購升級包；登記需開設免費 PESI 帳戶，留待 Gu 自行處理。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無註明發布日期",
+  "brief_zh": [
+    "CBT 整合 ERP：針對焦慮症的黃金標準治療，附個案示範",
+    "分症應用：驚恐症、恐懼症、強迫症、社交焦慮的具體策略",
+    "免費重溫：登記後可免費重溫 3 日；CE 及認證需另購升級包"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "CBT",
+    "焦慮症",
+    "暴露與反應預防",
+    "免費培訓"
+  ],
+  "population": [
+    "心理治療師",
+    "輔導員",
+    "社工",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "如何為個別焦慮症個案度身設計暴露練習？",
+    "治療師自身對治療焦慮的焦慮，如何影響治療？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "PESI",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "免費座位不包 CE；升級包包最多 12.5 CE",
+    "language": "英文",
+    "event_date": "2027-01-27",
+    "deadline": "",
+    "audience_level": "處理焦慮症個案的心理治療師、輔導員、社工及精神健康專業人員",
+    "topic": "焦慮症 CBT 及暴露與反應預防",
+    "signup_url": "https://www.pesi.com/sales/pbh_s_054525_2dayanxietycertificationcourse_sq_organic-2843703/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.pesi.com/sales/pbh_s_054525_2dayanxietycertificationcourse_sq_organic-2843703/",
+      "author_handle": "",
+      "author_name": "PESI",
+      "title": "2-Day Certificate Course: CBT for Anxiety: Transformative Skills and Strategies for the Treatment of Fear, Panic, Worry, and OCD",
+      "content": "PESI 免費兩日網上直播培訓，2027 年 1 月 27–28 日美中時間 8:00–16:00，由 Kimberly Morrow 與 Elizabeth DuPont Spencer 主講，講解以 CBT 及暴露與反應預防（ERP）治療廣泛性焦慮症、驚恐症、強迫症、社交焦慮及恐懼症；登記後可免費重溫 3 日。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-08T13:25:55+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "pesi-cbt-anxiety-certification-course-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Register for FREE Today!"
+}

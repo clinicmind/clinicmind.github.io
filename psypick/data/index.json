@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:18:58+00:00",
+  "generated_at": "2026-12-08T13:25:56+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,128 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "therapy-with-heart-efft-intro-dec-2026",
+      "title_zh": "免費網上簡介：情緒聚焦家庭治療（EFFT）入門",
+      "title_en": "Free Introduction to Emotionally Focused Family Therapy (EFFT)",
+      "summary_zh": "Therapy With Heart 免費一小時網上簡介，2026 年 12 月 15 日亞利桑那時間 12:00–13:00（Zoom 直播；澳門 12 月 16 日 03:00–04:00），講解情緒聚焦家庭治療（EFFT）的依附理論基礎，適合治療師及研究生參加。",
+      "summary_en": "A free one-hour live Zoom introduction to Emotionally Focused Family Therapy (EFFT) on 15 December 2026, 12:00-1:00 p.m. Arizona time (03:00-04:00 Macau time, 16 December), covering the foundations of this attachment-based model for therapists and graduate students.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "EFT",
+        "情緒聚焦家庭治療",
+        "家庭治療",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-08T13:25:55+00:00",
+      "evidence_level": 1,
+      "population": [
+        "心理治療師",
+        "輔導員",
+        "研究生"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "therapywithheart.com",
+      "date": "2026-12-08T13:25:55+00:00",
+      "training": {
+        "provider": "Therapy With Heart",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "免費座位不包 CE",
+        "language": "英文",
+        "event_date": "2026-12-15",
+        "deadline": ""
+      },
+      "deadline_soon": true
+    },
+    {
+      "slug": "pesi-cbt-anxiety-certification-course-jan-2027",
+      "title_zh": "免費兩日網上培訓：焦慮症 CBT 認證課程（Kimberly Morrow、Elizabeth DuPont Spencer）",
+      "title_en": "Free 2-Day Live Online Training: CBT for Anxiety Certification Course (Kimberly Morrow & Elizabeth DuPont Spencer)",
+      "summary_zh": "PESI 免費兩日網上直播培訓，2027 年 1 月 27–28 日美中時間 8:00–16:00，由 Kimberly Morrow 與 Elizabeth DuPont Spencer 主講，講解以 CBT 及暴露與反應預防（ERP）治療廣泛性焦慮症、驚恐症、強迫症、社交焦慮及恐懼症；登記後可免費重溫 3 日。",
+      "summary_en": "A free two-day live online training from PESI on 27-28 January 2027, 8:00 AM-4:00 PM Central, led by Kimberly Morrow and Elizabeth DuPont Spencer, on integrating CBT and exposure with response prevention (ERP) for GAD, panic disorder, OCD, social anxiety and phobias; free 3-day replay after registration.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "CBT",
+        "焦慮症",
+        "暴露與反應預防",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-08T13:25:55+00:00",
+      "evidence_level": 1,
+      "population": [
+        "心理治療師",
+        "輔導員",
+        "社工",
+        "精神健康專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.pesi.com",
+      "date": "2026-12-08T13:25:55+00:00",
+      "training": {
+        "provider": "PESI",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "免費座位不包 CE；升級包包最多 12.5 CE",
+        "language": "英文",
+        "event_date": "2027-01-27",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "ai-psychosis-vanderbilt-jama-psychiatry-2026",
+      "title_zh": "AI 精神病：大型醫療中心病歷研究（JAMA Psychiatry）",
+      "title_en": "Characterizing Artificial Intelligence Psychosis in a Large Medical Setting",
+      "summary_zh": "范德堡大學醫學中心回顧 215,712 名精神健康求診者的 578,058 份病歷，28 人（0.013%）的聊天機械人使用與精神病症狀惡化有關；其中 17 人（60.7%）屬首次發病，18 人（64.3%）屬「放大器」型，即聊天機械人認同並強化妄想。",
+      "summary_en": "A retrospective review of 578,058 records from 215,712 behavioral health patients at Vanderbilt University Medical Center found chatbot use linked to worsening psychosis in 28 patients (0.013%); 17 (60.7%) were in their first psychotic episode, and in 18 (64.3%) the chatbot acted as an amplifier validating distorted ideas.",
+      "category": "AI 與倫理",
+      "kind": "research",
+      "model_names": [
+        "ChatGPT",
+        "GPT-4o"
+      ],
+      "tags": [
+        "AI 與倫理",
+        "聊天機械人",
+        "精神病",
+        "首次發病"
+      ],
+      "first_seen_at": "2026-12-08T13:25:55+00:00",
+      "evidence_level": 2,
+      "population": [
+        "精神健康專業人員",
+        "心理治療師",
+        "精神科醫生"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "pmc.ncbi.nlm.nih.gov",
+      "date": "2026-10-07T00:00:00+00:00"
+    },
     {
       "slug": "icbt-children-adolescents-meta-analysis-2026",
       "title_zh": "兒童及青少年常見精神障礙的網上認知行為治療：系統綜述與統合分析",
@@ -2069,7 +2191,13 @@
         "event_date": "2026-12-14",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": true,
+      "poster": {
+        "src": "posters/pesi-grief-treatment-toolbox-dec-2026.svg",
+        "alt": "免費培訓海報：啡色水獺攞筆記簿做治療師、奶白貓做個案，桌上有紙巾盒，標題「哀傷治療工具箱：六十多種介入方法」，12月14日線上直播",
+        "style": "playmobil",
+        "made": "2026-12-08"
+      }
     },
     {
       "slug": "heather-stang-grief-theory-real-world-support",
@@ -3053,7 +3181,13 @@
         "event_date": "2026-12-15",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": true,
+      "poster": {
+        "src": "posters/erp-ocd-catherine-pittman-dec-2026.svg",
+        "alt": "免費培訓海報：奶白貓行上三級樓梯、水獺攞筆記簿鼓勵，標題「ERP 治療 OCD：補返遺失的兩塊拼圖」，12月15日線上直播",
+        "style": "playmobil",
+        "made": "2026-12-08"
+      }
     },
     {
       "slug": "sensory-over-responsivity-children-anxiety-autism",
@@ -3213,7 +3347,13 @@
         "event_date": "2026-12-14",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": true,
+      "poster": {
+        "src": "posters/autism-irritability-aggression-greenblatt.svg",
+        "alt": "免費培訓海報：奶白貓睇食物圖書、水獺攞住一籃蔬果，標題「自閉症的易怒與攻擊行為」，12月15日線上直播",
+        "style": "playmobil",
+        "made": "2026-12-08"
+      }
     },
     {
       "slug": "divit-mindspace-therapists-emotional-compass-webinar",

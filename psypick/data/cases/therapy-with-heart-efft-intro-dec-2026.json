@@ -1,0 +1,73 @@
+{
+  "title_zh": "免費網上簡介：情緒聚焦家庭治療（EFFT）入門",
+  "title_en": "Free Introduction to Emotionally Focused Family Therapy (EFFT)",
+  "summary_zh": "Therapy With Heart 免費一小時網上簡介，2026 年 12 月 15 日亞利桑那時間 12:00–13:00（Zoom 直播；澳門 12 月 16 日 03:00–04:00），講解情緒聚焦家庭治療（EFFT）的依附理論基礎，適合治療師及研究生參加。",
+  "summary_en": "A free one-hour live Zoom introduction to Emotionally Focused Family Therapy (EFFT) on 15 December 2026, 12:00-1:00 p.m. Arizona time (03:00-04:00 Macau time, 16 December), covering the foundations of this attachment-based model for therapists and graduate students.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "主辦方活動頁說明免費、日期、線上形式及對象",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "報名以電郵聯絡主辦方（rachel@therapywithheart.com），非網上表格，留待 Gu 自行處理；免費座位不包 CE 學分；活動同時設現場場次，網上參加用 Zoom。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無註明發布日期",
+  "brief_zh": [
+    "EFFT 基礎：以依附理論理解家庭反覆衝突背後的情緒與需要",
+    "實務取向：協助治療師看懂僵局模式，支援家庭建立新連結方式",
+    "對象：對 EFFT 有興趣的治療師及研究生，Zoom 直播一小時"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "EFT",
+    "情緒聚焦家庭治療",
+    "家庭治療",
+    "免費培訓"
+  ],
+  "population": [
+    "心理治療師",
+    "輔導員",
+    "研究生"
+  ],
+  "supervision_questions": [
+    "EFFT 如何把依附理論由伴侶治療擴展到整個家庭系統？",
+    "面對家庭僵局時，如何分辨情緒背後的依附需要？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Therapy With Heart",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "免費座位不包 CE",
+    "language": "英文",
+    "event_date": "2026-12-15",
+    "deadline": "",
+    "audience_level": "治療師及研究生",
+    "topic": "情緒聚焦家庭治療（EFFT）入門",
+    "signup_url": "https://therapywithheart.com/event/free-introduction-to-emotionally-focused-family-therapy-efft/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://therapywithheart.com/event/free-introduction-to-emotionally-focused-family-therapy-efft/",
+      "author_handle": "",
+      "author_name": "Therapy With Heart",
+      "title": "Free Introduction to Emotionally Focused Family Therapy (EFFT)",
+      "content": "Therapy With Heart 免費一小時網上簡介，2026 年 12 月 15 日亞利桑那時間 12:00–13:00（Zoom 直播；澳門 12 月 16 日 03:00–04:00），講解情緒聚焦家庭治療（EFFT）的依附理論基礎，適合治療師及研究生參加。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-08T13:25:55+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "therapy-with-heart-efft-intro-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "free, one-hour introduction"
+}
