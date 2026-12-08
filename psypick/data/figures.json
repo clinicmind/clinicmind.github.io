@@ -3732,7 +3732,240 @@
    "checked": "2026-12-04",
    "tier": "A",
    "verify_needed": false
+  },
+  {
+   "person": "sam-altman",
+   "url": "https://www.unite.ai/sam-altman-expects-us-government-to-direct-ai-cryptography-research/",
+   "platform": "web",
+   "page_date": "2026-12-06",
+   "kind": "訪談",
+   "summary_zh": "Altman 在 a16z 訪談中表示，美國政府應主導 AI 驅動的密碼學研究，並訂立部署次序與驗證規則。他同時呼籲加快向後量子加密過渡，但強調目前並無即時危機。",
+   "quote_en": "set the plan and the rules of engagement",
+   "topics": [
+    "後量子加密",
+    "AI 自我改進限制",
+    "AI 安全"
+   ],
+   "evidence_quote": "set the plan and the rules of engagement",
+   "checked": "2026-12-08",
+   "tier": "B",
+   "verify_needed": false
+  },
+  {
+   "person": "dario-amodei",
+   "url": "https://www.businesstoday.in/technology/news/story/us-should-not-pause-ai-development-without-china-says-anthropic-ceo-what-he-wants-instead-571773-2026-12-08",
+   "platform": "web",
+   "page_date": "2026-12-07",
+   "kind": "貼文",
+   "summary_zh": "Amodei 在 X 發文重申，Anthropic 及美國 AI 業界不應單方面暫停，只有在包括中國在內的真正全球、可核查暫停下才應參與。他提出以監管、出口管制及實驗室保安等組合，爭取一至兩年安全研究時間。",
+   "quote_en": "Anthropic should not unilaterally pause",
+   "topics": [
+    "AI 暫停",
+    "AI 安全",
+    "中美 AI 競爭"
+   ],
+   "evidence_quote": "Anthropic should not unilaterally pause",
+   "checked": "2026-12-08",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "alexandr-wang",
+   "url": "https://www.iphoneincanada.ca/2026/12/07/meta-muse-apple-carplay/",
+   "platform": "web",
+   "page_date": "2026-12-07",
+   "kind": "產品發布",
+   "summary_zh": "Wang 宣布 Meta 的 Muse 已登陸 Apple CarPlay，駕駛者可透過車載螢幕以語音與助理對話。同日 Meta 亦把 Muse 擴展至歐盟。",
+   "quote_en": "Muse is live in Apple CarPlay",
+   "topics": [
+    "Muse",
+    "Apple CarPlay"
+   ],
+   "evidence_quote": "Muse is live in Apple CarPlay",
+   "checked": "2026-12-08",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "satya-nadella",
+   "url": "https://x.com/satyanadella/status/2129601701812592963",
+   "platform": "x",
+   "page_date": "2026-12-06",
+   "kind": "貼文",
+   "summary_zh": "微軟行政總裁 Nadella 在 X 發表長文〈The Two Frontiers of Intelligence〉，提出 AI 競賽有兩條戰線：建造更強模型，以及用智能創造經濟價值。他認為後者才是真正的戰場，企業應按任務價值配對智能水平，而非一味追求最強模型。",
+   "quote_en": "Intelligence is an input to economic growth, not a measure of it.",
+   "topics": [
+    "企業 AI",
+    "成本效益",
+    "AI 經濟學"
+   ],
+   "evidence_quote": "building a railroad to nowhere",
+   "checked": "2026-12-08",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "clement-delangue",
+   "url": "https://x.com/ClementDelangue/status/2129624519023469036",
+   "platform": "x",
+   "page_date": "2026-12-06",
+   "kind": "訪談",
+   "summary_zh": "Hugging Face 行政總裁 Delangue 接受 CBS《Face the Nation》訪問，談及 Anthropic 與 OpenAI 就互聯網加密弱點發出的警告、Nvidia 以 130 億美元收購 Hugging Face，以及他主張規管應針對具體應用場景而非底層技術，並呼籲強制披露智能體網絡攻擊。",
+   "quote_en": "You have to go close to the use cases to be able to regulate specifically for risks while not stiffening the whole domain, the whole ecosystem, and the whole growth of this new technology.",
+   "topics": [
+    "AI 規管",
+    "出口管制",
+    "Nvidia 收購"
+   ],
+   "evidence_quote": "I'm quite concerned. This is quite risky",
+   "checked": "2026-12-08",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "yann-lecun",
+   "url": "https://x.com/ylecun/status/2129760529937846775",
+   "platform": "x",
+   "page_date": "2026-12-07",
+   "kind": "貼文",
+   "summary_zh": "LeCun 批評長達 108 頁的 SAFE AI 法案會扼殺開源權重模型，因為法案要求發表模型前先取得聯邦機構許可、實驗室須為模型用途負無限期嚴格責任，連微調模型的用家亦被推定為建造前沿模型。",
+   "quote_en": "I haven't seen much discussion here about the 108-page SAFE AI Act. I'm not sure why. It would KILL open weight models.",
+   "topics": [
+    "開源模型",
+    "AI 法案",
+    "AI 規管"
+   ],
+   "evidence_quote": "It would KILL open weight models.",
+   "checked": "2026-12-08",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "fei-fei-li",
+   "url": "https://gamesbeat.com/ai-pioneer-fei-fei-li-says-she-is-drawn-to-amds-open-source-ecosystem/",
+   "platform": "web",
+   "page_date": "2026-12-08",
+   "kind": "訪談",
+   "summary_zh": "李飛飛在三藩市 Fortune Brainstorm AI 爐邊對談表示，加入 AMD 最吸引她的是對方擁抱開源與開放模型生態。她又談及世界模型如何補足語言模型，以及遞歸自我改進須以科學與務實態度治理，並預告 World Labs 網站翌日或有新公布。",
+   "quote_en": "If you look at the trajectory of a company like AMD, it really is going from a chip company to an AI platform company.",
+   "topics": [
+    "AMD",
+    "開源生態",
+    "世界模型"
+   ],
+   "evidence_quote": "I'm very excited about joining AMD",
+   "checked": "2026-12-08",
+   "tier": "B",
+   "verify_needed": false
+  },
+  {
+   "person": "nathan-lambert",
+   "url": "https://www.interconnects.ai/p/rsis-human-factors",
+   "platform": "web",
+   "page_date": "2026-12-07",
+   "kind": "文章",
+   "summary_zh": "Lambert 指出 AI 業界低估了人性因素：實驗室的組織結構與研究員的動機、競爭心態，比明星研究員或模型本身更能決定前沿競賽的勝負；以 AI 智能體推動遞歸自我改進，規模化時可能遇到與人類組織相同的瓶頸。",
+   "quote_en": "The AI industry has a blindspot for how crucial humans are to building the leading models.",
+   "topics": [
+    "recursive self-improvement",
+    "AI lab organization",
+    "AI safety"
+   ],
+   "evidence_quote": "The AI industry has a blindspot",
+   "checked": "2026-12-08",
+   "tier": "A",
+   "verify_needed": false
+  },
+  {
+   "person": "simon-willison",
+   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "platform": "web",
+   "page_date": "2026-12-07",
+   "kind": "產品發布",
+   "summary_zh": "Cohere 當日發布開源語音轉文字模型 Transcribe 2，Willison 用 Claude Opus 5.5 在手機上遙控開發了一個即時轉錄網頁工具，支援上傳音檔、咪高風錄音及即時轉錄，程式碼已公開。",
+   "quote_en": "I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.",
+   "topics": [
+    "speech-to-text",
+    "Claude Opus 5.5",
+    "open-weight models"
+   ],
+   "evidence_quote": "I had Claude Opus 5.5 help build",
+   "checked": "2026-12-08",
+   "tier": "A",
+   "verify_needed": false
+  },
+  {
+   "person": "esther-perel",
+   "url": "https://talkeasypod.com/esther-perel/",
+   "platform": "web",
+   "page_date": "2026-12-06",
+   "kind": "訪談",
+   "summary_zh": "Perel 在《Talk Easy》第 477 集受訪，談《Mating in Captivity》出版二十週年，討論現代單一伴侶制、信任重建、AI 伴侶，以及近五十年臨床工作令她堅持留守治療室的原因。",
+   "quote_en": "I continue practicing because I wholeheartedly believe that you have to stay close to the craft, otherwise you become a storyteller.",
+   "topics": [
+    "伴侶關係",
+    "信任重建",
+    "AI伴侶"
+   ],
+   "evidence_quote": "you have to stay close to the craft",
+   "checked": "2026-12-08",
+   "tier": "B",
+   "verify_needed": false
+  },
+  {
+   "person": "richard-schwartz",
+   "url": "https://product.soundstrue.com/the-spirituality-of-internal-family-systems/members/",
+   "platform": "web",
+   "page_date": "2026-12-07",
+   "kind": "產品發布",
+   "summary_zh": "Schwartz 推出新課程《The Spirituality of Internal Family Systems》，12 月 7 日開課，十節錄播課程加 12 月 16 日直播問答，首次深入分享 IFS 的靈性面向，包括自性、嚮導與代際負擔。課程為收費課程（297 美元）。",
+   "quote_en": "I have decided to share more about some surprising and life-changing phenomena that I've experienced with my clients (and in myself) while developing IFS.",
+   "topics": [
+    "IFS",
+    "靈性",
+    "自性"
+   ],
+   "evidence_quote": "Course Begins on December 7",
+   "checked": "2026-12-08",
+   "tier": "B",
+   "verify_needed": false
+  },
+  {
+   "person": "andrew-huberman",
+   "url": "https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon",
+   "platform": "web",
+   "page_date": "2026-12-07",
+   "kind": "訪談",
+   "summary_zh": "Huberman 訪問史丹福大學神經科學家 Vinod Menon，講解專注力背後的顯著性網絡與預設模式網絡，以及如何改善分心、提升深度專注與創造力。",
+   "quote_en": "Dr. Vinod Menon explains the brain networks behind attention, how they change in ADHD, and science-based tools to reduce distraction and improve deep focus.",
+   "topics": [
+    "專注力",
+    "預設模式網絡",
+    "創造力"
+   ],
+   "evidence_quote": "what underlies difficulty focusing",
+   "checked": "2026-12-08",
+   "tier": "A",
+   "verify_needed": false
+  },
+  {
+   "person": "laurie-santos",
+   "url": "https://www.pushkin.fm/podcasts/the-happiness-lab-with-dr-laurie-santos/why-owning-things-feels-different-in-a-digital-world-with-dr-carey-morewedge",
+   "platform": "web",
+   "page_date": "2026-12-07",
+   "kind": "訪談",
+   "summary_zh": "Santos 訪問波士頓大學教授 Carey Morewedge，談數碼時代「擁有」的意義如何改變，以及怎樣從已有的物品中獲得更多快樂；節日特輯第一集。",
+   "quote_en": "Dr. Laurie Santos speaks with Professor Carey Morewedge about the surprising ways our belongings shape our identities, how technology is changing what it means to own something, and what we can do to get more happiness out of the things already have.",
+   "topics": [
+    "快樂",
+    "擁有與物品",
+    "數碼時代"
+   ],
+   "evidence_quote": "our belongings shape our identities",
+   "checked": "2026-12-08",
+   "tier": "B",
+   "verify_needed": false
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-08"
 }
