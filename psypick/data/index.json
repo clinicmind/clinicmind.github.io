@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:26:17+00:00",
+  "generated_at": "2026-12-09T01:14:09+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,50 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "thinkers-cat-trauma-informed-jan-2027",
+      "title_zh": "免費視訊課程：CAT 臨床人本療法～創傷知情",
+      "title_en": "Free Webinar: CAT Clinical Humanistic Therapy - Trauma-Informed Practice",
+      "summary_zh": "學思傳承中心「練功系列」免費視訊課程，由黃龍杰臨床心理師講授 CAT 臨床人本療法的創傷知情應用：肩並肩的治療位置、雙腦同步視覺化，以及 3-6 樓模型的「情緒心電圖」簡式診斷。",
+      "summary_en": "A free one-hour video course from Thinkers (Taiwan): clinical psychologist Huang Lung-Chieh introduces trauma-informed CAT, including side-by-side positioning, dual-brain visual synchrony, and the 'emotional ECG' brief assessment based on the 3-6 floor model.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "創傷知情",
+        "人本療法",
+        "CAT",
+        "免費培訓",
+        "台灣"
+      ],
+      "first_seen_at": "2026-12-09T01:14:09+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床心理師",
+        "諮商心理師",
+        "輔導人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.thinkers.com.tw",
+      "date": "2026-12-09T01:14:09+00:00",
+      "training": {
+        "provider": "學思傳承中心",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "提供電子研習證明",
+        "language": "中文",
+        "event_date": "2027-01-22",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
     {
       "slug": "national-register-lead-like-psychologist-dec-2026",
       "title_zh": "免費網上研討會：心理師的領導課——臨床能力變影響力",

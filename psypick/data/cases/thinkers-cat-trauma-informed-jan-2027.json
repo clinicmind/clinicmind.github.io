@@ -1,0 +1,75 @@
+{
+  "title_zh": "免費視訊課程：CAT 臨床人本療法～創傷知情",
+  "title_en": "Free Webinar: CAT Clinical Humanistic Therapy - Trauma-Informed Practice",
+  "summary_zh": "學思傳承中心「練功系列」免費視訊課程，由黃龍杰臨床心理師講授 CAT 臨床人本療法的創傷知情應用：肩並肩的治療位置、雙腦同步視覺化，以及 3-6 樓模型的「情緒心電圖」簡式診斷。",
+  "summary_en": "A free one-hour video course from Thinkers (Taiwan): clinical psychologist Huang Lung-Chieh introduces trauma-informed CAT, including side-by-side positioning, dual-brain visual synchrony, and the 'emotional ECG' brief assessment based on the 3-6 floor model.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "講者臨床取向介紹課程，屬實務經驗分享，非療效證據。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "限額 300 人，當日以進入視訊會議室先後為準；須先加入主辦單位官方 LINE 索取視訊會議室網址，18:30 起開放進入。",
+  "verify_needed": true,
+  "verify_reason": "學思傳承中心官網未設此免費課程的獨立頁面（2026-12-09 站內搜尋核實）；活動資料據主辦單位官方宣傳核對，待官方頁面或 LINE 公告再核實。",
+  "brief_zh": [
+    "肩並肩而非面對面：讓當事人面對空牆／空椅，自由聯想、自我敘說",
+    "當事人作主，治療師輔助，確保其走在對的方向",
+    "雙腦同步：將當事人的心理／社會動力視覺化，雙方對齊共鳴",
+    "以 3-6 樓模型簡式診斷建立「情緒心電圖」，動態評估功能與病情"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "創傷知情",
+    "人本療法",
+    "CAT",
+    "免費培訓",
+    "台灣"
+  ],
+  "population": [
+    "臨床心理師",
+    "諮商心理師",
+    "輔導人員"
+  ],
+  "supervision_questions": [
+    "「肩並肩」的位置安排如何改變治療關係的權力動態？",
+    "把個案動力視覺化時，如何避免圖像取代個案自己的敘說？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "學思傳承中心",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "提供電子研習證明",
+    "language": "中文",
+    "event_date": "2027-01-22",
+    "deadline": "",
+    "audience_level": "心理師及助人專業人員",
+    "topic": "創傷知情／人本療法",
+    "signup_url": "https://lin.ee/9PPIJiZ"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.thinkers.com.tw/",
+      "author_handle": "",
+      "author_name": "學思傳承中心",
+      "title": "【視訊課程～練功系列】116.1.22 CAT臨床人本療法～創傷知情 黃龍杰臨床心理師 免費課程",
+      "content": "學思傳承中心「練功系列」免費視訊課程，由黃龍杰臨床心理師講授 CAT 臨床人本療法的創傷知情應用：肩並肩的治療位置、雙腦同步視覺化，以及 3-6 樓模型的「情緒心電圖」簡式診斷。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-09T01:14:09+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "thinkers-cat-trauma-informed-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "肩並肩，而非傳統的面對面"
+}
