@@ -1,0 +1,75 @@
+{
+  "title_zh": "免費網上研討會：舊智慧，新實踐——文學教臨床嘅事（APT）",
+  "title_en": "Old Wisdom, New Practice. What Plato, Shakespeare and Austen can teach today's clinicians.",
+  "summary_zh": "APT 免費一小時網上研討會，用柏拉圖、莎士比亞、歌德、珍·奧斯汀等文學作品，講提問、合作照顧、矛盾同第一印象嘅臨床啟示，並連結 CBT、DBT 及動機式晤談。",
+  "summary_en": "Free one-hour APT webinar using Plato, Shakespeare, Goethe, Jane Austen and others to draw clinical lessons on questioning, collaborative care, ambivalence and first impressions, linked to CBT, DBT and motivational interviewing.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "APT 活動頁說明免費、日期、線上形式；Zoom 報名連結喺活動頁 HTML 核實",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "講者姓名未見於活動頁，詳見報名頁；內容以文學例子為主，連結 CBT、DBT 及動機式晤談。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無標示發佈日期，亦無列明講者姓名；活動日期、免費、線上形式及報名連結已核實",
+  "brief_zh": [
+    "蘇格拉底、柏拉圖、亞里士多德：好提問由真正好奇出發",
+    "莎士比亞與歌德：合作照顧與矛盾嘅臨床啟示",
+    "珍·奧斯汀等人：第一印象與太完美配方嘅危險"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "臨床實務",
+    "文學與心理治療",
+    "CBT",
+    "DBT",
+    "動機式晤談"
+  ],
+  "population": [
+    "精神健康專業人員",
+    "臨床心理學家",
+    "心理治療師",
+    "輔導員"
+  ],
+  "supervision_questions": [
+    "你最近一次提問，係由真正好奇出發，定係已經預設咗答案？",
+    "有冇一個個案配方，係因為太完美而令你忽略咗其他可能？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Association for Psychological Therapies (APT)",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "未列明",
+    "language": "英文",
+    "event_date": "2026-12-23",
+    "deadline": "",
+    "audience_level": "精神健康專業人員、臨床工作者",
+    "topic": "文學與臨床實務、提問、合作照顧、第一印象",
+    "signup_url": "https://us02web.zoom.us/webinar/register/WN_5nu_2XrfQiidOL7GIQ8Crg"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.aptcanada.com/webinars/free-webinars-for-mental-health-professionals.html",
+      "author_handle": "",
+      "author_name": "Association for Psychological Therapies (APT)",
+      "title": "Old Wisdom, New Practice. What Plato, Shakespeare and Austen can teach today's clinicians.",
+      "content": "免費一小時網上研討會，用柏拉圖、莎士比亞、珍·奧斯汀等文學作品講臨床啟示。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-09T00:26:16+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "apt-old-wisdom-new-practice-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "in this free webinar, I'll give"
+}

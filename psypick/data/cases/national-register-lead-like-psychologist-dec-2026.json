@@ -1,0 +1,75 @@
+{
+  "title_zh": "免費網上研討會：心理師的領導課——臨床能力變影響力",
+  "title_en": "Lead Like a Psychologist: Turning Clinical Skills Into Leadership Impact",
+  "summary_zh": "National Register 免費一小時網上研討會，由 Tamara Lyn 博士及 J. Rick Day 博士主講，講解心理學家點樣將臨床訓練同專業身份轉化為團隊及機構領導力。",
+  "summary_en": "Free one-hour live webinar from the National Register and the Coalition of Psychology Practice Organizations on turning clinical training and professional identity into leadership practice, with Tamara Lyn and J. Rick Day.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "National Register 活動頁說明免費、日期、線上形式及報名連結",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "香港／澳門時間為凌晨 03:00–04:00；主辦方會同合作夥伴分享參加者資料。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無標示發佈日期；活動日期、免費、線上形式及報名連結已核實",
+  "brief_zh": [
+    "心理學家嘅臨床能力可以轉化為領導力",
+    "三項可轉移能力，各自對應唔同領導任務",
+    "喺 VUCA 環境下，用心理學框架做領導決定"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "領導力",
+    "專業發展",
+    "心理學家",
+    "VUCA"
+  ],
+  "population": [
+    "心理學家",
+    "臨床心理學家",
+    "輔導員",
+    "心理治療師",
+    "助人專業人員"
+  ],
+  "supervision_questions": [
+    "你嘅臨床能力入面，邊一項最可以直接用喺帶領團隊？",
+    "喺不確定環境下，你做領導決定時會用邊個心理學框架？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "National Register of Health Service Psychologists",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1 CE 學分",
+    "language": "英文",
+    "event_date": "2026-12-16",
+    "deadline": "",
+    "audience_level": "心理學家及助人專業人員",
+    "topic": "心理學家領導力、臨床能力轉化",
+    "signup_url": "https://ce.nationalregister.org/products/lead-like-a-psychologist-turning-clinical-skills-into-leadership-impact"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://ce.nationalregister.org/products/lead-like-a-psychologist-turning-clinical-skills-into-leadership-impact",
+      "author_handle": "",
+      "author_name": "National Register of Health Service Psychologists",
+      "title": "Lead Like a Psychologist: Turning Clinical Skills Into Leadership Impact",
+      "content": "免費一小時網上研討會，講解心理學家點樣將臨床訓練轉化為領導力。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-09T00:26:16+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "national-register-lead-like-psychologist-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Registration is open to all for $0"
+}

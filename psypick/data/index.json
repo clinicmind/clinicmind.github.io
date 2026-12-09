@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:25:56+00:00",
+  "generated_at": "2026-12-09T00:26:17+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,96 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "national-register-lead-like-psychologist-dec-2026",
+      "title_zh": "免費網上研討會：心理師的領導課——臨床能力變影響力",
+      "title_en": "Lead Like a Psychologist: Turning Clinical Skills Into Leadership Impact",
+      "summary_zh": "National Register 免費一小時網上研討會，由 Tamara Lyn 博士及 J. Rick Day 博士主講，講解心理學家點樣將臨床訓練同專業身份轉化為團隊及機構領導力。",
+      "summary_en": "Free one-hour live webinar from the National Register and the Coalition of Psychology Practice Organizations on turning clinical training and professional identity into leadership practice, with Tamara Lyn and J. Rick Day.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "領導力",
+        "專業發展",
+        "心理學家",
+        "VUCA"
+      ],
+      "first_seen_at": "2026-12-09T00:26:16+00:00",
+      "evidence_level": 1,
+      "population": [
+        "心理學家",
+        "臨床心理學家",
+        "輔導員",
+        "心理治療師",
+        "助人專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "ce.nationalregister.org",
+      "date": "2026-12-09T00:26:16+00:00",
+      "training": {
+        "provider": "National Register of Health Service Psychologists",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "1 CE 學分",
+        "language": "英文",
+        "event_date": "2026-12-16",
+        "deadline": ""
+      },
+      "deadline_soon": true
+    },
+    {
+      "slug": "apt-old-wisdom-new-practice-dec-2026",
+      "title_zh": "免費網上研討會：舊智慧，新實踐——文學教臨床嘅事（APT）",
+      "title_en": "Old Wisdom, New Practice. What Plato, Shakespeare and Austen can teach today's clinicians.",
+      "summary_zh": "APT 免費一小時網上研討會，用柏拉圖、莎士比亞、歌德、珍·奧斯汀等文學作品，講提問、合作照顧、矛盾同第一印象嘅臨床啟示，並連結 CBT、DBT 及動機式晤談。",
+      "summary_en": "Free one-hour APT webinar using Plato, Shakespeare, Goethe, Jane Austen and others to draw clinical lessons on questioning, collaborative care, ambivalence and first impressions, linked to CBT, DBT and motivational interviewing.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "臨床實務",
+        "文學與心理治療",
+        "CBT",
+        "DBT",
+        "動機式晤談"
+      ],
+      "first_seen_at": "2026-12-09T00:26:16+00:00",
+      "evidence_level": 1,
+      "population": [
+        "精神健康專業人員",
+        "臨床心理學家",
+        "心理治療師",
+        "輔導員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.aptcanada.com",
+      "date": "2026-12-09T00:26:16+00:00",
+      "training": {
+        "provider": "Association for Psychological Therapies (APT)",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "未列明",
+        "language": "英文",
+        "event_date": "2026-12-23",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
     {
       "slug": "therapy-with-heart-efft-intro-dec-2026",
       "title_zh": "免費網上簡介：情緒聚焦家庭治療（EFFT）入門",
@@ -741,7 +831,7 @@
         "event_date": "2026-12-16",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "couple-therapy-models-empirical-support-review-2026",
@@ -1038,7 +1128,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "www.reconnecteft.com",
       "date": "2026-12-04T01:15:07+00:00",
@@ -1052,7 +1142,7 @@
         "event_date": "2026-12-08",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "anna-freud-milburn-review-we-know-what-works",
@@ -2901,7 +2991,7 @@
         "event_date": "2026-12-16",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "ecare-lgbtq-affirming-care-dec-2026",
@@ -2977,7 +3067,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "sarahpeyton.com",
       "date": "2026-11-28T00:30:53+00:00",
@@ -2991,7 +3081,7 @@
         "event_date": "2026-12-08",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "dbt-skills-emdr-bpd-trauma-feasibility-rct",
@@ -4056,7 +4146,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "catalog.psychotherapynetworker.org",
       "date": "2026-11-24T00:00:00+00:00",
@@ -4070,7 +4160,7 @@
         "event_date": "2026-12-08",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "conversational-agents-for-depression-and-anxiety-meta-analys",
@@ -4240,7 +4330,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "webinar.ecarebehavioralinstitute.com",
       "date": "2026-11-24T00:30:00+00:00",
@@ -4254,7 +4344,7 @@
         "event_date": "2026-12-08",
         "deadline": ""
       },
-      "deadline_soon": true,
+      "deadline_soon": false,
       "poster": {
         "src": "posters/ecare-bipolar-overlap-masterclass.svg",
         "alt": "免費培訓海報：啡色水獺講解、奶白貓攞筆記簿聆聽，標題「躁鬱重疊診斷：分得清先治得準」，12月8日線上直播",
@@ -4687,7 +4777,7 @@
         "event_date": "2026-12-16 13:00（美國太平洋時間，約香港時間 12 月 17 日 05:00）",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "harborview-telebehavioral-health-professional-boundaries-webinar",
@@ -6772,7 +6862,7 @@
         "event_date": "2026-12-16",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "teenager-who-does-not-want-to-be-here-free-session-clinician",
