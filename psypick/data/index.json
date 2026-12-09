@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:14:09+00:00",
+  "generated_at": "2026-12-09T13:27:02+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,126 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "ethos-undue-influence-cults-dec-2026",
+      "title_zh": "免費網上培訓：拆解邪教的心理操控——招募、留人與創傷知情治療（12 月 17 日）",
+      "title_en": "Free Live Webinar: Undue Influence — Unpacking the Psychology of Cults",
+      "summary_zh": "Ethos Treatment 免費 1.5 小時 Zoom 直播培訓，2026 年 12 月 17 日美東時間 09:00–10:30（澳門 22:00–23:30），由 Douglas Stewart 講解邪教招募與留人的心理機制、辨別高投入團體的框架，以及對前成員的創傷知情治療與倫理篩查。免費參加，1.5 CE 學分。",
+      "summary_en": "A free 90-minute live Zoom webinar on 17 December 2026, 9:00-10:30 a.m. EST (22:00-23:30 Macau time), with Douglas Stewart, MS, LPC, on the psychology of cult recruitment, indoctrination and retention, frameworks for distinguishing cultic groups from other high-commitment organizations, and trauma-informed treatment for former members. Free; 1.5 CE credit hours.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "邪教心理",
+        "強制影響",
+        "創傷知情治療",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-09T13:27:02+00:00",
+      "evidence_level": 1,
+      "population": [
+        "心理治療師",
+        "輔導員",
+        "社工"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "ethos-treatment.ce-go.com",
+      "date": "2026-12-09T13:27:02+00:00",
+      "training": {
+        "provider": "Ethos Treatment（CE Learning Systems）",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "1.5 CE（只限直播）",
+        "language": "英文",
+        "event_date": "2026-12-17",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "dbt-central-foundations-free-course",
+      "title_zh": "免費自學課程：DBT 基礎入門（四節、六小時，心理健康專業人員）",
+      "title_en": "Free DBT Foundations Course for Clinicians (DBT Central)",
+      "summary_zh": "DBT Central 免費自學課程，四節共六小時錄影教學，附四週學習指引，完成可獲 6 CPD 時數，適合心理學家、社工、精神健康護士、職業治療師及輔導員，隨時開始；課程只作入門，不等同具備獨立提供完整 DBT 的能力。",
+      "summary_en": "A free self-paced DBT introduction from DBT Central: four sessions, six hours of recorded teaching with a four-week guide, 6 CPD hours on completion, for psychologists, social workers, mental health nurses, OTs and counsellors. Start any time; an introductory course that does not establish independent competence to deliver comprehensive DBT.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "DBT",
+        "辯證行為治療",
+        "免費培訓",
+        "自學課程"
+      ],
+      "first_seen_at": "2026-12-09T13:27:02+00:00",
+      "evidence_level": 1,
+      "population": [
+        "心理治療師",
+        "輔導員",
+        "社工",
+        "精神健康護士",
+        "職業治療師"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.dbtcentral.com",
+      "date": "2026-12-09T13:27:02+00:00",
+      "training": {
+        "provider": "DBT Central",
+        "format": "線上自學（錄影）",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "6 CPD 時數",
+        "language": "英文",
+        "event_date": "隨選",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "matching-psychotherapy-to-narratives-depression-rct",
+      "title_zh": "敘事配對心理治療：抑鬱症隨機試驗的概念驗證分析（《Psychotherapy》）",
+      "title_en": "Matching Psychotherapy to Patients' Narratives in Depression: A Proof-of-Concept Analysis of a Randomized Trial",
+      "summary_zh": "《Psychotherapy》2026 年 12 月 3 日網上首發研究：以 99 名重度抑鬱症成人的隨機試驗數據，檢視病人患病敘事與治療取向是否吻合。敘事分類分為配合 CBT、短期精神動力治療或存在主義觀點三類；接受敘事吻合治療的病人改善較大，貝克抑鬱量表效應值 d = .87，工作與社會適應量表 d = .90。作者指結果屬初步支持，仍需前瞻研究驗證。",
+      "summary_en": "Published online 3 December 2026 in Psychotherapy (APA): a proof-of-concept analysis of RCT data from 99 adults with major depressive disorder, testing whether matching psychotherapy to patients' illness narratives improves outcomes. Narratives were classified post hoc into CBT-, short-term psychodynamic- or existential-aligned categories; narrative-congruent therapy showed greater improvement (BDI-II d = .87; WSAS d = .90). Authors call the findings preliminary support, requiring prospective validation.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "個人化治療",
+        "敘事",
+        "抑鬱症",
+        "存在主義",
+        "隨機試驗"
+      ],
+      "first_seen_at": "2026-12-09T13:27:02+00:00",
+      "evidence_level": 3,
+      "population": [
+        "成人抑鬱症患者",
+        "心理治療師"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "pubmed.ncbi.nlm.nih.gov",
+      "date": "2026-12-03T00:00:00+00:00"
+    },
     {
       "slug": "thinkers-cat-trauma-informed-jan-2027",
       "title_zh": "免費視訊課程：CAT 臨床人本療法～創傷知情",

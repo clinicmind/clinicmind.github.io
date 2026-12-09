@@ -1,0 +1,61 @@
+{
+  "title_zh": "敘事配對心理治療：抑鬱症隨機試驗的概念驗證分析（《Psychotherapy》）",
+  "title_en": "Matching Psychotherapy to Patients' Narratives in Depression: A Proof-of-Concept Analysis of a Randomized Trial",
+  "summary_zh": "《Psychotherapy》2026 年 12 月 3 日網上首發研究：以 99 名重度抑鬱症成人的隨機試驗數據，檢視病人患病敘事與治療取向是否吻合。敘事分類分為配合 CBT、短期精神動力治療或存在主義觀點三類；接受敘事吻合治療的病人改善較大，貝克抑鬱量表效應值 d = .87，工作與社會適應量表 d = .90。作者指結果屬初步支持，仍需前瞻研究驗證。",
+  "summary_en": "Published online 3 December 2026 in Psychotherapy (APA): a proof-of-concept analysis of RCT data from 99 adults with major depressive disorder, testing whether matching psychotherapy to patients' illness narratives improves outcomes. Narratives were classified post hoc into CBT-, short-term psychodynamic- or existential-aligned categories; narrative-congruent therapy showed greater improvement (BDI-II d = .87; WSAS d = .90). Authors call the findings preliminary support, requiring prospective validation.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "隨機試驗數據的事後分析（n=99）；敘事分類屬事後劃分，樣本細，作者指明需前瞻研究驗證",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "事後分析，非預先設計的分派研究；樣本只有 99 人，單一試驗數據；存在主義敘事組結果未分勝負，不宜據此選擇治療。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "99 名重度抑鬱症成人 RCT 數據：CBT 對短期精神動力治療",
+    "敘事分類評分者間信度高（Fleiss κ = .81）；敘事吻合組改善較大（BDI-II d = .87、WSAS d = .90）",
+    "存在主義敘事組在兩種治療中改善相若；屬概念驗證，尚未證明按敘事分派治療可改善結果"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "個人化治療",
+    "敘事",
+    "抑鬱症",
+    "存在主義",
+    "隨機試驗"
+  ],
+  "population": [
+    "成人抑鬱症患者",
+    "心理治療師"
+  ],
+  "supervision_questions": [
+    "敘事吻合的效應是否反映治療關係質素，而非敘事分類本身？",
+    "如何在初次評估中可靠地辨識病人的患病敘事？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130729/",
+      "author_handle": "",
+      "author_name": "Malkomsen 等／Psychotherapy（APA）",
+      "title": "Matching psychotherapy to patients' narratives in depression: A proof-of-concept analysis of a randomized trial",
+      "content": "《Psychotherapy》2026 年 12 月 3 日網上首發研究：以 99 名重度抑鬱症成人的隨機試驗數據，檢視病人患病敘事與治療取向是否吻合。敘事分類分為配合 CBT、短期精神動力治療或存在主義觀點三類；接受敘事吻合治療的病人改善較大，貝克抑鬱量表效應值 d = .87，工作與社會適應量表 d = .90。作者指結果屬初步支持，仍需前瞻研究驗證。",
+      "posted_at": "2026-12-03T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-09T13:27:02+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "matching-psychotherapy-to-narratives-depression-rct",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Prospective studies are needed"
+}

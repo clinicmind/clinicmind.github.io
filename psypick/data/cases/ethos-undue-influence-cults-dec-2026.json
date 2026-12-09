@@ -1,0 +1,73 @@
+{
+  "title_zh": "免費網上培訓：拆解邪教的心理操控——招募、留人與創傷知情治療（12 月 17 日）",
+  "title_en": "Free Live Webinar: Undue Influence — Unpacking the Psychology of Cults",
+  "summary_zh": "Ethos Treatment 免費 1.5 小時 Zoom 直播培訓，2026 年 12 月 17 日美東時間 09:00–10:30（澳門 22:00–23:30），由 Douglas Stewart 講解邪教招募與留人的心理機制、辨別高投入團體的框架，以及對前成員的創傷知情治療與倫理篩查。免費參加，1.5 CE 學分。",
+  "summary_en": "A free 90-minute live Zoom webinar on 17 December 2026, 9:00-10:30 a.m. EST (22:00-23:30 Macau time), with Douglas Stewart, MS, LPC, on the psychology of cult recruitment, indoctrination and retention, frameworks for distinguishing cultic groups from other high-commitment organizations, and trauma-informed treatment for former members. Free; 1.5 CE credit hours.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "主辦方活動頁說明免費、日期、線上形式、CE 學分及對象",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "報名需經 CE-Go 平台，表格是否只需姓名加電郵未核實，留待 Gu 自行處理；CE 學分只限直播參加，錄影不設學分。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無註明發布日期",
+  "brief_zh": [
+    "邪教招募機制：強制影響、社會認同、身份操控，以及 BITE 模型與思想改造準則",
+    "分辨邪教團體與其他高投入組織；探討對前成員的心理與關係影響",
+    "創傷知情治療取向：羞恥、認知失調、重返社會；篩查時的倫理考慮"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "邪教心理",
+    "強制影響",
+    "創傷知情治療",
+    "免費培訓"
+  ],
+  "population": [
+    "心理治療師",
+    "輔導員",
+    "社工"
+  ],
+  "supervision_questions": [
+    "如何分辨高投入團體與邪教團體，避免過度標籤求助者的信仰群體？",
+    "前成員常見的身份瓦解與家庭疏離，治療上如何排序處理？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Ethos Treatment（CE Learning Systems）",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1.5 CE（只限直播）",
+    "language": "英文",
+    "event_date": "2026-12-17",
+    "deadline": "",
+    "audience_level": "心理健康專業人員",
+    "topic": "邪教心理操控與創傷知情治療",
+    "signup_url": "https://ethos-treatment.ce-go.com/undue-influence-unpacking-the-psychology-of-cults-21-10-2026-664"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://ethos-treatment.ce-go.com/undue-influence-unpacking-the-psychology-of-cults-21-10-2026-664",
+      "author_handle": "",
+      "author_name": "Ethos Treatment / CE Learning Systems",
+      "title": "Undue Influence: Unpacking the Psychology of Cults",
+      "content": "Ethos Treatment 免費 1.5 小時 Zoom 直播培訓，2026 年 12 月 17 日美東時間 09:00–10:30（澳門 22:00–23:30），由 Douglas Stewart 講解邪教招募與留人的心理機制、辨別高投入團體的框架，以及對前成員的創傷知情治療與倫理篩查。免費參加，1.5 CE 學分。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-09T13:27:02+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "ethos-undue-influence-cults-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "1.5 CE credit hours"
+}

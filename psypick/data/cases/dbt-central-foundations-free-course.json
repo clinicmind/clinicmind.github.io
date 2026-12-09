@@ -1,0 +1,75 @@
+{
+  "title_zh": "免費自學課程：DBT 基礎入門（四節、六小時，心理健康專業人員）",
+  "title_en": "Free DBT Foundations Course for Clinicians (DBT Central)",
+  "summary_zh": "DBT Central 免費自學課程，四節共六小時錄影教學，附四週學習指引，完成可獲 6 CPD 時數，適合心理學家、社工、精神健康護士、職業治療師及輔導員，隨時開始；課程只作入門，不等同具備獨立提供完整 DBT 的能力。",
+  "summary_en": "A free self-paced DBT introduction from DBT Central: four sessions, six hours of recorded teaching with a four-week guide, 6 CPD hours on completion, for psychologists, social workers, mental health nurses, OTs and counsellors. Start any time; an introductory course that does not establish independent competence to deliver comprehensive DBT.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "主辦方課程頁說明免費、自學形式、時數及對象",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "報名需用網站表格（需啟用 JavaScript），課程設學習平台帳戶，留待 Gu 自行處理；免費課程不包進階工作坊（DBT Essentials 2027 年 2 月為收費項目）。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無註明發布日期",
+  "brief_zh": [
+    "四節自學課：標準 DBT 概覽與個案概念化、成人 DBT 技能小組、個別治療中提升動機（兩節）",
+    "六小時錄影教學，附四週學習指引，完成可獲 6 CPD 時數",
+    "課程只作入門，不等同具備獨立提供完整 DBT 的能力"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "辯證行為治療",
+    "免費培訓",
+    "自學課程"
+  ],
+  "population": [
+    "心理治療師",
+    "輔導員",
+    "社工",
+    "精神健康護士",
+    "職業治療師"
+  ],
+  "supervision_questions": [
+    "入門課之後，臨床上如何判斷自己是否已準備好在督導下嘗試 DBT 技巧？",
+    "DBT 模式與技能教學如何連成一體，而非零散技巧的集合？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "DBT Central",
+    "format": "線上自學（錄影）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "6 CPD 時數",
+    "language": "英文",
+    "event_date": "隨選",
+    "deadline": "",
+    "audience_level": "心理健康專業人員",
+    "topic": "DBT 基礎入門",
+    "signup_url": "https://www.dbtcentral.com/foundations"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.dbtcentral.com/foundations",
+      "author_handle": "",
+      "author_name": "DBT Central",
+      "title": "Free DBT Foundations Course for Clinicians | DBT Central",
+      "content": "DBT Central 免費自學課程，四節共六小時錄影教學，附四週學習指引，完成可獲 6 CPD 時數，適合心理學家、社工、精神健康護士、職業治療師及輔導員，隨時開始；課程只作入門，不等同具備獨立提供完整 DBT 的能力。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-09T13:27:02+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "dbt-central-foundations-free-course",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "DBT Foundations. Four sessions. Free."
+}
