@@ -1,0 +1,76 @@
+{
+  "title_zh": "免費線上培訓：認識與治療廣泛性焦慮症（Mia Nuñez）",
+  "title_en": "Free Live Webinar: Recognizing and Treating Generalized Anxiety Disorder (Mia Nuñez)",
+  "summary_zh": "NOCD Academy 免費 2 小時線上直播，2027 年 1 月 20 日美西時間 9:00–11:00（港澳 1 月 21 日凌晨 1:00–3:00），由 Mia Nuñez 博士主講：廣泛性焦慮症（GAD）辨識、評估工具、CBT 模型與行為介入，包括反芻、不確定性不耐受、安全行為與暴露階梯。完成可獲 2 CE 學分。",
+  "summary_en": "A free 2-hour live webinar from NOCD Academy on 20 January 2027, 9:00-11:00am PT (1:00-3:00am Macau time on 21 January), led by Mia Nuñez, PhD, on recognizing generalized anxiety disorder, assessment tools, the CBT model and behavioural interventions including rumination, intolerance of uncertainty, safety behaviours and exposure hierarchies. 2 CE credits available.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓課程介紹，非研究證據；講者為 NOCD 員工，已申報財務利益關係。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "講者受僱於主辦方 NOCD（頁面已申報）；CE 學分是否獲本地認可須自行查證。報名需開帳戶設密碼，留待 Gu 處理。",
+  "verify_needed": true,
+  "verify_reason": "來源頁無標示發佈日期；活動日期、免費、線上形式及報名方式已核實",
+  "brief_zh": [
+    "2027 年 1 月 20 日美西 9:00–11:00 線上直播（港澳 1 月 21 日 01:00–03:00），免費，2 CE 學分",
+    "內容：GAD 特徵與鑑別、專門評估工具、CBT 模型、行為介入與暴露階梯",
+    "對象：心理學家、社工、輔導員、婚姻家庭治療師及其他精神健康專業人員（入門程度）",
+    "報名須開 NOCD Academy 帳戶；全程出席者錄影通常於活動後 10 日內提供，教材可看 60 日"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "廣泛性焦慮症",
+    "GAD",
+    "CBT",
+    "焦慮",
+    "免費培訓"
+  ],
+  "population": [
+    "心理學家",
+    "輔導員",
+    "社工",
+    "婚姻家庭治療師"
+  ],
+  "supervision_questions": [
+    "個案的擔憂是 GAD 還是其他焦慮障礙的表現？用甚麼工具追蹤？",
+    "安全行為如何維持個案的不確定性不耐受？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "NOCD Academy",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "2 CE 學分",
+    "language": "英文",
+    "event_date": "2027-01-20",
+    "deadline": "",
+    "audience_level": "心理學家、社工、輔導員、婚姻家庭治療師及其他精神健康專業人員（入門）",
+    "topic": "廣泛性焦慮症的辨識、評估與 CBT 治療",
+    "signup_url": "https://www.nocdacademy.com/courses/recognizing-and-treating-generalized-anxiety-disorder-jan"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.nocdacademy.com/courses/recognizing-and-treating-generalized-anxiety-disorder-jan",
+      "author_handle": "",
+      "author_name": "NOCD Academy",
+      "title": "Recognizing and Treating Generalized Anxiety Disorder",
+      "content": "免費 2 小時 GAD 線上培訓，含 2 CE 學分。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-10T13:23:16+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "nocd-generalized-anxiety-disorder-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Live, interactive webinar"
+}

@@ -1,0 +1,76 @@
+{
+  "title_zh": "免費線上工作坊：精神病性歷程個案的個人中心治療（Mathias Dekeyser）",
+  "title_en": "Free Online Workshop: Person-Centered Therapy for Clients in Psychotic Process (Mathias Dekeyser)",
+  "summary_zh": "Pre-Therapy International Network 免費 3 小時線上體驗工作坊，2027 年 1 月 8 日中歐時間 10:00–13:00（港澳 17:00–20:00），由 Mathias Dekeyser 主持：以 Rogers、Gendlin、Prouty 的理論理解精神病性歷程，練習核心態度與接觸反映（contact reflections），連結復元導向與創傷知情照顧。",
+  "summary_en": "A free 3-hour online experiential workshop hosted by the Pre-Therapy International Network on 8 January 2027, 10:00-13:00 CET (17:00-20:00 Macau time), led by Mathias Dekeyser, on person-centered therapy and Pre-Therapy contact work with clients in psychotic process, drawing on Rogers, Gendlin and Prouty.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "體驗式培訓工作坊，非研究證據；內容屬個人中心／存在主義取向實務訓練。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "主辦方建議以簽署或捐款支持 Avaaz 作自願回饋，非收費。工作坊屬體驗性質，處理精神病性個案仍須配合醫療與風險評估。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "2027 年 1 月 8 日中歐時間 10:00–13:00 Zoom 線上舉行（港澳 17:00–20:00），免費",
+    "內容：精神病性歷程的人際動力、治療師偏見與迴避、核心態度與接觸反映練習",
+    "形式：理論、體驗探索、雙人練習與小組討論，非單向講課",
+    "對象：心理治療師、輔導員、實習生及其他精神健康專業人員"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "個人中心治療",
+    "Pre-Therapy",
+    "精神病",
+    "存在主義",
+    "免費培訓"
+  ],
+  "population": [
+    "心理治療師",
+    "輔導員",
+    "實習生",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "我對聽見聲音的個案有何恐懼或偏見，如何影響接觸？",
+    "接觸反映與一般同理反映在心理接觸受損時有何不同？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Pre-Therapy International Network",
+    "format": "線上直播（Zoom）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "無",
+    "language": "英文",
+    "event_date": "2027-01-08",
+    "deadline": "",
+    "audience_level": "心理治療師、輔導員、實習生及其他精神健康專業人員",
+    "topic": "精神病性歷程個案的個人中心治療與 Pre-Therapy 接觸工作",
+    "signup_url": "https://us06web.zoom.us/meeting/register/uId3p7VtSRWrtAu5pLYe6A"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.pce-world.org/events/community-events/experiential-crash-course-person-centered-therapy-for-clients-in-psychotic-process.html",
+      "author_handle": "",
+      "author_name": "PCE World / Pre-Therapy International Network",
+      "title": "Experiential Crash Course: Person-Centered Therapy for Clients in Psychotic Process",
+      "content": "免費 3 小時個人中心治療線上體驗工作坊。",
+      "posted_at": "2026-12-02T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-10T13:23:16+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "pce-person-centered-psychotic-process-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Cost: Free of charge."
+}

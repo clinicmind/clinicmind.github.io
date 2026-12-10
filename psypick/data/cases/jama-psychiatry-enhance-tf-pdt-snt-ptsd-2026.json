@@ -1,0 +1,63 @@
+{
+  "title_zh": "ENHANCE RCT：創傷聚焦心理動力治療對童年虐待相關 PTSD 不劣於 STAIR 敘事治療",
+  "title_en": "ENHANCE RCT: Trauma-Focused Psychodynamic Therapy Noninferior to STAIR Narrative Therapy for PTSD Related to Childhood Maltreatment",
+  "summary_zh": "JAMA Psychiatry 2026 年 12 月 9 日刊出 ENHANCE 隨機試驗：德國 5 個大學城市、363 名童年虐待相關 PTSD 成人隨機分派，341 人納入分析。創傷聚焦心理動力治療（TF-PDT）與 STAIR 敘事治療（SNT）各最多 24 節，兩者均優於最少關注等候名單（d = −1.18）；治療後 CAPS-5 組間差 −0.05 分，TF-PDT 達非劣效標準。反應率 SNT 39%、TF-PDT 42%；緩解率 26% 對 24%。",
+  "summary_en": "The ENHANCE randomized trial in JAMA Psychiatry (9 December 2026) randomized 363 adults with PTSD related to childhood maltreatment across 5 German university cities; 341 were analyzed. Trauma-focused psychodynamic therapy (TF-PDT) and STAIR Narrative Therapy (SNT), up to 24 sessions each, both beat minimal-attention waiting list (d = -1.18); the posttreatment CAPS-5 difference was -0.05 points, meeting noninferiority for TF-PDT. Response rates were 39% (SNT) and 42% (TF-PDT); remission 26% vs 24%.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "多中心隨機、觀察者盲法非劣效試驗，預先註冊（DRKS00021142），刊於 JAMA Psychiatry。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "非劣效設計證明 TF-PDT 不差於 SNT 多於預設界值，不等於優於 SNT。樣本為德國大學城市成人，6 及 12 個月追蹤結果尚未刊出；作者指需進一步研究確認。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "363 人隨機分派、341 人分析（平均年齡 38.49 歲）；TF-PDT 與 SNT 各最多 24 節／24 週",
+    "兩種治療均優於等候名單，效應量相同（d = −1.18，P < .001）",
+    "治療後 CAPS-5 組間差 −0.05 分（97.5% CI −3.83 至 3.72），TF-PDT 非劣效成立",
+    "反應率 SNT 39%（55/140）、TF-PDT 42%（57/135）；緩解率 26% 對 24%"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "PTSD",
+    "童年虐待",
+    "心理動力治療",
+    "STAIR",
+    "隨機試驗"
+  ],
+  "population": [
+    "成人",
+    "PTSD 個案",
+    "創傷治療師"
+  ],
+  "supervision_questions": [
+    "個案偏好敘事暴露還是心理動力取向時，我如何呈現兩者證據？",
+    "反應率約四成對治療期望管理有何含意？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2857840",
+      "author_handle": "",
+      "author_name": "JAMA Psychiatry",
+      "title": "Trauma-Focused Psychodynamic Therapy vs STAIR Narrative Therapy in Adults With Posttraumatic Stress Disorder Related to Childhood Maltreatment: The ENHANCE Randomized Clinical Trial",
+      "content": "ENHANCE 多中心隨機非劣效試驗，DOI 10.1001/jamapsychiatry.2026.3925。",
+      "posted_at": "2026-12-09T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-10T13:23:16+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "jama-psychiatry-enhance-tf-pdt-snt-ptsd-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "TF-PDT proved to be noninferior to SNT"
+}

@@ -1,0 +1,74 @@
+{
+  "title_zh": "免費兩日線上培訓：自殺預防認知行為治療 CBT-SP（CDP）",
+  "title_en": "Free Two-Day Online Training: Cognitive Behavioral Therapy for Suicide Prevention (CBT-SP)",
+  "summary_zh": "美國國防心理學聯盟（Consortium for Defense Psychology）免費兩日 Zoom 培訓，2027 年 1 月 21–22 日美東時間 10:00–18:30（港澳 1 月 21 日 23:00 至 1 月 23 日 07:30），教授自殺意念與行為的評估及 CBT-SP 治療，含影片示範與角色扮演，完成可獲 14 CE 學分。名額有限，額滿即止。",
+  "summary_en": "A free two-day Zoom training from the Consortium for Defense Psychology on 21-22 January 2027, 10:00am-6:30pm Eastern (23:00 Macau time on 21 January to 07:30 on 23 January), on assessment and cognitive behavioral therapy for suicide prevention, with video demonstrations and role-plays. 14 CE credits; space is limited.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓課程介紹，非研究證據；主辦方為 APA 認可 CE 提供者。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "課程以美國軍人／退伍軍人脈絡設計，本地應用須調整。報名及出席經 CE21 帳戶登入，留待 Gu 處理；CE 學分本地認可須自行查證。",
+  "verify_needed": true,
+  "verify_reason": "來源頁無標示發佈日期；活動日期、免費、線上形式及學分已核實",
+  "brief_zh": [
+    "2027 年 1 月 21–22 日美東 10:00–18:30 Zoom 線上舉行，免費，14 CE 學分，須兩日全程出席",
+    "內容：自殺意念與行為評估、CBT-SP 介入、SDVCS 分類系統、風險與保護因素",
+    "形式：影片示範、角色扮演與討論；參加者須自備可運作麥克風並以個人電腦登入",
+    "對象：與軍人及退伍軍人工作的行為健康提供者；名額有限，額滿即止"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "CBT-SP",
+    "自殺預防",
+    "CBT",
+    "免費培訓"
+  ],
+  "population": [
+    "臨床心理學家",
+    "輔導員",
+    "行為健康提供者"
+  ],
+  "supervision_questions": [
+    "我現時的自殺風險評估如何區分意念、計劃與行為？",
+    "CBT-SP 的個案配方與我慣用的安全計劃如何整合？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Consortium for Defense Psychology",
+    "format": "線上直播（Zoom）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "14 CE 學分",
+    "language": "英文",
+    "event_date": "2027-01-21",
+    "deadline": "",
+    "audience_level": "行為健康提供者（以服務軍人及退伍軍人者為主）",
+    "topic": "自殺預防認知行為治療（CBT-SP）評估與介入",
+    "signup_url": "https://cdp.usuhs.edu/training/online-cognitive-behavioral-therapy-for-suicide-prevention-cbt-sp-training-21-22-Jan-2027"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://cdp.usuhs.edu/training/online-cognitive-behavioral-therapy-for-suicide-prevention-cbt-sp-training-21-22-Jan-2027",
+      "author_handle": "",
+      "author_name": "Consortium for Defense Psychology (USUHS CDP)",
+      "title": "Online Cognitive Behavioral Therapy for Suicide Prevention (CBT-SP) Training via Zoom, 21-22 January 2027",
+      "content": "免費兩日 CBT-SP 線上培訓，含 14 CE 學分。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-10T13:23:16+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "cdp-cbt-suicide-prevention-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Registration for the course is FREE"
+}
