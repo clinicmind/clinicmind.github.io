@@ -1,0 +1,74 @@
+{
+  "title_zh": "免費網上工作坊：兒童 EMDR——創傷知情策略（Christine Mark-Griffin）",
+  "title_en": "EMDR for Kids: Trauma-Informed Strategies for Young Clients and Their Grownups",
+  "summary_zh": "PESI 免費 3 小時線上工作坊，2027 年 1 月 21 日美中時間 11:00–14:15（澳門 1 月 22 日 01:00–04:15），由 Christine Mark-Griffin 主講，教治療師用 EMDR 幫兒童同照顧者一齊拆解複雜創傷：心理教育、個案概念化、調節、修復與再處理策略。免費參加，3 日免費重溫。",
+  "summary_en": "A free 3-hour live online workshop on 21 January 2027, 11:00 a.m.-2:15 p.m. Central (01:00-04:15 Macau time, 22 January), with Christine Mark-Griffin, LCSW, on using EMDR with children and their caregivers: psychoeducation, case conceptualization, and regulate-repair-reprocess strategies for complex trauma. Free; 3-day free replay.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "主辦方活動頁說明免費、日期、線上形式、3 日免費重溫及對象",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "香港時間為凌晨 01:00–04:15；CE 學分及講者著作需另購。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無標示發布日期；活動日期、免費、線上形式及報名連結已核實",
+  "brief_zh": [
+    "點樣向兒童同家庭講解創傷與 EMDR，建立心理教育基礎",
+    "同時納入兒童與照顧者角度做個案概念化，定共同治療目標",
+    "調節、修復、再處理：發展階段調整與親子聯合 EMDR 策略"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "兒童 EMDR",
+    "複雜創傷",
+    "親子治療",
+    "免費培訓"
+  ],
+  "population": [
+    "兒童心理治療師",
+    "輔導員",
+    "臨床心理學家",
+    "心理健康專業人員"
+  ],
+  "supervision_questions": [
+    "兒童個案裡，照顧者參與 EMDR 嘅程度點樣決定，先至幫到而唔係阻礙治療？",
+    "親子聯合 EMDR 環節入面，點樣同時照顧兒童同照顧者嘅調節需要？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "PESI（Mindsight Institute）",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "3 CE 需另購 $69.99",
+    "language": "英文",
+    "event_date": "2027-01-21",
+    "deadline": "",
+    "audience_level": "與兒童及家庭工作的心理健康專業人員",
+    "topic": "兒童 EMDR、複雜創傷、親子聯合治療",
+    "signup_url": "https://mindsightinstitute.com/sales/pmsi_s_059308_emdrforkids_sum96952_sq_organic-2736501/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://mindsightinstitute.com/sales/pmsi_s_059308_emdrforkids_sum96952_sq_organic-2736501/",
+      "author_handle": "",
+      "author_name": "PESI / Mindsight Institute",
+      "title": "EMDR for Kids: Trauma-Informed Strategies for Young Clients and Their Grownups",
+      "content": "免費 3 小時線上工作坊，教治療師用 EMDR 幫兒童同照顧者一齊拆解複雜創傷。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-10T00:29:49+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "pesi-emdr-for-kids-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Register Now — Completely Free!"
+}
