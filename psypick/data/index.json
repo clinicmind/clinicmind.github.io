@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:29:50+00:00",
+  "generated_at": "2026-12-10T13:01:54+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,52 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "apa-div29-strengths-flourishing-psychotherapy",
+      "title_zh": "免費網上研討會：心理治療中的優勢與綻放（Strengths & Flourishing）",
+      "title_en": "Strengths & Flourishing in Psychotherapy (APA Division 29)",
+      "summary_zh": "APA Division 29 免費 Zoom 研討會：Steven J. Sandage 與 Jesse Owen 講授如何將個案優勢與 flourishing（綻放）融入心理治療，結合 Multicultural Orientation 框架與文化謙遜，辯證看待優勢的陰影面，並介紹四個實證臨床策略。香港時間 2027 年 1 月 23 日（六）01:00–03:00（美東 1 月 22 日 12:00–14:00 EST）。免費參加；2 個 CE 學分只限 Society Members。",
+      "summary_en": "Free APA Division 29 Zoom webinar with Steven J. Sandage and Jesse Owen on integrating client strengths and flourishing into psychotherapy, within a Multicultural Orientation and cultural humility frame, including the shadow side of strengths and four evidence-based clinical strategies. Jan 22, 2027, 12:00–14:00 EST (Hong Kong Jan 23, 01:00–03:00). Free; 2 CE credits for Society Members only.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "優勢取向",
+        "flourishing",
+        "文化謙遜",
+        "Multicultural Orientation",
+        "APA Division 29",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-10T13:01:54+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床心理學家",
+        "輔導員",
+        "心理治療師",
+        "實習生"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.instagram.com",
+      "date": "2026-12-09T00:00:00+00:00",
+      "training": {
+        "provider": "APA Division 29 (Society for the Advancement of Psychotherapy)",
+        "format": "線上直播（Zoom webinar）",
+        "price": "免費（2 CE 只限 Society Members）",
+        "price_tier": "免費",
+        "ce_credits": "2 CE（只限 Society Members）",
+        "language": "英文",
+        "event_date": "2027-01-23",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
     {
       "slug": "pesi-emdr-for-kids-jan-2027",
       "title_zh": "免費網上工作坊：兒童 EMDR——創傷知情策略（Christine Mark-Griffin）",

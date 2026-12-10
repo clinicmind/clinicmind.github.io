@@ -1,0 +1,78 @@
+{
+  "title_zh": "免費網上研討會：心理治療中的優勢與綻放（Strengths & Flourishing）",
+  "title_en": "Strengths & Flourishing in Psychotherapy (APA Division 29)",
+  "summary_zh": "APA Division 29 免費 Zoom 研討會：Steven J. Sandage 與 Jesse Owen 講授如何將個案優勢與 flourishing（綻放）融入心理治療，結合 Multicultural Orientation 框架與文化謙遜，辯證看待優勢的陰影面，並介紹四個實證臨床策略。香港時間 2027 年 1 月 23 日（六）01:00–03:00（美東 1 月 22 日 12:00–14:00 EST）。免費參加；2 個 CE 學分只限 Society Members。",
+  "summary_en": "Free APA Division 29 Zoom webinar with Steven J. Sandage and Jesse Owen on integrating client strengths and flourishing into psychotherapy, within a Multicultural Orientation and cultural humility frame, including the shadow side of strengths and four evidence-based clinical strategies. Jan 22, 2027, 12:00–14:00 EST (Hong Kong Jan 23, 01:00–03:00). Free; 2 CE credits for Society Members only.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦方官方宣傳帖；內容為專家講授的臨床框架與策略，非研究報告。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "免費參加，但 2 個 CE 學分只限 APA Division 29 Society Members，非會員不獲 CE。時間為香港凌晨 01:00–03:00（美東 1 月 22 日 12:00–14:00 EST），報名前確認時區。回放安排未見官方說明，待查證。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "將個案優勢與 flourishing 融入心理治療，而非只聚焦病理與症狀",
+    "Multicultural Orientation 框架：文化謙遜如何影響優勢的辨識與運用",
+    "優勢的陰影面：同一優勢在不同情境可變成脆弱點的辯證視角",
+    "四個實證臨床策略，可直接用於個案概念化與治療計劃"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "優勢取向",
+    "flourishing",
+    "文化謙遜",
+    "Multicultural Orientation",
+    "APA Division 29",
+    "免費培訓"
+  ],
+  "population": [
+    "臨床心理學家",
+    "輔導員",
+    "心理治療師",
+    "實習生"
+  ],
+  "supervision_questions": [
+    "我的個案概念化習慣先看問題還是先看優勢？兩者比例如何？",
+    "個案的某項優勢（如高度自律）在甚麼情境下會變成陰影面？",
+    "文化謙遜如何改變我辨識「優勢」的標準？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "APA Division 29 (Society for the Advancement of Psychotherapy)",
+    "format": "線上直播（Zoom webinar）",
+    "price": "免費（2 CE 只限 Society Members）",
+    "price_tier": "免費",
+    "ce_credits": "2 CE（只限 Society Members）",
+    "language": "英文",
+    "event_date": "2027-01-23",
+    "deadline": "",
+    "audience_level": "專業人員",
+    "topic": "優勢取向與 flourishing 心理治療",
+    "signup_url": "https://us06web.zoom.us/webinar/register/WN_UhUkRIa1S9yzPzMhrdEGLg"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.instagram.com/p/DgvThMXFCTF/",
+      "author_handle": "",
+      "author_name": "APA Division 29 (Society for the Advancement of Psychotherapy)",
+      "title": "Strengths & Flourishing in Psychotherapy",
+      "content": "主辦方官方 IG 帖（2026-12-09 發布）；報名經 Zoom webinar 登記頁。",
+      "posted_at": "2026-12-09T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-10T13:01:54+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "apa-div29-strengths-flourishing-psychotherapy",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Strengths & Flourishing"
+}
