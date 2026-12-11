@@ -68,5 +68,11 @@
   "tier": "live",
   "deadline_soon": false,
   "related": [],
-  "evidence_quote": "Enrollment Fee: FREE"
+  "evidence_quote": "Enrollment Fee: FREE",
+  "poster": {
+    "src": "posters/psychiatry-redefined-clinical-toolkit-dec-2026.svg",
+    "alt": "D 期刊特輯封面風海報：擴闊臨床工具箱，James Greenblatt 功能精神醫學免費網上講座，12 月 14 日香港時間。",
+    "style": "journal-cover（D 期刊特輯封面風）",
+    "made": "2026-12-11"
+  }
 }

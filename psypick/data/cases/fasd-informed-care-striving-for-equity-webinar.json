@@ -57,7 +57,8 @@
   "tier": "live",
   "title_en": "Free webinar: FASD-Informed Care — Striving for Equity (15 December 2026, Christie Petrenko)",
   "title_zh": "免費網上研討會：胎兒酒精譜系障礙知情照顧，邁向公平（12 月 15 日，Christie Petrenko）",
-  "training": {"signup_url":"https://floridacentertraining.org/training/introductory-webinar-fasd-informed-care-striving-for-equity-2/",
+  "training": {
+    "signup_url": "https://floridacentertraining.org/training/introductory-webinar-fasd-informed-care-striving-for-equity-2/",
     "ce_credits": "1 個免費 CEU（心理學家、社工、婚姻及家庭治療師、精神健康輔導員）",
     "deadline": "",
     "event_date": "2026-12-15",
@@ -68,5 +69,11 @@
     "provider": "Florida Center Training Institute"
   },
   "verify_needed": false,
-  "verify_reason": ""
+  "verify_reason": "",
+  "poster": {
+    "src": "posters/fasd-informed-care-striving-for-equity-webinar.svg",
+    "alt": "D 期刊特輯封面風海報：FASD 知情照顧邁向公平，Christie Petrenko 免費網上研討會，12 月 16 日香港時間。",
+    "style": "journal-cover（D 期刊特輯封面風）",
+    "made": "2026-12-11"
+  }
 }

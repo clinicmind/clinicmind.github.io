@@ -69,5 +69,11 @@
   "tier": "live",
   "deadline_soon": false,
   "related": [],
-  "evidence_quote": "free, one-hour introduction"
+  "evidence_quote": "free, one-hour introduction",
+  "poster": {
+    "src": "posters/therapy-with-heart-efft-intro-dec-2026.svg",
+    "alt": "D 期刊特輯封面風海報：情緒聚焦家庭治療 EFFT 入門，Therapy With Heart 免費網上簡介，12 月 16 日香港時間。",
+    "style": "journal-cover（D 期刊特輯封面風）",
+    "made": "2026-12-11"
+  }
 }
