@@ -201,8 +201,9 @@ def links_page(entries):
     posters.sort(key=lambda e: ((e["poster"].get("made") or ""),
                                 e.get("first_seen_at") or ""), reverse=True)
     posters = posters[:LINKS_POSTERS]
-    btn = ('display:block;padding:12px 16px;margin:8px 0;border:1px solid #CFDAD5;'
-           'border-radius:12px;background:#fff;text-decoration:none;font-weight:600')
+    btn = ('display:block;padding:12px 16px;margin:8px 0;border:1px solid var(--line);'
+           'border-radius:12px;background:var(--surface);color:var(--ink);'
+           'text-decoration:none;font-weight:600')
     b = ['<article class="detail-page" style="max-width:560px;margin:0 auto">',
          '<h1 class="detail-title" style="text-align:center">知心選 PsyPick</h1>',
          '<p class="detail-summary" style="text-align:center">AI × 心理學的案例訊號站：'
