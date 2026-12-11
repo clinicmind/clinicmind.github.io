@@ -1,0 +1,66 @@
+{
+  "title_zh": "Anna Freud Studio：兒童及青少年心理健康專業人員數碼學習社群",
+  "title_en": "Anna Freud Studio digital learning community for child mental health professionals",
+  "summary_zh": "Anna Freud 推出 Anna Freud Studio，供健康、教育及社會照顧等跨界別專業人員使用。平台提供短模組課程、研究摘要、實務資源、即時問答、專家環節及反思實踐小組，部分活動可計入持續專業發展。2026 年 10 月軟啟動後，已有超過 700 名來自世界各地的專業人員加入。推出價為每月 £10，亦可免費登記使用部分內容及接收更新。",
+  "summary_en": "Anna Freud has launched Anna Freud Studio for professionals across health, education and social care. It offers short courses, research summaries, practical resources, live Q&As, expert sessions and reflective practice groups, including CPD activities. More than 700 professionals worldwide joined after the October 2026 soft launch. Launch pricing is £10 a month, with free access to selected content and updates.",
+  "category": "臨床實務",
+  "kind": "product",
+  "evidence_level": 1,
+  "evidence_note": "Anna Freud 官方新聞稿；平台成效未有獨立評估，700 人為主辦方公布的加入人數。",
+  "ethics_flags": [
+    "商業會員產品；成效宣稱來自主辦方"
+  ],
+  "psych_concepts": [],
+  "caution": "屬會員制學習平台宣傳，內容質素與 CPD 認可範圍須按使用者所在地專業要求自行核實。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "每月圍繞特定主題發布新內容。",
+    "課程以短模組設計，配合繁忙工作。",
+    "內容包括課程、研究摘要、實務資源及反思實踐小組。",
+    "推出價每月 £10；另有免費部分內容。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "Anna Freud",
+    "兒童心理健康",
+    "青少年心理健康",
+    "專業發展",
+    "CPD",
+    "數碼學習"
+  ],
+  "population": [
+    "兒童及青少年心理健康專業人員",
+    "教育專業人員",
+    "社會照顧專業人員"
+  ],
+  "supervision_questions": [
+    "跨界別學習社群如何避免個案資料外洩？",
+    "短模組學習如何轉化為督導中的臨床決策？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.annafreud.org/news/new-digital-learning-community-for-professionals-supporting-children-and-young-peoples-mental-health/",
+      "author_handle": "",
+      "author_name": "Anna Freud",
+      "title": "New digital learning community for professionals supporting children and young people's mental health",
+      "content": "Anna Freud 推出 Anna Freud Studio，供健康、教育及社會照顧等跨界別專業人員使用。平台提供短模組課程、研究摘要、實務資源、即時問答、專家環節及反思實踐小組，部分活動可計入持續專業發展。2026 年 10 月軟啟動後，已有超過 700 名來自世界各地的專業人員加入。推出價為每月 £10，亦可免費登記使用部分內容及接收更新。",
+      "posted_at": "2026-12-10T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-11T01:02:18+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "anna-freud-studio-digital-learning-community-for-child-menta",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "new content is released every month"
+}

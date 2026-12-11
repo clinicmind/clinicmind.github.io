@@ -2519,6 +2519,76 @@
    ],
    "deadline": "",
    "last_checked": "2026-12-04"
+  },
+  {
+   "slug": "aca-addiction-treatment-recovery-summit-2027",
+   "name_zh": "美國輔導協會成癮治療與復元峰會 2027",
+   "name_en": "Addiction Treatment & Recovery Summit 2027 (American Counseling Association)",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "city": "線上",
+   "country": "美國",
+   "region": "北美",
+   "format": "線上",
+   "language": "英語",
+   "organizer": "American Counseling Association (ACA)",
+   "fee_text": "Member $99；Student Member $50；Non-Member $150；Non-Member Student $90（報名含內容存取至 2027-02-20）",
+   "url": "https://www.counseling.org/events-education/events/addiction-treatment-recovery-summit",
+   "register_url": "https://www.counseling.org/events-education/events/addiction-treatment-recovery-summit/registration",
+   "venue": "線上",
+   "summary_zh": "美國輔導協會（ACA）主辦的一日線上峰會，2027 年 1 月 20 日舉行，內容存取至 2 月 20 日。對象為輔導員、輔導教育者、研究生及其他行為健康專業人員。主題涵蓋物質使用與行為成癮、共病精神健康狀況、創傷知情照護、整合治療、家庭與社區系統、公平獲得照護、輔導員福祉與新興創新；報名頁另列預防、評估、治療、復元與長期維持。",
+   "themes": [
+    "成癮輔導",
+    "物質使用",
+    "行為成癮",
+    "共病",
+    "創傷知情照護",
+    "復元"
+   ],
+   "interest_zh": "全程線上的一日成癮峰會，內容可回看至 2027-02-20；對處理成癮與共病個案的輔導員有參考價值，CE 學分數官方頁未列。",
+   "domains": [
+    "臨床心理"
+   ],
+   "verify_needed": true,
+   "verify_notes": "官方活動頁及報名頁均無發布日期；CE 學分數與活動當日時間／時區未在已開頁面列明。",
+   "speakers": [],
+   "deadline": "",
+   "last_checked": "2026-12-11"
+  },
+  {
+   "slug": "sswr-2027-annual-conference",
+   "name_zh": "社會工作研究學會 2027 年會",
+   "name_en": "SSWR 2027 Annual Conference (Society for Social Work and Research)",
+   "start": "2027-01-20",
+   "end": "2027-01-24",
+   "city": "San Francisco",
+   "country": "美國",
+   "region": "北美",
+   "format": "實體",
+   "language": "英語",
+   "organizer": "Society for Social Work and Research (SSWR)",
+   "fee_text": "Standard（2026-12-02 至 2027-01-09）：Member, in person $595；Non-Member, in person $925；Student Member $180；Student Non-Member $290；Community Partner $290；Retired Members $290；Lower-Middle Income Countries $40；CEs $30。Late/Onsite（2027-01-09 至 01-18）：Member $740；Non-Member $1,150；Student Member $225；Student Non-Member $360。",
+   "url": "https://sswr.org/page/Annual-Conference",
+   "register_url": "https://sswr.org/page/registration-info",
+   "venue": "Hilton San Francisco Union Square, 333 O'Farrell St, San Francisco, CA 94102",
+   "summary_zh": "社會工作研究學會（SSWR）2027 年會，2027 年 1 月 20 至 24 日於三藩市 Hilton San Francisco Union Square 實體舉行。主題為「Social Work Research at the Service of Democracy: Advancing Rigorous Inquiry for the Common Good」。科學議程涵蓋研究方法工作坊及兒童福利、老齡、精神健康、物質濫用、HIV/AIDS 等範疇，逾 500 場研討會、工作坊、圓桌、快閃講座、論文與海報發表。CE 最多 29 小時，CE 費 30 美元。網上報名 2027 年 1 月 9 日截止（美東晚上 11:59）。",
+   "themes": [
+    "社會工作研究",
+    "精神健康",
+    "物質濫用",
+    "兒童福利",
+    "研究方法"
+   ],
+   "interest_zh": "社工研究大型年會，含精神健康與物質濫用範疇；實體舉行、費用高，主要作研究動向參考。",
+   "domains": [
+    "臨床心理",
+    "兒童心理"
+   ],
+   "verify_needed": true,
+   "verify_notes": "官方頁無發布日期；結束日 2027-01-24 超出 6 週窗口終點兩日，按開始日在窗口內收錄。",
+   "speakers": [],
+   "deadline": "2027-01-09",
+   "last_checked": "2026-12-11"
   }
  ]
 }

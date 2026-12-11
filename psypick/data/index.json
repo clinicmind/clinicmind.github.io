@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:23:16+00:00",
+  "generated_at": "2026-12-11T01:02:19+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,164 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "anna-freud-studio-digital-learning-community-for-child-menta",
+      "title_zh": "Anna Freud Studio：兒童及青少年心理健康專業人員數碼學習社群",
+      "title_en": "Anna Freud Studio digital learning community for child mental health professionals",
+      "summary_zh": "Anna Freud 推出 Anna Freud Studio，供健康、教育及社會照顧等跨界別專業人員使用。平台提供短模組課程、研究摘要、實務資源、即時問答、專家環節及反思實踐小組，部分活動可計入持續專業發展。2026 年 10 月軟啟動後，已有超過 700 名來自世界各地的專業人員加入。推出價為每月 £10，亦可免費登記使用部分內容及接收更新。",
+      "summary_en": "Anna Freud has launched Anna Freud Studio for professionals across health, education and social care. It offers short courses, research summaries, practical resources, live Q&As, expert sessions and reflective practice groups, including CPD activities. More than 700 professionals worldwide joined after the October 2026 soft launch. Launch pricing is £10 a month, with free access to selected content and updates.",
+      "category": "臨床實務",
+      "kind": "product",
+      "model_names": [],
+      "tags": [
+        "Anna Freud",
+        "兒童心理健康",
+        "青少年心理健康",
+        "專業發展",
+        "CPD",
+        "數碼學習"
+      ],
+      "first_seen_at": "2026-12-11T01:02:18+00:00",
+      "evidence_level": 1,
+      "population": [
+        "兒童及青少年心理健康專業人員",
+        "教育專業人員",
+        "社會照顧專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "www.annafreud.org",
+      "date": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "slug": "anna-freud-and-ucl-survey-nursery-workers-to-develop-free-ne",
+      "title_zh": "Anna Freud 與 UCL 調查幼兒工作者經驗，發展 NEMO 免費培訓",
+      "title_en": "Anna Freud and UCL survey nursery workers to develop free NEMO training",
+      "summary_zh": "Anna Freud 與 UCL 推出 Early Years in Mind Survey，邀請英國直接照顧五歲以下兒童的人員分享經驗。調查結果將用於發展 Nurturing Early Minds for positive Outcomes（NEMO）計劃下的新免費培訓。培訓以心智化為方向，協助工作者理解兒童行為可能傳達的意思，並以支持情緒發展的方式回應。NEMO 由 Peter Fonagy、Camilla Rosan 與 Kim Alyousefi-van Dijk 領導，2026 至 2029 年運行；調查約需 15 分鐘，開放至 1 月 14 日。",
+      "summary_en": "Anna Freud and UCL have launched the Early Years in Mind Survey for people in the UK working directly with children under five. Findings will inform a new free training programme under Nurturing Early Minds for positive Outcomes (NEMO). The training will use a mentalization approach to help practitioners understand what children's behaviour may communicate and respond in ways that support emotional development. NEMO runs from 2026 to 2029; the survey takes about 15 minutes and remains open until January 14.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "Anna Freud",
+        "UCL",
+        "NEMO",
+        "幼兒心理健康",
+        "心智化",
+        "早期介入"
+      ],
+      "first_seen_at": "2026-12-11T01:02:18+00:00",
+      "evidence_level": 2,
+      "population": [
+        "五歲以下兒童",
+        "幼兒教育人員",
+        "兒童照顧者",
+        "健康專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "www.annafreud.org",
+      "date": "2026-12-08T00:00:00+00:00"
+    },
+    {
+      "slug": "dream-art-and-war-jungian-workshop-taiwan-2026",
+      "title_zh": "夢、藝術與戰爭：創傷修通與象徵化專業工作坊（線上／實體並行）",
+      "title_en": "Dream Art and War Jungian workshop Taiwan 2026",
+      "summary_zh": "臺灣榮格心理學會與實踐大學主辦，Svitlana Shevchenko 主講，陳育涵逐步口譯。2026 年 12 月 14 日 09:30–17:00 舉行，可全程以 Zoom 線上參加，亦可到台北實體參加；上午探討夢如何協助修通戰爭創傷，下午探討藝術如何協助恢復象徵化能力。對象為對榮格心理學有基礎的相關專業人員。線上非會員價原頁列 3500、會員 3200，未標幣別；提供錄影回看，觀看期限兩個月。主辦方稱正申請精神科醫師、諮商心理師、臨床心理師繼續教育學分。",
+      "summary_en": "A professional workshop led by Svitlana Shevchenko with consecutive interpretation by Yuhan Chen, held on 14 December 2026 from 09:30 to 17:00, online via Zoom and in person in Taipei. The morning explores dreams in working through war trauma; the afternoon examines art and symbolisation. It is for professionals with a foundation in Jungian psychology. Online prices are listed as 3200 for members and 3500 for non-members, with currency not stated on the page. Replay is available for two months, and continuing-education credits are being applied for.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "榮格心理學",
+        "創傷",
+        "夢",
+        "藝術治療",
+        "戰爭創傷",
+        "象徵化"
+      ],
+      "first_seen_at": "2026-12-11T01:02:18+00:00",
+      "evidence_level": 0,
+      "population": [
+        "心理治療師",
+        "諮商心理師",
+        "臨床心理師",
+        "相關專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "tsap.info",
+      "date": "2026-12-11T01:02:18+00:00",
+      "training": {
+        "provider": "臺灣榮格心理學會、實踐大學",
+        "format": "線上 Zoom 與實體並行，可全程線上參加",
+        "price": "線上會員 3200、非會員 3500（原頁未標幣別）",
+        "price_tier": "收費",
+        "ce_credits": "申請精神科醫師、諮商心理師、臨床心理師繼續教育學分中",
+        "language": "中文逐步口譯",
+        "event_date": "2026-12-14",
+        "deadline": ""
+      },
+      "deadline_soon": true
+    },
+    {
+      "slug": "2027-iceeft-certified-emotionally-focused-family-therapy-eff",
+      "title_zh": "2027 ICEEFT 國際認證情緒取向家庭治療（EFFT）理論與技術線上課程",
+      "title_en": "2027 ICEEFT Certified Emotionally Focused Family Therapy EFFT Online Course Asia EFT",
+      "summary_zh": "Asia EFT 由 ICEEFT 認證訓練員劉婷博士主講，整合初階與進階內容，教授運用情緒取向治療協助家庭走出困境。課程以 Zoom 線上進行，共 8 次、每次 3 小時，合共 24 小時，日期為 2027 年 1 月 6、13、20、27 日、2 月 17、24 日及 3 月 3、10 日週三 19:30–22:30。參加者必須已完成 EFT 初階暨伴侶初階訓練並取得完訓證書；缺席超過 3 小時不能取得完訓證書。原頁未列費用、發布日期及報名截止日。",
+      "summary_en": "Asia EFT's online EFFT course, led by ICEEFT-certified trainer Dr Ting Liu, integrates introductory and advanced material on using Emotionally Focused Therapy with families. It runs on Zoom for eight 3-hour sessions, 24 hours in total, on Wednesdays from 6 January to 10 March 2027, 19:30–22:30. Participants must have completed EFT introductory and couples introductory training with a certificate; absence over 3 hours precludes a completion certificate. Price, publication date and deadline are not stated.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "EFT",
+        "EFFT",
+        "情緒取向家庭治療",
+        "ICEEFT",
+        "家庭治療",
+        "依附"
+      ],
+      "first_seen_at": "2026-12-11T01:02:18+00:00",
+      "evidence_level": 0,
+      "population": [
+        "已完成 EFT 初階訓練的治療師及助人專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "asia-eft.com",
+      "date": "2026-12-11T01:02:18+00:00",
+      "training": {
+        "provider": "Asia EFT",
+        "format": "Zoom 線上授課",
+        "price": "",
+        "price_tier": "",
+        "ce_credits": "",
+        "language": "中文（頁面為中文，原頁未明言授課語言）",
+        "event_date": "2027-01-06",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
     {
       "slug": "nocd-generalized-anxiety-disorder-jan-2027",
       "title_zh": "免費線上培訓：認識與治療廣泛性焦慮症（Mia Nuñez）",
@@ -1152,7 +1310,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "bbrfoundation.org",
       "date": "2026-12-08T00:33:14+00:00",
@@ -1166,7 +1324,7 @@
         "event_date": "2026-12-10",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "attc-change-talk-motivational-interviewing-dec-2026",
@@ -1798,7 +1956,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "webinar.ecarebehavioralinstitute.com",
       "date": "2026-12-02T00:26:06+00:00",
@@ -1812,7 +1970,7 @@
         "event_date": "2026-12-10",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "switchboard-adapting-interventions-newcomers-dec-2026",
@@ -3126,7 +3284,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "courses.engagedmindsce.com",
       "date": "2026-11-30T00:34:04+00:00",
@@ -3140,7 +3298,7 @@
         "event_date": "2026-12-10",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "stand-alone-dbt-skills-training-bpd-meta-analysis",
@@ -5141,7 +5299,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "ccmh.psu.edu",
       "date": "2026-11-22T01:49:45+00:00",
@@ -5155,7 +5313,7 @@
         "event_date": "2026-12-10",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "mind-body-expressive-therapies-nervous-system-trauma-webinar",
@@ -5239,7 +5397,7 @@
         "event_date": "2026-12-18",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "flexibility-mindset-daily-emotion-focused-self-reflection-rct",
@@ -10032,7 +10190,7 @@
         "event_date": "2026-12-18",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "pesi-free-live-training-liberation-psychology-in-practice",

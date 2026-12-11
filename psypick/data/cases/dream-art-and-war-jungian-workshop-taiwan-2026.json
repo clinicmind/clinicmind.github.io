@@ -1,0 +1,81 @@
+{
+  "title_zh": "夢、藝術與戰爭：創傷修通與象徵化專業工作坊（線上／實體並行）",
+  "title_en": "Dream Art and War Jungian workshop Taiwan 2026",
+  "summary_zh": "臺灣榮格心理學會與實踐大學主辦，Svitlana Shevchenko 主講，陳育涵逐步口譯。2026 年 12 月 14 日 09:30–17:00 舉行，可全程以 Zoom 線上參加，亦可到台北實體參加；上午探討夢如何協助修通戰爭創傷，下午探討藝術如何協助恢復象徵化能力。對象為對榮格心理學有基礎的相關專業人員。線上非會員價原頁列 3500、會員 3200，未標幣別；提供錄影回看，觀看期限兩個月。主辦方稱正申請精神科醫師、諮商心理師、臨床心理師繼續教育學分。",
+  "summary_en": "A professional workshop led by Svitlana Shevchenko with consecutive interpretation by Yuhan Chen, held on 14 December 2026 from 09:30 to 17:00, online via Zoom and in person in Taipei. The morning explores dreams in working through war trauma; the afternoon examines art and symbolisation. It is for professionals with a foundation in Jungian psychology. Online prices are listed as 3200 for members and 3500 for non-members, with currency not stated on the page. Replay is available for two months, and continuing-education credits are being applied for.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦方課程頁；內容以榮格分析臨床經驗與理論反思為主，未列對照研究證據。",
+  "ethics_flags": [
+    "課程涉及臨床素材，須守個案保密；禁止私下錄音錄影"
+  ],
+  "psych_concepts": [],
+  "caution": "費用幣別、報名截止日及學分批核結果未在原頁列明；報名需填表、匯款並電郵通知。",
+  "verify_needed": true,
+  "verify_reason": "原頁無發布日期、費用幣別及報名截止日；繼續教育學分仍在申請中。",
+  "brief_zh": [
+    "2026-12-14 09:30–17:00，Zoom 與實體並行。",
+    "講者為烏克蘭榮格分析師 Svitlana Shevchenko，逐步口譯。",
+    "主題包括戰爭夢境、創傷修通、藝術與象徵化。",
+    "對象限對榮格心理學有基礎的相關專業人員。",
+    "線上價：會員 3200、非會員 3500，原頁未標幣別。",
+    "提供兩個月錄影回看；繼續教育學分申請中。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "榮格心理學",
+    "創傷",
+    "夢",
+    "藝術治療",
+    "戰爭創傷",
+    "象徵化"
+  ],
+  "population": [
+    "心理治療師",
+    "諮商心理師",
+    "臨床心理師",
+    "相關專業人員"
+  ],
+  "supervision_questions": [
+    "如何在不把夢境當預言的前提下使用集體創傷夢素材？",
+    "治療師與個案同受集體事件影響時，移情與界線如何處理？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "臺灣榮格心理學會、實踐大學",
+    "format": "線上 Zoom 與實體並行，可全程線上參加",
+    "price": "線上會員 3200、非會員 3500（原頁未標幣別）",
+    "price_tier": "收費",
+    "ce_credits": "申請精神科醫師、諮商心理師、臨床心理師繼續教育學分中",
+    "language": "中文逐步口譯",
+    "event_date": "2026-12-14",
+    "deadline": "",
+    "audience_level": "對榮格心理學有基礎的相關專業人員",
+    "topic": "夢、藝術與戰爭創傷",
+    "signup_url": "https://tsap.info/product/2026國際研討會會前與會外專題工作坊/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://tsap.info/product/2026國際研討會會前與會外專題工作坊/",
+      "author_handle": "",
+      "author_name": "臺灣榮格心理學會",
+      "title": "2026國際研討會會前與會外專題工作坊 - 臺灣榮格心理學會",
+      "content": "臺灣榮格心理學會與實踐大學主辦，Svitlana Shevchenko 主講，陳育涵逐步口譯。2026 年 12 月 14 日 09:30–17:00 舉行，可全程以 Zoom 線上參加，亦可到台北實體參加；上午探討夢如何協助修通戰爭創傷，下午探討藝術如何協助恢復象徵化能力。對象為對榮格心理學有基礎的相關專業人員。線上非會員價原頁列 3500、會員 3200，未標幣別；提供錄影回看，觀看期限兩個月。主辦方稱正申請精神科醫師、諮商心理師、臨床心理師繼續教育學分。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-11T01:02:18+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "dream-art-and-war-jungian-workshop-taiwan-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "形式｜線上 Zoom & 實體並行"
+}

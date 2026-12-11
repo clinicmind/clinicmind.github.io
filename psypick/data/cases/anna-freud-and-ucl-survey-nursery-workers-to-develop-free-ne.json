@@ -1,0 +1,68 @@
+{
+  "title_zh": "Anna Freud 與 UCL 調查幼兒工作者經驗，發展 NEMO 免費培訓",
+  "title_en": "Anna Freud and UCL survey nursery workers to develop free NEMO training",
+  "summary_zh": "Anna Freud 與 UCL 推出 Early Years in Mind Survey，邀請英國直接照顧五歲以下兒童的人員分享經驗。調查結果將用於發展 Nurturing Early Minds for positive Outcomes（NEMO）計劃下的新免費培訓。培訓以心智化為方向，協助工作者理解兒童行為可能傳達的意思，並以支持情緒發展的方式回應。NEMO 由 Peter Fonagy、Camilla Rosan 與 Kim Alyousefi-van Dijk 領導，2026 至 2029 年運行；調查約需 15 分鐘，開放至 1 月 14 日。",
+  "summary_en": "Anna Freud and UCL have launched the Early Years in Mind Survey for people in the UK working directly with children under five. Findings will inform a new free training programme under Nurturing Early Minds for positive Outcomes (NEMO). The training will use a mentalization approach to help practitioners understand what children's behaviour may communicate and respond in ways that support emotional development. NEMO runs from 2026 to 2029; the survey takes about 15 minutes and remains open until January 14.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "官方計劃公布；目前為調查及培訓共同設計階段，尚未公布培訓成效結果。",
+  "ethics_flags": [
+    "調查招募；培訓成效尚未驗證"
+  ],
+  "psych_concepts": [],
+  "caution": "調查只開放予在英國與五歲以下兒童工作的人；培訓尚未推出，不能視為現可報名課程。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "對象為英國五歲以下兒童的直接照顧及相關專業人員。",
+    "調查探討支援幼兒心理健康與情緒發展的挑戰。",
+    "結果將用於共同設計免費培訓。",
+    "培訓核心是心智化：理解行為背後的想法、感受與經驗。",
+    "NEMO 運行期為 2026 至 2029 年。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "Anna Freud",
+    "UCL",
+    "NEMO",
+    "幼兒心理健康",
+    "心智化",
+    "早期介入"
+  ],
+  "population": [
+    "五歲以下兒童",
+    "幼兒教育人員",
+    "兒童照顧者",
+    "健康專業人員"
+  ],
+  "supervision_questions": [
+    "如何把「行為即溝通」轉化為幼兒場景中的具體回應？",
+    "心智化培訓如何避免把兒童行為過度心理化？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.annafreud.org/news/nursery-workers-urged-to-share-their-experiences-to-improve-support-for-the-mental-health-of-under-fives/",
+      "author_handle": "",
+      "author_name": "Anna Freud",
+      "title": "Nursery workers urged to share their experiences to improve support for the mental health of under fives",
+      "content": "Anna Freud 與 UCL 推出 Early Years in Mind Survey，邀請英國直接照顧五歲以下兒童的人員分享經驗。調查結果將用於發展 Nurturing Early Minds for positive Outcomes（NEMO）計劃下的新免費培訓。培訓以心智化為方向，協助工作者理解兒童行為可能傳達的意思，並以支持情緒發展的方式回應。NEMO 由 Peter Fonagy、Camilla Rosan 與 Kim Alyousefi-van Dijk 領導，2026 至 2029 年運行；調查約需 15 分鐘，開放至 1 月 14 日。",
+      "posted_at": "2026-12-08T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-11T01:02:18+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "anna-freud-and-ucl-survey-nursery-workers-to-develop-free-ne",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "will remain open until January 14"
+}

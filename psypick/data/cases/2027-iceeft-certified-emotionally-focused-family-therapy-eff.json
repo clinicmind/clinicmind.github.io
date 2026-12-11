@@ -1,0 +1,78 @@
+{
+  "title_zh": "2027 ICEEFT 國際認證情緒取向家庭治療（EFFT）理論與技術線上課程",
+  "title_en": "2027 ICEEFT Certified Emotionally Focused Family Therapy EFFT Online Course Asia EFT",
+  "summary_zh": "Asia EFT 由 ICEEFT 認證訓練員劉婷博士主講，整合初階與進階內容，教授運用情緒取向治療協助家庭走出困境。課程以 Zoom 線上進行，共 8 次、每次 3 小時，合共 24 小時，日期為 2027 年 1 月 6、13、20、27 日、2 月 17、24 日及 3 月 3、10 日週三 19:30–22:30。參加者必須已完成 EFT 初階暨伴侶初階訓練並取得完訓證書；缺席超過 3 小時不能取得完訓證書。原頁未列費用、發布日期及報名截止日。",
+  "summary_en": "Asia EFT's online EFFT course, led by ICEEFT-certified trainer Dr Ting Liu, integrates introductory and advanced material on using Emotionally Focused Therapy with families. It runs on Zoom for eight 3-hour sessions, 24 hours in total, on Wednesdays from 6 January to 10 March 2027, 19:30–22:30. Participants must have completed EFT introductory and couples introductory training with a certificate; absence over 3 hours precludes a completion certificate. Price, publication date and deadline are not stated.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦方課程頁；頁面稱 EFT 有實證研究支持，但本課程本身為認證培訓，未列課程成效研究。",
+  "ethics_flags": [
+    "先修資格審核；證書出席要求"
+  ],
+  "psych_concepts": [],
+  "caution": "有先修資格限制；費用、授課語言明示、學分及截止日均須向主辦方核實。",
+  "verify_needed": true,
+  "verify_reason": "原頁無發布日期、費用、報名截止日、學分及明示授課語言。",
+  "brief_zh": [
+    "Zoom 線上授課，共 24 小時。",
+    "2027-01-06 至 2027-03-10 指定週三晚間上課。",
+    "講師為劉婷博士，ICEEFT 認證訓練員。",
+    "必須先完成 EFT 初階暨伴侶初階訓練並取得證書。",
+    "缺席超過 3 小時不發完訓證書。",
+    "費用與報名截止日未列。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "EFT",
+    "EFFT",
+    "情緒取向家庭治療",
+    "ICEEFT",
+    "家庭治療",
+    "依附"
+  ],
+  "population": [
+    "已完成 EFT 初階訓練的治療師及助人專業人員"
+  ],
+  "supervision_questions": [
+    "如何協助父母由子女的「問題來源」轉為安全避風港？",
+    "家庭惡性循環中，治療師如何同時涵容父母與子女的依附需求？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Asia EFT",
+    "format": "Zoom 線上授課",
+    "price": "",
+    "price_tier": "",
+    "ce_credits": "",
+    "language": "中文（頁面為中文，原頁未明言授課語言）",
+    "event_date": "2027-01-06",
+    "deadline": "",
+    "audience_level": "必須上過 EFT 初階暨伴侶初階訓練課程，並取得完訓證書",
+    "topic": "情緒取向家庭治療理論與技術",
+    "signup_url": "https://forms.gle/XySTWWym3DRz212M7"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://asia-eft.com/courses/%e3%80%902027-iceeft-%e5%9c%8b%e9%9a%9b%e8%aa%8d%e8%ad%89%e6%83%85%e7%b7%92%e5%8f%96%e5%90%91%e5%ae%b6%e5%ba%ad%e6%b2%bb%e7%99%82%ef%bc%88efft%ef%bc%89%e7%90%86%e8%ab%96%e8%88%87%e6%8a%80%e8%a1%93/",
+      "author_handle": "",
+      "author_name": "Asia EFT",
+      "title": "2027 ICEEFT 國際認證情緒取向家庭治療（EFFT）理論與技術線上課程",
+      "content": "Asia EFT 由 ICEEFT 認證訓練員劉婷博士主講，整合初階與進階內容，教授運用情緒取向治療協助家庭走出困境。課程以 Zoom 線上進行，共 8 次、每次 3 小時，合共 24 小時，日期為 2027 年 1 月 6、13、20、27 日、2 月 17、24 日及 3 月 3、10 日週三 19:30–22:30。參加者必須已完成 EFT 初階暨伴侶初階訓練並取得完訓證書；缺席超過 3 小時不能取得完訓證書。原頁未列費用、發布日期及報名截止日。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-11T01:02:18+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "2027-iceeft-certified-emotionally-focused-family-therapy-eff",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Zoom 線上授課（課前寄發會議連結）"
+}

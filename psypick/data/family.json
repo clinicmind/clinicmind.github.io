@@ -7115,6 +7115,236 @@
    "slug": "hong-kong-giant-inflatable-carnival-west-kowloon",
    "created_at": "2026-12-04T01:30:00+00:00",
    "ended": false
+  },
+  {
+   "kind": "article",
+   "title_zh": "話才說幾句，孩子就想走開？5 個做法，親子一起練耐心",
+   "title_en": "Be More Patient Doesn't Work: 5 Ways to Practise Patience with Your Teen",
+   "summary_zh": "未來親子 2026-12-09 文章。作者指出青少年不耐煩多源於未覺察情緒，前額葉仍在發展；建議家長描述具體行為而非貼標籤、辨認不耐煩背後的壓力或挫折、創造等待體驗、自己做耐心榜樣。",
+   "summary_en": "Future Parenting article (9 Dec 2026) on teen impatience: describe behaviour instead of labelling, name the emotion underneath, create waiting experiences, and model patience.",
+   "ages": [
+    "12-18歲"
+   ],
+   "topic": "情緒行為與管教",
+   "region": "台灣",
+   "tips": [
+    "描述行為不貼標籤：『我才說兩句，你就開始嘆氣了』",
+    "多問一句分辨情緒：『你是很煩，還是很累？』",
+    "用種植物、拼圖、烘焙創造等待體驗"
+   ],
+   "when_to_seek_help": "若青少年情緒失控頻繁、伴隨睡眠食慾明顯改變或拒學，宜尋求學校輔導或心理專業評估。",
+   "source_type": "媒體",
+   "posted_at": "2026-12-09",
+   "tags": [
+    "青少年",
+    "耐心",
+    "情緒覺察",
+    "未來親子"
+   ],
+   "verify_needed": false,
+   "verify_reason": "",
+   "activity": null,
+   "bounty": null,
+   "url": "https://futureparenting.cwgv.com.tw/family/content/index/37552",
+   "source_title": "話才說幾句，孩子就想走開？光叫他「耐心一點」有用嗎？5個做法，親子一起練耐心-未來親子",
+   "org": "尚瑞君",
+   "slug": "practising-patience-with-your-teen-future-parenting",
+   "created_at": "2026-12-11T01:05:00+00:00",
+   "ended": false
+  },
+  {
+   "kind": "activity",
+   "title_zh": "澳門新街坊「粉啵啵」聖誕小鎮及原作者親授繪畫坊（12 月 12 日）",
+   "title_en": "Macau New Neighbourhood Mr Bubbles Christmas Town and Painting Workshop 12 Dec",
+   "summary_zh": "橫琴澳門新街坊 2026-12-05 至 2027-01-04 設粉紅聖誕小鎮；12 月 12 日上午由 IP 創作者 Jessica Ieong 帶領親子繪畫坊，限 20 組，先到先得，掃海報二維碼報名。地點在橫琴，澳門家庭需過關前往。",
+   "summary_en": "Christmas town at Hengqin's Macau New Neighbourhood (5 Dec 2026–4 Jan 2027); creator-led painting workshop for kids and adults on 12 Dec morning, 20 groups, first-come-first-served.",
+   "ages": [
+    "3-6歲",
+    "6-12歲"
+   ],
+   "topic": "親子活動",
+   "region": "澳門",
+   "tips": [
+    "繪畫坊限 20 組，盡早掃海報二維碼報名",
+    "可乘澳門新街坊穿梭巴士（橫琴口岸 L2 北門 2 上落客區）"
+   ],
+   "when_to_seek_help": "",
+   "source_type": "專業機構",
+   "posted_at": "",
+   "tags": [
+    "聖誕",
+    "繪畫坊",
+    "澳門新街坊",
+    "橫琴"
+   ],
+   "verify_needed": true,
+   "verify_reason": "原頁未列繪畫坊費用及適用年齡，詳情在海報二維碼內，未能核實；名額狀態待查。",
+   "activity": {
+    "date_start": "2026-12-12",
+    "date_end": "2026-12-12",
+    "time": "上午10:30–12:00（繪畫坊）；聖誕小鎮 2026-12-05 至 2027-01-04",
+    "venue": "橫琴澳門新街坊會所（繪畫坊）／蓮花廣場（聖誕小鎮）",
+    "price": "",
+    "free": false,
+    "age_range": "原頁未列（兒童及成人）",
+    "signup": "掃活動海報二維碼報名，先到先得",
+    "deadline": "",
+    "organizer": "澳門都市更新股份有限公司（Macau Urban Renewal Limited）",
+    "last_checked": "2026-12-11"
+   },
+   "bounty": null,
+   "url": "https://www.mur.com.mo/en/news/view/144",
+   "source_title": "Macau New Neighbourhood Teams Up with Macao Cultural and Creative IP to Create Dreamy Christmas Town",
+   "org": "Macau Urban Renewal Limited",
+   "slug": "macau-new-neighbourhood-christmas-town-painting-workshop",
+   "created_at": "2026-12-11T01:05:00+00:00",
+   "ended": false
+  },
+  {
+   "kind": "activity",
+   "title_zh": "免費網上家長講座《孩子的言行，是父母的一面鏡子？從育兒中遇見更好的自己》（12 月 21 日）",
+   "title_en": "Free Online Parent Talk Your Child Behaviour as a Mirror PolyU 21 Dec",
+   "summary_zh": "理大賽馬會抗逆有「家」計劃幼兒成長系列講座，何珈燕主講，談父母言行如何被孩子吸收模仿、為人父母的身份轉變。Zoom 進行，幼兒家長對象，全免，講座當天上午 9 時截止報名。",
+   "summary_en": "PolyU Jockey Club family resilience project free Zoom talk for parents of young children on how children mirror parents' words and actions, 21 Dec.",
+   "ages": [
+    "0-1歲",
+    "1-3歲",
+    "3-6歲"
+   ],
+   "topic": "親子活動",
+   "region": "香港",
+   "tips": [
+    "報名後電郵附 Zoom 連結",
+    "截止報名：講座當天上午 9:00"
+   ],
+   "when_to_seek_help": "若育兒壓力持續影響情緒與睡眠，可向家庭服務或心理專業求助。",
+   "source_type": "大學",
+   "posted_at": "",
+   "tags": [
+    "家長講座",
+    "幼兒",
+    "身教",
+    "免費",
+    "Zoom"
+   ],
+   "verify_needed": false,
+   "verify_reason": "",
+   "activity": {
+    "date_start": "2026-12-21",
+    "date_end": "2026-12-21",
+    "time": "上午10:00-11:30",
+    "venue": "Zoom網上會議",
+    "price": "全免",
+    "free": true,
+    "age_range": "幼兒家長",
+    "signup": "網上報名表（原頁「按此報名」）",
+    "deadline": "2026-12-21 09:00",
+    "organizer": "香港理工大學賽馬會抗逆有「家」計劃",
+    "last_checked": "2026-12-11"
+   },
+   "bounty": null,
+   "url": "https://family-fhss.polyu.edu.hk/tc/newfamily.php?tid=189",
+   "source_title": "賽馬會抗逆有「家」計劃",
+   "org": "香港理工大學賽馬會抗逆有「家」計劃",
+   "slug": "polyu-parent-talk-child-behaviour-mirror-2026",
+   "created_at": "2026-12-11T01:05:00+00:00",
+   "ended": false
+  },
+  {
+   "kind": "bounty",
+   "title_zh": "澳門城市大學研究招募：澳門職場女性問卷（澳門元 50 元）",
+   "title_en": "City University of Macau Working Women in Macao Survey MOP 50",
+   "summary_zh": "澳門城市大學大健康學院碩士論文研究，探討職場女性工作－家庭衝突等。對象：年滿 18 歲、居澳就業、已婚或與伴侶同居且育有至少一名子女的女性。匿名網上問卷約 10–15 分鐘，合資格完成者獲澳門元 50 元。",
+   "summary_en": "City University of Macau master's thesis survey on work-family conflict among working mothers in Macao; about 10–15 min anonymous online survey, MOP 50 for eligible completers.",
+   "ages": [],
+   "topic": "賞金獵人",
+   "region": "澳門",
+   "tips": [
+    "問卷本身不收集電話電郵；領報酬另填獨立付款登記表，只需收款手機號碼",
+    "不符合資格或中途退出不設報酬"
+   ],
+   "when_to_seek_help": "",
+   "source_type": "大學",
+   "posted_at": "",
+   "tags": [
+    "問卷",
+    "職場女性",
+    "工作家庭衝突",
+    "澳門城市大學"
+   ],
+   "verify_needed": true,
+   "verify_reason": "原頁未列截止日期；連結代碼含 20261209，推測近日發布但未能核實，參加前請確認問卷仍開放。",
+   "activity": null,
+   "bounty": {
+    "organizer": "澳門城市大學大健康學院",
+    "funder": "",
+    "method": "網上問卷",
+    "eligibility": "年滿18歲、現居澳門並於澳門就業、已婚或與配偶／固定伴侶同居、育有至少一名子女之女性",
+    "reward": "澳門元50元",
+    "reward_type": "現金",
+    "guaranteed": true,
+    "duration": "約10至15分鐘",
+    "deadline": "",
+    "how_to_join": "直接填寫網上問卷；完成後另填獨立付款登記表領報酬",
+    "contact": "w25091200245@cityu.edu.mo",
+    "location": "網上",
+    "last_checked": "2026-12-11",
+    "caution": "領報酬需提供收款手機號碼（與問卷分開保存）；匿名提交後無法撤回。研究已經學院倫理審查委員會審核。"
+   },
+   "url": "https://zh.surveymonkey.com/r/CityU20261209",
+   "source_title": "澳門職場女性研究問卷 Survey",
+   "org": "方思薇（指導教師：汪洋副教授）",
+   "slug": "cityu-macau-working-women-survey-mop50",
+   "created_at": "2026-12-11T01:05:00+00:00",
+   "ended": false
+  },
+  {
+   "kind": "bounty",
+   "title_zh": "港大心理學研究招募：TMS 與恐懼記憶研究（HK$450 或課程學分）",
+   "title_en": "HKU Psychology TMS and Fear Memory Study HK450",
+   "summary_zh": "香港大學心理學實驗室招募 18–40 歲參加者，共 4 次到訪：網上問卷及靜息態 fMRI、視聽刺激、TMS（經顱磁刺激）介入、再接受刺激測試。報酬 HK$450 或課程學分。",
+   "summary_en": "HKU psychology lab recruiting ages 18–40 for a 4-visit TMS and fear memory study including resting-state fMRI and TMS intervention; HK$450 or course credits.",
+   "ages": [],
+   "topic": "賞金獵人",
+   "region": "香港",
+   "tips": [
+    "共 4 次到訪，第三次為 TMS 介入（1.5 小時）",
+    "體內有金屬植入物、神經或精神疾病者不符合資格"
+   ],
+   "when_to_seek_help": "",
+   "source_type": "大學",
+   "posted_at": "",
+   "tags": [
+    "TMS",
+    "fMRI",
+    "恐懼記憶",
+    "港大心理學"
+   ],
+   "verify_needed": true,
+   "verify_reason": "原頁未列截止日期及地點詳情，參加前請電郵實驗室確認仍在招募。",
+   "activity": null,
+   "bounty": {
+    "organizer": "香港大學心理學系",
+    "funder": "",
+    "method": "實驗",
+    "eligibility": "18-40歲；視力正常或矯正至正常（隱形眼鏡）；無神經或精神疾病；體內無金屬植入物；未曾參與該實驗室創傷／恐懼記憶實驗；過去3個月未參與腦刺激研究",
+    "reward": "HK$450 或課程學分",
+    "reward_type": "現金",
+    "guaranteed": true,
+    "duration": "4次到訪（1小時＋30分鐘＋1.5小時＋30分鐘）",
+    "deadline": "",
+    "how_to_join": "電郵 cpanlab@hku.hk 或填原頁表格",
+    "contact": "cpanlab@hku.hk",
+    "location": "香港大學（原頁未列具體地點）",
+    "last_checked": "2026-12-11",
+    "caution": "涉及醫療程序（fMRI 及 TMS 腦刺激介入），參加前請與醫生商量並細閱知情同意書，向研究團隊查詢風險、篩選程序及退出安排。"
+   },
+   "url": "https://lcpan.psychology.hku.hk/join-the-lab",
+   "source_title": "Join the lab — Participate in our research studies",
+   "org": "香港大學心理學系實驗室（LCPan）",
+   "slug": "hku-tms-fear-memory-study-hkd450",
+   "created_at": "2026-12-11T01:05:00+00:00",
+   "ended": false
   }
  ],
  "devhelp": {
