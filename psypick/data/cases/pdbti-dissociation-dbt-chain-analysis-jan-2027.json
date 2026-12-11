@@ -1,0 +1,76 @@
+{
+  "title_zh": "免費線上培訓：DBT 鏈分析中辨識與處理解離（Abby Hurley）",
+  "title_en": "Free Online Training: Recognizing and Working with Dissociation in DBT Chain Analysis (Abby Hurley)",
+  "summary_zh": "Portland DBT Institute（PDBTI）「Learn and Earn Over Lunch」免費 1 小時 Zoom 培訓，2027 年 1 月 13 日美西時間 12:00–13:00（港澳 1 月 14 日凌晨 4:00–5:00），由 Abby Hurley 博士主講：個案在會談中解離、關閉或低喚起時，傳統鏈分析如何失效，以及如何在不放棄 DBT 原則下辨識狀態轉換、調整節奏與接地。含免費 NBCC／APA 認可 CE 學分。",
+  "summary_en": "A free 1-hour Zoom training in Portland DBT Institute's Learn and Earn Over Lunch series on 13 January 2027, 12:00-1:00pm PT (4:00-5:00am Macau time on 14 January), led by Abby Hurley, PsyD, on how standard DBT chain analysis breaks down when clients dissociate or shut down, and how to recognise state shifts, pace and ground the work without abandoning DBT principles. Free NBCC/APA-approved CE credit included.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓課程介紹，非研究證據；主辦方為 DBT 培訓機構。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "1 小時簡介式培訓，不等同 DBT 完整訓練；CE 學分是否獲本地認可須自行查證。報名表格形式未能由公開頁確認為只需姓名加電郵，留待 Gu 處理。",
+  "verify_needed": true,
+  "verify_reason": "來源頁無標示發佈日期；活動日期、免費、線上形式及截止日期已核實",
+  "brief_zh": [
+    "2027 年 1 月 13 日美西 12:00–13:00 Zoom 線上舉行（港澳 1 月 14 日 04:00–05:00），免費，1 CE 學分",
+    "內容：解離的身心標記、鏈分析如何捕捉狀態轉換、節奏與接地、技能優先次序",
+    "對象：DBT 臨床工作者（創傷知情取向）",
+    "報名 2027 年 1 月 12 日截止"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "解離",
+    "鏈分析",
+    "創傷知情",
+    "免費培訓"
+  ],
+  "population": [
+    "DBT 臨床工作者",
+    "心理學家",
+    "輔導員",
+    "治療師"
+  ],
+  "supervision_questions": [
+    "個案在鏈分析中解離時，我如何分辨是迴避還是威脅反應？",
+    "哪些身體線索提示我需要先接地、後分析？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Portland DBT Institute (PDBTI)",
+    "format": "線上直播（Zoom）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1 CE 學分（NBCC／APA 認可）",
+    "language": "英文",
+    "event_date": "2027-01-13",
+    "deadline": "2027-01-12",
+    "audience_level": "DBT 臨床工作者",
+    "topic": "DBT 鏈分析中的解離：辨識與處理",
+    "signup_url": "https://www.pdbti.org/learnandearn/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.pdbti.org/learnandearn/",
+      "author_handle": "",
+      "author_name": "Portland DBT Institute (PDBTI)",
+      "title": "Learn and Earn Over Lunch Series — Recognizing and Working with Dissociation in DBT Chain Analysis",
+      "content": "免費 1 小時 DBT 解離與鏈分析線上培訓，含 1 CE 學分。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-11T13:23:32+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "pdbti-dissociation-dbt-chain-analysis-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "free NBCC & APA approved"
+}

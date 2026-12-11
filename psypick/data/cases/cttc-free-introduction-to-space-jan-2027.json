@@ -1,0 +1,73 @@
+{
+  "title_zh": "免費線上介紹：SPACE——治療師的「人」而非技巧（Complex Trauma Training Center）",
+  "title_en": "Free Introduction to SPACE: The Person of the Therapist (Complex Trauma Training Center)",
+  "summary_zh": "Complex Trauma Training Center 免費 1 小時 Zoom 直播，2027 年 1 月 29 日美西時間 10:00–11:00（港澳 1 月 30 日凌晨 2:00–3:00），由 Brad Kammer、Stefanie Klein 與 Lisa Gillispie 主持：介紹其全年體驗式課程 SPACE 的取向——關係、人本、心理動力與正念根源，個人／社群／神聖三個空間向度，附短體驗練習與答問。",
+  "summary_en": "A free 1-hour live Zoom introduction from the Complex Trauma Training Center on 29 January 2027, 10:00-11:00am PT (2:00-3:00am Macau time on 30 January), with Brad Kammer, Stefanie Klein and Lisa Gillispie, introducing the year-long experiential SPACE program for therapists: its relational, humanistic, psychodynamic and mindfulness roots, the personal, community and sacred dimensions, with a short experiential exercise and Q&A.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "全年課程的免費介紹會，屬主辦方宣傳性質，非研究證據。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "此為全年付費體驗課程的免費介紹會，帶宣傳性質；無 CE 學分資料。報名表格形式未能由公開頁確認為只需姓名加電郵，留待 Gu 處理。",
+  "verify_needed": true,
+  "verify_reason": "來源頁無標示發佈日期；活動日期、免費及線上形式已核實",
+  "brief_zh": [
+    "2027 年 1 月 29 日美西 10:00–11:00 Zoom 線上舉行（港澳 1 月 30 日 02:00–03:00），免費",
+    "內容：治療師的「人」、SPACE 三個向度、2027 課程主題預覽、短體驗練習",
+    "對象：心理治療師",
+    "屬全年付費課程 SPACE 2027 的介紹會，報名前請留意"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "治療師自我",
+    "體驗式培訓",
+    "複雜創傷",
+    "免費培訓"
+  ],
+  "population": [
+    "心理治療師",
+    "輔導員"
+  ],
+  "supervision_questions": [
+    "我在會談中「收起」的反應，長期累積成甚麼？",
+    "技巧之外，我以甚麼狀態在場？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Complex Trauma Training Center",
+    "format": "線上直播（Zoom）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "無",
+    "language": "英文",
+    "event_date": "2027-01-29",
+    "deadline": "",
+    "audience_level": "心理治療師",
+    "topic": "SPACE 全年體驗式課程介紹：治療師的「人」",
+    "signup_url": "https://complextraumatrainingcenter.com/calendar/free-introduction-to-space-2027-01-29/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://complextraumatrainingcenter.com/calendar/free-introduction-to-space-2027-01-29/",
+      "author_handle": "",
+      "author_name": "Complex Trauma Training Center",
+      "title": "Free Introduction to SPACE (Live Webinar)",
+      "content": "免費 1 小時 SPACE 全年課程介紹會（Zoom）。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-11T13:23:32+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "cttc-free-introduction-to-space-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Location: Online via Zoom"
+}
