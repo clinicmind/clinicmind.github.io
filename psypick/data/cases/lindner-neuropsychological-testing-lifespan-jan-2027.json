@@ -1,0 +1,73 @@
+{
+  "title_zh": "免費網上講座：全齡神經心理測驗的價值（Lindner Center of Hope）",
+  "title_en": "Neuropsychological Testing and its Value Across the Lifespan",
+  "summary_zh": "Lindner Center of Hope 與 TPN.health 合辦免費 1 小時線上講座，2027 年 1 月 12 日美東時間 17:30–18:30（港澳 1 月 13 日 06:30–07:30），由 Jennifer Farley、Thomas Schweinberg 與 Stacey Spencer 主講：各年齡層神經心理轉介的常見原因、不同發展階段的評估重點，以及結果如何指導診斷、治療與功能建議。免費參加，1 CME/CEU。",
+  "summary_en": "A free 1-hour webcast from Lindner Center of Hope with TPN.health on 12 January 2027, 5:30-6:30 p.m. EST (06:30-07:30 Macau time, 13 January), with Jennifer Farley, PsyD, Thomas Schweinberg, PsyD, and Stacey Spencer, EdD, on reasons for neuropsychological referral across the lifespan, what is evaluated at different developmental stages, and how findings guide diagnosis, treatment and functional recommendations. No fee; 1 CME/CEU.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "主辦方活動頁說明免費、日期時間、線上形式、1 CME/CEU 及專業對象",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "香港時間為清晨 06:30–07:30；CE 認可視乎各地牌照機構規定。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "各年齡層常見的神經心理轉介原因",
+    "不同發展階段評估內容的差異",
+    "測驗結果如何指導診斷、治療與功能建議"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "神經心理測驗",
+    "心理評估",
+    "免費培訓"
+  ],
+  "population": [
+    "心理學家",
+    "社工",
+    "精神科醫生",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "甚麼情況下應該把個案轉介做神經心理測驗，而不是繼續心理治療？",
+    "如何向個案與家人解釋測驗結果，避免標籤化？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Lindner Center of Hope / TPN.health",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1 CME/CEU",
+    "language": "英文",
+    "event_date": "2027-01-12",
+    "deadline": "",
+    "audience_level": "精神科醫生、心理學家、社工、護士及精神健康專業人員",
+    "topic": "神經心理測驗、心理評估",
+    "signup_url": "https://lindnercenterofhope.org/news/events/neuropsychological-testing-and-its-value-across-the-lifespan/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://lindnercenterofhope.org/news/events/neuropsychological-testing-and-its-value-across-the-lifespan/",
+      "author_handle": "",
+      "author_name": "Lindner Center of Hope",
+      "title": "Neuropsychological Testing and its Value Across the Lifespan",
+      "content": "免費 1 小時線上講座，講解全齡神經心理測驗的轉介、評估與結果應用。",
+      "posted_at": "2026-11-13T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-12T00:25:22+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "lindner-neuropsychological-testing-lifespan-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "For a free webcast"
+}

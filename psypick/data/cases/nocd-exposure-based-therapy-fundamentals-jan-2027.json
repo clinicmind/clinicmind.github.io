@@ -1,0 +1,75 @@
+{
+  "title_zh": "免費網上研討會：強迫症與焦慮症的暴露治療基礎（Patrick B. McGrath）",
+  "title_en": "Fundamentals of Exposure-Based Therapy for OCD and Anxiety Disorders",
+  "summary_zh": "NOCD Academy 免費 2 小時線上研討會，2027 年 1 月 12 日美東時間 12:00–14:00（港澳 1 月 13 日 01:00–03:00），由 Patrick B. McGrath 博士主講：暴露治療的原理、行為模型、一線治療實證與限制，以及臨床應用技巧，附個案示例。免費參加，2 CE。",
+  "summary_en": "A free 2-hour live online webinar from NOCD Academy on 12 January 2027, 12:00-2:00 p.m. ET (01:00-03:00 Macau time, 13 January), with Patrick B. McGrath, PhD, on the fundamentals of exposure-based therapy for OCD and anxiety disorders: rationale, behavioural model, evidence and limits, and clinical techniques with case examples. Free; 2 CE credits.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "主辦方課程頁說明免費、日期時間、線上形式、2 CE 及專業對象",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "香港時間為凌晨 01:00–03:00；報名需開 NOCD Academy 帳戶；CE 認可視乎各地牌照機構規定。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無標示發布日期；活動日期、免費、線上形式及報名連結已核實",
+  "brief_zh": [
+    "暴露治療術語、歷史與行為模型，包括強化原則",
+    "暴露治療作為 OCD 與焦慮症一線治療的實證、風險與限制",
+    "臨床應用技巧與策略，附個案示例"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "暴露治療",
+    "強迫症",
+    "焦慮症",
+    "免費培訓"
+  ],
+  "population": [
+    "心理學家",
+    "社工",
+    "輔導員",
+    "婚姻家庭治療師",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "為 OCD 個案設計暴露階梯時，如何平衡治療效果與個案的承受程度？",
+    "暴露治療的限制在哪些個案身上最需要留意？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "NOCD Academy",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "2 CE",
+    "language": "英文",
+    "event_date": "2027-01-12",
+    "deadline": "",
+    "audience_level": "心理學家、社工、輔導員、婚姻家庭治療師及其他精神健康專業人員（入門程度）",
+    "topic": "暴露治療、強迫症、焦慮症",
+    "signup_url": "https://www.nocdacademy.com/courses/fundamentals-of-exposure-based-therapy-for-ocd-and-anxiety-disorders"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.nocdacademy.com/courses/fundamentals-of-exposure-based-therapy-for-ocd-and-anxiety-disorders",
+      "author_handle": "",
+      "author_name": "NOCD Academy",
+      "title": "Fundamentals of Exposure-Based Therapy for OCD and Anxiety Disorders",
+      "content": "免費 2 小時線上研討會，講解 OCD 與焦慮症暴露治療的基礎。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-12T00:25:22+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "nocd-exposure-based-therapy-fundamentals-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Cost of course Free!"
+}
