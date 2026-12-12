@@ -1,0 +1,61 @@
+{
+  "title_zh": "研究：eMindYourHeart——治療師輔助線上 CBT 改善缺血性心臟病患者抑鬱（RCT，n=198）",
+  "title_en": "eMindYourHeart Trial: Therapist-Assisted Online CBT for Depression in Ischaemic Heart Disease",
+  "summary_zh": "多中心隨機對照試驗：198 名合併焦慮或抑鬱的缺血性心臟病患者隨機分配至治療師輔助 CBT 線上介入加常規照護，或只接受常規照護。3 個月時 HADS-D 下降介入組 −4.30 分、對照組 −0.80 分，組間差 −3.50 分（95% CI −4.56 至 −2.45，p<0.0001），差異維持至 6 及 12 個月。European Heart Journal Open，2026 年 12 月 11 日刊出。",
+  "summary_en": "A multi-centre RCT randomised 198 patients with ischaemic heart disease and comorbid anxiety or depression to therapist-assisted CBT-based online intervention plus usual care, or usual care alone. At 3 months HADS-D fell by −4.30 versus −0.80 points (between-group difference −3.50, 95% CI −4.56 to −2.45, p<0.0001), sustained at 6 and 12 months. European Heart Journal Open, published 11 December 2026.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "多中心 RCT，n=198，非盲；接受稿件（advance article），未經校對排版。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "非盲設計、對照為常規照護（非主動心理對照），期望效應無法排除；丹麥醫療系統脈絡，港澳轉移性待評估。屬已接受稿件，數字以正式版為準。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "設計：多中心、平行組、非盲隨機優效試驗，198 人 1:1 分配",
+    "主要結果：3 個月 HADS-D 組間差 −3.50 分（95% CI −4.56 至 −2.45，p<0.0001）",
+    "次要結果：焦慮、壓力、生活質素均較佳，差異維持至 12 個月；成本效益未明"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "線上心理治療",
+    "CBT",
+    "健康心理學",
+    "抑鬱",
+    "RCT"
+  ],
+  "population": [
+    "臨床心理學家",
+    "健康心理學工作者"
+  ],
+  "supervision_questions": [
+    "心臟病共病抑鬱個案，我的服務有否系統性篩檢與轉介路徑？",
+    "治療師輔助線上 CBT 的劑量與我現行遙距服務有何可借鑑？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://academic.oup.com/ehjopen/advance-article/doi/10.1093/ehjopen/oeag229/9220415?searchresult=1",
+      "author_handle": "",
+      "author_name": "European Heart Journal Open（Helmark et al.）",
+      "title": "Efficacy of an online psychological intervention on depression and anxiety in patients with ischaemic heart disease patients: The randomised controlled eMindYourHeart trial",
+      "content": "eMindYourHeart RCT；DOI 10.1093/ehjopen/oeag229。",
+      "posted_at": "2026-12-11T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-12T13:24:17+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "emindyourheart-online-cbt-ihd-rct-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "198 patients were randomised 1:1"
+}

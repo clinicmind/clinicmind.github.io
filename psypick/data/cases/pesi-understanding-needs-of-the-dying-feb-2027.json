@@ -1,0 +1,72 @@
+{
+  "title_zh": "免費線上培訓：理解臨終者的需要（David Kessler）",
+  "title_en": "Free Online Training: Understanding the Needs of the Dying (David Kessler)",
+  "summary_zh": "PESI 免費 4 小時線上直播培訓，2027 年 2 月 2 日美中時間 10:30–14:45（港澳 2 月 3 日 00:30–04:45），由 David Kessler 主講：臨終者核心需要、臨終覺知與死亡床幻象、預先指示、預期性哀傷、兒童哀傷者、文化差異及醫療協助死亡；報名後可看 3 日重播，CE 學分需另付費。",
+  "summary_en": "A free 4-hour live online PESI training on 2 February 2027, 10:30 AM–2:45 PM Central (3 February 00:30–04:45 Macau time), led by David Kessler, on the core needs of dying people, near-death awareness and deathbed visions, advance directives, anticipatory grief, child grievers, cultural differences and medical aid in dying; 3-day replay included, CE credits are a paid upgrade.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓宣傳頁，非研究證據；內容源自講者臨床經驗與其著作。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "免費座位不包 CE；升級 CE 為 $69.99（原價 $199.99），報名前確認是否需要。醫療協助死亡部分涉及美國法例，港澳適用性需自行判斷。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無註明發佈日期",
+  "brief_zh": [
+    "2027 年 2 月 2 日美中時間 10:30–14:45 線上直播（港澳 2 月 3 日 00:30–04:45），免費，報名後 3 日重播",
+    "內容：臨終者核心需要、安寧與紓緩模式、死亡床幻象、預先指示與 code status、預期性哀傷、兒童哀傷者",
+    "對象：輔導員、社工、心理學家、治療師、護士、安寧／紓緩專業等；最多 4 CE 需另付 $69.99"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "哀傷",
+    "臨終關懷",
+    "安寧療護",
+    "David Kessler"
+  ],
+  "population": [
+    "心理健康專業人員",
+    "安寧／紓緩專業人員"
+  ],
+  "supervision_questions": [
+    "面對臨終個案時，我如何在「不給答案、留在房間」與臨床介入之間拿捏？",
+    "預期性哀傷與複雜性哀傷在我的個案中如何分辨？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "PESI",
+    "format": "線上直播",
+    "price": "免費（CE 升級 $69.99）",
+    "price_tier": "免費",
+    "ce_credits": "免費座位無；升級可獲最多 4 CE（另付費）",
+    "language": "英文",
+    "event_date": "2027-02-02",
+    "deadline": "",
+    "audience_level": "心理健康及安寧／紓緩專業人員",
+    "topic": "臨終需要、預期性哀傷、死亡床幻象、預先指示",
+    "signup_url": "https://Vyne.com/sales/bh_s_151083_needsofthedying_sum96807_organic-2624752/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://Vyne.com/sales/bh_s_151083_needsofthedying_sum96807_organic-2624752/",
+      "author_handle": "",
+      "author_name": "PESI（講者 David Kessler, MA, RN, FACHE）",
+      "title": "FREE LIVE EVENT! | Understanding the Needs of the Dying",
+      "content": "PESI 免費線上培訓；理解臨終者的需要。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-12T13:24:17+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "pesi-understanding-needs-of-the-dying-feb-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "This training is completely free."
+}

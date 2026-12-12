@@ -1,0 +1,61 @@
+{
+  "title_zh": "研究：情緒聚焦家長技巧訓練（EFST）隨機對照試驗——兒童診斷緩解率 44% 對 26%",
+  "title_en": "Emotion-Focused Skills Training (EFST) for Parents: RCT on Child Diagnostic Remission",
+  "summary_zh": "挪威兒童青少年精神健康門診隨機對照試驗（72 名個案）：EFST 家長指導對比常規治療（整合式家庭介入），3 個月後診斷緩解率 EFST 組 44%（15/34）、常規組 26%（10/38）；症狀下降比例兩組相若。刊於 Psychotherapy Research 2026, 36(2), 372–383。",
+  "summary_en": "A Norwegian child and adolescent mental health outpatient RCT (72 clients) compared Emotion-Focused Skills Training (EFST) for parents with treatment as usual (integrative family-based care). At three months, diagnostic remission was 44% (15/34) with EFST versus 26% (10/38) with TAU; symptomatic decline was equivalent. Psychotherapy Research 2026, 36(2), 372–383.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "單一 RCT，樣本小（72 人），採貝葉斯分析連臨床先驗；症狀下降兩組無差異。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "樣本小、單一挪威門診；貝葉斯分析用了臨床知情先驗，解讀優效宣稱要謹慎。對照是主動的整合式家庭介入，不是無治療對照。",
+  "verify_needed": true,
+  "verify_reason": "PsycNet 原頁無標示發佈日期，只見 2026 年卷期 36(2)",
+  "brief_zh": [
+    "設計：EFST 對常規治療，挪威公立兒童青少年門診，72 名個案隨機分配",
+    "主要結果：3 個月診斷緩解 44%（15/34）對 26%（10/38），以 K-SADS-PL 評估",
+    "次要結果：SDQ 症狀下降比例兩組相若；作者結論 EFST 不劣於或優於常規治療"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "EFT",
+    "情緒聚焦",
+    "家長指導",
+    "兒童心理健康",
+    "RCT"
+  ],
+  "population": [
+    "兒童青少年臨床工作者",
+    "家庭治療師"
+  ],
+  "supervision_questions": [
+    "EFST 的情緒教練元素，我現有的家長工作缺了哪一塊？",
+    "診斷緩解與症狀下降結果不一致時，我如何向家長解釋療效？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://psycnet.apa.org/record/2026-14621-001",
+      "author_handle": "",
+      "author_name": "Psychotherapy Research（Severinsen et al.）",
+      "title": "Effectiveness of Emotion-Focused Skills Training (EFST) for parents: A randomized controlled trial",
+      "content": "EFST 家長訓練 RCT；DOI 10.1080/10503307.2025.2491477。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-12T13:24:17+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "efst-parents-rct-psychotherapy-research-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Forty-four percent (15 of 34 clients)"
+}
