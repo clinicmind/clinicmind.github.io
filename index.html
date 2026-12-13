@@ -704,14 +704,33 @@
     })();
     </script>
     <script>
-    // T3-9：本週專業精選——讀知心選 PsyPick 的 lite 資料，取熱度最高的 3 則現行條目。
+    // T3-9：本週專業精選——讀知心選 PsyPick 的 lite 資料，取最近兩週內最值得看的 3 則現行條目。
     (function () {
         var box = document.getElementById("psypick-picks"), grid = document.getElementById("picks-grid");
         if (!box || !grid) return;
         function esc(s) { return String(s || "").replace(/[&<>"']/g, function (m) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]; }); }
+        // 先取最近 14 日的現行條目（不夠 3 則就放寬到 30 日，再不夠就取最新），
+        // 再按熱度、證據等級、日期排序，盡量每個分類只取一則。
+        function pick(cases) {
+            var live = cases.filter(function (c) { return c.tier !== "archive" && c.date; });
+            var now = Date.now(), day = 86400000, pool = [];
+            [14, 30].some(function (n) {
+                pool = live.filter(function (c) { return now - Date.parse(c.date) <= n * day; });
+                return pool.length >= 3;
+            });
+            if (pool.length < 3) pool = live.slice();
+            pool.sort(function (a, b) {
+                return (b.hot_score || 0) - (a.hot_score || 0) ||
+                    (b.evidence_level || 0) - (a.evidence_level || 0) ||
+                    String(b.date).localeCompare(String(a.date));
+            });
+            var out = [], seen = {};
+            pool.forEach(function (c) { if (out.length < 3 && !seen[c.category]) { seen[c.category] = 1; out.push(c); } });
+            pool.forEach(function (c) { if (out.length < 3 && out.indexOf(c) < 0) out.push(c); });
+            return out;
+        }
         function render(d) {
-            var list = (d.cases || []).filter(function (c) { return c.tier !== "archive"; })
-                .sort(function (a, b) { return (b.hot_score || 0) - (a.hot_score || 0); }).slice(0, 3);
+            var list = pick(d.cases || []);
             if (!list.length) return;
             grid.innerHTML = list.map(function (c) {
                 return '<a class="pick-card" href="psypick/#/case/' + encodeURIComponent(c.slug) + '">' +
