@@ -1,0 +1,71 @@
+{
+  "title_zh": "免費線上培訓：治療計劃與個案紀錄工作坊（Dr. Patterson）",
+  "title_en": "Free Online Workshop: Treatment Plans & Notes — Measurable Goals & Clear Records (Dr. Patterson)",
+  "summary_zh": "eCare Behavioral Institute 免費 6 小時線上直播工作坊，2027 年 1 月 7 日美東時間 10:00–17:30（港澳 1 月 7 日 23:00 至 1 月 8 日 06:30），由 Dr. Patterson 主講：由評估入院摘要、治療計劃、進度紀錄到結案摘要，寫可量度目標與清晰紀錄，並處理保險審核與傳票等法律倫理議題；免費座位不包 CE 與錄影，Lifetime Pass 另付費。",
+  "summary_en": "A free 6-hour live online workshop from eCare Behavioral Institute on 7 January 2027, 10:00 AM–5:30 PM ET (7 January 23:00 to 8 January 06:30 Macau time), led by Dr. Patterson, covering every chart record from intake summary to discharge summary, measurable goals, and insurance audit and subpoena issues; CE credits and recording require the paid Lifetime Pass.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓宣傳頁，非研究證據；內容以美國保險／審核實務為主。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "免費座位不包 CE 與錄影，兩者只限付費 Lifetime Pass；內容以美國保險付費方與審核要求為主，港澳紀錄規範不同，須自行判斷適用性。原頁明言不是法律意見。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無註明發佈日期",
+  "brief_zh": [
+    "2027 年 1 月 7 日美東 10:00–17:30 線上直播（港澳 1 月 7 日 23:00 至 1 月 8 日 06:30），6 小時教學，免費",
+    "內容：可量度目標、治療計劃核心組成、進度紀錄、審核與傳票的法律倫理面",
+    "對象：持牌精神健康專業人員；6 CE 只限付費 Lifetime Pass"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "治療計劃",
+    "個案紀錄",
+    "臨床倫理",
+    "eCare"
+  ],
+  "population": [
+    "心理健康專業人員"
+  ],
+  "supervision_questions": [
+    "我的治療計劃能否獨立站得住，不靠進度紀錄補充？",
+    "目標用個案自己的話寫，與可量度之間如何平衡？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "eCare Behavioral Institute",
+    "format": "線上直播",
+    "price": "免費（CE 與錄影需付費 Lifetime Pass）",
+    "price_tier": "免費",
+    "ce_credits": "免費座位無；Lifetime Pass 可獲 6 CE（另付費）",
+    "language": "英文",
+    "event_date": "2027-01-07",
+    "deadline": "",
+    "audience_level": "持牌精神健康專業人員",
+    "topic": "治療計劃、可量度目標、個案紀錄、審核與傳票",
+    "signup_url": "https://webinar.ecarebehavioralinstitute.com/january-7th-2027-webinar"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://webinar.ecarebehavioralinstitute.com/january-7th-2027-webinar",
+      "author_handle": "",
+      "author_name": "eCare Behavioral Institute（講者 Dr. Patterson）",
+      "title": "Free Treatment Plans & Notes Workshop for Therapists | Jan 7, 2027",
+      "content": "eCare 免費線上培訓；治療計劃與個案紀錄。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-13T13:24:19+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "ecare-treatment-plans-notes-workshop-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Registration is free"
+}

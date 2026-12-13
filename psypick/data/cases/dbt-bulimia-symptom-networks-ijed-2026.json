@@ -1,0 +1,60 @@
+{
+  "title_zh": "研究：DBT 技巧訓練期間神經性暴食症症狀網絡的時間動態（n=134）",
+  "title_en": "Temporal Dynamics of Symptom Networks in Bulimia Nervosa During DBT Skills Training (n=134)",
+  "summary_zh": "上海精神衛生中心團隊追蹤 134 名女性神經性暴食症患者接受 3 個月團體 DBT 技巧訓練及跟進期的症狀網絡：抑鬱與暴食頻率的改變傾向先於其他症狀，情緒調節策略不足的改善則較後出現。刊於 International Journal of Eating Disorders，2026 年 12 月 6 日首刊；作者明言屬產生假設性質。",
+  "summary_en": "A Shanghai Mental Health Center team tracked symptom networks in 134 female patients with bulimia nervosa through 3 months of group DBT skills training and follow-up: changes in depression and binge eating frequency tended to precede other symptoms, while improvement in emotion regulation strategies came later. International Journal of Eating Disorders, first published 6 December 2026; the authors describe the implications as hypothesis-generating.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "單組縱貫網絡分析，無對照組；不能推論 DBT 療效，作者明言假設產生性質。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "無對照組、單一中心、全女性樣本；網絡先後關係不是因果證據。作者申報無利益衝突；數據不公開，須向通訊作者索取。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "設計：134 名女性暴食症患者（平均 25.3 歲），3 個月團體 DBT 技巧訓練，六個時間點評估至治療後 3 個月跟進",
+    "結果：抑鬱與暴食頻率出強度最高，改變先行；策略不足入強度最高，改善較後；進食關注居中",
+    "作者建議：抑鬱與暴食行為或為早期介入目標，情緒調節策略較屬後期目標"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "神經性暴食症",
+    "症狀網絡",
+    "情緒調節"
+  ],
+  "population": [
+    "臨床心理學家",
+    "進食障礙治療師"
+  ],
+  "supervision_questions": [
+    "治療早期先處理抑鬱與暴食頻率，與我現時的個案次序是否一致？",
+    "情緒調節策略改善較後出現，對我設定中期目標有何啟示？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/eat.70292",
+      "author_handle": "",
+      "author_name": "International Journal of Eating Disorders（Wu et al.）",
+      "title": "Temporal Dynamics of Symptom Networks in Bulimia Nervosa During Dialectical Behavior Therapy Skills Training Group: A Dynamic Time Warp Approach",
+      "content": "DBT 暴食症症狀網絡研究；DOI 10.1002/eat.70292。",
+      "posted_at": "2026-12-06T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-13T13:24:19+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "dbt-bulimia-symptom-networks-ijed-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "134 female patients with BN"
+}

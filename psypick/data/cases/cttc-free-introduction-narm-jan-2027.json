@@ -1,0 +1,72 @@
+{
+  "title_zh": "免費線上介紹：NARM 神經情感關係模式與複雜創傷（CTTC）",
+  "title_en": "Free Online Introduction to NARM®: NeuroAffective Relational Model for Complex Trauma (CTTC)",
+  "summary_zh": "Complex Trauma Training Center 免費 2 小時線上直播介紹，2027 年 1 月 11 日太平洋時間 11:00–13:00（港澳 1 月 12 日 03:00–05:00）：NARM（神經情感關係模式）如何以非病理化、優勢取向處理複雜創傷，區分衝擊創傷與發展創傷，並簡介其關係與身體基礎；另有隨選版本。對象為持牌及準持牌精神健康專業人員。",
+  "summary_en": "A free 2-hour live online introduction from the Complex Trauma Training Center on 11 January 2027, 11:00 AM–1:00 PM Pacific (12 January 03:00–05:00 Macau time), on NARM (NeuroAffective Relational Model), a non-pathologizing, strengths-based approach to complex trauma distinguishing shock from developmental trauma; an on-demand version is also available. For licensed and pre-licensed mental health professionals.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓介紹頁，非研究證據；NARM 為主辦方自家培訓模式，療效證據須另查同儕審查文獻。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "屬主辦方自家模式的免費入門介紹，之後有付費培訓路徑；NARM 療效證據強度與主流創傷治療不同，報名前自行評估。原頁未列 CE 學分。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無註明發佈日期",
+  "brief_zh": [
+    "2027 年 1 月 11 日太平洋時間 11:00–13:00 Zoom 直播（港澳 1 月 12 日 03:00–05:00），免費，另有隨選版本",
+    "內容：衝擊創傷與發展創傷之別、早期經驗如何塑造身份與關係、NARM 的關係與身體基礎",
+    "對象：持牌及準持牌精神健康專業人員；原頁未列 CE 學分"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "NARM",
+    "複雜創傷",
+    "發展創傷",
+    "CTTC"
+  ],
+  "population": [
+    "心理健康專業人員",
+    "創傷治療師"
+  ],
+  "supervision_questions": [
+    "「你如何學會生存」與「你有什麼問題」兩種提問，在我的個案概念化中有何不同？",
+    "發展創傷與衝擊創傷的區分，會否改變我現有個案的治療次序？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Complex Trauma Training Center",
+    "format": "線上直播（Zoom，另有隨選版）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "",
+    "language": "英文",
+    "event_date": "2027-01-11",
+    "deadline": "",
+    "audience_level": "持牌及準持牌精神健康專業人員",
+    "topic": "NARM、複雜創傷、發展創傷",
+    "signup_url": "https://complextraumatrainingcenter.com/calendar/free-introduction-to-narm-live-webinar/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://complextraumatrainingcenter.com/calendar/free-introduction-to-narm-live-webinar/",
+      "author_handle": "",
+      "author_name": "Complex Trauma Training Center",
+      "title": "Free Introduction to NARM® (Live Webinar)",
+      "content": "CTTC 免費線上介紹；NARM 與複雜創傷。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-13T13:24:19+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "cttc-free-introduction-narm-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "non-pathologizing, strengths-based"
+}

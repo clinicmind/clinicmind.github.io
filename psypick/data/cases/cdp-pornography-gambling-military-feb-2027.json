@@ -1,0 +1,72 @@
+{
+  "title_zh": "免費線上培訓：色情使用問題、強迫性性行為與賭博障礙（CDP，Dr. Kraus）",
+  "title_en": "Free Online Training: Problematic Pornography Use, Compulsive Sexual Behavior and Gambling Disorder (CDP, Dr. Kraus)",
+  "summary_zh": "Consortium for Defense Psychology 免費 1.5 小時線上講座，2027 年 2 月 23 日美東時間 12:00–13:30（港澳 2 月 24 日 01:00–02:30），由 Dr. Kraus 主講：問題性色情使用、強迫性性行為障礙與賭博障礙的臨床表現、風險因素、共病與實證篩查評估，原文以美國軍人及退伍軍人為焦點；1.5 CE，名額有限，須開帳戶參加。",
+  "summary_en": "A free 1.5-hour online presentation from the Consortium for Defense Psychology on 23 February 2027, 12:00–1:30 PM Eastern (24 February 01:00–02:30 Macau time), led by Dr. Kraus, on problematic pornography use, compulsive sexual behavior disorder and gambling disorder — presentation, risk factors, comorbidities and evidence-informed screening — framed around US military-connected populations; 1.5 CE credits, limited places, account required.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓宣傳頁，非研究證據；內容以美國軍人／退伍軍人族群為焦點。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "原文對象限於美國軍人相關族群，港澳臨床適用性須自行判斷；參加須開 deploymentpsych.ce21.com 帳戶登入。CE 完成要求有 30 日限期。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無註明發佈日期",
+  "brief_zh": [
+    "2027 年 2 月 23 日美東 12:00–13:30 Zoom（港澳 2 月 24 日 01:00–02:30），免費，1.5 CE",
+    "內容：分辨娛樂性參與與臨床問題、警號、實證篩查與評估、現行治療取向",
+    "對象：原文為服務軍人、退伍軍人及其家屬的行為健康／醫療提供者；名額有限，滿額即止"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "賭博障礙",
+    "強迫性性行為",
+    "成癮",
+    "CDP"
+  ],
+  "population": [
+    "心理健康專業人員",
+    "成癮輔導員"
+  ],
+  "supervision_questions": [
+    "我如何分辨個案的色情使用是價值衝突還是強迫性行為？",
+    "賭博與色情問題在我現有的篩查流程中是否被系統性漏問？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Consortium for Defense Psychology (CDP)",
+    "format": "線上直播（Zoom）",
+    "price": "免費（$0）",
+    "price_tier": "免費",
+    "ce_credits": "1.5 CE",
+    "language": "英文",
+    "event_date": "2027-02-23",
+    "deadline": "2027-02-23（滿額提前截止）",
+    "audience_level": "行為健康／醫療提供者（原文以服務軍人及退伍軍人者為對象）",
+    "topic": "問題性色情使用、強迫性性行為障礙、賭博障礙",
+    "signup_url": "https://cdp.usuhs.edu/training/cdp-presents-23-february-2027"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://cdp.usuhs.edu/training/cdp-presents-23-february-2027",
+      "author_handle": "",
+      "author_name": "Consortium for Defense Psychology（講者 Dr. Kraus）",
+      "title": "CDP Presents: Beyond Substance Use - Understanding and Treating Pornography-Related Problems and Gambling Disorder in Military Populations via Zoom, 23 February 2027",
+      "content": "CDP 免費線上培訓；色情使用、強迫性性行為與賭博障礙。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-13T13:24:19+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "cdp-pornography-gambling-military-feb-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "offers attendees 1.5 credit hours"
+}

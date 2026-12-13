@@ -1,0 +1,60 @@
+{
+  "title_zh": "研究：DBT 治療自殺自傷青少年——情緒調節與活下去理由的機制分析（n=173）",
+  "title_en": "DBT for Suicidal Self-Harming Youth: Emotion Regulation and Reasons for Living as Mechanisms (n=173)",
+  "summary_zh": "Journal of Consulting and Clinical Psychology 2026 年研究，二次分析 DBT 青少年隨機對照試驗（173 名 12–18 歲自殺青少年）：兩組自傷與自殺意念下降均與情緒調節改善同步；「活下去的理由」增加只在 DBT 組與自傷及意念下降同步，提示共同與獨有機制並存。",
+  "summary_en": "A 2026 Journal of Consulting and Clinical Psychology secondary analysis of a DBT randomized trial with 173 suicidal youth aged 12–18: in both treatment groups, reductions in self-harm and suicidal ideation covaried with improved emotion regulation, while increased reasons for living covaried with reductions only within DBT, suggesting common and unique mechanisms.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "RCT 數據的二次機制分析；同步變化不等於中介因果證明。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "二次分析，變化同步不能證明因果中介；原 RCT 樣本與情境的適用性須回看 McCauley et al. 2018。原頁只見 2026 年卷期 94(2)，無標示發佈日期。",
+  "verify_needed": true,
+  "verify_reason": "PsycNet 原頁無標示發佈日期，只見 2026 年卷期 94(2), 63–73",
+  "brief_zh": [
+    "設計：二次分析 DBT 青少年 RCT，173 名 12–18 歲自殺青少年，多層次模型看個人變化率同步性",
+    "共同機制：兩組自傷與自殺意念下降均隨情緒調節改善而下降",
+    "DBT 獨有：活下去理由增加只在 DBT 組與自傷及意念下降同步"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "青少年自殺",
+    "自傷",
+    "治療機制"
+  ],
+  "population": [
+    "兒童青少年臨床工作者",
+    "臨床心理學家"
+  ],
+  "supervision_questions": [
+    "我與自傷青少年的工作中，「活下去的理由」有否被系統性地建立與追蹤？",
+    "情緒調節作為共同機制，對我選擇治療模式有何含意？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://psycnet.apa.org/doi/10.1037/ccp0000986",
+      "author_handle": "",
+      "author_name": "Journal of Consulting and Clinical Psychology（Bedics et al.）",
+      "title": "Covariation of symptomatic and mechanistic change during dialectical behavior therapy for suicidal self-harming youth",
+      "content": "DBT 青少年機制研究；DOI 10.1037/ccp0000986。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-13T13:24:19+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "dbt-suicidal-youth-mechanisms-jccp-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "secondary data analysis"
+}
