@@ -1,0 +1,75 @@
+{
+  "title_zh": "免費網上研討會：長者物質使用治療的複雜性（Diana Santiago）",
+  "title_en": "Navigating the Complexities of Substance Use Treatment in Older Adults",
+  "summary_zh": "Phoenix Center for Experiential Trauma Therapy 免費 1 小時 Zoom 研討會，2027 年 1 月 20 日美東時間 12:00–13:00（港澳 1 月 21 日 01:00–02:00），由 Diana Santiago 主講：長者物質使用的盛行情況、DSM 與 ASAM 準則、共病問題、實證治療與整合照護取向。免費參加，1 CE。",
+  "summary_en": "A free 1-hour Zoom webinar from Phoenix Center for Experiential Trauma Therapy on 20 January 2027, 12:00-1:00 p.m. EST (01:00-02:00 Macau time, 21 January), with Diana Santiago, LCSW, on prevalence, DSM and ASAM criteria, co-occurring issues, evidence-based treatments and an integrated approach to substance use treatment in older adults. Free; 1 CE hour.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "主辦方活動頁說明免費、日期時間、Zoom 形式及 1 CE",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "香港時間為凌晨 01:00–02:00；CE 認可視乎各地牌照機構規定；須全程出席才獲 CE。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無標示發布日期；活動日期、免費、線上形式及報名連結已核實",
+  "brief_zh": [
+    "長者物質使用的盛行情況與專門治療需求",
+    "DSM 與 ASAM 準則及共病問題（認知、活動能力、感官退化）",
+    "實證治療與整合照護取向的組成部分"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "長者",
+    "物質使用",
+    "成癮治療",
+    "免費培訓"
+  ],
+  "population": [
+    "心理學家",
+    "社工",
+    "輔導員",
+    "婚姻家庭治療師",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "面對認知或活動能力受限的長者個案，如何調整物質使用治療的節奏與形式？",
+    "整合照護中，心理治療師與醫療團隊如何分工？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Phoenix Center for Experiential Trauma Therapy",
+    "format": "線上直播（Zoom）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1 CE",
+    "language": "英文",
+    "event_date": "2027-01-20",
+    "deadline": "",
+    "audience_level": "社工、輔導員、婚姻家庭治療師、心理學家及其他精神健康專業人員",
+    "topic": "長者物質使用治療",
+    "signup_url": "https://phoenixtraumacenter.com/event/free-webinar-navigating-the-complexities-of-substance-use-treatment-in-older-adults/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://phoenixtraumacenter.com/event/free-webinar-navigating-the-complexities-of-substance-use-treatment-in-older-adults/",
+      "author_handle": "",
+      "author_name": "Phoenix Center for Experiential Trauma Therapy",
+      "title": "Free Webinar: Navigating the Complexities of Substance Use Treatment in Older Adults",
+      "content": "免費 1 小時 Zoom 研討會，講解長者物質使用治療。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-13T00:23:33+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "phoenix-older-adults-substance-use-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Cost: Free"
+}

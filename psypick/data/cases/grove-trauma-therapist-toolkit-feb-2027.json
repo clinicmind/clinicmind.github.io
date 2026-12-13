@@ -1,0 +1,73 @@
+{
+  "title_zh": "免費網上研討會：創傷治療師工具包——臨床效能要訣（The Grove）",
+  "title_en": "The Trauma Therapist Toolkit: Essential Tools for Clinical Effectiveness",
+  "summary_zh": "The Grove 免費 2 小時 Zoom 研討會，2027 年 2 月 12 日英國時間 17:30–19:30（港澳 2 月 13 日 01:30–03:30），由 Elliot Davis 主持，Robert Rees、Sarah Briggs、Walter Busuttil、Christiane Sanderson 與 Phil Mollon 主講：創傷工作的實用工具、如何為個案選擇與調整取向，並從精神醫學、精神分析、臨床心理學與心理治療角度對談。免費參加；錄影與 CPD 證書另購。",
+  "summary_en": "A free 2-hour Zoom webinar from The Grove on 12 February 2027, 5:30-7:30 p.m. UK time (01:30-03:30 Macau time, 13 February), hosted by Elliot Davis with Robert Rees, Sarah Briggs, Professor Walter Busuttil, Christiane Sanderson and Dr Phil Mollon, on practical tools for trauma work and choosing and adapting approaches for a particular client, across psychiatry, psychoanalysis, clinical psychology and psychotherapy. Free to attend; recording and CPD certificate are paid options.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "主辦方活動頁說明免費、日期時間及 Zoom 形式",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "香港時間為凌晨 01:30–03:30；免費票不包錄影與 CPD 證書，兩者需另購；主辦方表明不可連接 AI 錄影軟件。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無標示發布日期；活動日期、免費、線上形式及報名連結已核實",
+  "brief_zh": [
+    "創傷工作中最有分別的工具與取向",
+    "如何為特定個案選擇取向、何時調整",
+    "精神醫學、精神分析、臨床心理學與心理治療的多角度對談"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "創傷治療",
+    "心理治療",
+    "免費培訓"
+  ],
+  "population": [
+    "心理治療師",
+    "臨床心理學家",
+    "輔導員",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "三階段創傷治療模式中，如何判斷個案已準備好由穩定化進入創傷處理？",
+    "跨取向選用工具時，如何保持治療關係的一致性？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "The Grove",
+    "format": "線上直播（Zoom）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "CPD 證書另購",
+    "language": "英文",
+    "event_date": "2027-02-12",
+    "deadline": "",
+    "audience_level": "心理治療師、臨床心理學家、輔導員及其他精神健康專業人員",
+    "topic": "創傷治療工具與臨床效能",
+    "signup_url": "https://www.thegrovepractice.com/event/trauma-therapist-toolkit-book-launch-webinar/?register"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.thegrovepractice.com/event/trauma-therapist-toolkit-book-launch-webinar/?register",
+      "author_handle": "",
+      "author_name": "The Grove",
+      "title": "The Trauma Therapist Toolkit: Essential Tools for Clinical Effectiveness",
+      "content": "免費 2 小時 Zoom 研討會，講解創傷治療實用工具。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-13T00:23:33+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "grove-trauma-therapist-toolkit-feb-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Fee:Free to attend"
+}
