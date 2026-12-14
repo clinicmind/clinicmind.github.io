@@ -1,0 +1,78 @@
+{
+  "title_zh": "免費線上講座：與病人對話的 AI——由治療機械人到症狀收集（Nicholas Jacobson）",
+  "title_en": "Free Webinar: AI That Talks to Patients — From Therapy Bots to Symptom Collection (Nicholas Jacobson)",
+  "summary_zh": "Dartmouth Health 免費 1 小時線上講座，2027 年 1 月 7 日美東時間 12:00–13:00（港澳 1 月 8 日 01:00–02:00），由 Nicholas Jacobson 主講：以 Therabot 為案例，講對話式 AI 的設計、微調、隨機對照試驗與安全監測，並討論治療關係形成、自殺意念偵測與責任等安全、倫理及監管挑戰；無需預先報名，頁面附 Webinar 連結。",
+  "summary_en": "A free 1-hour Dartmouth Health webinar on 7 January 2027, 12:00–1:00 PM ET (8 January 01:00–02:00 Macau time), led by Nicholas Jacobson, using Therabot as a case study of conversational AI design, fine-tuning, trial evidence and safety monitoring, plus ethical and regulatory challenges; no pre-registration required.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓／講座宣傳頁，非研究證據；講者為 Therabot 開發者及 Therabot Labs 共同創辦人，利益關係已在頁面申報。",
+  "ethics_flags": [
+    "利益衝突：講者屬開發公司"
+  ],
+  "psych_concepts": [],
+  "caution": "講者是 Therabot 開發者及 Therabot Labs, LLC 共同創辦人（頁面已申報），解讀療效宣稱時須留意利益關係；CE 學分本地認可須自行查證。無需報名，毋須代報。",
+  "verify_needed": true,
+  "verify_reason": "來源頁無標示發佈日期；活動日期、免費、線上形式及無需報名已核實",
+  "brief_zh": [
+    "2027 年 1 月 7 日美東 12:00–13:00 線上舉行（港澳 1 月 8 日 01:00–02:00），免費，無需預先報名",
+    "內容：Therabot 設計與試驗、安全監測、治療關係、自殺意念偵測、責任與監管",
+    "學分：1.00 小時（AMA／ANCC／ASWB 等，本地認可須自行查證）"
+  ],
+  "brief_en": [],
+  "model_names": [
+    "Therabot"
+  ],
+  "tags": [
+    "AI 與倫理",
+    "治療機械人",
+    "Therabot",
+    "對話式 AI"
+  ],
+  "population": [
+    "臨床心理學家",
+    "心理治療師",
+    "輔導員",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "個案使用治療機械人時，治療師如何評估治療關係依附與危機偵測的盲點？",
+    "引用廠商相關試驗證據時，督導中如何區分療效證據與推廣敘事？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Dartmouth Health",
+    "format": "線上直播（Webinar）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1.00 小時（AMA PRA／ANCC／ASWB 等）",
+    "language": "英文",
+    "event_date": "2027-01-07",
+    "deadline": "",
+    "audience_level": "醫療及精神健康專業人員",
+    "topic": "對話式 AI、治療機械人、安全與倫理監管",
+    "signup_url": "https://dh.cloud-cme.com/course/courseoverview?P=0&EID=160583"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://dh.cloud-cme.com/course/courseoverview?P=0&EID=160583",
+      "author_handle": "",
+      "author_name": "Dartmouth Health / Geisel Academy of Educators and Scholars",
+      "title": "AI in Medicine: AI That Talks to Patients: From Therapy Bots to Symptom Collection",
+      "content": "免費 1 小時線上講座，講對話式 AI 治療機械人的試驗證據與倫理監管。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-14T13:23:58+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "dartmouth-ai-talks-to-patients-jacobson-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "no fee for attending this Webinar"
+}

@@ -1,0 +1,74 @@
+{
+  "title_zh": "免費線上講座：影子人工第三方——AI 聊天機械人在精神健康的風險框架（Marlynn Wei）",
+  "title_en": "Free Webinar: The Shadow Artificial Third — A Risk Framework for AI Chatbot Use in Mental Health (Marlynn Wei)",
+  "summary_zh": "Center for Mental Health Implementation Support（CMHIS）免費 1 小時線上講座，2027 年 1 月 13 日美西時間 9:00–10:00（港澳 1 月 14 日 01:00–02:00），由精神科醫生 Marlynn Wei 主講：提出「影子人工第三方」概念與四範疇風險框架（情緒依賴、現實檢驗受損、危機安全、系統與倫理議題），討論個案在治療師不知情下使用通用 AI 聊天機械人尋求情緒支援的臨床含意。",
+  "summary_en": "A free 1-hour CMHIS webinar on 13 January 2027, 9:00–10:00 AM PT (14 January 01:00–02:00 Macau time), led by Marlynn Wei, MD, JD, introducing the shadow artificial third and a four-domain risk framework for AI chatbot use in mental health.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓／講座宣傳頁，非研究證據；框架屬講者提出的臨床倫理分析。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "原頁未列 CE 學分；框架屬概念性分析，臨床應用須結合個案評估。已按 Gu 常設指示嘗試以姓名加電郵代報 Zoom 表格，結果見回報。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "2027 年 1 月 13 日美西 9:00–10:00 線上舉行（港澳 1 月 14 日 01:00–02:00），免費",
+    "四範疇風險框架：情緒依賴、現實檢驗受損、危機安全、系統與倫理議題",
+    "對象：臨床人員、系統領袖、政策制定者及社區伙伴；原頁未列 CE 學分"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "AI 與倫理",
+    "聊天機械人",
+    "風險框架",
+    "情緒依賴"
+  ],
+  "population": [
+    "臨床心理學家",
+    "心理治療師",
+    "輔導員",
+    "督導"
+  ],
+  "supervision_questions": [
+    "如何不帶羞恥地詢問個案的 AI 聊天機械人使用，並評估依賴與現實檢驗風險？",
+    "個案私隱與保密在通用聊天機械人情境下，知情同意應如何更新？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Center for Mental Health Implementation Support (CMHIS)",
+    "format": "線上直播（Zoom）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "未列明",
+    "language": "英文",
+    "event_date": "2027-01-13",
+    "deadline": "",
+    "audience_level": "臨床人員、系統領袖、政策制定者及社區伙伴",
+    "topic": "AI 聊天機械人風險框架與臨床倫理",
+    "signup_url": "https://utexas.zoom.us/meeting/register/h4RwS22aSv-A-DpfyVBwGA"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.cmhisupport.org/news/navigating-the-now-national-learning-events-from-january-june-2027/",
+      "author_handle": "",
+      "author_name": "Center for Mental Health Implementation Support (CMHIS)",
+      "title": "Navigating the Now: National Learning Events from January-June 2027",
+      "content": "免費 1 小時線上講座，提出 AI 聊天機械人精神健康風險框架。",
+      "posted_at": "2026-11-11T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-14T13:23:58+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "cmhis-shadow-artificial-third-ai-chatbot-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "six free, stand-alone sessions"
+}

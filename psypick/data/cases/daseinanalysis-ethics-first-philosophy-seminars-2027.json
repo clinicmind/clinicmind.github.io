@@ -1,0 +1,74 @@
+{
+  "title_zh": "免費線上研討系列：倫理作為第一哲學——存在分析與存在治療（2027 年 1–6 月）",
+  "title_en": "Free Online Seminar Series: Ethics as First Philosophy in Daseinanalysis and Existential Therapy (Jan–Jun 2027)",
+  "summary_zh": "Daseinanalysis 免費國際線上研討系列，2027 年 1 至 6 月每月一個星期一中歐時間 19:00–21:00（港澳翌日 02:00–04:00），由 Rafi Miętkiewicz 與 Alfred Denker 主持：並讀 Levinas 與 Heidegger，由 Masud Khan 事件出發，探討十五個涉及責任、保密、治療界限、剝削、督導與機構倫理的臨床個案；首場 2027 年 1 月 18 日，報名以電郵聯絡主辦方。",
+  "summary_en": "A free international online seminar series from Daseinanalysis, one Monday each month from January to June 2027, 19:00–21:00 CET/CEST (02:00–04:00 Macau time next day), hosted by Rafi Miętkiewicz and Alfred Denker, reading Levinas and Heidegger alongside fifteen clinical cases on responsibility, confidentiality, boundaries and supervision; first seminar 18 January 2027, registration by email.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "研討系列宣傳頁，非研究證據；屬哲學與臨床倫理反思。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "公開參加、非專業限定；無 CE 學分資料。報名須以電郵聯絡主辦方，留待 Gu 處理（未代寄電郵）。",
+  "verify_needed": false,
+  "verify_reason": "page_date 為原頁標示的更新日期（Updated: 2026-11-25）",
+  "brief_zh": [
+    "2027 年 1–6 月每月一個星期一中歐 19:00–21:00 Zoom 線上舉行（港澳翌日 02:00–04:00），首場 1 月 18 日",
+    "免費，公開參加；自願捐獻 €5／場，完全自願",
+    "報名：電郵 rafi@daseinanalysis.com，登記後獲 Zoom 連結；原頁未列 CE 學分"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "存在主義心理學",
+    "存在分析",
+    "臨床倫理",
+    "督導"
+  ],
+  "population": [
+    "心理治療師",
+    "輔導員",
+    "臨床心理學家",
+    "督導"
+  ],
+  "supervision_questions": [
+    "「為另一個人負責」在督導關係中如何具體化，而不淪為控制或拯救？",
+    "保密與界限的倫理判斷，存在主義框架提供了甚麼不同於守則條文的視角？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Daseinanalysis",
+    "format": "線上直播（Zoom）",
+    "price": "免費（自願捐獻 €5／場）",
+    "price_tier": "免費",
+    "ce_credits": "未列明",
+    "language": "英文",
+    "event_date": "2027-01-18",
+    "deadline": "",
+    "audience_level": "公開參加，適合心理治療師及督導",
+    "topic": "存在分析、存在治療與臨床倫理",
+    "signup_url": "https://www.daseinanalysis.com/daseinanalysis-seminars/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.daseinanalysis.com/daseinanalysis-seminars/",
+      "author_handle": "",
+      "author_name": "Daseinanalysis (Rafi Miętkiewicz & Alfred Denker)",
+      "title": "Ethics as First Philosophy – Six International Seminars (2027)",
+      "content": "免費六場線上研討系列，存在分析與存在治療的倫理反思。",
+      "posted_at": "2026-11-25T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-14T13:23:58+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "daseinanalysis-ethics-first-philosophy-seminars-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Participation: Free and open to all"
+}
