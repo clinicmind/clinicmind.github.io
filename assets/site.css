@@ -199,3 +199,50 @@ footer a:hover, .footer-links a:hover { color: #FFFFFF !important; }
 
 /* 卡片與表格的細線改用品牌石霧灰 */
 th, td { border-bottom-color: var(--cm-border); }
+
+/* ---- 2026-12 UI 30 概念（Practice 介面改善清單套用到主站）----
+   只新增，不改舊規則的數值；token 見 assets/brand/tokens.css 的「2026-12 UI 30」段。 */
+
+/* 微互動：連結與按鈕只過渡顏色，150ms，不用 0.3s 的 all */
+a, button, .btn-reserve, .cta-button, .related a, .service-card {
+    transition-property: color, background-color, border-color, box-shadow;
+    transition-duration: var(--cm-dur-fast);
+    transition-timing-function: var(--cm-ease);
+}
+
+/* 響應式圖片與版面穩定：圖不撐出內容欄，寬高比由 width/height 屬性保留 */
+main img { max-width: 100%; height: auto; }
+
+/* 培訓精選、研究筆記的 PsyPick 圖卡：原本沒有樣式，手機上圖片 900px 寬撐出畫面 */
+.poster-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: var(--cm-space-6); margin: var(--cm-space-6) 0; }
+.poster-grid > p { grid-column: 1 / -1; color: var(--text-light); }
+.poster-card { display: flex; flex-direction: column; gap: var(--cm-space-2); background: var(--cm-surface-1); border: 1px solid var(--cm-line); border-radius: var(--cm-radius-card); padding: var(--cm-space-3); box-shadow: var(--cm-shadow-card); }
+.poster-card > a:first-child { display: block; border-radius: var(--cm-radius-sm); overflow: hidden; background: var(--cm-surface-2); aspect-ratio: var(--cm-ratio-poster); }
+.poster-card > a:first-child img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.poster-card h3 { font-size: 1.05rem; line-height: 1.5; margin: var(--cm-space-1) 0 0; color: var(--cm-forest-deep); }
+.poster-card .poster-meta { font-size: 0.88rem; color: var(--cm-signal-warn); font-weight: 700; margin: 0; }
+.poster-card .poster-desc { font-size: 0.95rem; margin: 0; }
+.poster-card .poster-link { margin: auto 0 0; }
+.poster-card .poster-link a { display: inline-flex; align-items: center; min-height: var(--cm-tap); }
+.past-block { margin-top: var(--cm-space-8); }
+
+/* 系統狀態：載入中的文字 */
+.status-note { color: var(--text-light); }
+
+/* 色彩對比：首頁「本週專業精選」的分類日期原用淺陶色（2.3:1），改用加深的陶色 */
+.pick-meta { color: var(--cm-accent-text); }
+
+/* 文字中的連結要有底線，不只靠顏色（頁尾「講座合作」） */
+footer p a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+
+/* 觸控目標 44px：獨立成行的連結、目錄、摺疊標題、頁尾連結 */
+.text-link, .toc a, .footer-links a { display: inline-flex; align-items: center; min-height: var(--cm-tap); }
+details > summary { min-height: var(--cm-tap); padding-block: 0.45rem; box-sizing: border-box; }
+input[type="checkbox"], input[type="radio"] { width: 1.25rem; height: 1.25rem; accent-color: var(--cm-forest); }
+
+/* 留白與版面一致：培訓精選、研究筆記的內容直接放在 main，原本貼住螢幕邊；比照其他內頁的 section 間距 */
+main > .inner { padding: 3.5rem 10%; box-sizing: content-box; }
+@media (max-width: 768px) { main > .inner { padding: 2.5rem 16px; } }
+main > .inner .kicker { color: var(--cm-accent-text); font-weight: 700; font-size: 0.9rem; letter-spacing: 0.04em; }
+main > .inner h1 { margin: 0.3rem 0 0.8rem; }
+main > .inner .lede { color: var(--text-light); margin-bottom: 0.6rem; }

@@ -36,7 +36,7 @@
 <p class="lede">以下圖卡對應知心選 PsyPick 的研究條目，點按圖卡或「查看條目」可到 PsyPick 閱讀完整註解。</p>
 <p class="lede">內容由知心選 PsyPick 提供，屬專業資訊整理，不是臨床服務。</p>
 <noscript><p>本頁需要 JavaScript 載入圖卡。全部研究條目可直接到 <a href="psypick/">知心選 PsyPick</a> 瀏覽。</p></noscript>
-<div class="poster-grid" id="poster-grid"><p id="loading">載入中……</p></div>
+<div class="poster-grid" id="poster-grid"><p id="loading" class="status-note" role="status">載入中……</p></div>
 <p class="lede">本頁只顯示附有圖卡的條目。全部條目（包括親子資訊與有酬研究招募）請到 <a href="psypick/">知心選 PsyPick</a>。</p>
 </div>
 </main>
@@ -99,7 +99,7 @@
     var past = entries.filter(function (c) { return c.tier === "archive"; });
     function render(list, el) {
       if (!el) return;
-      if (!list.length) { el.innerHTML = "<p>暫時沒有附圖卡的條目。</p>"; return; }
+      if (!list.length) { el.innerHTML = "<p class='status-note'>暫時沒有附圖卡的條目。全部條目可到 <a href='psypick/'>知心選 PsyPick</a> 瀏覽。</p>"; return; }
       el.innerHTML = list.map(function (e) { return card(e, ""); }).join("");
       list.forEach(function (e, i) {
         fetch("psypick/data/cases/" + encodeURIComponent(e.slug) + ".json").then(function (r) { return r.json(); }).then(function (c) {
@@ -112,7 +112,7 @@
     render(past, document.getElementById("poster-grid-past"));
   }).catch(function () {
     var el = document.getElementById("poster-grid");
-    if (el) el.innerHTML = "<p>載入失敗，請直接到 <a href='psypick/'>知心選 PsyPick</a> 瀏覽。</p>";
+    if (el) el.innerHTML = "<p class='status-note' role='alert'>載入失敗，請直接到 <a href='psypick/'>知心選 PsyPick</a> 瀏覽。</p>";
   });
 })();
 </script>

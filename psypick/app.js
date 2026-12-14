@@ -16,7 +16,7 @@
       grpWeek: "本週", grpMonth: "本月", grpLater: "之後", grpOndemand: "隨選・自學", onlyCE: "有學分", addCal: "加入日曆",
       themeDark: "深色", themeLight: "淺色", navFeatured: "精選", navTraining: "進修", navFigures: "人物動向",
       free: "免費", lowCost: "低價", deadline: "截止", soon: "即將截止", anytime: "隨時可上", ce: "有學分",
-      archive: "歸檔（{n}）", noMatches: "沒有符合條件的案例", back: "← 返回", save: "收藏", saved: "已收藏",
+      archive: "歸檔（{n}）", noMatches: "沒有符合條件的案例", noMatchesHint: "可以改用較短的關鍵字，或清除篩選再看全部。", clearFilters: "清除篩選", back: "← 返回", save: "收藏", saved: "已收藏",
       brief: "看點", psych: "心理學視角", evidence: "證據等級", population: "適用對象", flags: "倫理旗標", concepts: "相關概念",
       questions: "督導討論題", caution: "使用提醒", source: "來源", related: "相關案例", openSource: "開啟原文 ↗", prompt: "原文 Prompt",
       trainingInfo: "培訓資訊", provider: "主辦", format: "形式", price: "費用", credits: "學分", language: "語言", eventDate: "上課日期",
@@ -45,7 +45,7 @@
       grpWeek: "This week", grpMonth: "This month", grpLater: "Later", grpOndemand: "On-demand", onlyCE: "With CE credits", addCal: "Add to calendar",
       themeDark: "Dark", themeLight: "Light", navFeatured: "Featured", navTraining: "Training", navFigures: "Voices",
       free: "Free", lowCost: "Low cost", deadline: "Deadline", soon: "Closing soon", anytime: "Self-paced", ce: "CE credits",
-      archive: "Archive ({n})", noMatches: "No matching cases", back: "← Back", save: "Save", saved: "Saved",
+      archive: "Archive ({n})", noMatches: "No matching cases", noMatchesHint: "Try a shorter keyword, or clear the filters to see everything.", clearFilters: "Clear filters", back: "← Back", save: "Save", saved: "Saved",
       brief: "Highlights", psych: "Psychology lens", evidence: "Evidence", population: "Population", flags: "Ethics flags", concepts: "Concepts",
       questions: "Supervision questions", caution: "Caution", source: "Sources", related: "Related cases", openSource: "Open source ↗", prompt: "Original prompt",
       trainingInfo: "Training details", provider: "Provider", format: "Format", price: "Price", credits: "Credits", language: "Language", eventDate: "Date",
@@ -375,7 +375,7 @@
     var live = list.filter(function (c) { return c.tier !== "archive"; }), arch = list.filter(function (c) { return c.tier === "archive"; });
     var page = live.slice(0, homeState.shown);
     var html;
-    if (!list.length) html = '<div class="status-line">' + t("noMatches") + "</div>";
+    if (!list.length) html = '<div class="status-line empty-state" role="status"><p class="empty-title">' + t("noMatches") + '</p><p class="empty-hint">' + t("noMatchesHint") + '</p><button type="button" class="more-btn" id="clear-filters">' + t("clearFilters") + "</button></div>";
     else if (homeState.view === "list") html = '<div class="listview">' + page.map(rowHTML).join("") + "</div>";
     else html = grid(page);
     if (live.length > homeState.shown) html += '<div class="more-row"><button type="button" class="more-btn" id="load-more">' + t("loadMore") + "（" + (live.length - homeState.shown) + "）</button></div>";
@@ -383,6 +383,12 @@
     document.getElementById("results").innerHTML = html;
     var lm = document.getElementById("load-more");
     if (lm) lm.addEventListener("click", function () { homeState.shown += 24; renderResults(); });
+    var cf = document.getElementById("clear-filters");
+    if (cf) cf.addEventListener("click", function () {
+      homeState.cat = null; homeState.dom = null; homeState.q = ""; homeState.ev = ""; homeState.fee = ""; homeState.sort = "new"; homeState.shown = 24;
+      syncHomeHash(); renderHome();
+      var s = document.getElementById("search"); if (s) s.focus();
+    });
   }
 
   function isoWeek(s) {
@@ -487,7 +493,7 @@
   }
 
   function renderCase(slug) {
-    app.innerHTML = '<div class="status-line">' + t("loading") + "</div>";
+    app.innerHTML = '<div class="status-line" role="status" aria-busy="true"><span class="skeleton" aria-hidden="true"></span>' + t("loading") + "</div>";
     return getJSON("data/cases/" + encodeURIComponent(slug) + ".json").then(function (c) {
       prefs.readMarks[slug] = new Date().toISOString(); persist();
       var cat = catInfo(c.category), isTraining = c.category === DATA.config.training_category, brief = prefs.lang === "en" ? (c.brief_en || c.brief_zh) : (c.brief_zh || c.brief_en);

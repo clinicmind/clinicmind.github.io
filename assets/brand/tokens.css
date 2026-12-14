@@ -38,6 +38,16 @@
   --cm-signal-live: #2F5D56;   /* 現行、已核實 = Forest */
   --cm-signal-warn: #875E3F;   /* 即將截止、待查證（文字用，同 --cm-accent-text） */
   --cm-signal-muted: #536A62;  /* 已結束、歸檔（同 --cm-ink-secondary） */
+  /* 2026-12 UI 30（設計 token 補充；只新增，不改上面任何數值）
+     間距尺度沿用 4 的倍數：4、8、12、16、24、32，再補 48、64。 */
+  --cm-space-12: 48px;
+  --cm-space-16: 64px;
+  --cm-radius-sm: 6px;          /* 輸入框、小按鈕 */
+  --cm-tap: 44px;               /* 最小觸控目標（WCAG 2.5.5） */
+  --cm-dur-fast: 150ms;         /* 微互動上限：只改顏色、邊框，不彈跳 */
+  --cm-shadow-card: 0 1px 2px rgba(35, 61, 55, 0.06), 0 4px 14px rgba(35, 61, 55, 0.05);
+  --cm-ratio-poster: 4 / 5;     /* PsyPick 圖卡 900×1125 */
+  --cm-measure: 42rem;          /* 閱讀行長：每行約 30–40 個中文字 */
 }
 /* T3-2（計劃 7.2）：深色模式色票。PsyPick 以 [data-theme="dark"] 或
    prefers-color-scheme 套用；臨床服務頁不套用，保持淺色。 */

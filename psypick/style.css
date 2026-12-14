@@ -262,3 +262,46 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .mark-dark { display: none; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .mark-light { display: none; } :root:not([data-theme="light"]) .mark-dark { display: block; } :root:not([data-theme="light"]) .footer-brand .mark-dark { display: inline; } }
 :root[data-theme="dark"] .mark-light { display: none; } :root[data-theme="dark"] .mark-dark { display: block; } :root[data-theme="dark"] .footer-brand .mark-dark { display: inline; }
+
+/* ---- 2026-12 UI 30 概念（Practice 介面改善清單套用到 PsyPick）----
+   token 來自 ../assets/brand/tokens.css（--cm-tap、--cm-dur-fast 等），只新增，不改上面的值。 */
+
+/* 色彩對比：分類數字、快捷鍵、狀態文字改用 --ink-2（淺色 5.0:1 以上） */
+.chip .count, .kbd, .status-line { color: var(--ink-2); }
+
+/* 觸控目標 44px：頂欄按鈕、分類標籤、檢視切換、收藏星、歸檔摺疊、列表連結、回主站 */
+.lang-toggle, .help-btn, .nav-toggle { min-height: var(--cm-tap, 44px); min-width: var(--cm-tap, 44px); }
+.chip { min-height: var(--cm-tap, 44px); }
+.viewtoggle button { min-height: var(--cm-tap, 44px); }
+.fav-star { min-width: var(--cm-tap, 44px); min-height: var(--cm-tap, 44px); display: inline-flex; align-items: center; justify-content: center; }
+.archive-fold summary { min-height: var(--cm-tap, 44px); padding-block: 8px; box-sizing: border-box; }
+.card-row { padding-block: 0; }
+.card-row a { display: block; padding-block: 9px; }
+.parent-bar a { display: inline-flex; align-items: center; min-height: var(--cm-tap, 44px); }
+.header-nav a { display: inline-flex; align-items: center; min-height: var(--cm-tap, 44px); }
+
+/* 空狀態：說明原因和下一步 */
+.empty-state { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.empty-state p { margin: 0; }
+.empty-title { color: var(--ink); font-weight: 700; }
+.empty-hint { font-size: 14px; }
+.empty-state .more-btn { margin-top: 8px; }
+
+/* 系統狀態：載入時一條安靜的骨架線，避免空白閃動；減少動態時不動 */
+.skeleton { display: block; width: min(320px, 70%); height: 10px; margin: 0 auto 14px; border-radius: 999px; background: linear-gradient(90deg, var(--surface-2), var(--line), var(--surface-2)); background-size: 200% 100%; animation: pp-skel 1.4s ease-in-out infinite; }
+@keyframes pp-skel { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+@media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } }
+
+/* 微互動：只過渡顏色與邊框，150ms */
+.chip, .more-btn, .viewtoggle button, .fav-star, .header-nav a, .lang-toggle, .help-btn { transition: color var(--cm-dur-fast, 150ms), background-color var(--cm-dur-fast, 150ms), border-color var(--cm-dur-fast, 150ms); }
+
+/* 響應式圖片與版面穩定 */
+.detail-hero { max-width: 100%; height: auto; }
+
+/* 深色模式對比：數字徽章原用固定淺色底（#EDF0EB），深色時字底對比只有 2:1；改用深色面 */
+:root[data-theme="dark"] .count:not(.hot) { background: var(--surface-2); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .count:not(.hot) { background: var(--surface-2); } }
+.chip .count { background: transparent; padding: 0 2px; }
+/* 下拉選單也要 44px */
+.frow2 select, select.sel { min-height: var(--cm-tap, 44px); }
+.viewtoggle button.on { color: var(--bg); } /* 深色時主色變淺，白字只有 2.7:1；用底色字，淺深兩色都達 AA */
