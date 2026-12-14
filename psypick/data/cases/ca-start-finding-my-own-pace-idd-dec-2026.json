@@ -1,0 +1,71 @@
+{
+  "title_zh": "免費混合式培訓：找回自己的步伐——腦手術後的身份與獨立（CA-START）",
+  "title_en": "Free Hybrid Training: Finding My Own Pace — Identity and Independence After Brain Surgery (CA-START)",
+  "summary_zh": "CA-START San Diego 免費混合式個案培訓，2026 年 12 月 22 日美西時間 15:00–16:30（港澳 12 月 23 日 07:00–08:30），可全程經 Zoom 線上參加。以去識別化個案探討智力及發展障礙年輕成人腦手術後，能力與支援需要改變如何影響身份、歸屬與自主，並提出保留選擇、支援有意義參與的以人為本策略。免費，附 1.5 CEU。",
+  "summary_en": "A free hybrid case-based training from CA-START San Diego on 22 December 2026, 3:00–4:30 p.m. Pacific (23 December 07:00–08:30 Macau time), attendable fully online via Zoom. Using a de-identified case of a young adult with intellectual and developmental disabilities after brain surgery, it explores identity, belonging and autonomy, and person-centered strategies that preserve choice. Free, with 1.5 CEU.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦方活動頁列明免費、時間、形式與對象；屬培訓資訊，非研究證據。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "全程英語授課；個案為去識別化案例；CE 證書須完成評估表，資格以加州 CAMFT 規定為準。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無註明發佈日期；活動日期、免費、線上形式及報名連結已核實",
+  "brief_zh": [
+    "2026 年 12 月 22 日美西 15:00–16:30 混合式舉行（港澳 12 月 23 日 07:00–08:30），可全程 Zoom 線上參加，免費，1.5 CEU",
+    "內容：身份與歸屬、比較與期望、保留選擇的以人為本策略",
+    "對象：精神健康臨床人員及支援 IDD 過渡期年輕成人的專業人員；Eventbrite 頁只是公告，須經 Microsoft Forms 報名"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "發展障礙",
+    "自主",
+    "個案培訓",
+    "CA-START"
+  ],
+  "population": [
+    "精神健康臨床人員",
+    "支援智力及發展障礙年輕成人的專業人員"
+  ],
+  "supervision_questions": [
+    "當個案的支援需要增加時，我們如何同時守住他的選擇與步伐？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "CA-START San Diego",
+    "format": "線上直播（Zoom，混合式可全程線上）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1.5 CEU",
+    "language": "英文",
+    "event_date": "2026-12-22",
+    "deadline": "",
+    "audience_level": "精神健康臨床人員及支援 IDD 年輕成人的專業人員",
+    "topic": "智力及發展障礙青年：身份、歸屬與自主",
+    "signup_url": "https://forms.cloud.microsoft/r/PvNm6jrNNn?origin=lprLink"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.eventbrite.com/e/hybrid-finding-my-own-pace-identity-and-independence-after-brain-surgery-tickets-2005928157116",
+      "author_handle": "",
+      "author_name": "CA-START San Diego (Exodus Recovery San Diego)",
+      "title": "(HYBRID) Finding My Own Pace: Identity and Independence After Brain Surgery",
+      "content": "免費混合式個案培訓；IDD 青年身份與自主。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-14T00:27:13+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "ca-start-finding-my-own-pace-idd-dec-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "There is no registration or CE fee."
+}
