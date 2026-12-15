@@ -1,0 +1,73 @@
+{
+  "title_zh": "免費線上講座：為輔導員講解創傷（Trauma explained for counsellors）",
+  "title_en": "Free Webinar: Trauma Explained for Counsellors (Waverley Abbey College)",
+  "summary_zh": "Waverley Abbey College 免費 1 小時線上講座，2027 年 1 月 21 日英國時間 19:00–20:00（港澳 1 月 22 日 03:00–04:00），主要對象為合資格輔導員：重溫創傷類型與心理影響、創傷對腦部／身體／行為的影響、創傷知情實務原則、支援有創傷經歷個案的實務考慮，以及自我照顧與替代性創傷。主辦方明言此為入門介紹，不屬專科創傷培訓。",
+  "summary_en": "A free 1-hour Waverley Abbey College webinar on 21 January 2027, 19:00-20:00 UK time (22 January 03:00-04:00 Macau time), designed primarily for qualified counsellors: types of trauma and their psychological impact, effects on brain, body and behaviour, trauma-informed practice principles, practical considerations, and self-care and vicarious trauma. An introduction, not specialist trauma training.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦方活動頁介紹；入門講座，無成效證據宣稱。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "主辦方以基督教信仰與輔導理論對話為取向（頁面已說明，服務各信仰人士）；無 CE 學分資料。報名表格形式未能由公開頁確認為只需姓名加電郵，留待 Gu 處理。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無註明發佈日期",
+  "brief_zh": [
+    "2027 年 1 月 21 日 19:00–20:00（英國時間）線上舉行，免費",
+    "對象：合資格輔導員，亦適合精神健康專業人員",
+    "內容：創傷影響、創傷知情原則、自我照顧與替代性創傷",
+    "主辦方定位為入門介紹，不屬專科創傷培訓"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "創傷",
+    "創傷知情",
+    "輔導員培訓",
+    "免費講座"
+  ],
+  "population": [
+    "輔導員",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "入門級創傷講座對已有創傷個案經驗的輔導員，邊部分最值得重溫？",
+    "替代性創傷的自我監察，現行督導安排有冇覆蓋？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Waverley Abbey College",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "",
+    "language": "英文",
+    "event_date": "2027-01-21",
+    "deadline": "",
+    "audience_level": "合資格輔導員、精神健康專業人員",
+    "topic": "創傷基礎與創傷知情輔導實務",
+    "signup_url": "https://www.waverleyabbeycollege.ac.uk/event/free-webinar-trauma-explained-for-counsellors-2/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.waverleyabbeycollege.ac.uk/event/free-webinar-trauma-explained-for-counsellors-2/",
+      "author_handle": "",
+      "author_name": "Waverley Abbey College",
+      "title": "FREE WEBINAR - Trauma explained for counsellors",
+      "content": "免費 1 小時線上講座，為輔導員重溫創傷基礎與創傷知情實務。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-15T13:24:49+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "waverley-abbey-trauma-explained-counsellors-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Reserve your free place today."
+}

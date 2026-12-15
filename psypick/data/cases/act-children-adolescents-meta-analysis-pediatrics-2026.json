@@ -1,0 +1,64 @@
+{
+  "title_zh": "研究：接納與承諾治療（ACT）用於兒童及青少年——統合分析（16 項 RCT，N=1,257）",
+  "title_en": "Research: Acceptance and Commitment Therapy for Children and Adolescents — A Meta-Analysis (16 RCTs, N=1,257)",
+  "summary_zh": "《Pediatrics》2026 年 12 月 10 日刊出統合分析，納入 16 項隨機對照試驗（3–18 歲，N=1,257）。有焦慮或抑鬱的青少年中，ACT 對照對照組輕微減低抑鬱症狀（SMD −0.36；95% CI −0.77 至 −0.02；2 項 RCT；證據強度低），並改善生活質素（SMD 0.90；95% CI 0.37–1.29；2 項 RCT；證據強度低）；焦慮效果不精確。一般青少年族群的抑鬱與焦慮效果為零。與 CBT 比較及慢性身體狀況方面的證據不足；一半試驗偏倚風險高、跟進期短、傷害鮮有報告。",
+  "summary_en": "A Pediatrics meta-analysis (10 December 2026) of 16 RCTs (ages 3-18, N=1,257). In youth with anxiety or depression, ACT vs controls slightly reduced depressive symptoms (SMD -0.36; 95% CI -0.77 to -0.02; 2 RCTs; low strength of evidence) and improved quality of life (SMD 0.90; 95% CI 0.37-1.29; 2 RCTs; low SOE); anxiety effects were imprecise. Effects in general adolescents were null. Evidence vs CBT and in chronic physical conditions was insufficient; half the trials were at high risk of bias, follow-up was short, and harms were rarely reported.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 4,
+  "evidence_note": "統合分析 16 項 RCT；但每個結果只有少數試驗，證據強度評為低，一半試驗偏倚風險高。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "每個主要結果僅來自 2 項 RCT，證據強度低；不應據此改變治療選擇。出版商頁面取用受阻（403），摘要經 PubMed 記錄與索引核對。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "16 項 RCT，3–18 歲，N=1,257",
+    "焦慮／抑鬱青少年：抑鬱 SMD −0.36、生活質素 SMD 0.90（各 2 項 RCT，證據強度低）",
+    "一般青少年族群效果為零；與 CBT 比較證據不足",
+    "一半試驗偏倚風險高，跟進期短，傷害鮮有報告"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "ACT",
+    "兒童青少年",
+    "統合分析",
+    "焦慮",
+    "抑鬱"
+  ],
+  "population": [
+    "兒童",
+    "青少年",
+    "臨床心理學家",
+    "輔導員"
+  ],
+  "supervision_questions": [
+    "對焦慮／抑鬱青少年，ACT 與 CBT 之間目前有冇足夠比較證據支持選擇？",
+    "傷害鮮有報告之下，臨床使用 ACT 時應如何監察不良反應？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://doi.org/10.1542/peds.2026-077819",
+      "author_handle": "",
+      "author_name": "Pediatrics (Ivlev et al.)",
+      "title": "Acceptance and Commitment Therapy for Children and Adolescents: A Meta-Analysis",
+      "content": "16 項 RCT 統合分析：ACT 對焦慮／抑鬱青少年或有輕微益處，證據強度低。",
+      "posted_at": "2026-12-10T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-15T13:24:49+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "act-children-adolescents-meta-analysis-pediatrics-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Sixteen RCTs (N = 1257) were included."
+}

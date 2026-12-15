@@ -1,0 +1,62 @@
+{
+  "title_zh": "研究：青年成人抑鬱預防介入——系統性回顧與統合分析（58 項 RCT，N=11,333）",
+  "title_en": "Research: Preventive Interventions for Depression in Young Adults — Systematic Review and Meta-Analysis (58 RCTs, N=11,333)",
+  "summary_zh": "《Journal of Affective Disorders》2026 年 12 月 1 日刊出（2026 年 7 月 20 日網上先行）系統性回顧與統合分析，納入 58 項 RCT 共 65 項介入（18–25 歲，N=11,333；平均年齡 20.4；61.6% 女性），92.8% 評為高偏倚風險。介入後抑鬱症狀較對照組減低（k=65；g=−0.52；95% CI −0.70 至 −0.33；I²=93.0%）；針對性、有人指導、面對面介入優於普及、選擇性、自助及線上介入。6 個月（k=8）與 12 個月（k=4）跟進效果不顯著。4 項 RCT 評估重度抑鬱發病，合併結果顯示發病風險或減低（RR=0.77；95% CI 0.61–0.97），但偏倚風險高、樣本高度選擇性。",
+  "summary_en": "A Journal of Affective Disorders systematic review and meta-analysis (1 December 2026; Epub 20 July 2026) of 65 interventions from 58 RCTs (ages 18-25, N=11,333; mean age 20.4; 61.6% female), with 92.8% rated high risk of bias. Post-test depressive symptoms were reduced vs controls (k=65; g=-0.52; 95% CI -0.70 to -0.33; I2=93.0%); indicated, guided and face-to-face interventions outperformed universal, selective, self-guided and online ones. Effects were non-significant at 6- (k=8) and 12-month (k=4) follow-up. Four RCTs on MDD onset suggested reduced risk (RR=0.77; 95% CI 0.61-0.97) with high bias risk and highly selective samples.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 4,
+  "evidence_note": "PRISMA 系統性回顧與統合分析（PROSPERO: CRD42024625481）；但 92.8% 研究高偏倚風險，異質性 I²=93.0%。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "92.8% 納入研究高偏倚風險，異質性極高，長期效果證據稀少；發病結果來自高度選擇性樣本。線上自助介入表現較弱，推行數碼預防方案時須留意。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "58 項 RCT、65 項介入，18–25 歲，N=11,333",
+    "介入後症狀 g=−0.52，但 I²=93.0%、92.8% 高偏倚風險",
+    "針對性／有人指導／面對面優於普及／自助／線上",
+    "6 及 12 個月跟進效果不顯著；發病 RR=0.77（4 項 RCT）"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "抑鬱預防",
+    "青年成人",
+    "統合分析",
+    "心理社會介入"
+  ],
+  "population": [
+    "青年成人",
+    "臨床心理學家",
+    "輔導員"
+  ],
+  "supervision_questions": [
+    "預防介入效果在 6 個月後不顯著，服務設計應如何安排加強劑量或跟進？",
+    "線上自助形式效果較弱，對本地青年服務的投放有何含意？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42476343/",
+      "author_handle": "",
+      "author_name": "Journal of Affective Disorders (Aymerich et al.)",
+      "title": "Targeting depression before it starts: An updated systematic review and meta-analysis of preventive interventions in young adults from randomized controlled trials",
+      "content": "青年成人抑鬱預防統合分析：短期症狀有效，長期與發病證據有限。",
+      "posted_at": "2026-12-01T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-15T13:24:49+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "depression-prevention-young-adults-meta-analysis-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "with 92.8% rated high risk of bias"
+}
