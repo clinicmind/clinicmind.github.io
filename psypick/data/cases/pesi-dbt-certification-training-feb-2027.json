@@ -1,0 +1,73 @@
+{
+  "title_zh": "免費線上培訓：DBT 認證三日課程（Lane Pederson，2027 年 2 月 8–10 日）",
+  "title_en": "Free 3-Day Dialectical Behavior Therapy Certification Training (Lane Pederson)",
+  "summary_zh": "PESI 免費三日線上直播 DBT 培訓，2027 年 2 月 8–10 日美中時間 8:00–16:40（港澳 22:00 至翌日 06:40），由 Lane Pederson 主講，涵蓋 DBT 基礎模式、四個技巧模組、不同族群的調適、治療干擾行為、羞恥與自傷行為的介入及日記卡使用。免費報名包 3 日錄影重溫；CE 學分（最高 21 小時）與 C-DBT 認證屬付費升級（US$99.99），可跳過。PESI 聲明與 Marsha Linehan 及其機構無關聯。",
+  "summary_en": "Free three-day PESI live online DBT training on 8-10 February 2027, 8:00am-4:40pm CT, led by Lane Pederson, covering DBT foundations, skills modules, adaptation across populations, therapy-interfering behaviours and diary cards. Free registration includes 3-day replay; CE and C-DBT certification are paid upgrades.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦方培訓頁，內容屬臨床培訓介紹，非療效研究宣稱。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "免費座位不包 CE 與認證；PESI 聲明與 Marsha Linehan 及其機構無關聯，C-DBT 為 Evergreen Certifications 資格。活動頁無標示發佈日期。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無標示發佈日期；活動日期、免費、線上形式及報名連結已核實",
+  "brief_zh": [
+    "2027 年 2 月 8–10 日美中時間 8:00–16:40 線上直播，港澳深夜時段",
+    "免費報名包 3 日錄影重溫",
+    "對象：輔導員、社工、心理學家、成癮輔導員、婚姻家庭治療師等",
+    "CE 學分（最高 21 小時）與 C-DBT 認證屬付費升級"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "辯證行為治療",
+    "PESI",
+    "免費培訓",
+    "自傷"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "DBT 技巧融入既有治療取向時，如何保持模式的辯證平衡？",
+    "處理治療干擾行為時，驗證與改變策略如何並行？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "PESI",
+    "format": "線上直播",
+    "price": "免費（CE／認證升級 US$99.99）",
+    "price_tier": "免費",
+    "ce_credits": "最高 21 CE 小時（付費升級）",
+    "language": "英文",
+    "event_date": "2027-02-08",
+    "deadline": "",
+    "audience_level": "輔導員、社工、心理學家、成癮輔導員、婚姻家庭治療師及其他精神健康專業人員",
+    "topic": "DBT 基礎、技巧模組與臨床應用",
+    "signup_url": "https://www.pesi.com/sales/bh_s_056220_dbtfreebie_sum97348_freeeventad-2977455/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.pesi.com/sales/bh_s_056220_dbtfreebie_sum97348_freeeventad-2977455/",
+      "author_handle": "",
+      "author_name": "PESI",
+      "title": "FREE LIVE EVENT! | 3-Day Dialectical Behavior Therapy Certification Training",
+      "content": "PESI 官方活動頁，報名只需姓名加電郵。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-15T01:00:44+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "pesi-dbt-certification-training-feb-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "February 8–10, 2027"
+}

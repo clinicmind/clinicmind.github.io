@@ -1,0 +1,74 @@
+{
+  "title_zh": "研究：生成式 AI 聊天機械人回應自殺與自傷披露——能共情，但少做風險評估（系統性綜述，29 項研究）",
+  "title_en": "Generative AI Chatbot Responses to Suicide and Self-Harm: Systematic Review (JMIR)",
+  "summary_zh": "UC Davis 團隊在 JMIR 發表系統性綜述，納入 2020–2025 年 29 項研究（16 篇已刊、13 篇預印本），檢視 ChatGPT、Claude、Gemini 等生成式 AI 聊天機械人如何回應自殺與自傷披露。聊天機械人普遍能表達支持與肯定情緒，但很少主動評估意圖、計劃、致命手段或即時危險，面對含糊或中度風險時表現最差；轉介危機資源常不一致或延遲，拒絕提供自傷方法的防護亦可被「越獄」繞過。沒有研究量度使用聊天機械人會否改變自傷或求助行為。",
+  "summary_en": "A JMIR systematic review of 29 studies (2020-2025) found generative AI chatbots generally offer empathy and validation but rarely assess suicide risk, perform worst with ambiguous or moderate risk disclosure, refer inconsistently to crisis resources, and can be jailbroken; no study measured effects on self-harm or help-seeking.",
+  "category": "AI 與倫理",
+  "kind": "research",
+  "evidence_level": 4,
+  "evidence_note": "JMIR 系統性綜述（PRISMA 2020、OSF 預註冊），納入 29 項研究，其中 13 項為預印本，多為模擬單輪對話審計。",
+  "ethics_flags": [
+    "危機安全",
+    "AI 依賴"
+  ],
+  "psych_concepts": [],
+  "caution": "綜述納入預印本且研究質素參差、模型版本更新快；結論只反映模擬情境下的回應表現，不能推論對真實自傷率或求助行為的影響。期刊原文 2026-11-26 刊出，本條以 UC Davis 2026-12-14 新聞稿為來源日期。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "29 項研究中 23 項用單輪互動，幾乎全部用模擬對話",
+    "專有模型（如 ChatGPT、Claude）回應質素傾向高於開源權重模型與陪伴型產品",
+    "聊天機械人很少主動問意圖、計劃、致命手段與即時危險",
+    "作者建議臨床人員主動與個案討論聊天機械人使用及其限制"
+  ],
+  "brief_en": [],
+  "model_names": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Llama",
+    "DeepSeek",
+    "Replika",
+    "Character.AI"
+  ],
+  "tags": [
+    "AI 聊天機械人",
+    "自殺風險評估",
+    "危機介入",
+    "系統性綜述",
+    "MIT Media Lab 相關"
+  ],
+  "population": [
+    "臨床工作者",
+    "成人",
+    "兒童青少年"
+  ],
+  "supervision_questions": [
+    "督導時如何與受督導者討論個案使用 AI 聊天機械人談自殺念頭的情況？",
+    "若個案表示只願向聊天機械人披露風險，治療師的跟進與安全計劃應如何調整？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://health.ucdavis.edu/news/headlines/the-promise-and-limitations-of-ai-chatbots-for-mental-health/2026/12",
+      "author_handle": "",
+      "author_name": "UC Davis Health",
+      "title": "The promise and limitations of AI chatbots for mental health",
+      "content": "UC Davis 官方新聞稿，報道 JMIR 綜述（doi:10.2196/103517，2026-11-26 刊出）。",
+      "posted_at": "2026-12-14T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-15T01:00:44+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "jmir-generative-ai-chatbot-suicide-self-harm-review",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "found that chatbots can offer empathy"
+}

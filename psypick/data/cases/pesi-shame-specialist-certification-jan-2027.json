@@ -1,0 +1,73 @@
+{
+  "title_zh": "免費線上培訓：羞恥專科認證兩日課程——依附創傷、身份傷口與「我不夠好」敘事（Patti Ashley）",
+  "title_en": "Free 2-Day Shame Specialist Certification Training (Patti Ashley)",
+  "summary_zh": "PESI 免費兩日線上直播培訓，2027 年 1 月 11–12 日美中時間 9:00–17:00（港澳 1 月 11 日 23:00 至 1 月 13 日 07:00），由 Patti Ashley 主講，涵蓋羞恥作為跨診斷臨床歷程、依附創傷與內化羞恥圖式、神經系統與情緒調節，以及敘事、身體取向、 parts work 與椅子工作等介入。免費報名包 3 日錄影重溫；CE 學分、認證申請與書籍屬付費升級（US$99.99），可跳過。",
+  "summary_en": "Free two-day PESI live online training on 11-12 January 2027, 9am-5pm CT, led by Patti Ashley, on shame as a transdiagnostic process, attachment trauma, and narrative, somatic and parts-work interventions. Free registration includes 3-day replay; CE and certification are paid upgrades.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦方培訓頁，內容屬臨床培訓介紹，非療效研究宣稱。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "免費座位不包 CE 與認證；「認證專科」屬 Evergreen Certifications（PESI 旗下）資格，港澳專業認可程度未明。活動頁無標示發佈日期。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無標示發佈日期；活動日期、免費、線上形式及報名連結已核實",
+  "brief_zh": [
+    "2027 年 1 月 11–12 日美中時間 9:00–17:00 線上直播，港澳深夜時段",
+    "免費報名包 3 日錄影重溫",
+    "主題：羞恥與內疚之別、依附創傷、多元迷走神經理論、敘事與身體取向介入",
+    "CE 學分（最高 12.5 小時）與認證屬付費升級"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "羞恥",
+    "依附創傷",
+    "身體取向治療",
+    "PESI",
+    "免費培訓"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "羞恥議題在治療關係中被重演時，治療師如何修復破裂？",
+    "如何分辨個案的羞恥與內疚，並據此選擇介入？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "PESI",
+    "format": "線上直播",
+    "price": "免費（CE／認證升級 US$99.99）",
+    "price_tier": "免費",
+    "ce_credits": "最高 12.5 CE 小時（付費升級）",
+    "language": "英文",
+    "event_date": "2027-01-11",
+    "deadline": "",
+    "audience_level": "心理治療師、輔導員及其他精神健康專業人員",
+    "topic": "羞恥知情治療、依附創傷與身份傷口",
+    "signup_url": "https://thetherapytap.com/shame-specialist-certification/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://thetherapytap.com/shame-specialist-certification/",
+      "author_handle": "",
+      "author_name": "PESI / The Therapy Tap",
+      "title": "2-Day Shame Specialist Certification Training",
+      "content": "PESI 合作推廣頁，報名經該頁 REGISTER 按鈕。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-15T01:00:44+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "pesi-shame-specialist-certification-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "January 11 and 12, 2027"
+}

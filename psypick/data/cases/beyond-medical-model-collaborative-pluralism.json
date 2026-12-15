@@ -1,0 +1,62 @@
+{
+  "title_zh": "超越醫療模式：心理健康「協作多元主義」六階段框架（存在主義／人本心理學）",
+  "title_en": "Beyond the Medical Model: A Six-Stage Framework for Collaborative Pluralism in Mental Health",
+  "summary_zh": "Roe、Yanos 與 Speyer 在 Journal of Humanistic Psychology 提出六階段「協作多元主義」框架，回應人本與存在主義心理學對醫療模式化約主義的批評。框架同時容納生物、存在與社會文化等未必相容的理解方式，以當事人建構意義與選擇路向的權威為中心，在每個階段明示詮釋選擇、價值判斷與權力動態，目標是組織層面的多元對話，而非強行整合不同觀點。",
+  "summary_en": "Roe, Yanos and Speyer propose a six-stage collaborative pluralism framework in the Journal of Humanistic Psychology, honouring biological, existential and sociocultural understandings while centring the person's authority in meaning-making and choice.",
+  "category": "臨床實務",
+  "kind": "practice",
+  "evidence_level": 0,
+  "evidence_note": "理論框架文章（非實證研究），建基於人本／存在主義心理學文獻與復元導向實踐。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "屬概念框架，未經實證檢驗；來源為 Crossref 書目紀錄與摘要，期刊全文或需訂閱。",
+  "verify_needed": true,
+  "verify_reason": "僅核對 Crossref 紀錄與摘要，未能開啟 SAGE 期刊全文頁核實",
+  "brief_zh": [
+    "批評醫療模式遮蔽痛苦的關係性、脈絡性與意義面向",
+    "六階段由初步確認到介入選擇與期望對齊",
+    "每階段明示詮釋選擇、價值判斷與權力動態",
+    "主張組織多元主義與認知謙遜，而非整合所有觀點"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "存在主義心理學",
+    "人本心理學",
+    "醫療模式",
+    "復元導向",
+    "個案概念化"
+  ],
+  "population": [
+    "臨床工作者",
+    "成人"
+  ],
+  "supervision_questions": [
+    "在個案概念化中，如何同時容納生物、存在與社會文化解釋而不急於定論？",
+    "督導如何檢視治療師在詮釋選擇中的價值判斷與權力位置？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://doi.org/10.1177/00221678261513617",
+      "author_handle": "",
+      "author_name": "Journal of Humanistic Psychology (Roe, Yanos & Speyer)",
+      "title": "Beyond the Medical Model: A Six-Stage Framework for Collaborative Pluralism in Mental Health",
+      "content": "Crossref 紀錄顯示 2026-12-14 線上刊出。",
+      "posted_at": "2026-12-14T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-15T01:00:44+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "beyond-medical-model-collaborative-pluralism",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "presents a six-stage framework"
+}
