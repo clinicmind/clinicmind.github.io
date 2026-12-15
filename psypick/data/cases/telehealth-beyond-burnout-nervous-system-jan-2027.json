@@ -1,0 +1,73 @@
+{
+  "title_zh": "免費線上研討會：超越倦怠——神經系統調節與治療師福祉（Sally Al-Rawi）",
+  "title_en": "Free Webinar: Beyond Burnout — Nervous System Regulation and Practitioner Wellbeing (Sally Al-Rawi)",
+  "summary_zh": "Telehealth Certification Institute 免費 1.5 小時線上研討會，2027 年 1 月 22 日美東時間 13:00–14:30（港澳 1 月 23 日 02:00–03:30），由 Sally Al-Rawi 主講，探討神經系統調節如何作為治療師福祉與可持續臨床工作的基礎。無 CE 學分，不提供錄影。",
+  "summary_en": "A free 1.5-hour live webinar from Telehealth Certification Institute on 22 January 2027, 1:00–2:30 pm EST (23 January 02:00–03:30 Hong Kong time), led by Sally Al-Rawi, on nervous system regulation as a foundation for practitioner wellbeing and sustainable clinical work. No CE credits; no recording.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦方培訓頁，講者為本科心理學研究者，內容屬新興做法介紹，非實證療效宣稱。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "無 CE 學分，不提供錄影；講者為本科研究者及科技公司創辦人，內容應以批判角度看待，主辦方稱無利益衝突需申報。",
+  "verify_needed": true,
+  "verify_reason": "來源頁無標示發佈日期；活動日期、免費、線上形式及報名連結已核實",
+  "brief_zh": [
+    "神經系統調節與職業倦怠的關係",
+    "在工作日中培養調節能力的實務框架",
+    "新興調節工具的介紹與討論"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "治療師福祉",
+    "倦怠",
+    "神經系統調節",
+    "免費培訓"
+  ],
+  "population": [
+    "行為健康臨床人員",
+    "心理治療師",
+    "輔導員"
+  ],
+  "supervision_questions": [
+    "我的工作日安排有否容許神經系統真正恢復？",
+    "哪些調節做法有證據支持，哪些只是新興宣稱？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Telehealth Certification Institute",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "無",
+    "language": "英文",
+    "event_date": "2027-01-22",
+    "deadline": "2027-01-21",
+    "audience_level": "提供行為健康服務的臨床人員",
+    "topic": "神經系統調節與治療師福祉",
+    "signup_url": "https://www.telementalhealthtraining.com/product/beyond-burnout-nervous-system-regulation-as-the-missing-foundation-of-practitioner-wellbeing-live-online-webinar-1-22-27-1-2-30pm-est"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.telementalhealthtraining.com/product/beyond-burnout-nervous-system-regulation-as-the-missing-foundation-of-practitioner-wellbeing-live-online-webinar-1-22-27-1-2-30pm-est",
+      "author_handle": "",
+      "author_name": "Telehealth Certification Institute",
+      "title": "Beyond Burnout: Nervous System Regulation as the Missing Foundation of Practitioner Wellbeing",
+      "content": "免費線上研討會，治療師福祉主題，無 CE。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-15T00:24:03+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "telehealth-beyond-burnout-nervous-system-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "This free live webinar explores nervous"
+}
