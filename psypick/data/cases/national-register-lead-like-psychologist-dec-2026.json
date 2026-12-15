@@ -71,5 +71,11 @@
   "tier": "live",
   "deadline_soon": false,
   "related": [],
-  "evidence_quote": "Registration is open to all for $0"
+  "evidence_quote": "Registration is open to all for $0",
+  "poster": {
+    "src": "posters/national-register-lead-like-psychologist-dec-2026.svg",
+    "alt": "免費網上研討會海報：心理師的領導課——臨床能力變影響力，2026 年 12 月 17 日香港時間 03:00–04:00 線上直播，講師 Tamara Lyn 及 J. Rick Day",
+    "style": "journal-cover（D 期刊特輯封面風）",
+    "made": "2026-12-15"
+  }
 }
