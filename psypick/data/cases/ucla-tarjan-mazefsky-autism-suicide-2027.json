@@ -1,0 +1,70 @@
+{
+  "title_zh": "自閉症情緒失調與自殺風險：理解與評估（免費線上講座）",
+  "title_en": "Emotion Dysregulation and Suicide in Autism: Understanding Risk and Improving Assessment",
+  "summary_zh": "UCLA Tarjan Center 年度紀念講座，Carla A. Mazefsky 主講情緒與自閉症自殺風險及評估，社群討論員回應，廣東話及普通話傳譯。",
+  "summary_en": "UCLA Tarjan Center annual memorial lecture by Carla A. Mazefsky on emotion, suicide risk and assessment in autism, with community discussant and Cantonese/Mandarin interpretation.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "專家講座，非研究報告。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "內容涉及自殺議題；香港時間凌晨舉行。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "情緒如何影響自閉症人士自殺風險",
+    "更適切的風險評估方法",
+    "社群討論員分享與現場答問"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "自閉症",
+    "情緒調節",
+    "自殺風險評估"
+  ],
+  "population": [
+    "自閉症人士",
+    "臨床專業人士"
+  ],
+  "supervision_questions": [
+    "現行自殺風險評估工具對自閉症人士有何限制？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "UCLA Tarjan Center",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "",
+    "language": "英文（廣東話／普通話傳譯）",
+    "event_date": "2027-01-12",
+    "deadline": "",
+    "audience_level": "專業人士",
+    "topic": "自閉症情緒失調與自殺風險評估",
+    "signup_url": "https://shorturl.at/Vy6rm"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://tarjan.semel.ucla.edu/lecture-series/",
+      "author_handle": "",
+      "author_name": "UCLA Tarjan Center",
+      "title": "Lecture Series – Tarjan Center",
+      "content": "UCLA Tarjan Center 年度紀念講座，Carla A. Mazefsky 主講情緒與自閉症自殺風險及評估，社群討論員回應，廣東話及普通話傳譯。",
+      "posted_at": "2026-12-09T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-17T02:03:45+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "ucla-tarjan-mazefsky-autism-suicide-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Free virtual event on Zoom"
+}

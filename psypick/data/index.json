@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:02:19+00:00",
+  "generated_at": "2026-12-17T02:03:46+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -112,6 +112,1087 @@
   },
   "cases": [
     {
+      "slug": "ucla-tarjan-mazefsky-autism-suicide-2027",
+      "title_zh": "自閉症情緒失調與自殺風險：理解與評估（免費線上講座）",
+      "title_en": "Emotion Dysregulation and Suicide in Autism: Understanding Risk and Improving Assessment",
+      "summary_zh": "UCLA Tarjan Center 年度紀念講座，Carla A. Mazefsky 主講情緒與自閉症自殺風險及評估，社群討論員回應，廣東話及普通話傳譯。",
+      "summary_en": "UCLA Tarjan Center annual memorial lecture by Carla A. Mazefsky on emotion, suicide risk and assessment in autism, with community discussant and Cantonese/Mandarin interpretation.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "自閉症",
+        "情緒調節",
+        "自殺風險評估"
+      ],
+      "first_seen_at": "2026-12-17T02:03:45+00:00",
+      "evidence_level": 0,
+      "population": [
+        "自閉症人士",
+        "臨床專業人士"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "tarjan.semel.ucla.edu",
+      "date": "2026-12-09T00:00:00+00:00",
+      "training": {
+        "provider": "UCLA Tarjan Center",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "",
+        "language": "英文（廣東話／普通話傳譯）",
+        "event_date": "2027-01-12",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "act-children-adolescents-meta-analysis-pediatrics-2026",
+      "title_zh": "研究：接納與承諾治療（ACT）用於兒童及青少年——統合分析（16 項 RCT，N=1,257）",
+      "title_en": "Research: Acceptance and Commitment Therapy for Children and Adolescents — A Meta-Analysis (16 RCTs, N=1,257)",
+      "summary_zh": "《Pediatrics》2026 年 12 月 10 日刊出統合分析，納入 16 項隨機對照試驗（3–18 歲，N=1,257）。有焦慮或抑鬱的青少年中，ACT 對照對照組輕微減低抑鬱症狀（SMD −0.36；95% CI −0.77 至 −0.02；2 項 RCT；證據強度低），並改善生活質素（SMD 0.90；95% CI 0.37–1.29；2 項 RCT；證據強度低）；焦慮效果不精確。一般青少年族群的抑鬱與焦慮效果為零。與 CBT 比較及慢性身體狀況方面的證據不足；一半試驗偏倚風險高、跟進期短、傷害鮮有報告。",
+      "summary_en": "A Pediatrics meta-analysis (10 December 2026) of 16 RCTs (ages 3-18, N=1,257). In youth with anxiety or depression, ACT vs controls slightly reduced depressive symptoms (SMD -0.36; 95% CI -0.77 to -0.02; 2 RCTs; low strength of evidence) and improved quality of life (SMD 0.90; 95% CI 0.37-1.29; 2 RCTs; low SOE); anxiety effects were imprecise. Effects in general adolescents were null. Evidence vs CBT and in chronic physical conditions was insufficient; half the trials were at high risk of bias, follow-up was short, and harms were rarely reported.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "ACT",
+        "兒童青少年",
+        "統合分析",
+        "焦慮",
+        "抑鬱"
+      ],
+      "first_seen_at": "2026-12-15T13:24:49+00:00",
+      "evidence_level": 4,
+      "population": [
+        "兒童",
+        "青少年",
+        "臨床心理學家",
+        "輔導員"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "doi.org",
+      "date": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "slug": "depression-prevention-young-adults-meta-analysis-2026",
+      "title_zh": "研究：青年成人抑鬱預防介入——系統性回顧與統合分析（58 項 RCT，N=11,333）",
+      "title_en": "Research: Preventive Interventions for Depression in Young Adults — Systematic Review and Meta-Analysis (58 RCTs, N=11,333)",
+      "summary_zh": "《Journal of Affective Disorders》2026 年 12 月 1 日刊出（2026 年 7 月 20 日網上先行）系統性回顧與統合分析，納入 58 項 RCT 共 65 項介入（18–25 歲，N=11,333；平均年齡 20.4；61.6% 女性），92.8% 評為高偏倚風險。介入後抑鬱症狀較對照組減低（k=65；g=−0.52；95% CI −0.70 至 −0.33；I²=93.0%）；針對性、有人指導、面對面介入優於普及、選擇性、自助及線上介入。6 個月（k=8）與 12 個月（k=4）跟進效果不顯著。4 項 RCT 評估重度抑鬱發病，合併結果顯示發病風險或減低（RR=0.77；95% CI 0.61–0.97），但偏倚風險高、樣本高度選擇性。",
+      "summary_en": "A Journal of Affective Disorders systematic review and meta-analysis (1 December 2026; Epub 20 July 2026) of 65 interventions from 58 RCTs (ages 18-25, N=11,333; mean age 20.4; 61.6% female), with 92.8% rated high risk of bias. Post-test depressive symptoms were reduced vs controls (k=65; g=-0.52; 95% CI -0.70 to -0.33; I2=93.0%); indicated, guided and face-to-face interventions outperformed universal, selective, self-guided and online ones. Effects were non-significant at 6- (k=8) and 12-month (k=4) follow-up. Four RCTs on MDD onset suggested reduced risk (RR=0.77; 95% CI 0.61-0.97) with high bias risk and highly selective samples.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "抑鬱預防",
+        "青年成人",
+        "統合分析",
+        "心理社會介入"
+      ],
+      "first_seen_at": "2026-12-15T13:24:49+00:00",
+      "evidence_level": 4,
+      "population": [
+        "青年成人",
+        "臨床心理學家",
+        "輔導員"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "pubmed.ncbi.nlm.nih.gov",
+      "date": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "slug": "waverley-abbey-trauma-explained-counsellors-jan-2027",
+      "title_zh": "免費線上講座：為輔導員講解創傷（Trauma explained for counsellors）",
+      "title_en": "Free Webinar: Trauma Explained for Counsellors (Waverley Abbey College)",
+      "summary_zh": "Waverley Abbey College 免費 1 小時線上講座，2027 年 1 月 21 日英國時間 19:00–20:00（港澳 1 月 22 日 03:00–04:00），主要對象為合資格輔導員：重溫創傷類型與心理影響、創傷對腦部／身體／行為的影響、創傷知情實務原則、支援有創傷經歷個案的實務考慮，以及自我照顧與替代性創傷。主辦方明言此為入門介紹，不屬專科創傷培訓。",
+      "summary_en": "A free 1-hour Waverley Abbey College webinar on 21 January 2027, 19:00-20:00 UK time (22 January 03:00-04:00 Macau time), designed primarily for qualified counsellors: types of trauma and their psychological impact, effects on brain, body and behaviour, trauma-informed practice principles, practical considerations, and self-care and vicarious trauma. An introduction, not specialist trauma training.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "創傷",
+        "創傷知情",
+        "輔導員培訓",
+        "免費講座"
+      ],
+      "first_seen_at": "2026-12-15T13:24:49+00:00",
+      "evidence_level": 0,
+      "population": [
+        "輔導員",
+        "精神健康專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.waverleyabbeycollege.ac.uk",
+      "date": "2026-12-15T13:24:49+00:00",
+      "training": {
+        "provider": "Waverley Abbey College",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "",
+        "language": "英文",
+        "event_date": "2027-01-21",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "beyond-medical-model-collaborative-pluralism",
+      "title_zh": "超越醫療模式：心理健康「協作多元主義」六階段框架（存在主義／人本心理學）",
+      "title_en": "Beyond the Medical Model: A Six-Stage Framework for Collaborative Pluralism in Mental Health",
+      "summary_zh": "Roe、Yanos 與 Speyer 在 Journal of Humanistic Psychology 提出六階段「協作多元主義」框架，回應人本與存在主義心理學對醫療模式化約主義的批評。框架同時容納生物、存在與社會文化等未必相容的理解方式，以當事人建構意義與選擇路向的權威為中心，在每個階段明示詮釋選擇、價值判斷與權力動態，目標是組織層面的多元對話，而非強行整合不同觀點。",
+      "summary_en": "Roe, Yanos and Speyer propose a six-stage collaborative pluralism framework in the Journal of Humanistic Psychology, honouring biological, existential and sociocultural understandings while centring the person's authority in meaning-making and choice.",
+      "category": "臨床實務",
+      "kind": "practice",
+      "model_names": [],
+      "tags": [
+        "存在主義心理學",
+        "人本心理學",
+        "醫療模式",
+        "復元導向",
+        "個案概念化"
+      ],
+      "first_seen_at": "2026-12-15T01:00:44+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床工作者",
+        "成人"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "doi.org",
+      "date": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "slug": "jmir-generative-ai-chatbot-suicide-self-harm-review",
+      "title_zh": "研究：生成式 AI 聊天機械人回應自殺與自傷披露——能共情，但少做風險評估（系統性綜述，29 項研究）",
+      "title_en": "Generative AI Chatbot Responses to Suicide and Self-Harm: Systematic Review (JMIR)",
+      "summary_zh": "UC Davis 團隊在 JMIR 發表系統性綜述，納入 2020–2025 年 29 項研究（16 篇已刊、13 篇預印本），檢視 ChatGPT、Claude、Gemini 等生成式 AI 聊天機械人如何回應自殺與自傷披露。聊天機械人普遍能表達支持與肯定情緒，但很少主動評估意圖、計劃、致命手段或即時危險，面對含糊或中度風險時表現最差；轉介危機資源常不一致或延遲，拒絕提供自傷方法的防護亦可被「越獄」繞過。沒有研究量度使用聊天機械人會否改變自傷或求助行為。",
+      "summary_en": "A JMIR systematic review of 29 studies (2020-2025) found generative AI chatbots generally offer empathy and validation but rarely assess suicide risk, perform worst with ambiguous or moderate risk disclosure, refer inconsistently to crisis resources, and can be jailbroken; no study measured effects on self-harm or help-seeking.",
+      "category": "AI 與倫理",
+      "kind": "research",
+      "model_names": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Llama",
+        "DeepSeek",
+        "Replika",
+        "Character.AI"
+      ],
+      "tags": [
+        "AI 聊天機械人",
+        "自殺風險評估",
+        "危機介入",
+        "系統性綜述",
+        "MIT Media Lab 相關"
+      ],
+      "first_seen_at": "2026-12-15T01:00:44+00:00",
+      "evidence_level": 4,
+      "population": [
+        "臨床工作者",
+        "成人",
+        "兒童青少年"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "health.ucdavis.edu",
+      "date": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "slug": "pesi-dbt-certification-training-feb-2027",
+      "title_zh": "免費線上培訓：DBT 認證三日課程（Lane Pederson，2027 年 2 月 8–10 日）",
+      "title_en": "Free 3-Day Dialectical Behavior Therapy Certification Training (Lane Pederson)",
+      "summary_zh": "PESI 免費三日線上直播 DBT 培訓，2027 年 2 月 8–10 日美中時間 8:00–16:40（港澳 22:00 至翌日 06:40），由 Lane Pederson 主講，涵蓋 DBT 基礎模式、四個技巧模組、不同族群的調適、治療干擾行為、羞恥與自傷行為的介入及日記卡使用。免費報名包 3 日錄影重溫；CE 學分（最高 21 小時）與 C-DBT 認證屬付費升級（US$99.99），可跳過。PESI 聲明與 Marsha Linehan 及其機構無關聯。",
+      "summary_en": "Free three-day PESI live online DBT training on 8-10 February 2027, 8:00am-4:40pm CT, led by Lane Pederson, covering DBT foundations, skills modules, adaptation across populations, therapy-interfering behaviours and diary cards. Free registration includes 3-day replay; CE and C-DBT certification are paid upgrades.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "DBT",
+        "辯證行為治療",
+        "PESI",
+        "免費培訓",
+        "自傷"
+      ],
+      "first_seen_at": "2026-12-15T01:00:44+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.pesi.com",
+      "date": "2026-12-15T01:00:44+00:00",
+      "training": {
+        "provider": "PESI",
+        "format": "線上直播",
+        "price": "免費（CE／認證升級 US$99.99）",
+        "price_tier": "免費",
+        "ce_credits": "最高 21 CE 小時（付費升級）",
+        "language": "英文",
+        "event_date": "2027-02-08",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "pesi-shame-specialist-certification-jan-2027",
+      "title_zh": "免費線上培訓：羞恥專科認證兩日課程——依附創傷、身份傷口與「我不夠好」敘事（Patti Ashley）",
+      "title_en": "Free 2-Day Shame Specialist Certification Training (Patti Ashley)",
+      "summary_zh": "PESI 免費兩日線上直播培訓，2027 年 1 月 11–12 日美中時間 9:00–17:00（港澳 1 月 11 日 23:00 至 1 月 13 日 07:00），由 Patti Ashley 主講，涵蓋羞恥作為跨診斷臨床歷程、依附創傷與內化羞恥圖式、神經系統與情緒調節，以及敘事、身體取向、 parts work 與椅子工作等介入。免費報名包 3 日錄影重溫；CE 學分、認證申請與書籍屬付費升級（US$99.99），可跳過。",
+      "summary_en": "Free two-day PESI live online training on 11-12 January 2027, 9am-5pm CT, led by Patti Ashley, on shame as a transdiagnostic process, attachment trauma, and narrative, somatic and parts-work interventions. Free registration includes 3-day replay; CE and certification are paid upgrades.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "羞恥",
+        "依附創傷",
+        "身體取向治療",
+        "PESI",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-15T01:00:44+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "thetherapytap.com",
+      "date": "2026-12-15T01:00:44+00:00",
+      "training": {
+        "provider": "PESI",
+        "format": "線上直播",
+        "price": "免費（CE／認證升級 US$99.99）",
+        "price_tier": "免費",
+        "ce_credits": "最高 12.5 CE 小時（付費升級）",
+        "language": "英文",
+        "event_date": "2027-01-11",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "telehealth-beyond-burnout-nervous-system-jan-2027",
+      "title_zh": "免費線上研討會：超越倦怠——神經系統調節與治療師福祉（Sally Al-Rawi）",
+      "title_en": "Free Webinar: Beyond Burnout — Nervous System Regulation and Practitioner Wellbeing (Sally Al-Rawi)",
+      "summary_zh": "Telehealth Certification Institute 免費 1.5 小時線上研討會，2027 年 1 月 22 日美東時間 13:00–14:30（港澳 1 月 23 日 02:00–03:30），由 Sally Al-Rawi 主講，探討神經系統調節如何作為治療師福祉與可持續臨床工作的基礎。無 CE 學分，不提供錄影。",
+      "summary_en": "A free 1.5-hour live webinar from Telehealth Certification Institute on 22 January 2027, 1:00–2:30 pm EST (23 January 02:00–03:30 Hong Kong time), led by Sally Al-Rawi, on nervous system regulation as a foundation for practitioner wellbeing and sustainable clinical work. No CE credits; no recording.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "治療師福祉",
+        "倦怠",
+        "神經系統調節",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-15T00:24:03+00:00",
+      "evidence_level": 0,
+      "population": [
+        "行為健康臨床人員",
+        "心理治療師",
+        "輔導員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.telementalhealthtraining.com",
+      "date": "2026-12-15T00:24:03+00:00",
+      "training": {
+        "provider": "Telehealth Certification Institute",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "無",
+        "language": "英文",
+        "event_date": "2027-01-22",
+        "deadline": "2027-01-21"
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "cmhis-shadow-artificial-third-ai-chatbot-jan-2027",
+      "title_zh": "免費線上講座：影子人工第三方——AI 聊天機械人在精神健康的風險框架（Marlynn Wei）",
+      "title_en": "Free Webinar: The Shadow Artificial Third — A Risk Framework for AI Chatbot Use in Mental Health (Marlynn Wei)",
+      "summary_zh": "Center for Mental Health Implementation Support（CMHIS）免費 1 小時線上講座，2027 年 1 月 13 日美西時間 9:00–10:00（港澳 1 月 14 日 01:00–02:00），由精神科醫生 Marlynn Wei 主講：提出「影子人工第三方」概念與四範疇風險框架（情緒依賴、現實檢驗受損、危機安全、系統與倫理議題），討論個案在治療師不知情下使用通用 AI 聊天機械人尋求情緒支援的臨床含意。",
+      "summary_en": "A free 1-hour CMHIS webinar on 13 January 2027, 9:00–10:00 AM PT (14 January 01:00–02:00 Macau time), led by Marlynn Wei, MD, JD, introducing the shadow artificial third and a four-domain risk framework for AI chatbot use in mental health.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "AI 與倫理",
+        "聊天機械人",
+        "風險框架",
+        "情緒依賴"
+      ],
+      "first_seen_at": "2026-12-14T13:23:58+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床心理學家",
+        "心理治療師",
+        "輔導員",
+        "督導"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.cmhisupport.org",
+      "date": "2026-11-11T00:00:00+00:00",
+      "training": {
+        "provider": "Center for Mental Health Implementation Support (CMHIS)",
+        "format": "線上直播（Zoom）",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "未列明",
+        "language": "英文",
+        "event_date": "2027-01-13",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "dartmouth-ai-talks-to-patients-jacobson-jan-2027",
+      "title_zh": "免費線上講座：與病人對話的 AI——由治療機械人到症狀收集（Nicholas Jacobson）",
+      "title_en": "Free Webinar: AI That Talks to Patients — From Therapy Bots to Symptom Collection (Nicholas Jacobson)",
+      "summary_zh": "Dartmouth Health 免費 1 小時線上講座，2027 年 1 月 7 日美東時間 12:00–13:00（港澳 1 月 8 日 01:00–02:00），由 Nicholas Jacobson 主講：以 Therabot 為案例，講對話式 AI 的設計、微調、隨機對照試驗與安全監測，並討論治療關係形成、自殺意念偵測與責任等安全、倫理及監管挑戰；無需預先報名，頁面附 Webinar 連結。",
+      "summary_en": "A free 1-hour Dartmouth Health webinar on 7 January 2027, 12:00–1:00 PM ET (8 January 01:00–02:00 Macau time), led by Nicholas Jacobson, using Therabot as a case study of conversational AI design, fine-tuning, trial evidence and safety monitoring, plus ethical and regulatory challenges; no pre-registration required.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [
+        "Therabot"
+      ],
+      "tags": [
+        "AI 與倫理",
+        "治療機械人",
+        "Therabot",
+        "對話式 AI"
+      ],
+      "first_seen_at": "2026-12-14T13:23:58+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床心理學家",
+        "心理治療師",
+        "輔導員",
+        "精神健康專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "dh.cloud-cme.com",
+      "date": "2026-12-14T13:23:58+00:00",
+      "training": {
+        "provider": "Dartmouth Health",
+        "format": "線上直播（Webinar）",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "1.00 小時（AMA PRA／ANCC／ASWB 等）",
+        "language": "英文",
+        "event_date": "2027-01-07",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "daseinanalysis-ethics-first-philosophy-seminars-2027",
+      "title_zh": "免費線上研討系列：倫理作為第一哲學——存在分析與存在治療（2027 年 1–6 月）",
+      "title_en": "Free Online Seminar Series: Ethics as First Philosophy in Daseinanalysis and Existential Therapy (Jan–Jun 2027)",
+      "summary_zh": "Daseinanalysis 免費國際線上研討系列，2027 年 1 至 6 月每月一個星期一中歐時間 19:00–21:00（港澳翌日 02:00–04:00），由 Rafi Miętkiewicz 與 Alfred Denker 主持：並讀 Levinas 與 Heidegger，由 Masud Khan 事件出發，探討十五個涉及責任、保密、治療界限、剝削、督導與機構倫理的臨床個案；首場 2027 年 1 月 18 日，報名以電郵聯絡主辦方。",
+      "summary_en": "A free international online seminar series from Daseinanalysis, one Monday each month from January to June 2027, 19:00–21:00 CET/CEST (02:00–04:00 Macau time next day), hosted by Rafi Miętkiewicz and Alfred Denker, reading Levinas and Heidegger alongside fifteen clinical cases on responsibility, confidentiality, boundaries and supervision; first seminar 18 January 2027, registration by email.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "存在主義心理學",
+        "存在分析",
+        "臨床倫理",
+        "督導"
+      ],
+      "first_seen_at": "2026-12-14T13:23:58+00:00",
+      "evidence_level": 0,
+      "population": [
+        "心理治療師",
+        "輔導員",
+        "臨床心理學家",
+        "督導"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.daseinanalysis.com",
+      "date": "2026-11-25T00:00:00+00:00",
+      "training": {
+        "provider": "Daseinanalysis",
+        "format": "線上直播（Zoom）",
+        "price": "免費（自願捐獻 €5／場）",
+        "price_tier": "免費",
+        "ce_credits": "未列明",
+        "language": "英文",
+        "event_date": "2027-01-18",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "ca-start-finding-my-own-pace-idd-dec-2026",
+      "title_zh": "免費混合式培訓：找回自己的步伐——腦手術後的身份與獨立（CA-START）",
+      "title_en": "Free Hybrid Training: Finding My Own Pace — Identity and Independence After Brain Surgery (CA-START)",
+      "summary_zh": "CA-START San Diego 免費混合式個案培訓，2026 年 12 月 22 日美西時間 15:00–16:30（港澳 12 月 23 日 07:00–08:30），可全程經 Zoom 線上參加。以去識別化個案探討智力及發展障礙年輕成人腦手術後，能力與支援需要改變如何影響身份、歸屬與自主，並提出保留選擇、支援有意義參與的以人為本策略。免費，附 1.5 CEU。",
+      "summary_en": "A free hybrid case-based training from CA-START San Diego on 22 December 2026, 3:00–4:30 p.m. Pacific (23 December 07:00–08:30 Macau time), attendable fully online via Zoom. Using a de-identified case of a young adult with intellectual and developmental disabilities after brain surgery, it explores identity, belonging and autonomy, and person-centered strategies that preserve choice. Free, with 1.5 CEU.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "發展障礙",
+        "自主",
+        "個案培訓",
+        "CA-START"
+      ],
+      "first_seen_at": "2026-12-14T00:27:13+00:00",
+      "evidence_level": 0,
+      "population": [
+        "精神健康臨床人員",
+        "支援智力及發展障礙年輕成人的專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.eventbrite.com",
+      "date": "2026-12-14T00:27:13+00:00",
+      "training": {
+        "provider": "CA-START San Diego",
+        "format": "線上直播（Zoom，混合式可全程線上）",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "1.5 CEU",
+        "language": "英文",
+        "event_date": "2026-12-22",
+        "deadline": ""
+      },
+      "deadline_soon": true
+    },
+    {
+      "slug": "cdp-pornography-gambling-military-feb-2027",
+      "title_zh": "免費線上培訓：色情使用問題、強迫性性行為與賭博障礙（CDP，Dr. Kraus）",
+      "title_en": "Free Online Training: Problematic Pornography Use, Compulsive Sexual Behavior and Gambling Disorder (CDP, Dr. Kraus)",
+      "summary_zh": "Consortium for Defense Psychology 免費 1.5 小時線上講座，2027 年 2 月 23 日美東時間 12:00–13:30（港澳 2 月 24 日 01:00–02:30），由 Dr. Kraus 主講：問題性色情使用、強迫性性行為障礙與賭博障礙的臨床表現、風險因素、共病與實證篩查評估，原文以美國軍人及退伍軍人為焦點；1.5 CE，名額有限，須開帳戶參加。",
+      "summary_en": "A free 1.5-hour online presentation from the Consortium for Defense Psychology on 23 February 2027, 12:00–1:30 PM Eastern (24 February 01:00–02:30 Macau time), led by Dr. Kraus, on problematic pornography use, compulsive sexual behavior disorder and gambling disorder — presentation, risk factors, comorbidities and evidence-informed screening — framed around US military-connected populations; 1.5 CE credits, limited places, account required.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "賭博障礙",
+        "強迫性性行為",
+        "成癮",
+        "CDP"
+      ],
+      "first_seen_at": "2026-12-13T13:24:19+00:00",
+      "evidence_level": 0,
+      "population": [
+        "心理健康專業人員",
+        "成癮輔導員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "cdp.usuhs.edu",
+      "date": "2026-12-13T13:24:19+00:00",
+      "training": {
+        "provider": "Consortium for Defense Psychology (CDP)",
+        "format": "線上直播（Zoom）",
+        "price": "免費（$0）",
+        "price_tier": "免費",
+        "ce_credits": "1.5 CE",
+        "language": "英文",
+        "event_date": "2027-02-23",
+        "deadline": "2027-02-23（滿額提前截止）"
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "cttc-free-introduction-narm-jan-2027",
+      "title_zh": "免費線上介紹：NARM 神經情感關係模式與複雜創傷（CTTC）",
+      "title_en": "Free Online Introduction to NARM®: NeuroAffective Relational Model for Complex Trauma (CTTC)",
+      "summary_zh": "Complex Trauma Training Center 免費 2 小時線上直播介紹，2027 年 1 月 11 日太平洋時間 11:00–13:00（港澳 1 月 12 日 03:00–05:00）：NARM（神經情感關係模式）如何以非病理化、優勢取向處理複雜創傷，區分衝擊創傷與發展創傷，並簡介其關係與身體基礎；另有隨選版本。對象為持牌及準持牌精神健康專業人員。",
+      "summary_en": "A free 2-hour live online introduction from the Complex Trauma Training Center on 11 January 2027, 11:00 AM–1:00 PM Pacific (12 January 03:00–05:00 Macau time), on NARM (NeuroAffective Relational Model), a non-pathologizing, strengths-based approach to complex trauma distinguishing shock from developmental trauma; an on-demand version is also available. For licensed and pre-licensed mental health professionals.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "NARM",
+        "複雜創傷",
+        "發展創傷",
+        "CTTC"
+      ],
+      "first_seen_at": "2026-12-13T13:24:19+00:00",
+      "evidence_level": 0,
+      "population": [
+        "心理健康專業人員",
+        "創傷治療師"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "complextraumatrainingcenter.com",
+      "date": "2026-12-13T13:24:19+00:00",
+      "training": {
+        "provider": "Complex Trauma Training Center",
+        "format": "線上直播（Zoom，另有隨選版）",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "",
+        "language": "英文",
+        "event_date": "2027-01-11",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "dbt-bulimia-symptom-networks-ijed-2026",
+      "title_zh": "研究：DBT 技巧訓練期間神經性暴食症症狀網絡的時間動態（n=134）",
+      "title_en": "Temporal Dynamics of Symptom Networks in Bulimia Nervosa During DBT Skills Training (n=134)",
+      "summary_zh": "上海精神衛生中心團隊追蹤 134 名女性神經性暴食症患者接受 3 個月團體 DBT 技巧訓練及跟進期的症狀網絡：抑鬱與暴食頻率的改變傾向先於其他症狀，情緒調節策略不足的改善則較後出現。刊於 International Journal of Eating Disorders，2026 年 12 月 6 日首刊；作者明言屬產生假設性質。",
+      "summary_en": "A Shanghai Mental Health Center team tracked symptom networks in 134 female patients with bulimia nervosa through 3 months of group DBT skills training and follow-up: changes in depression and binge eating frequency tended to precede other symptoms, while improvement in emotion regulation strategies came later. International Journal of Eating Disorders, first published 6 December 2026; the authors describe the implications as hypothesis-generating.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "DBT",
+        "神經性暴食症",
+        "症狀網絡",
+        "情緒調節"
+      ],
+      "first_seen_at": "2026-12-13T13:24:19+00:00",
+      "evidence_level": 2,
+      "population": [
+        "臨床心理學家",
+        "進食障礙治療師"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "onlinelibrary.wiley.com",
+      "date": "2026-12-06T00:00:00+00:00"
+    },
+    {
+      "slug": "dbt-suicidal-youth-mechanisms-jccp-2026",
+      "title_zh": "研究：DBT 治療自殺自傷青少年——情緒調節與活下去理由的機制分析（n=173）",
+      "title_en": "DBT for Suicidal Self-Harming Youth: Emotion Regulation and Reasons for Living as Mechanisms (n=173)",
+      "summary_zh": "Journal of Consulting and Clinical Psychology 2026 年研究，二次分析 DBT 青少年隨機對照試驗（173 名 12–18 歲自殺青少年）：兩組自傷與自殺意念下降均與情緒調節改善同步；「活下去的理由」增加只在 DBT 組與自傷及意念下降同步，提示共同與獨有機制並存。",
+      "summary_en": "A 2026 Journal of Consulting and Clinical Psychology secondary analysis of a DBT randomized trial with 173 suicidal youth aged 12–18: in both treatment groups, reductions in self-harm and suicidal ideation covaried with improved emotion regulation, while increased reasons for living covaried with reductions only within DBT, suggesting common and unique mechanisms.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "DBT",
+        "青少年自殺",
+        "自傷",
+        "治療機制"
+      ],
+      "first_seen_at": "2026-12-13T13:24:19+00:00",
+      "evidence_level": 3,
+      "population": [
+        "兒童青少年臨床工作者",
+        "臨床心理學家"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "psycnet.apa.org",
+      "date": "2026-12-13T13:24:19+00:00"
+    },
+    {
+      "slug": "ecare-treatment-plans-notes-workshop-jan-2027",
+      "title_zh": "免費線上培訓：治療計劃與個案紀錄工作坊（Dr. Patterson）",
+      "title_en": "Free Online Workshop: Treatment Plans & Notes — Measurable Goals & Clear Records (Dr. Patterson)",
+      "summary_zh": "eCare Behavioral Institute 免費 6 小時線上直播工作坊，2027 年 1 月 7 日美東時間 10:00–17:30（港澳 1 月 7 日 23:00 至 1 月 8 日 06:30），由 Dr. Patterson 主講：由評估入院摘要、治療計劃、進度紀錄到結案摘要，寫可量度目標與清晰紀錄，並處理保險審核與傳票等法律倫理議題；免費座位不包 CE 與錄影，Lifetime Pass 另付費。",
+      "summary_en": "A free 6-hour live online workshop from eCare Behavioral Institute on 7 January 2027, 10:00 AM–5:30 PM ET (7 January 23:00 to 8 January 06:30 Macau time), led by Dr. Patterson, covering every chart record from intake summary to discharge summary, measurable goals, and insurance audit and subpoena issues; CE credits and recording require the paid Lifetime Pass.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "治療計劃",
+        "個案紀錄",
+        "臨床倫理",
+        "eCare"
+      ],
+      "first_seen_at": "2026-12-13T13:24:19+00:00",
+      "evidence_level": 0,
+      "population": [
+        "心理健康專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "webinar.ecarebehavioralinstitute.com",
+      "date": "2026-12-13T13:24:19+00:00",
+      "training": {
+        "provider": "eCare Behavioral Institute",
+        "format": "線上直播",
+        "price": "免費（CE 與錄影需付費 Lifetime Pass）",
+        "price_tier": "免費",
+        "ce_credits": "免費座位無；Lifetime Pass 可獲 6 CE（另付費）",
+        "language": "英文",
+        "event_date": "2027-01-07",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "phoenix-older-adults-substance-use-jan-2027",
+      "title_zh": "免費網上研討會：長者物質使用治療的複雜性（Diana Santiago）",
+      "title_en": "Navigating the Complexities of Substance Use Treatment in Older Adults",
+      "summary_zh": "Phoenix Center for Experiential Trauma Therapy 免費 1 小時 Zoom 研討會，2027 年 1 月 20 日美東時間 12:00–13:00（港澳 1 月 21 日 01:00–02:00），由 Diana Santiago 主講：長者物質使用的盛行情況、DSM 與 ASAM 準則、共病問題、實證治療與整合照護取向。免費參加，1 CE。",
+      "summary_en": "A free 1-hour Zoom webinar from Phoenix Center for Experiential Trauma Therapy on 20 January 2027, 12:00-1:00 p.m. EST (01:00-02:00 Macau time, 21 January), with Diana Santiago, LCSW, on prevalence, DSM and ASAM criteria, co-occurring issues, evidence-based treatments and an integrated approach to substance use treatment in older adults. Free; 1 CE hour.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "長者",
+        "物質使用",
+        "成癮治療",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-13T00:23:33+00:00",
+      "evidence_level": 1,
+      "population": [
+        "心理學家",
+        "社工",
+        "輔導員",
+        "婚姻家庭治療師",
+        "精神健康專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "phoenixtraumacenter.com",
+      "date": "2026-12-13T00:23:33+00:00",
+      "training": {
+        "provider": "Phoenix Center for Experiential Trauma Therapy",
+        "format": "線上直播（Zoom）",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "1 CE",
+        "language": "英文",
+        "event_date": "2027-01-20",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "grove-trauma-therapist-toolkit-feb-2027",
+      "title_zh": "免費網上研討會：創傷治療師工具包——臨床效能要訣（The Grove）",
+      "title_en": "The Trauma Therapist Toolkit: Essential Tools for Clinical Effectiveness",
+      "summary_zh": "The Grove 免費 2 小時 Zoom 研討會，2027 年 2 月 12 日英國時間 17:30–19:30（港澳 2 月 13 日 01:30–03:30），由 Elliot Davis 主持，Robert Rees、Sarah Briggs、Walter Busuttil、Christiane Sanderson 與 Phil Mollon 主講：創傷工作的實用工具、如何為個案選擇與調整取向，並從精神醫學、精神分析、臨床心理學與心理治療角度對談。免費參加；錄影與 CPD 證書另購。",
+      "summary_en": "A free 2-hour Zoom webinar from The Grove on 12 February 2027, 5:30-7:30 p.m. UK time (01:30-03:30 Macau time, 13 February), hosted by Elliot Davis with Robert Rees, Sarah Briggs, Professor Walter Busuttil, Christiane Sanderson and Dr Phil Mollon, on practical tools for trauma work and choosing and adapting approaches for a particular client, across psychiatry, psychoanalysis, clinical psychology and psychotherapy. Free to attend; recording and CPD certificate are paid options.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "創傷治療",
+        "心理治療",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-13T00:23:33+00:00",
+      "evidence_level": 1,
+      "population": [
+        "心理治療師",
+        "臨床心理學家",
+        "輔導員",
+        "精神健康專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.thegrovepractice.com",
+      "date": "2026-12-13T00:23:33+00:00",
+      "training": {
+        "provider": "The Grove",
+        "format": "線上直播（Zoom）",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "CPD 證書另購",
+        "language": "英文",
+        "event_date": "2027-02-12",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "efst-parents-rct-psychotherapy-research-2026",
+      "title_zh": "研究：情緒聚焦家長技巧訓練（EFST）隨機對照試驗——兒童診斷緩解率 44% 對 26%",
+      "title_en": "Emotion-Focused Skills Training (EFST) for Parents: RCT on Child Diagnostic Remission",
+      "summary_zh": "挪威兒童青少年精神健康門診隨機對照試驗（72 名個案）：EFST 家長指導對比常規治療（整合式家庭介入），3 個月後診斷緩解率 EFST 組 44%（15/34）、常規組 26%（10/38）；症狀下降比例兩組相若。刊於 Psychotherapy Research 2026, 36(2), 372–383。",
+      "summary_en": "A Norwegian child and adolescent mental health outpatient RCT (72 clients) compared Emotion-Focused Skills Training (EFST) for parents with treatment as usual (integrative family-based care). At three months, diagnostic remission was 44% (15/34) with EFST versus 26% (10/38) with TAU; symptomatic decline was equivalent. Psychotherapy Research 2026, 36(2), 372–383.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "EFT",
+        "情緒聚焦",
+        "家長指導",
+        "兒童心理健康",
+        "RCT"
+      ],
+      "first_seen_at": "2026-12-12T13:24:17+00:00",
+      "evidence_level": 3,
+      "population": [
+        "兒童青少年臨床工作者",
+        "家庭治療師"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "psycnet.apa.org",
+      "date": "2026-12-12T13:24:17+00:00"
+    },
+    {
+      "slug": "emindyourheart-online-cbt-ihd-rct-2026",
+      "title_zh": "研究：eMindYourHeart——治療師輔助線上 CBT 改善缺血性心臟病患者抑鬱（RCT，n=198）",
+      "title_en": "eMindYourHeart Trial: Therapist-Assisted Online CBT for Depression in Ischaemic Heart Disease",
+      "summary_zh": "多中心隨機對照試驗：198 名合併焦慮或抑鬱的缺血性心臟病患者隨機分配至治療師輔助 CBT 線上介入加常規照護，或只接受常規照護。3 個月時 HADS-D 下降介入組 −4.30 分、對照組 −0.80 分，組間差 −3.50 分（95% CI −4.56 至 −2.45，p<0.0001），差異維持至 6 及 12 個月。European Heart Journal Open，2026 年 12 月 11 日刊出。",
+      "summary_en": "A multi-centre RCT randomised 198 patients with ischaemic heart disease and comorbid anxiety or depression to therapist-assisted CBT-based online intervention plus usual care, or usual care alone. At 3 months HADS-D fell by −4.30 versus −0.80 points (between-group difference −3.50, 95% CI −4.56 to −2.45, p<0.0001), sustained at 6 and 12 months. European Heart Journal Open, published 11 December 2026.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "線上心理治療",
+        "CBT",
+        "健康心理學",
+        "抑鬱",
+        "RCT"
+      ],
+      "first_seen_at": "2026-12-12T13:24:17+00:00",
+      "evidence_level": 3,
+      "population": [
+        "臨床心理學家",
+        "健康心理學工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "academic.oup.com",
+      "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "slug": "pesi-understanding-needs-of-the-dying-feb-2027",
+      "title_zh": "免費線上培訓：理解臨終者的需要（David Kessler）",
+      "title_en": "Free Online Training: Understanding the Needs of the Dying (David Kessler)",
+      "summary_zh": "PESI 免費 4 小時線上直播培訓，2027 年 2 月 2 日美中時間 10:30–14:45（港澳 2 月 3 日 00:30–04:45），由 David Kessler 主講：臨終者核心需要、臨終覺知與死亡床幻象、預先指示、預期性哀傷、兒童哀傷者、文化差異及醫療協助死亡；報名後可看 3 日重播，CE 學分需另付費。",
+      "summary_en": "A free 4-hour live online PESI training on 2 February 2027, 10:30 AM–2:45 PM Central (3 February 00:30–04:45 Macau time), led by David Kessler, on the core needs of dying people, near-death awareness and deathbed visions, advance directives, anticipatory grief, child grievers, cultural differences and medical aid in dying; 3-day replay included, CE credits are a paid upgrade.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "哀傷",
+        "臨終關懷",
+        "安寧療護",
+        "David Kessler"
+      ],
+      "first_seen_at": "2026-12-12T13:24:17+00:00",
+      "evidence_level": 0,
+      "population": [
+        "心理健康專業人員",
+        "安寧／紓緩專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "vyne.com",
+      "date": "2026-12-12T13:24:17+00:00",
+      "training": {
+        "provider": "PESI",
+        "format": "線上直播",
+        "price": "免費（CE 升級 $69.99）",
+        "price_tier": "免費",
+        "ce_credits": "免費座位無；升級可獲最多 4 CE（另付費）",
+        "language": "英文",
+        "event_date": "2027-02-02",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "lindner-neuropsychological-testing-lifespan-jan-2027",
+      "title_zh": "免費網上講座：全齡神經心理測驗的價值（Lindner Center of Hope）",
+      "title_en": "Neuropsychological Testing and its Value Across the Lifespan",
+      "summary_zh": "Lindner Center of Hope 與 TPN.health 合辦免費 1 小時線上講座，2027 年 1 月 12 日美東時間 17:30–18:30（港澳 1 月 13 日 06:30–07:30），由 Jennifer Farley、Thomas Schweinberg 與 Stacey Spencer 主講：各年齡層神經心理轉介的常見原因、不同發展階段的評估重點，以及結果如何指導診斷、治療與功能建議。免費參加，1 CME/CEU。",
+      "summary_en": "A free 1-hour webcast from Lindner Center of Hope with TPN.health on 12 January 2027, 5:30-6:30 p.m. EST (06:30-07:30 Macau time, 13 January), with Jennifer Farley, PsyD, Thomas Schweinberg, PsyD, and Stacey Spencer, EdD, on reasons for neuropsychological referral across the lifespan, what is evaluated at different developmental stages, and how findings guide diagnosis, treatment and functional recommendations. No fee; 1 CME/CEU.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "神經心理測驗",
+        "心理評估",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-12T00:25:22+00:00",
+      "evidence_level": 1,
+      "population": [
+        "心理學家",
+        "社工",
+        "精神科醫生",
+        "精神健康專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "lindnercenterofhope.org",
+      "date": "2026-11-13T00:00:00+00:00",
+      "training": {
+        "provider": "Lindner Center of Hope / TPN.health",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "1 CME/CEU",
+        "language": "英文",
+        "event_date": "2027-01-12",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "cttc-free-introduction-to-space-jan-2027",
+      "title_zh": "免費線上介紹：SPACE——治療師的「人」而非技巧（Complex Trauma Training Center）",
+      "title_en": "Free Introduction to SPACE: The Person of the Therapist (Complex Trauma Training Center)",
+      "summary_zh": "Complex Trauma Training Center 免費 1 小時 Zoom 直播，2027 年 1 月 29 日美西時間 10:00–11:00（港澳 1 月 30 日凌晨 2:00–3:00），由 Brad Kammer、Stefanie Klein 與 Lisa Gillispie 主持：介紹其全年體驗式課程 SPACE 的取向——關係、人本、心理動力與正念根源，個人／社群／神聖三個空間向度，附短體驗練習與答問。",
+      "summary_en": "A free 1-hour live Zoom introduction from the Complex Trauma Training Center on 29 January 2027, 10:00-11:00am PT (2:00-3:00am Macau time on 30 January), with Brad Kammer, Stefanie Klein and Lisa Gillispie, introducing the year-long experiential SPACE program for therapists: its relational, humanistic, psychodynamic and mindfulness roots, the personal, community and sacred dimensions, with a short experiential exercise and Q&A.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "治療師自我",
+        "體驗式培訓",
+        "複雜創傷",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-11T13:23:32+00:00",
+      "evidence_level": 0,
+      "population": [
+        "心理治療師",
+        "輔導員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "complextraumatrainingcenter.com",
+      "date": "2026-12-11T13:23:32+00:00",
+      "training": {
+        "provider": "Complex Trauma Training Center",
+        "format": "線上直播（Zoom）",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "無",
+        "language": "英文",
+        "event_date": "2027-01-29",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "nocd-exposure-based-therapy-ocd-anxiety-jan-2027",
+      "title_zh": "免費線上培訓：OCD 與焦慮障礙的暴露治療基礎（Patrick McGrath）",
+      "title_en": "Free Live Webinar: Fundamentals of Exposure-Based Therapy for OCD and Anxiety Disorders (Patrick B. McGrath)",
+      "summary_zh": "NOCD Academy 免費 2 小時線上直播，2027 年 1 月 12 日美西時間 9:00–11:00（港澳 1 月 13 日凌晨 1:00–3:00），由 Patrick B. McGrath 博士主講：暴露治療的定義與歷史、行為模型與強化原理、作為 OCD 與焦慮障礙一線治療的實證、風險與限制，以及臨床應用技巧，附個案示例。完成可獲 2 CE 學分。",
+      "summary_en": "A free 2-hour live webinar from NOCD Academy on 12 January 2027, 9:00-11:00am PT (1:00-3:00am Macau time on 13 January), led by Patrick B. McGrath, PhD, covering exposure-based therapy terminology and history, the behavioural model and reinforcement, evidence as a first-line treatment for OCD and anxiety disorders, risks and limitations, and clinical techniques with case studies. 2 CE credits available.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "OCD",
+        "焦慮障礙",
+        "暴露治療",
+        "ERP",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-11T13:23:32+00:00",
+      "evidence_level": 0,
+      "population": [
+        "心理學家",
+        "輔導員",
+        "社工",
+        "婚姻家庭治療師"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.nocdacademy.com",
+      "date": "2026-12-11T13:23:32+00:00",
+      "training": {
+        "provider": "NOCD Academy",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "2 CE 學分",
+        "language": "英文",
+        "event_date": "2027-01-12",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "pdbti-dissociation-dbt-chain-analysis-jan-2027",
+      "title_zh": "免費線上培訓：DBT 鏈分析中辨識與處理解離（Abby Hurley）",
+      "title_en": "Free Online Training: Recognizing and Working with Dissociation in DBT Chain Analysis (Abby Hurley)",
+      "summary_zh": "Portland DBT Institute（PDBTI）「Learn and Earn Over Lunch」免費 1 小時 Zoom 培訓，2027 年 1 月 13 日美西時間 12:00–13:00（港澳 1 月 14 日凌晨 4:00–5:00），由 Abby Hurley 博士主講：個案在會談中解離、關閉或低喚起時，傳統鏈分析如何失效，以及如何在不放棄 DBT 原則下辨識狀態轉換、調整節奏與接地。含免費 NBCC／APA 認可 CE 學分。",
+      "summary_en": "A free 1-hour Zoom training in Portland DBT Institute's Learn and Earn Over Lunch series on 13 January 2027, 12:00-1:00pm PT (4:00-5:00am Macau time on 14 January), led by Abby Hurley, PsyD, on how standard DBT chain analysis breaks down when clients dissociate or shut down, and how to recognise state shifts, pace and ground the work without abandoning DBT principles. Free NBCC/APA-approved CE credit included.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "DBT",
+        "解離",
+        "鏈分析",
+        "創傷知情",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-11T13:23:32+00:00",
+      "evidence_level": 0,
+      "population": [
+        "DBT 臨床工作者",
+        "心理學家",
+        "輔導員",
+        "治療師"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.pdbti.org",
+      "date": "2026-12-11T13:23:32+00:00",
+      "training": {
+        "provider": "Portland DBT Institute (PDBTI)",
+        "format": "線上直播（Zoom）",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "1 CE 學分（NBCC／APA 認可）",
+        "language": "英文",
+        "event_date": "2027-01-13",
+        "deadline": "2027-01-12"
+      },
+      "deadline_soon": false
+    },
+    {
       "slug": "anna-freud-studio-digital-learning-community-for-child-menta",
       "title_zh": "Anna Freud Studio：兒童及青少年心理健康專業人員數碼學習社群",
       "title_en": "Anna Freud Studio digital learning community for child mental health professionals",
@@ -210,7 +1291,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": true,
       "source_domain": "tsap.info",
       "date": "2026-12-11T01:02:18+00:00",
@@ -224,7 +1305,7 @@
         "event_date": "2026-12-14",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "2027-iceeft-certified-emotionally-focused-family-therapy-eff",
@@ -718,7 +1799,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "ce.nationalregister.org",
       "date": "2026-12-09T00:26:16+00:00",
@@ -732,7 +1813,13 @@
         "event_date": "2026-12-16",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false,
+      "poster": {
+        "src": "posters/national-register-lead-like-psychologist-dec-2026.svg",
+        "alt": "免費網上研討會海報：心理師的領導課——臨床能力變影響力，2026 年 12 月 17 日香港時間 03:00–04:00 線上直播，講師 Tamara Lyn 及 J. Rick Day",
+        "style": "journal-cover（D 期刊特輯封面風）",
+        "made": "2026-12-15"
+      }
     },
     {
       "slug": "apt-old-wisdom-new-practice-dec-2026",
@@ -777,7 +1864,7 @@
         "event_date": "2026-12-23",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "therapy-with-heart-efft-intro-dec-2026",
@@ -806,7 +1893,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "therapywithheart.com",
       "date": "2026-12-08T13:25:55+00:00",
@@ -820,7 +1907,13 @@
         "event_date": "2026-12-15",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false,
+      "poster": {
+        "src": "posters/therapy-with-heart-efft-intro-dec-2026.svg",
+        "alt": "D 期刊特輯封面風海報：情緒聚焦家庭治療 EFFT 入門，Therapy With Heart 免費網上簡介，12 月 16 日香港時間。",
+        "style": "journal-cover（D 期刊特輯封面風）",
+        "made": "2026-12-11"
+      }
     },
     {
       "slug": "pesi-cbt-anxiety-certification-course-jan-2027",
@@ -1353,7 +2446,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "www.eventbrite.com",
       "date": "2026-12-08T00:33:14+00:00",
@@ -1367,7 +2460,7 @@
         "event_date": "2026-12-11",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "hhc-ai-world-therapist-survival-dec-2026",
@@ -1395,7 +2488,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "luma.com",
       "date": "2026-12-03T00:00:00+00:00",
@@ -1409,7 +2502,7 @@
         "event_date": "2026-12-16",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "couple-therapy-models-empirical-support-review-2026",
@@ -1622,7 +2715,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "www.psychiatryredefined.org",
       "date": "2026-12-05T00:35:39+00:00",
@@ -1636,7 +2729,7 @@
         "event_date": "2026-12-15",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "supervising-therapeutic-work-children-young-people",
@@ -2337,7 +3430,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "www.psychiatryredefined.org",
       "date": "2026-12-13T00:00:00+00:00",
@@ -2351,7 +3444,13 @@
         "event_date": "2026-12-13",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false,
+      "poster": {
+        "src": "posters/psychiatry-redefined-clinical-toolkit-dec-2026.svg",
+        "alt": "D 期刊特輯封面風海報：擴闊臨床工具箱，James Greenblatt 功能精神醫學免費網上講座，12 月 14 日香港時間。",
+        "style": "journal-cover（D 期刊特輯封面風）",
+        "made": "2026-12-11"
+      }
     },
     {
       "slug": "llm-mental-health-scoping-review-241-sources",
@@ -2845,7 +3944,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "www.pesi.com",
       "date": "2026-12-01T01:19:52+00:00",
@@ -2859,7 +3958,7 @@
         "event_date": "2026-12-14",
         "deadline": ""
       },
-      "deadline_soon": true,
+      "deadline_soon": false,
       "poster": {
         "src": "posters/pesi-grief-treatment-toolbox-dec-2026.svg",
         "alt": "免費培訓海報：啡色水獺攞筆記簿做治療師、奶白貓做個案，桌上有紙巾盒，標題「哀傷治療工具箱：六十多種介入方法」，12月14日線上直播",
@@ -3030,7 +4129,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "efftinternational.org",
       "date": "2026-12-01T01:19:52+00:00",
@@ -3044,7 +4143,7 @@
         "event_date": "2026-12-14",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "dbt-skills-group-violence-reduction-incarcerated-adults-rct",
@@ -3555,7 +4654,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "www.eiseeducation.com",
       "date": "2026-11-28T13:30:30+00:00",
@@ -3569,7 +4668,7 @@
         "event_date": "2026-12-16",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "ecare-lgbtq-affirming-care-dec-2026",
@@ -3600,7 +4699,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "webinar.ecarebehavioralinstitute.com",
       "date": "2026-11-28T00:30:53+00:00",
@@ -3614,7 +4713,7 @@
         "event_date": "2026-12-11",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "sarah-peyton-killing-the-field-dec-2026",
@@ -3835,7 +4934,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "webinar.ecarebehavioralinstitute.com",
       "date": "2026-11-26T00:32:19+00:00",
@@ -3849,7 +4948,7 @@
         "event_date": "2026-12-15",
         "deadline": ""
       },
-      "deadline_soon": true,
+      "deadline_soon": false,
       "poster": {
         "src": "posters/erp-ocd-catherine-pittman-dec-2026.svg",
         "alt": "免費培訓海報：奶白貓行上三級樓梯、水獺攞筆記簿鼓勵，標題「ERP 治療 OCD：補返遺失的兩塊拼圖」，12月15日線上直播",
@@ -4001,7 +5100,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "www.psychiatryredefined.org",
       "date": "2026-12-14T00:00:00+00:00",
@@ -4015,7 +5114,7 @@
         "event_date": "2026-12-14",
         "deadline": ""
       },
-      "deadline_soon": true,
+      "deadline_soon": false,
       "poster": {
         "src": "posters/autism-irritability-aggression-greenblatt.svg",
         "alt": "免費培訓海報：奶白貓睇食物圖書、水獺攞住一籃蔬果，標題「自閉症的易怒與攻擊行為」，12月15日線上直播",
@@ -5120,7 +6219,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "floridacentertraining.org",
       "date": "2026-11-22T13:30:00+00:00",
@@ -5134,7 +6233,13 @@
         "event_date": "2026-12-15",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false,
+      "poster": {
+        "src": "posters/fasd-informed-care-striving-for-equity-webinar.svg",
+        "alt": "D 期刊特輯封面風海報：FASD 知情照顧邁向公平，Christie Petrenko 免費網上研討會，12 月 16 日香港時間。",
+        "style": "journal-cover（D 期刊特輯封面風）",
+        "made": "2026-12-11"
+      }
     },
     {
       "slug": "dbt-vs-schema-therapy-bpd-boots-rct",
@@ -5271,7 +6376,7 @@
         "event_date": "2026-12-21",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "ccmh-community-college-student-mental-health",
@@ -5341,7 +6446,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "mindbodytraininginstitute.com",
       "date": "2026-11-21T13:30:00+00:00",
@@ -5355,7 +6460,7 @@
         "event_date": "2026-12-16 13:00（美國太平洋時間，約香港時間 12 月 17 日 05:00）",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "harborview-telebehavioral-health-professional-boundaries-webinar",
@@ -7426,7 +8531,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "www.adhd-federation.org",
       "date": "2026-11-14T13:32:07+00:00",
@@ -7440,7 +8545,7 @@
         "event_date": "2026-12-16",
         "deadline": ""
       },
-      "deadline_soon": true
+      "deadline_soon": false
     },
     {
       "slug": "teenager-who-does-not-want-to-be-here-free-session-clinician",
