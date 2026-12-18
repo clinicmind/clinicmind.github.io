@@ -1,0 +1,73 @@
+{
+  "title_zh": "免費線上工作坊：治療無進展時怎麼辦——投入、監測與臨床疑難排解（Diane Bigler）",
+  "title_en": "Free Online Workshop: When Therapy Isn't Working — Building Engagement, Monitoring Progress, and Troubleshooting Clinical Challenges (Diane Bigler)",
+  "summary_zh": "eCare Behavioral Institute 免費 3 小時線上直播工作坊，2027 年 1 月 6 日美東時間 10:00–13:00（港澳 23:00–翌日 02:00），由 Diane Bigler 主持。內容包括判斷個案停滯原因的 4 個步驟、運用個案回饋、不必推翻原有取向而調整治療計劃，並設現場個案諮詢。全程直播參加可獲 3 CE；無免費回放，錄影與點播 CE 只限付費 Premium Pass。",
+  "summary_en": "A free 3-hour live online workshop from eCare Behavioral Institute on 6 January 2027, 10:00 AM–1:00 PM ET (23:00–02:00 Macau time), led by Diane Bigler. It covers four steps for working out why a case has stalled, using client feedback, and adjusting the treatment plan without abandoning one's approach, plus live case consultation. Attending live earns 3 CEs; there is no free replay, and the recording and on-demand CEs require the paid Premium Pass.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦方培訓頁，屬專業培訓資訊，非療效研究證據。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "無免費回放；錄影與點播 CE 為付費加購。CE 認可須按執照類別與州份在原頁核對。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無註明發佈日期",
+  "brief_zh": [
+    "2027-01-06 美東 10:00–13:00 Zoom 直播，免費",
+    "中階工作坊：停滯個案的 4 步排解＋現場個案諮詢",
+    "全程直播 3 CE；無免費回放，錄影需付費 Premium Pass"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "治療停滯",
+    "個案回饋",
+    "進展監測",
+    "個案諮詢"
+  ],
+  "population": [
+    "心理治療師",
+    "輔導員",
+    "臨床心理學家"
+  ],
+  "supervision_questions": [
+    "個案說治療有幫助但進展停滯時，你如何安全地邀請他表達不同意？",
+    "你用什麼指標區分「取向不合」與「計劃需調整」？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "eCare Behavioral Institute",
+    "format": "線上直播（Zoom）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "3 CE（全程直播參加）",
+    "language": "英文",
+    "event_date": "2027-01-06",
+    "deadline": "",
+    "audience_level": "中階臨床人員",
+    "topic": "治療停滯、個案投入與進展監測",
+    "signup_url": "https://webinar.ecarebehavioralinstitute.com/january-6th-2027-webinar"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://webinar.ecarebehavioralinstitute.com/january-6th-2027-webinar",
+      "author_handle": "",
+      "author_name": "eCare Behavioral Institute",
+      "title": "When Therapy Isn't Working: Building Engagement, Monitoring Progress, and Troubleshooting Clinical Challenges",
+      "content": "免費 3 小時線上工作坊，講治療停滯的排解與個案回饋運用。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-18T13:24:26+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "ecare-when-therapy-isnt-working-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Free to attend LIVE on Zoom, 3 hours"
+}

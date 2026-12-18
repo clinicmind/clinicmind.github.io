@@ -1,0 +1,61 @@
+{
+  "title_zh": "研究：生成式 AI 與傳統團體介入緩解年輕成人情緒困擾——三臂隨機對照試驗（n=68）",
+  "title_en": "RCT: Generative AI vs Traditional Group Intervention for Emotional Distress in Young Adults (n=68)",
+  "summary_zh": "Psychiatry Research 2026 年 12 月 9 日刊出的三臂隨機對照試驗，68 名年輕成人比較生成式 AI 介入、傳統團體介入與等候名單。兩種主動介入直接比較下，團體介入在抑鬱、廣泛性焦慮與孤獨感的改善較大；生成式 AI 在社交焦慮與失眠的改善較大，並在部分時間點較能提升自我概念清晰度。孤獨感顯著中介團體介入對抑鬱與廣泛性焦慮的效果；自我概念清晰度對生成式 AI 抑鬱效果的中介不顯著。作者之一隸屬 Lingxin AI，須留意利益關係。",
+  "summary_en": "A three-arm randomized controlled trial published in Psychiatry Research on 9 December 2026 compared a generative AI intervention, a traditional group intervention, and a waitlist in 68 young adults. In direct comparison, group intervention produced greater reductions in depressive symptoms, generalized anxiety, and loneliness, whereas Gen-AI produced greater reductions in social anxiety and insomnia and greater improvements in self-concept clarity at selected time points. Loneliness significantly mediated group effects; self-concept clarity did not significantly mediate the Gen-AI effect on depression. One author is affiliated with Lingxin AI.",
+  "category": "AI 與倫理",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "三臂隨機對照試驗，n=68，樣本小；作者之一隸屬 AI 公司 Lingxin AI。",
+  "ethics_flags": [
+    "利益衝突：作者隸屬AI公司"
+  ],
+  "psych_concepts": [],
+  "caution": "樣本僅 68 人，屬初步證據；作者之一（Xiyao Xiao）隸屬 Lingxin AI，存在潛在利益衝突。摘要未報告效應量與不良事件，不宜推論 AI 可取代團體或真人治療。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "三臂 RCT：生成式 AI vs 團體介入 vs 等候名單，n=68 年輕成人",
+    "團體較勝：抑鬱、廣泛性焦慮、孤獨感；AI 較勝：社交焦慮、失眠",
+    "孤獨感中介團體效果；自我概念清晰度中介不顯著"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "生成式AI",
+    "團體介入",
+    "年輕成人",
+    "隨機對照試驗"
+  ],
+  "population": [
+    "年輕成人"
+  ],
+  "supervision_questions": [
+    "個案以 AI 工具處理社交焦慮時，你如何評估孤獨感有否被掩蓋？",
+    "引用此研究向個案說明 AI 工具時，你會如何交代利益衝突與樣本限制？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172011/",
+      "author_handle": "",
+      "author_name": "Psychiatry Research",
+      "title": "Effectiveness comparison of generative AI and traditional group intervention in alleviating emotional distress among young adults: A randomized controlled trial",
+      "content": "三臂 RCT 比較生成式 AI 與團體介入對年輕成人情緒困擾的效果。",
+      "posted_at": "2026-12-09T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-18T13:24:26+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "genai-vs-group-intervention-young-adults-rct",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "involving 68 young adults"
+}

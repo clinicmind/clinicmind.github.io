@@ -1,0 +1,73 @@
+{
+  "title_zh": "免費線上工作坊：處理「退出」——協助伴侶停留在內在經驗中（PCEFT）",
+  "title_en": "Free Online Workshop: Working With Exits — Helping Couples Stay With Their Internal Experience (PCEFT)",
+  "summary_zh": "Portland Community for Emotionally Focused Therapy（PCEFT）免費 1 小時 Zoom 工作坊，2027 年 1 月 11 日 9:00–10:00（原頁未註明時區），由 Laurel Marshall 與 Paige Thompson 主持。內容包括辨識常見「退出」方式（過度解釋、轉話題、停留在內容層、淡化、用幽默迴避），以及溫和打斷退出、協助個案重新連結情緒經驗的策略，並設小組練習。",
+  "summary_en": "A free 1-hour Zoom workshop from the Portland Community for Emotionally Focused Therapy (PCEFT) on 11 January 2027, 9:00–10:00 AM (time zone not stated on the page), led by Laurel Marshall and Paige Thompson. It covers recognizing common exits — overexplaining, changing the topic, staying in content, minimizing, using humor — and practical ways to gently interrupt exits and help clients reconnect with emotional experience, with group practice.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦方培訓頁，屬 EFT 專業培訓資訊，非療效研究證據。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "原頁未註明時區與發佈日期，報名前請在報名頁確認時間。無學分資訊。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無註明發佈日期與時區",
+  "brief_zh": [
+    "2027-01-11 9:00–10:00 Zoom，免費，名額有限（原頁未註明時區）",
+    "辨識過度解釋、轉話題、淡化、幽默迴避等「退出」",
+    "練習溫和打斷退出、帶個案回到情緒經驗"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "EFT",
+    "情緒聚焦治療",
+    "伴侶治療",
+    "退出"
+  ],
+  "population": [
+    "伴侶治療師",
+    "心理治療師",
+    "輔導員"
+  ],
+  "supervision_questions": [
+    "你的個案最常用哪一種「退出」？你在會談中如何察覺？",
+    "打斷退出與尊重個案調節節奏之間，你如何拿捏？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Portland Community for Emotionally Focused Therapy",
+    "format": "線上直播（Zoom）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "",
+    "language": "英文",
+    "event_date": "2027-01-11",
+    "deadline": "",
+    "audience_level": "EFT／伴侶治療專業人員",
+    "topic": "EFT 中處理個案的情緒退出",
+    "signup_url": "https://pceft.com/event/free-workshop-working-with-exits-helping-couples-stay-with-their-internal-experience/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://pceft.com/event/free-workshop-working-with-exits-helping-couples-stay-with-their-internal-experience/",
+      "author_handle": "",
+      "author_name": "Portland Community for Emotionally Focused Therapy",
+      "title": "Free Workshop – Working With Exits: Helping Couples Stay With Their Internal Experience",
+      "content": "免費 1 小時 EFT 線上工作坊，講處理個案迴避情緒經驗的「退出」。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-18T13:24:26+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "pceft-working-with-exits-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Join us for a free Zoom workshop"
+}
