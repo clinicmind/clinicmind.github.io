@@ -7345,6 +7345,277 @@
    "slug": "hku-tms-fear-memory-study-hkd450",
    "created_at": "2026-12-11T01:05:00+00:00",
    "ended": false
+  },
+  {
+   "kind": "activity",
+   "title_zh": "閱‧玩 越好玩親子遊戲工作坊（航天科技篇，12 月 19 日）",
+   "title_en": "Enjoy Reading Value Playing Parent Child Workshop Space Technology",
+   "summary_zh": "香港中央圖書館玩具圖書館 2026 年 12 月 19 日晚舉行親子遊戲工作坊，用繪本《給我一點太空！》情節變遊戲，家長與 4 至 8 歲孩子一起動起來玩故事。粵語進行，20 組家庭，免費。",
+   "summary_en": "Free parent-child play workshop at Hong Kong Central Library Toy Library on 19 Dec 2026 evening, turning the picture book story into games for ages 4-8 with one parent.",
+   "ages": [
+    "3-6歲",
+    "6-12歲"
+   ],
+   "topic": "親子活動",
+   "region": "香港",
+   "tips": [
+    "12 月 16 日下午 1 時開放報名，先到先得",
+    "入玩具圖書館須穿襪，提早 10 分鐘報到"
+   ],
+   "when_to_seek_help": "",
+   "source_type": "政府",
+   "posted_at": "",
+   "tags": [
+    "親子閱讀",
+    "遊戲",
+    "繪本",
+    "免費"
+   ],
+   "verify_needed": false,
+   "verify_reason": "",
+   "activity": {
+    "date_start": "2026-12-19",
+    "date_end": "2026-12-19",
+    "time": "下午7時15分至下午8時45分",
+    "venue": "香港中央圖書館 (二樓玩具圖書館)",
+    "price": "免費",
+    "free": true,
+    "age_range": "4至8歲孩子及其1位家長",
+    "signup": "以小朋友名字登記，先到先得，額滿即止",
+    "deadline": "",
+    "organizer": "香港公共圖書館",
+    "last_checked": "2026-12-18"
+   },
+   "bounty": null,
+   "url": "https://www.hkpl.gov.hk/tc/extension-activities/event-detail/308158/enjoy-reading-value-playing-parent-child-workshop-space-technology-19-12-2026-19-15-20-45",
+   "source_title": "香港公共圖書館 - 閱‧玩 越好玩─親子遊戲工作坊（航天科技篇）",
+   "org": "香港公共圖書館",
+   "slug": "hkpl-parent-child-play-workshop-space-2026",
+   "created_at": "2026-12-18T01:00:00+00:00",
+   "ended": false
+  },
+  {
+   "kind": "activity",
+   "title_zh": "聖誕精靈村建造業職業體驗工作坊（12 月 19 日至 1 月 3 日）",
+   "title_en": "Christmas Elf Village Construction Career Experience Workshops",
+   "summary_zh": "發展局與建造業議會在九龍灣建造業零碳天地舉辦 10 大免費建造體驗工作坊（鋪瓦、砌磚、油漆、英泥澆注、園藝等），工作坊日為 2026 年 12 月 19、20、25、26、27 日及 2027 年 1 月 1、2、3 日。完成指定工作坊可獲精靈幣換吉祥物。",
+   "summary_en": "Ten free construction experience workshops at CIC-Zero Carbon Park, Kowloon Bay, on selected days 19 Dec 2026 to 3 Jan 2027, for families and the public.",
+   "ages": [
+    "3-6歲",
+    "6-12歲",
+    "12-18歲"
+   ],
+   "topic": "親子活動",
+   "region": "香港",
+   "tips": [
+    "每場限 50 名，先到先得，網上報名選日期場次",
+    "130 厘米或以下兒童須成人全程陪同",
+    "廣東話進行"
+   ],
+   "when_to_seek_help": "",
+   "source_type": "媒體",
+   "posted_at": "2026-12-12",
+   "tags": [
+    "STEAM",
+    "職業體驗",
+    "聖誕",
+    "免費",
+    "建造業"
+   ],
+   "verify_needed": true,
+   "verify_reason": "第三方 am730 報道，未核對建造業議會官方報名連結。",
+   "activity": {
+    "date_start": "2026-12-19",
+    "date_end": "2027-01-03",
+    "time": "工作坊每日中午12時至下午3時及下午4時至晚上7時（每節3小時）；精靈村參觀每日中午12時至晚上8時",
+    "venue": "建造業零碳天地（九龍灣常悅道8號）",
+    "price": "免費",
+    "free": true,
+    "age_range": "親子及一般公眾人士",
+    "signup": "填妥網上報名表格並選擇日期及場次，每場次限50名，先到先得，額滿即止",
+    "deadline": "",
+    "organizer": "發展局與建造業議會",
+    "last_checked": "2026-12-18"
+   },
+   "bounty": null,
+   "url": "https://www.am730.com.hk/article/1068716",
+   "source_title": "10大免費建造業體驗聖誕工作坊登陸九龍灣零碳天地",
+   "org": "發展局與建造業議會",
+   "slug": "christmas-elf-village-construction-workshops-2026",
+   "created_at": "2026-12-18T01:00:00+00:00",
+   "ended": false
+  },
+  {
+   "kind": "activity",
+   "title_zh": "STEAM UP 想建理聖誕親子工作坊（至 12 月 29 日）",
+   "title_en": "STEAM UP Christmas Parent Child Workshops",
+   "summary_zh": "發展局聯同建造業議會「STEAM UP 想建理」學習資源中心舉辦兩大免費親子工作坊：操控迷你遙控天秤、拼砌挖泥機模型，小一至小六學生與家長 1 大 1 小參加。餘下場次 12 月 19、21、23、28、29 日。",
+   "summary_en": "Free STEAM parent-child workshops (mini tower crane and excavator model) for primary students with a parent, remaining sessions to 29 Dec 2026.",
+   "ages": [
+    "6-12歲"
+   ],
+   "topic": "親子活動",
+   "region": "香港",
+   "tips": [
+    "須於活動前一天下午 4 時前報名",
+    "12 月 23 日場次地點改為建造業零碳天地"
+   ],
+   "when_to_seek_help": "",
+   "source_type": "媒體",
+   "posted_at": "2026-12-01",
+   "tags": [
+    "STEAM",
+    "親子工作坊",
+    "聖誕",
+    "免費"
+   ],
+   "verify_needed": true,
+   "verify_reason": "第三方 am730 報道，官方報名連結待核。",
+   "activity": {
+    "date_start": "2026-12-19",
+    "date_end": "2026-12-29",
+    "time": "上午場 10:00 - 12:00／下午場 14:00 - 16:00（指定日子）",
+    "venue": "長沙灣保安道373號港青耀信（12月23日：建造業零碳天地）",
+    "price": "全免",
+    "free": true,
+    "age_range": "小一至小六學生及其家長",
+    "signup": "網上報名，必須於活動前一天下午4時前報名",
+    "deadline": "2026-12-28",
+    "organizer": "發展局聯同建造業議會",
+    "last_checked": "2026-12-18"
+   },
+   "bounty": null,
+   "url": "https://www.am730.com.hk/article/1066550",
+   "source_title": "聖誕好去處2026｜想建理學習資源中心免費親子工作坊",
+   "org": "發展局聯同建造業議會",
+   "slug": "steam-up-christmas-parent-child-workshops-2026",
+   "created_at": "2026-12-18T01:00:00+00:00",
+   "ended": false
+  },
+  {
+   "kind": "activity",
+   "title_zh": "澳門塔石聖誕市集 2026（12 月 18 日至 1 月 2 日）",
+   "title_en": "Macau Christmas Market 2026 Tap Seac Square",
+   "summary_zh": "澳門市政署在塔石廣場舉辦聖誕市集，2026 年 12 月 18 日至 2027 年 1 月 2 日每日下午 2 時至晚上 11 時（12 月 24、25、31 日至午夜），24 個攤檔，旋轉木馬、小火車、迷宮每日下午 3 時至晚上 10 時免費。",
+   "summary_en": "Macau Christmas Market at Tap Seac Square, 18 Dec 2026 to 2 Jan 2027, 24 stalls with free carousel, train and maze rides daily 3-10pm.",
+   "ages": [
+    "0-1歲",
+    "1-3歲",
+    "3-6歲",
+    "6-12歲"
+   ],
+   "topic": "親子活動",
+   "region": "澳門",
+   "tips": [
+    "遊樂設施可現場排隊或網上預約取籌",
+    "12 月 24、25、31 日延長至午夜"
+   ],
+   "when_to_seek_help": "",
+   "source_type": "政府",
+   "posted_at": "",
+   "tags": [
+    "聖誕市集",
+    "塔石",
+    "澳門",
+    "免費"
+   ],
+   "verify_needed": true,
+   "verify_reason": "來源為市政署新聞稿轉載站，網上預約連結宜回市政署官方頁核對。",
+   "activity": {
+    "date_start": "2026-12-18",
+    "date_end": "2027-01-02",
+    "time": "每日下午2時至晚上11時（12月24、25、31日至午夜）；遊樂設施每日下午3時至晚上10時",
+    "venue": "塔石廣場",
+    "price": "遊樂設施免費",
+    "free": true,
+    "age_range": "",
+    "signup": "現場排隊或網上預約取籌",
+    "deadline": "",
+    "organizer": "澳門市政署",
+    "last_checked": "2026-12-18"
+   },
+   "bounty": null,
+   "url": "https://www.einpresswire.com/article-print/959348397/fantastic-fairy-tale-carnival-lights-illuminating-the-whole-city-and-christmas-market-to-take-place-in-tap-seac-square-from-18-december",
+   "source_title": "Fantastic Fairy Tale Carnival and Christmas Market in Tap Seac Square",
+   "org": "澳門市政署",
+   "slug": "macau-christmas-market-tap-seac-2026",
+   "created_at": "2026-12-18T01:00:00+00:00",
+   "ended": false
+  },
+  {
+   "kind": "article",
+   "title_zh": "幸福 80 分壓力 72 分：新世代父母盼打造育兒神隊友社會",
+   "title_en": "Happiness 80 Stress 72 New Generation Parents Survey Taiwan",
+   "summary_zh": "《親子天下》2026 新世代父母調查（人間福報 2026 年 12 月 15 日報道）：育有 6 歲以下子女家長育兒幸福感平均 80 分、壓力指數 72 分並存；最大壓力是心理與情緒負荷（55%），經濟僅排第五；伴侶共同承擔令幸福感相差 11.4 分。",
+   "summary_en": "Taiwan survey reported 15 Dec 2026: parents of under-6s score happiness 80 and stress 72; psychological load is the top stressor and partner support matters most.",
+   "ages": [
+    "0-1歲",
+    "1-3歲",
+    "3-6歲"
+   ],
+   "topic": "家長自己",
+   "region": "台灣",
+   "tips": [
+    "幸福與壓力可同時存在，不必自責",
+    "伴侶共同教養理念比參與次數更關鍵",
+    "支持網絡（伴侶、友善職場、政策）比經濟因素更影響育兒品質"
+   ],
+   "when_to_seek_help": "若育兒壓力持續影響情緒、睡眠或親子關係，宜向家庭服務或心理專業求助。",
+   "source_type": "媒體",
+   "posted_at": "2026-12-15",
+   "tags": [
+    "育兒壓力",
+    "家長心理健康",
+    "親子天下調查",
+    "台灣"
+   ],
+   "verify_needed": false,
+   "verify_reason": "",
+   "activity": null,
+   "bounty": null,
+   "url": "https://yiai.merit-times.com/article/116337",
+   "source_title": "幸福80分壓力72分 新世代父母盼打造育兒神隊友社會",
+   "org": "人間福報（引《親子天下》調查）",
+   "slug": "taiwan-new-generation-parents-happiness-stress-2026",
+   "created_at": "2026-12-18T01:00:00+00:00",
+   "ended": false
+  },
+  {
+   "kind": "article",
+   "title_zh": "優秀父母用 4 招，跟不愛理人的青春期孩子相處",
+   "title_en": "Four Ways to Connect With a Teen Who Shuts You Out",
+   "summary_zh": "天下雜誌 2026 年 12 月 15 日轉載常春月刊，心理諮商所余佳容所長指出青春期孩子關門是練習分化而非拒絕父母：分清推開與不需要、讓孩子知道去哪找你、先聽懂再給答案、守安全底線但放手風格小事。",
+   "summary_en": "Four ways to stay connected with a teenager who shuts you out: distinguish pushing away from not needing you, be findable, listen first, hold safety lines and release style choices.",
+   "ages": [
+    "12-18歲"
+   ],
+   "topic": "溝通與品格",
+   "region": "台灣",
+   "tips": [
+    "分清「他在推開你」與「他不需要你」",
+    "避免審問式對話，做穩定隨時在的位置",
+    "先聽懂感覺，再問「那你打算怎麼辦」",
+    "安全健康守底線，髮型穿著等風格放手"
+   ],
+   "when_to_seek_help": "孩子情緒、作息、人際變化超出判斷範圍時，尋求專業協助，勿獨自硬撐。",
+   "source_type": "媒體",
+   "posted_at": "2026-12-15",
+   "tags": [
+    "青春期",
+    "親子溝通",
+    "青少年自主",
+    "台灣"
+   ],
+   "verify_needed": false,
+   "verify_reason": "",
+   "activity": null,
+   "bounty": null,
+   "url": "https://www.cw.com.tw/article/5145791",
+   "source_title": "教養專家：優秀父母用4招，跟「不愛理人」的孩子相處",
+   "org": "天下雜誌（轉載常春月刊）",
+   "slug": "connect-with-teen-who-shuts-you-out-2026",
+   "created_at": "2026-12-18T01:00:00+00:00",
+   "ended": false
   }
  ],
  "devhelp": {

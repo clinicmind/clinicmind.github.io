@@ -2589,6 +2589,143 @@
    "speakers": [],
    "deadline": "2027-01-09",
    "last_checked": "2026-12-11"
+  },
+  {
+   "slug": "icgp-byc-2027-evidence-based-psychotherapy",
+   "name_zh": "全球實證心理治療實務國際會議 2027（ICGP.BYC）",
+   "name_en": "International Conference on Global Practices in Evidence-based Psychotherapy 2027",
+   "start": "2027-01-12",
+   "end": "2027-01-14",
+   "city": "Bangalore",
+   "country": "印度",
+   "region": "亞太",
+   "format": "實體",
+   "language": "",
+   "organizer": "CHRIST (Deemed to be University) School of Psychological Sciences",
+   "fee_text": "",
+   "url": "https://icgp.christuniversity.in/",
+   "register_url": "https://icgp.christuniversity.in/",
+   "venue": "Christ University, Yeshwanthpur Campus, Bangalore",
+   "summary_zh": "三日實體會議，主題涵蓋跨診斷與歷程為本治療、整合治療、數碼與 AI 輔助心理治療倫理、督導、創傷與文化回應治療。摘要截稿延至 2026 年 12 月 25 日，全文 12 月 31 日。",
+   "themes": [
+    "證據為本心理治療",
+    "整合治療",
+    "AI 輔助治療",
+    "督導"
+   ],
+   "interest_zh": "實證心理治療國際會議，含存在主義講者 Emmy van Deurzen；實體於印度，費用待核。",
+   "domains": [
+    "臨床心理"
+   ],
+   "verify_needed": true,
+   "verify_notes": "費用表為圖片未能核實金額；報名截止未標示；RCI CRE 分數待批准。",
+   "speakers": [
+    "Prof. Emmy van Deurzen"
+   ],
+   "deadline": "",
+   "last_checked": "2026-12-18"
+  },
+  {
+   "slug": "bacp-working-with-workplace-counselling-2027",
+   "name_zh": "BACP 職場輔導實務研討 2027",
+   "name_en": "Working With Workplace Counselling in the Real World 2027",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "city": "",
+   "country": "英國",
+   "region": "歐洲",
+   "format": "線上",
+   "language": "英語",
+   "organizer": "British Association for Counselling & Psychotherapy (BACP)",
+   "fee_text": "",
+   "url": "https://www.bacp.co.uk/events/www130127-working-with-working-with-workplace-counselling-in-the-real-world-navigating-complexity-boundaries-and-sustainable-working-lives/",
+   "register_url": "https://www.bacp.co.uk/events/www130127-working-with-working-with-workplace-counselling-in-the-real-world-navigating-complexity-boundaries-and-sustainable-working-lives/",
+   "venue": "線上",
+   "summary_zh": "2027 年 1 月 13 日 9:30am–1:30pm 線上，探討職場輔導複雜度與風險、EAP／職業健康倫理、多元與工作福祉。約三小時 CPD，附證書，錄影回看至 2027 年 4 月 13 日。",
+   "themes": [
+    "職場輔導",
+    "EAP",
+    "倫理"
+   ],
+   "interest_zh": "職場輔導線上 CPD，適合 EAP 與職業健康場景工作者。",
+   "domains": [
+    "臨床心理"
+   ],
+   "verify_needed": true,
+   "verify_notes": "票價未在官方頁文字顯示。",
+   "speakers": [],
+   "deadline": "",
+   "last_checked": "2026-12-18"
+  },
+  {
+   "slug": "bacp-working-with-self-harm-2027",
+   "name_zh": "BACP 自傷輔導研討 2027",
+   "name_en": "Working with Self-Harm: from understanding to intervention 2027",
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "city": "",
+   "country": "英國",
+   "region": "歐洲",
+   "format": "線上",
+   "language": "英語",
+   "organizer": "British Association for Counselling & Psychotherapy (BACP)",
+   "fee_text": "",
+   "url": "https://www.bacp.co.uk/events/wwsh260127-working-with-self-harm-from-understanding-to-intervention/",
+   "register_url": "https://www.bacp.co.uk/events/wwsh260127-working-with-self-harm-from-understanding-to-intervention/",
+   "venue": "線上",
+   "summary_zh": "2027 年 1 月 26 日 9:30am–1pm 線上三場演講：自傷理解與迷思、治療關係與披露回應、風險倫理決策與安全計劃。約三小時 CPD，錄影回看至 2027 年 4 月 26 日。",
+   "themes": [
+    "自傷",
+    "風險倫理",
+    "安全計劃"
+   ],
+   "interest_zh": "自傷實務線上 CPD，強調自傷不必然代表自殺意圖。",
+   "domains": [
+    "臨床心理"
+   ],
+   "verify_needed": true,
+   "verify_notes": "票價未在官方頁文字顯示。",
+   "speakers": [],
+   "deadline": "",
+   "last_checked": "2026-12-18"
+  },
+  {
+   "slug": "ukcp-trainee-symposium-2027",
+   "name_zh": "UKCP 受訓者研討會 2027：由受訓到執業",
+   "name_en": "UKCP trainee symposium 2027: from training to practice",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "city": "",
+   "country": "英國",
+   "region": "歐洲",
+   "format": "線上",
+   "language": "英語",
+   "organizer": "UK Council for Psychotherapy (UKCP)",
+   "fee_text": "UKCP student/trainee member £30；Non-UKCP student/trainee £45",
+   "url": "https://www.psychotherapy.org.uk/events/ukcp-trainee-symposium-2027-from-training-to-practice-developing-professional-growth-identity-and-sustainability/",
+   "register_url": "https://www.psychotherapy.org.uk/events/ukcp-trainee-symposium-2027-from-training-to-practice-developing-professional-growth-identity-and-sustainability/",
+   "venue": "線上（Zoom）",
+   "summary_zh": "UKCP 首屆受訓者研討會，2027 年 1 月 29 日 9:30am–1pm Zoom，對象為受訓心理治療師與新近合資格者，議程包括私人執業、研究出版、督導保險合約等實務。",
+   "themes": [
+    "專業身份",
+    "私人執業",
+    "職業發展"
+   ],
+   "interest_zh": "受訓者線上研討會，票價 £30／£45，適合實習生與新近合資格者。",
+   "domains": [
+    "臨床心理",
+    "督導"
+   ],
+   "verify_needed": false,
+   "verify_notes": "",
+   "speakers": [
+    "Caz Binstead",
+    "Mick Cooper",
+    "Nick Campion",
+    "Catherine O'Riordan"
+   ],
+   "deadline": "",
+   "last_checked": "2026-12-18"
   }
  ]
 }

@@ -1,0 +1,62 @@
+{
+  "title_zh": "Anna Freud 回應英國十年計劃：心理支援不能等到 16 歲才開始",
+  "title_en": "Anna Freud Responds to UK 10-Year Plan Early Intervention Before 16",
+  "summary_zh": "英國首相 2026 年 12 月 17 日公布十年計劃，包括預防開支專款、擴展學校心理支援（優先 16 歲以上），以及為未就學未就業青年提供額外 75,000 個療程。Anna Freud 歡迎預防方向，但指出一半心理健康問題在 14 歲前已出現，支援集中 16 歲以上是錯失機會，呼籲在家庭、學校與社區及早介入並擴展 Mental Health Support Teams。",
+  "summary_en": "Anna Freud welcomes the prevention focus of the UK Prime Minister's 10-year plan published 17 December 2026, but warns that prioritising school mental health support for ages 16 and over misses early intervention, as half of mental health conditions start before age 14.",
+  "category": "臨床實務",
+  "kind": "practice",
+  "evidence_level": 0,
+  "evidence_note": "機構政策聲明，非研究證據；文中數字為機構引述。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "屬英國政策倡議文，措施細節與撥款落實待跟進；不可直接套用港澳制度。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "計劃含預防開支專款與學校心理支援擴展，優先 16 歲以上",
+    "未就學未就業青年額外 75,000 個焦慮／抑鬱療程（兩年）",
+    "Anna Freud 呼籲 14 歲前及早介入，擴展 Mental Health Support Teams"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "兒童心理",
+    "早期介入",
+    "預防",
+    "學校心理支援",
+    "英國政策",
+    "Anna Freud"
+  ],
+  "population": [
+    "兒童青少年",
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "我們服務的兒童在 14 歲前獲得支援的路徑是否清晰？",
+    "學校與社區層面的早期介入，我們可如何協作？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.annafreud.org/news/we-respond-to-the-prime-ministers-10-year-plan-for-the-country/",
+      "author_handle": "",
+      "author_name": "Anna Freud",
+      "title": "Anna Freud responds to the Prime Minister's 10-year plan for the country",
+      "content": "機構政策回應，引述 Acting CEO Claire Evans。",
+      "posted_at": "2026-12-17T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-18T01:02:51+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "anna-freud-responds-uk-10-year-plan-early-intervention",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Today (17 December 2026)"
+}
