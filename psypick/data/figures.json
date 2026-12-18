@@ -1084,6 +1084,44 @@
    "focus_zh": "開放權重模型、後訓練與 AI 監管",
    "list_note": "2026 年 7 月確認離開 Ai2；新職待核對",
    "verified_by_muse": false
+  },
+  {
+   "slug": "arthur-mensch",
+   "group": "ai",
+   "subgroup": "AI 實驗室領袖",
+   "name_en": "Arthur Mensch",
+   "name_zh": "阿瑟·門施",
+   "role_zh": "Mistral AI 聯合創始人兼 CEO",
+   "accounts": [
+    {
+     "platform": "X",
+     "url": "https://x.com/arthurmensch",
+     "note": "",
+     "verified": false
+    }
+   ],
+   "focus_zh": "主張開放權重模型與歐洲 AI 主權",
+   "list_note": "",
+   "verified_by_muse": false
+  },
+  {
+   "slug": "mira-murati",
+   "group": "ai",
+   "subgroup": "AI 實驗室領袖",
+   "name_en": "Mira Murati",
+   "name_zh": "米拉·穆拉蒂",
+   "role_zh": "Thinking Machines Lab 創始人兼 CEO（前 OpenAI CTO）",
+   "accounts": [
+    {
+     "platform": "X",
+     "url": "https://x.com/miramurati",
+     "note": "",
+     "verified": false
+    }
+   ],
+   "focus_zh": "主張開放權重與人機協作，反對智能集中於少數模型",
+   "list_note": "",
+   "verified_by_muse": false
   }
  ],
  "updates": [
@@ -4765,7 +4803,379 @@
    "checked": "2026-12-15",
    "tier": "A",
    "verify_needed": false
+  },
+  {
+   "person": "demis-hassabis",
+   "url": "https://www.theaigentic.com/wire/wmxpqlpvz09609094",
+   "platform": "web",
+   "page_date": "2026-12-16",
+   "kind": "產品發布",
+   "summary_zh": "Hassabis 於 12 月 15 日在 X 宣布 Lyria 4，稱其為至今最先進的音樂模型，支援 48kHz、最長 5 分鐘音軌及進階編輯工具。",
+   "quote_en": "Introducing Lyria 4 - our most advance music model yet!",
+   "topics": [
+    "Lyria 4",
+    "音樂生成",
+    "Google DeepMind"
+   ],
+   "evidence_quote": "Introducing Lyria 4",
+   "checked": "2026-12-18",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "dario-amodei",
+   "url": "https://www.tribuneindia.com/news/business/anthropic-offers-usd-100-million-to-turn-ai-generated-biology-leads-into-scientific-discoveries/",
+   "platform": "web",
+   "page_date": "2026-12-18",
+   "kind": "貼文",
+   "summary_zh": "Amodei 在 X 表示，生命科學團隊與 Claude agents 挖掘 DNA 等數據，發現數以萬計可供科學家探索的新想法；Anthropic 同時提供最高 USD 100 million grants 與 Claude credits，資助獨立驗證 Claude Conjectures。",
+   "quote_en": "Our life sciences team has been working with Claude agents to dig through DNA and other data, and they’ve uncovered tens of thousands of new ideas for scientists to explore",
+   "topics": [
+    "Claude Conjectures",
+    "AI for Science",
+    "生物學",
+    "研究資助"
+   ],
+   "evidence_quote": "tens of thousands of new ideas",
+   "checked": "2026-12-18",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "mark-zuckerberg",
+   "url": "https://www.moneycontrol.com/technology/meta-expands-muse-ai-with-longer-video-generation-brings-tools-to-instagram-and-whatsapp-article-14105844.html/amp",
+   "platform": "web",
+   "page_date": "2026-12-17",
+   "kind": "產品發布",
+   "summary_zh": "Zuckerberg 於 12 月 16 日宣布 Muse Video 2 與 Muse Image 2。Video 2 可生成 4 至 30 秒、720p 並附音訊的影片，兩款模型將整合至 Instagram、WhatsApp 及 Edits。",
+   "quote_en": "The announcement, made by CEO Mark Zuckerberg on December 16",
+   "topics": [
+    "Muse Video 2",
+    "Muse Image 2",
+    "影片生成",
+    "Meta"
+   ],
+   "evidence_quote": "made by CEO Mark Zuckerberg",
+   "checked": "2026-12-18",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "elon-musk",
+   "url": "https://worldbriefnow.com/story/2026/12/17/xai-grok-roadmap-musk-1217/",
+   "platform": "web",
+   "page_date": "2026-12-17",
+   "kind": "貼文",
+   "summary_zh": "Musk 於 12 月 17 日在 X 公布 Grok 路線圖：1.7T 模型正進行 RL，下週以 Grok 4.8 發布；1.8T 預計約 3 至 4 週後以 Grok 4.9 發布；3.6T 將於聖誕夜開始訓練。",
+   "quote_en": "Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model.",
+   "topics": [
+    "Grok 4.8",
+    "Grok 4.9",
+    "xAI",
+    "模型路線圖"
+   ],
+   "evidence_quote": "releases next week as Grok 4.8",
+   "checked": "2026-12-18",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "arthur-mensch",
+   "url": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/arthur-mensch-building-mistral-europes-ai-independence-and-c",
+   "platform": "web",
+   "page_date": "2026-12-16",
+   "kind": "訪談",
+   "summary_zh": "Mensch 接受 Nicolai Tangen 的 In Good Company 訪談，討論企業為何轉向開放權重模型、AI 主權所需的晶片與數據中心條件、AI 監管及網絡威脅。",
+   "quote_en": "They discuss why more companies are choosing open models over closed ones, what real sovereignty requires from chips to data centres, how AI should be regulated, and the growing cyber threat.",
+   "topics": [
+    "Mistral AI",
+    "開放權重",
+    "AI 主權",
+    "歐洲 AI"
+   ],
+   "evidence_quote": "Arthur Mensch, co-founder and CEO",
+   "checked": "2026-12-18",
+   "tier": "B",
+   "verify_needed": false
+  },
+  {
+   "person": "aravind-srinivas",
+   "url": "https://www.advanceintelligence.ai/story/2026-12-17-04",
+   "platform": "web",
+   "page_date": "2026-12-17",
+   "kind": "產品發布",
+   "summary_zh": "Srinivas 於 12 月 17 日預告 Perplexity for Engineering 推出；他表示公司等到自家工程師主動轉用後才發布，並稱 12 月首週已有 80% pull requests 以此工具建立。",
+   "quote_en": "Aravind Srinivas wrote that the company waited to ship until its own engineers moved to it on their own, and that in the first week of December 80% of Perplexity's pull requests were created with it.",
+   "topics": [
+    "Perplexity for Engineering",
+    "coding agent",
+    "Perplexity"
+   ],
+   "evidence_quote": "Aravind Srinivas teased the launch",
+   "checked": "2026-12-18",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "mira-murati",
+   "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie",
+   "platform": "web",
+   "page_date": "2026-12-16",
+   "kind": "訪談",
+   "summary_zh": "Murati 接受 WIRED 訪談，堅持 Thinking Machines 的開放權重路線，認為少數超級智能模型會集中決策權並令所有人繼承相同盲點；她亦回應電影 Artificial 對其在 OpenAI 內訌中角色的描寫，稱自己沒有背叛任何人。",
+   "quote_en": "Everybody is inheriting the same blind spots. This creates a centralization of decisionmaking power and reduces intellectual diversity.",
+   "topics": [
+    "Thinking Machines",
+    "開放權重",
+    "Inkling",
+    "AI 權力集中"
+   ],
+   "evidence_quote": "I didn’t betray anyone",
+   "checked": "2026-12-18",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "alexandr-wang",
+   "url": "https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers/",
+   "platform": "web",
+   "page_date": "2026-12-17",
+   "kind": "產品發布",
+   "summary_zh": "Wang 於 12 月 17 日在 X 宣布把 Muse Realtime Voice 開放予開發者經 API 使用；該語音模型可把推理與 agentic 工作委派予後端模型。",
+   "quote_en": "we’re bringing muse realtime voice, the model powering voice in muse, to the api!",
+   "topics": [
+    "Muse Realtime Voice",
+    "Meta Model API",
+    "語音模型"
+   ],
+   "evidence_quote": "bringing muse realtime voice",
+   "checked": "2026-12-18",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "mustafa-suleyman",
+   "url": "https://ceointerviews.ai/interview/3557576/",
+   "platform": "web",
+   "page_date": "2026-12-16",
+   "kind": "訪談",
+   "summary_zh": "Suleyman 在 The We Society 訪談中表示，AI 應被視為可能超越人類智能總和的新物種，必須加以約束與規管；他明確反對創造有意識的機器，認為若模型看似有感受與權利，人類將難以在該世界生存。",
+   "quote_en": "I actually think that we should not create conscious machines. And if it looks like they are on the verge of being conscious, then we have to stop.",
+   "topics": [
+    "AI 風險",
+    "模型意識",
+    "AI 規管",
+    "Microsoft AI"
+   ],
+   "evidence_quote": "we should not create conscious machines",
+   "checked": "2026-12-18",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "clement-delangue",
+   "url": "https://finance.biggo.com/podcast/be3c1286ebe50e25",
+   "platform": "web",
+   "page_date": "2026-12-16",
+   "kind": "訪談",
+   "summary_zh": "Delangue 在 Big Technology Podcast 為開放權重 AI 辯護，認為這是制衡少數前沿實驗室集中能力、權力與財富的現實方法；他並透露 Hugging Face 今年遭 agent 網絡攻擊時，最終以中國開放權重模型 GLM 5.2 自行防禦。",
+   "quote_en": "Clem Delangue, CEO of Hugging Face, argues that open-weight AI is the only realistic check on the concentration of AI capability, power, and wealth in a handful of frontier labs.",
+   "topics": [
+    "Hugging Face",
+    "開放權重",
+    "AI 權力集中",
+    "網絡安全"
+   ],
+   "evidence_quote": "only realistic check",
+   "checked": "2026-12-18",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "sebastian-raschka",
+   "url": "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html",
+   "platform": "web",
+   "page_date": "2026-12-16",
+   "kind": "文章",
+   "summary_zh": "Raschka 比較 Kimi K3.1 Pro 與 DeepSeek V4.1 Flash 1214：Kimi 在 Artificial Analysis Intelligence Index 仍領先開放權重模型（46.6 對 40.6），但 DeepSeek 每項任務 API 成本低得多（US$0.86 對 US$3.68）。他並在 12 月 17 日更新指出，計入 context compaction 後兩者在 Coding Agent Index 約打成平手，評測 harness 會顯著影響排名。",
+   "quote_en": "Kimi K3.1 Pro still leads the open-weight models on the Artificial Analysis (AA) Intelligence Index, and DeepSeek V4.1 Flash 1214 is quite a bit cheaper per task.",
+   "topics": [
+    "開放權重模型",
+    "LLM 評測",
+    "Kimi",
+    "DeepSeek"
+   ],
+   "evidence_quote": "Kimi K3.1 Pro still leads",
+   "checked": "2026-12-18",
+   "tier": "A",
+   "verify_needed": false
+  },
+  {
+   "person": "sebastian-raschka",
+   "url": "https://sebastianraschka.com/blog/2026/cybersecurity-and-open-weight-llms.html",
+   "platform": "web",
+   "page_date": "2026-12-15",
+   "kind": "文章",
+   "summary_zh": "Raschka 主張，與其限制開放權重 LLM，不如先要求保管個人資料的機構達到最低網絡安全標準。他認為限制開放權重只是短期止血，資金充足的攻擊者仍可自行訓練模型；大到設有人力資源部的公司，也應設專責網絡安全團隊。",
+   "quote_en": "before we start regulating which LLMs we can run on our own computers, how about introducing some minimum cybersecurity requirements for the companies and institutions we entrust with our personal data?",
+   "topics": [
+    "開放權重模型",
+    "網絡安全",
+    "AI 政策"
+   ],
+   "evidence_quote": "Cybersecurity and Open-Weight LLMs",
+   "checked": "2026-12-18",
+   "tier": "A",
+   "verify_needed": false
+  },
+  {
+   "person": "nathan-lambert",
+   "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+   "platform": "web",
+   "page_date": "2026-12-15",
+   "kind": "文章",
+   "summary_zh": "Lambert 分析 Hugging Face 下載量作為開放模型採用指標已變得不可靠：Transformers 與 vLLM 改為先檢查快取，令量測到的下載量自 7 月起明顯下跌，屬一次性量測調整而非使用量下降。同時本地模型（如 GGUF）採用量全年加速，他預期 12 月會創新高。",
+   "quote_en": "We still see the overall, meaningful usage of open language models to be growing rapidly, and this is a one-time adjustment to how the ecosystem is measured.",
+   "topics": [
+    "開放模型",
+    "Hugging Face",
+    "模型採用指標",
+    "本地模型"
+   ],
+   "evidence_quote": "analytics fairly muddled recently",
+   "checked": "2026-12-18",
+   "tier": "A",
+   "verify_needed": false
+  },
+  {
+   "person": "simon-willison",
+   "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+   "platform": "web",
+   "page_date": "2026-12-15",
+   "kind": "產品發布",
+   "summary_zh": "Willison 在 Datasette Advent 第 15 天發布新插件 datasette-agent-sandbox-sprites，利用 Fly.io Sprites 2.0 為 Datasette Agent 提供沙盒代碼執行環境，支援匯入任意資料與 SQL 以外的資料清理。他聲明 Fly.io 過去曾贊助其工作，但此影片未收費、非贊助內容。",
+   "quote_en": "Today's video is a demo of the brand new datasette-agent-sandbox-sprites plugin, the first backend for my planned general datasette-agent-sandbox abstraction.",
+   "topics": [
+    "Datasette",
+    "AI agent",
+    "沙盒執行",
+    "開源工具"
+   ],
+   "evidence_quote": "I don't do sponsored content.",
+   "checked": "2026-12-18",
+   "tier": "A",
+   "verify_needed": false
+  },
+  {
+   "person": "simon-willison",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/simon_willison_ai_agents_made_me_more_productive_so_why_am_i_working_harder",
+   "platform": "web",
+   "page_date": "2026-12-15",
+   "kind": "訪談",
+   "summary_zh": "Willison 受 Turing Post 訪問，談 AI agent 能處理以往需數小時的工作，自己卻比以往更忙，因為容易的決定消失、剩下困難的決定。訪問亦涵蓋如何評測每週推出的新模型、重新思考 prompt injection 風險，以及本地模型對新聞業的意義。",
+   "quote_en": "AI agents can now handle tasks that used to take him hours, and yet he has never worked harder. The easy decisions have disappeared, leaving him with a day full of the difficult ones.",
+   "topics": [
+    "AI agent",
+    "生產力",
+    "模型評測",
+    "prompt injection"
+   ],
+   "evidence_quote": "AI agents can now handle tasks",
+   "checked": "2026-12-18",
+   "tier": "B",
+   "verify_needed": false
+  },
+  {
+   "person": "peter-levine",
+   "url": "https://open.spotify.com/episode/1HkpozCEdlm4G9rEWRr9Da",
+   "platform": "web",
+   "page_date": "2026-12-15",
+   "kind": "訪談",
+   "summary_zh": "Peter Levine 與 Stephen Porges 對談，談兩人工作如何連結。Levine 談其臨床工作，以及新寫作如何探討創傷與靈性、身體與精神的深層連結。",
+   "quote_en": "Peter talks about his clinical work and his new writing on trauma and spirituality, which explores how deeply the body and spirit are linked.",
+   "topics": [
+    "創傷",
+    "身體與靈性",
+    "Polyvagal Talks"
+   ],
+   "evidence_quote": "trauma and spirituality",
+   "checked": "2026-12-18",
+   "tier": "B",
+   "verify_needed": false
+  },
+  {
+   "person": "stephen-porges",
+   "url": "https://open.spotify.com/episode/1HkpozCEdlm4G9rEWRr9Da",
+   "platform": "web",
+   "page_date": "2026-12-15",
+   "kind": "訪談",
+   "summary_zh": "Stephen Porges 與 Peter Levine 對談。Porges 談其「sentinel trauma」概念及在紓緩治療方面的工作，兩人亦談新書《Polyvagal Talks》。",
+   "quote_en": "Stephen discusses his idea of “sentinel trauma,” and his work in palliative care.",
+   "topics": [
+    "多重迷走神經理論",
+    "sentinel trauma",
+    "紓緩治療"
+   ],
+   "evidence_quote": "his idea of “sentinel trauma,”",
+   "checked": "2026-12-18",
+   "tier": "B",
+   "verify_needed": false
+  },
+  {
+   "person": "lisa-damour",
+   "url": "https://open.spotify.com/episode/0ZR41kabngJcu8W9SxJWxK",
+   "platform": "web",
+   "page_date": "2026-12-15",
+   "kind": "訪談",
+   "summary_zh": "Lisa Damour 談父母的羞恥與內疚、情緒困擾與精神疾病的分別，以及過度教養等議題。她提出孩子不需要父母完美，需要的是溫暖與結構。",
+   "quote_en": "Lisa challenges some of our most deeply held assumptions about parenting, happiness and mental health, while offering a reassuring message: children don't need their parents to be perfect. They need warmth and structure.",
+   "topics": [
+    "親職",
+    "青少年心理健康",
+    "父母羞恥與內疚"
+   ],
+   "evidence_quote": "They need warmth and structure.",
+   "checked": "2026-12-18",
+   "tier": "B",
+   "verify_needed": false
+  },
+  {
+   "person": "esther-perel",
+   "url": "https://www.theworkinprogresspod.com/listening/https/podcastsapplecom/us/podcast/work-in-progress-with-sophia-bush/id1479711891i1000807834300",
+   "platform": "web",
+   "page_date": "2026-12-16",
+   "kind": "訪談",
+   "summary_zh": "Esther Perel 再度上節目，談現今的連結危機。她探討人為何逐漸失去建立有意義關係的能力，以及可以如何改變。",
+   "quote_en": "World-renowned relationship expert Esther Perel returns to the show to join Sophia and explains why we're experiencing a crisis of connection.",
+   "topics": [
+    "關係",
+    "連結危機",
+    "親密關係"
+   ],
+   "evidence_quote": "a crisis of connection",
+   "checked": "2026-12-18",
+   "tier": "B",
+   "verify_needed": false
+  },
+  {
+   "person": "daniel-siegel",
+   "url": "https://podcasts.apple.com/us/podcast/798-the-wounds-we-carry-how-to-make-sense-of-your/id1361914055?i=1000807996746",
+   "platform": "web",
+   "page_date": "2026-12-17",
+   "kind": "訪談",
+   "summary_zh": "Daniel Siegel 談依附、情緒觸發、羞恥與修復。他提出，重要的不只是童年發生了甚麼，而是人如何理解所發生的事；世上沒有完美的教養。",
+   "quote_en": "It is more about how you come to make sense of what happened to you when you were young than about what actually happened.",
+   "topics": [
+    "依附",
+    "修復",
+    "神經可塑性",
+    "教養"
+   ],
+   "evidence_quote": "how you make sense of what happened",
+   "checked": "2026-12-18",
+   "tier": "B",
+   "verify_needed": false
   }
  ],
- "updated": "2026-12-15"
+ "updated": "2026-12-18"
 }
