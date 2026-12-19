@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人間燈火：AI 時代的心理健康</title>
+<meta name="description" content="人間燈火：用最新研究，陪你在 AI 時代照顧心理健康。大眾區「燈火小鎮」和研究區「證據值班夜」。">
+<meta name="claude:search" content="Lamplight: mental health in the age of AI. A bilingual site with a public game (Lamplight Town) and a research game for clinicians (Evidence Night Shift).">
+<meta property="og:type" content="website">
+<meta property="og:title" content="人間燈火：AI 時代的心理健康">
+<meta property="og:description" content="用最新研究，照顧自己，也照顧身邊的人。大眾區「燈火小鎮」和研究區「證據值班夜」。">
+<meta property="og:url" content="https://clinicmind.github.io/lamplight/">
+<meta property="og:image" content="https://clinicmind.github.io/lamplight/og-lamplight.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://clinicmind.github.io/lamplight/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#111631;--ink:#f6f1e7;--soft:#b9bfd8;--mute:#8d93b3;--lamp:#ffc46b;--rose:#ff8fa3;--teal:#5fd4c4;--line:#343e70;--f:"Figtree","Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 var(--f);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:#9cc8ff}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #ffdf9e;outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(16px,4vw)}
+.top{display:flex;justify-content:flex-end;gap:8px;padding-block:12px}
+.tb{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:#1d2547;font-size:14px}
+.tb.help{background:var(--rose);border-color:var(--rose);color:#3a0d17;font-weight:800}
+.hero{position:relative;text-align:center;padding:clamp(20px,5vw,60px) 0 10px}
+.sky{position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 0%,#2a2f66 0%,#111631 65%)}
+.hero .k{color:var(--lamp);font-weight:800;letter-spacing:.08em;font-size:15px}
+.hero h1{font-size:clamp(42px,8vw,84px);font-weight:900;line-height:1.05;margin:8px 0 4px;letter-spacing:.04em}
+.hero h1 span{color:var(--lamp);text-shadow:0 0 28px rgba(255,196,107,.45)}
+.hero .sub{font-size:clamp(18px,2.4vw,24px);color:#e4e6f3;margin:0}
+.hero p.lead{max-width:38em;margin:16px auto 0;color:var(--soft)}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding-block:30px}
+@media(max-width:760px){.doors{grid-template-columns:1fr}}
+.door{position:relative;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink);border-radius:24px;padding:26px;border:1px solid var(--line);overflow:hidden;transition:transform .25s,border-color .25s}
+.door:hover{transform:translateY(-3px)}
+.door.town{background:linear-gradient(160deg,#2f2a5a,#3d2c4c 70%,#4a3446)}
+.door.town:hover{border-color:var(--lamp)}
+.door.res{background:linear-gradient(160deg,#123844,#0e2730 70%)}
+.door.res:hover{border-color:var(--teal)}
+.door .who{font-size:13px;font-weight:800;letter-spacing:.06em}
+.town .who{color:var(--lamp)}.res .who{color:var(--teal)}
+.door h2{font-size:clamp(28px,3.6vw,38px);margin:0;line-height:1.1}
+.door p{margin:0;color:#dde0ee}
+.door ul{margin:6px 0 0;padding-left:20px;color:var(--soft);font-size:15.5px}
+.door .go{margin-top:auto;padding-top:14px;font-weight:800}
+.town .go{color:var(--lamp)}.res .go{color:var(--teal)}
+.door svg{position:absolute;right:-8px;top:-8px;width:96px;opacity:.28;z-index:0}
+.door>*:not(svg){position:relative;z-index:1}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding-bottom:30px}
+@media(max-width:760px){.facts{grid-template-columns:1fr}}
+.fact{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:16px;padding:16px}
+.fact b{display:block;font-size:30px;color:var(--lamp);font-weight:900;line-height:1.1}
+.fact p{margin:6px 0 0;font-size:15px;color:var(--soft)}
+.fact small{display:block;margin-top:6px;color:var(--mute);font-size:12.5px}
+.about{max-width:760px;margin:0 auto;padding-bottom:30px;color:var(--soft);font-size:15.5px}
+.about h3{color:var(--ink);font-size:19px;margin:0 0 6px}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:13.5px;padding:20px 0 34px}
+footer a{color:var(--soft)}
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(5,8,20,.7);display:none;align-items:center;justify-content:center;padding:12px}
+.sheet.open{display:flex}
+.box{background:#1d2547;border:1px solid var(--line);border-radius:22px;max-width:600px;width:100%;max-height:88vh;overflow:auto;padding:24px}
+.box h2{margin:0 0 8px}
+.hot{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.hot a{font-size:20px;font-weight:900;color:var(--lamp);text-decoration:none;white-space:nowrap}
+.btn{min-height:46px;padding:10px 22px;border-radius:14px;border:0;background:var(--lamp);color:#2d1d00;font-weight:800;margin-top:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap top"><button class="tb" id="langBtn">English</button><button class="tb help" id="helpBtn">需要支援</button></div>
+<main>
+<section class="hero"><div class="sky"></div><div class="wrap">
+  <div class="k" data-t="k"></div>
+  <h1 id="h1"></h1>
+  <p class="sub" data-t="sub"></p>
+  <p class="lead" data-t="lead"></p>
+</div></section>
+<div class="wrap">
+ <section class="doors">
+  <a class="door town" href="town.html" id="dTown">
+   <svg viewBox="0 0 100 100" aria-hidden="true"><rect x="20" y="30" width="60" height="70" rx="4" fill="#1c2249"/><rect x="32" y="44" width="12" height="14" fill="#ffc46b"/><rect x="56" y="44" width="12" height="14" fill="#ffc46b"/><rect x="32" y="68" width="12" height="14" fill="#2e3566"/><rect x="56" y="68" width="12" height="14" fill="#ffc46b"/></svg>
+   <span class="who" data-t="tWho"></span><h2 data-t="tH"></h2><p data-t="tP"></p><ul data-l="tL"></ul><span class="go" data-t="tGo"></span>
+  </a>
+  <a class="door res" href="research.html" id="dRes">
+   <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="30" fill="none" stroke="#5fd4c4" stroke-width="5"/><line x1="72" y1="72" x2="92" y2="92" stroke="#5fd4c4" stroke-width="7" stroke-linecap="round"/></svg>
+   <span class="who" data-t="rWho"></span><h2 data-t="rH"></h2><p data-t="rP"></p><ul data-l="rL"></ul><span class="go" data-t="rGo"></span>
+  </a>
+ </section>
+ <section class="facts" id="facts"></section>
+ <section class="about"><h3 data-t="aH"></h3><p data-t="aP"></p></section>
+</div>
+</main>
+<footer><div class="wrap" id="foot"></div></footer>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sT"><div class="box" id="box"></div></div>
+<script>
+const L = {
+ k:{zh:`AI 時代的心理健康`,en:`Mental health in the age of AI`},
+ h1:{zh:`人間<span>燈火</span>`,en:`<span>Lamp</span>light`},
+ sub:{zh:`用最新研究，照顧自己，也照顧身邊的人`,en:`Using the latest research to care for ourselves and each other`},
+ lead:{zh:`AI 愈來愈會陪我們聊天。它能減輕孤單嗎？會令人更依賴、更少見朋友嗎？甚麼小事真的能讓心情好一點？這裏有兩個入口，按你的需要選。`,en:`AI is getting better at keeping us company. Can it ease loneliness? Could it make us lean on it and see friends less? What small things really help? There are two ways in; choose what suits you.`},
+ tWho:{zh:`給每一個關心心理健康的人`,en:`For anyone who cares about mental health`},
+ tH:{zh:`燈火小鎮`,en:`Lamplight Town`},
+ tP:{zh:`估一估、練一練、做一件人間小事，每做一件，小鎮就多亮一扇窗。`,en:`Guess, practise and do one small real-world thing. Each one lights a window in the town.`},
+ tL:{zh:[`25 道「先猜再看研究」的題目`,`分辨 AI 是真心幫你還是只是討好你`,`一分鐘呼吸、命名情緒、自我疼惜`,`10 個連結真人的小任務`],en:[`25 "guess, then see the research" questions`,`Tell real help from AI flattery`,`One-minute breathing, naming feelings, self-compassion`,`10 small quests that connect you with people`]},
+ tGo:{zh:`走進小鎮 →`,en:`Enter the town →`},
+ rWho:{zh:`給臨床心理學家、研究者和進階讀者`,en:`For clinicians, researchers and keen readers`},
+ rH:{zh:`證據值班夜`,en:`Evidence Night Shift`},
+ rP:{zh:`你是今晚值班的心理學家。逐關閱讀證據、作出判斷，理解 AI 與心理健康的最新研究。`,en:`You're the psychologist on tonight's shift. Weigh the evidence round by round and make the call on the latest AI and mental health research.`},
+ rL:{zh:[`五幕 30 關，95 項研究`,`以 MIT Media Lab、哈佛、劍橋研究為主軸`,`重點：AI 對人際互動的長期影響`,`設計實驗室和研究圖書館`],en:[`Five acts, 30 rounds, 95 studies`,`Centred on MIT Media Lab, Harvard and Cambridge research`,`Focus: long-term effects on human relationships`,`Design lab and research library`]},
+ rGo:{zh:`開始值班 →`,en:`Start the shift →`},
+ aH:{zh:`為甚麼叫「人間燈火」？`,en:`Why "Lamplight"?`},
+ aP:{zh:`研究一再發現，人與人之間的連結，是心理健康最穩固的支柱之一。AI 可以是一座橋，但我們希望每個人最終走回有燈的窗前，那裏有真實的人在等。這個網站由澳門臨床心理學家製作，所有內容附原始出處，連研究的限制也照實寫出。`,en:`Research keeps finding that human connection is one of the strongest supports for mental health. AI can be a bridge, but we hope everyone finds their way back to a lit window where real people are waiting. Made by a clinical psychologist in Macau; every claim links to its source, limits included.`},
+ help:{zh:`需要支援`,en:`Need support`}, lang:{zh:`English`,en:`繁體中文`},
+ hT:{zh:`你不需要獨自面對`,en:`You don't have to face it alone`},
+ hS:{zh:`以下熱線全年 24 小時服務：`,en:`These lines answer 24 hours a day, all year:`},
+ hE:{zh:`如有即時危險，香港和澳門都可以打 999。`,en:`If anyone is in immediate danger, call 999 in Hong Kong or Macau.`},
+ close:{zh:`關閉`,en:`Close`},
+ foot:{zh:`臨床心語（@clinicmind）製作 · 內容只作教育用途，不能代替專業意見或治療。`,en:`Made by 臨床心語 (@clinicmind) · For education only; not a substitute for professional advice or treatment.`},
+};
+const FACTS = [
+ {b:{zh:`每 6 人有 1 人`,en:`1 in 6`},p:{zh:`全球受孤單困擾的人`,en:`people worldwide affected by loneliness`},s:{zh:`世界衞生組織，2025`,en:`World Health Organization, 2025`}},
+ {b:{zh:`差不多`,en:`About equal`},p:{zh:`一次短對話後，AI 伴侶和真人減輕孤單的效果相若；長遠則要看有沒有真人支援`,en:`After one short chat, an AI companion eased loneliness about as much as a person; long-term benefit depends on real-life support`},s:{zh:`哈佛商學院，J Consum Res 2026`,en:`Harvard Business School, J Consum Res 2026`}},
+ {b:{zh:`用得愈多`,en:`More use`},p:{zh:`每天跟聊天機械人用得愈多的人，孤單和依賴也較高（只是關聯）`,en:`Heavier daily chatbot use went with more loneliness and dependence (an association)`},s:{zh:`MIT Media Lab 與 OpenAI，2025 預印本`,en:`MIT Media Lab and OpenAI, 2025 preprint`}},
+];
+const HOT = [[`18111`,{zh:`香港精神健康支援熱線（政府，多種語言）`,en:`Hong Kong Mental Health Support Hotline (government, multilingual)`}],[`2389 2222`,{zh:`香港撒瑪利亞防止自殺會`,en:`The Samaritan Befrienders Hong Kong`}],[`2896 0000`,{zh:`香港撒瑪利亞會（多種語言）`,en:`The Samaritans Hong Kong (multilingual)`}],[`2382 0000`,{zh:`香港生命熱線`,en:`Suicide Prevention Services, Hong Kong`}],[`2852 5222`,{zh:`澳門明愛生命熱線`,en:`Caritas Macau Life Hope Hotline`}],[`2826 1126`,{zh:`澳門社會工作局 24 小時輔導熱線`,en:`Macau Social Welfare Bureau 24-hour counselling line`}]];
+let lang = new URLSearchParams(location.search).get(`lang`) === `en` ? `en` : (localStorage.getItem(`lamplight.lang`) || `zh`);
+const T = o => o[lang] ?? o.zh;
+function render(){
+  document.documentElement.lang = lang === `zh` ? `zh-Hant` : `en`;
+  document.title = lang === `zh` ? `人間燈火：AI 時代的心理健康` : `Lamplight: mental health in the age of AI`;
+  document.querySelectorAll(`[data-t]`).forEach(e => e.textContent = T(L[e.dataset.t]));
+  document.querySelectorAll(`[data-l]`).forEach(e => e.innerHTML = T(L[e.dataset.l]).map(x=>`<li>${x}</li>`).join(``));
+  document.getElementById(`h1`).innerHTML = T(L.h1);
+  document.getElementById(`facts`).innerHTML = FACTS.map(f=>`<div class="fact"><b>${T(f.b)}</b><p>${T(f.p)}</p><small>${T(f.s)}</small></div>`).join(``);
+  document.getElementById(`langBtn`).textContent = T(L.lang);
+  document.getElementById(`helpBtn`).textContent = T(L.help);
+  const q = lang === `en` ? `?lang=en` : ``;
+  document.getElementById(`dTown`).href = `town.html` + q; document.getElementById(`dRes`).href = `research.html` + q;
+  document.getElementById(`foot`).innerHTML = `${T(L.foot)} · <a href="https://clinicmind.github.io/">clinicmind.github.io</a> · <a href="https://www.instagram.com/clinicmind/">Instagram</a> · <a href="https://www.threads.com/@clinicmind">Threads</a>`;
+}
+document.getElementById(`langBtn`).onclick = () => { lang = lang === `zh` ? `en` : `zh`; try{localStorage.setItem(`lamplight.lang`,lang)}catch(e){} render(); };
+const sheet = document.getElementById(`sheet`);
+function close(){ sheet.classList.remove(`open`); document.getElementById(`helpBtn`).focus(); }
+document.getElementById(`helpBtn`).onclick = () => {
+  document.getElementById(`box`).innerHTML = `<h2 id="sT">${T(L.hT)}</h2><p>${T(L.hS)}</p>${HOT.map(([n,o])=>`<div class="hot"><span>${T(o)}</span><a href="tel:${n.replace(/\s/g,``)}">${n}</a></div>`).join(``)}<p><b>${T(L.hE)}</b></p><button class="btn" id="cl">${T(L.close)}</button>`;
+  sheet.classList.add(`open`); document.getElementById(`cl`).onclick = close; document.getElementById(`cl`).focus(); };
+sheet.addEventListener(`click`, e => { if (e.target === sheet) close(); });
+document.addEventListener(`keydown`, e => { if (e.key === `Escape` && sheet.classList.contains(`open`)) close(); });
+render();
+</script>
+</body>
+</html>

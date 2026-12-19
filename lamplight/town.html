@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>燈火小鎮</title>
+<meta name="description" content="燈火小鎮：用心理學和 AI 研究照顧自己和身邊的人。估一估、練一練、點亮一扇窗。">
+<meta name="claude:search" content="Lamplight Town: a bilingual, research-based mental health game for the public about human connection, wellbeing practices and healthy AI use.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="燈火小鎮｜人間燈火">
+<meta property="og:description" content="估一估、練一練、做一件人間小事。每做一件，小鎮就多亮一扇窗。">
+<meta property="og:url" content="https://clinicmind.github.io/lamplight/town.html">
+<meta property="og:image" content="https://clinicmind.github.io/lamplight/og-town.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://clinicmind.github.io/lamplight/town.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#141a33;--bg2:#1d2547;--bg3:#262f58;--deep:#0d1226;--ink:#f6f1e7;--soft:#b9bfd8;--mute:#8d93b3;--lamp:#ffc46b;--lamp2:#ffdf9e;--rose:#ff8fa3;--teal:#7fe0cf;--sky:#9cc8ff;--line:#343e70;--ok:#8fe3a8;
+--f:"Figtree","Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--sky)}
+:focus-visible{outline:3px solid var(--lamp2);outline-offset:2px}
+h1,h2,h3{line-height:1.15;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(16px,4vw)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* bar */
+.bar{position:sticky;top:0;z-index:30;background:rgba(13,18,38,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding-block:8px}
+.back{font-size:14px;color:var(--soft);text-decoration:none;padding:6px 0}
+.back:hover{color:var(--ink)}
+.brand{font-weight:900;font-size:19px;background:none;border:0;padding:6px 0;letter-spacing:.03em}
+.brand span{color:var(--lamp)}
+.lamps{font-size:14px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-right:auto}
+.lamps b{color:var(--lamp);font-size:16px}
+.tools{display:flex;gap:6px;flex-wrap:wrap}
+.tb{min-height:40px;padding:6px 13px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);font-size:14px}
+.tb:hover{border-color:var(--soft)}
+.tb.help{background:var(--rose);border-color:var(--rose);color:#3a0d17;font-weight:800}
+/* town */
+.townwrap{position:relative;background:var(--deep)}
+.town{display:block;width:100%;height:auto;max-height:62vh}
+.win{cursor:pointer;transition:fill .8s ease}
+.win.on{fill:var(--lamp)}
+.win.new{animation:glow 1.6s ease 2}
+@keyframes glow{50%{fill:#fff7d6}}
+.townlbl{position:absolute;left:0;right:0;bottom:0;padding:18px max(16px,4vw) 14px;background:linear-gradient(transparent,rgba(13,18,38,.9));pointer-events:none}
+.townlbl .wrap{padding:0}
+.townlbl p{margin:0;color:var(--soft);font-size:15px}
+.townlbl b{color:var(--lamp2)}
+/* hero */
+.hero{padding-block:26px 6px}
+.kicker{color:var(--lamp);font-weight:800;font-size:15px;margin-bottom:6px}
+.hero h1{font-size:clamp(34px,5.4vw,54px);font-weight:900}
+.lead{font-size:clamp(17px,1.7vw,19px);color:#dfe2f0;max-width:40em;margin:12px 0 0}
+.tonight{margin-top:20px;background:linear-gradient(135deg,#2c2a55,#3a2d4f);border:1px solid #4d4478;border-radius:18px;padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
+.tonight .tx{flex:1 1 320px}
+.tonight .lab{font-size:13px;font-weight:800;color:var(--lamp);letter-spacing:.06em}
+.tonight h2{font-size:22px;margin:4px 0 2px}
+.tonight p{margin:0;color:var(--soft);font-size:15px}
+.btn{min-height:48px;padding:10px 22px;border-radius:14px;border:0;background:var(--lamp);color:#2d1d00;font-weight:800;font-size:17px}
+.btn:hover{background:var(--lamp2)}
+.btn.ghost{background:transparent;border:1.5px solid var(--line);color:var(--ink);font-weight:600}
+.btn.ghost:hover{border-color:var(--soft)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.stations{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;padding-block:22px 10px}
+.st{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:18px;text-align:left;display:flex;flex-direction:column;gap:6px}
+.st:hover{border-color:var(--lamp);transform:translateY(-2px)}
+.st{transition:transform .2s,border-color .2s}
+.st .ic{font-size:26px;line-height:1}
+.st h3{font-size:20px}
+.st p{margin:0;color:var(--soft);font-size:15px;flex:1}
+.st .pr{font-size:13px;color:var(--mute)}
+.st .pr b{color:var(--lamp2)}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding-block:14px 30px}
+.why div{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.why h4{margin:0 0 4px;font-size:16px;color:var(--lamp2)}
+.why p{margin:0;font-size:14.5px;color:var(--soft)}
+@media (max-width:760px){.why{grid-template-columns:1fr}}
+/* panels */
+.panel{max-width:760px;margin:0 auto;padding-block:26px 50px}
+.crumb{font-size:14px;color:var(--mute);display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.crumb button{background:none;border:0;color:var(--sky);padding:4px 0;text-decoration:underline}
+.prog{height:6px;border-radius:9px;background:var(--bg3);overflow:hidden;margin:4px 0 16px}
+.prog i{display:block;height:100%;background:var(--lamp);border-radius:9px;transition:width .5s}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,28px)}
+.card h2{font-size:clamp(23px,3vw,30px);margin-bottom:10px}
+.card .q{font-size:18px;margin:0 0 16px}
+.tag{display:inline-block;font-size:12.5px;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--bg3);color:var(--soft);margin:0 6px 10px 0}
+.tag.lab{background:#3b2f14;color:var(--lamp2)}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);font-size:16.5px;min-height:52px}
+.opt:hover:not(:disabled){border-color:var(--lamp)}
+.opt.pick{border-color:var(--sky)}
+.opt.right{border-color:var(--ok);background:#173a2c}
+.opt.wrong{border-color:var(--rose);background:#3d1e2a}
+.opt:disabled{cursor:default}
+.opt .k{display:block;font-size:12.5px;font-weight:800;margin-top:4px}
+.right .k{color:var(--ok)}.wrong .k{color:var(--rose)}
+.slider{margin:6px 0 18px}
+.slider input{width:100%;accent-color:var(--lamp);height:34px}
+.slider .val{font-size:34px;font-weight:900;color:var(--lamp)}
+.slider .val small{font-size:16px;color:var(--soft);font-weight:600;margin-left:4px}
+.scale{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.reveal{margin-top:18px;border-top:1px dashed var(--line);padding-top:16px;animation:up .5s ease}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.reveal .big{font-size:18.5px;margin:0 0 10px}
+.reveal .res{font-weight:800;color:var(--lamp2);margin:0 0 6px}
+.facts{display:grid;gap:8px;margin:12px 0}
+.fact{background:var(--bg);border-radius:12px;padding:10px 14px;font-size:15px;color:#dfe2f0}
+.fact b{display:block;font-size:12.5px;color:var(--mute);letter-spacing:.04em;margin-bottom:2px}
+.step{background:linear-gradient(135deg,#3a2d18,#2d2540);border:1px solid #5a4a28;border-radius:14px;padding:12px 16px;margin-top:12px}
+.step b{color:var(--lamp);font-size:13px;letter-spacing:.05em}
+.step p{margin:4px 0 0}
+.lit{display:flex;gap:10px;align-items:center;margin-top:14px;font-size:15px;color:var(--lamp2)}
+.lit .bulb{width:14px;height:14px;border-radius:3px;background:var(--lamp);box-shadow:0 0 14px var(--lamp)}
+.src{font-size:13px;color:var(--mute);margin-top:12px}
+.src a{color:var(--soft)}
+.src ul{margin:4px 0 0;padding-left:18px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;align-items:center}
+/* chat bubbles */
+.bub{border-radius:18px;padding:12px 16px;max-width:92%;font-size:16px}
+.bub.user{background:#33407a;margin-left:auto;border-bottom-right-radius:6px}
+.who{font-size:12.5px;color:var(--mute);margin:10px 0 4px}
+.who.r{text-align:right}
+/* check */
+.ci{padding:14px 0;border-bottom:1px solid var(--line)}
+.ci p{margin:0 0 8px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{min-height:42px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);font-size:14.5px}
+.seg button[aria-pressed=true]{border-color:var(--lamp);background:#3b2f14;color:var(--lamp2);font-weight:700}
+.dim{margin:14px 0}
+.dim h3{font-size:17px;display:flex;justify-content:space-between}
+.gauge{height:10px;border-radius:9px;background:var(--bg3);overflow:hidden;margin:6px 0 8px}
+.gauge i{display:block;height:100%;border-radius:9px}
+/* practices */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.mini{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px;text-align:left}
+.mini:hover{border-color:var(--lamp)}
+.mini h3{font-size:18px;display:flex;gap:8px;align-items:center}
+.mini p{margin:6px 0 0;color:var(--soft);font-size:14.5px}
+.mini .done{font-size:12.5px;color:var(--lamp2);font-weight:800}
+.breath{display:grid;place-items:center;padding:20px 0}
+.orb{width:min(62vw,240px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ffe7b0,#ffb547 55%,#c97a1a);box-shadow:0 0 60px rgba(255,196,107,.45);transform:scale(.55);transition:transform 1s ease-in-out}
+.cue{font-size:24px;font-weight:800;margin-top:18px;min-height:1.5em;text-align:center}
+.cnt{color:var(--soft);font-size:14px;text-align:center}
+.words{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.words button{min-height:42px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);font-size:15px}
+.words button[aria-pressed=true]{border-color:var(--teal);background:#163a36;color:var(--teal);font-weight:700}
+.wgroup{font-size:13px;color:var(--mute);margin-top:10px}
+textarea,input[type=text]{width:100%;background:var(--bg);color:var(--ink);border:1.5px solid var(--line);border-radius:12px;padding:12px;font:inherit;font-size:16px}
+textarea{min-height:96px;resize:vertical}
+label.f{display:block;font-size:14px;color:var(--soft);margin:12px 0 6px}
+.nameq{background:var(--bg);border-radius:12px;padding:12px 16px;margin:8px 0;font-size:17px}
+.timer{font-size:56px;font-weight:900;color:var(--lamp);text-align:center;font-variant-numeric:tabular-nums}
+.choice{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;margin:8px 0;background:var(--bg);text-align:left;width:100%}
+.choice[aria-pressed=true]{border-color:var(--lamp)}
+.box{width:20px;height:20px;border-radius:6px;border:2px solid var(--soft);flex:none;margin-top:3px}
+.choice[aria-pressed=true] .box{background:var(--lamp);border-color:var(--lamp)}
+.stepper{font-size:19px;min-height:5em}
+.careful{background:#2f2236;border:1px solid #5a3a55;border-radius:12px;padding:10px 14px;font-size:14.5px;color:#f0d9e6;margin-top:12px}
+.careful b{color:var(--rose)}
+.tpl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.tpl button{font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg3);min-height:38px;text-align:left}
+.deckcard{background:linear-gradient(160deg,#fff4dc,#ffd89a);color:#2d1d00;border-radius:18px;padding:28px 22px;font-size:22px;font-weight:800;text-align:center;min-height:150px;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35);animation:up .4s ease}
+.warn{background:#3d1e2a;border:1px solid var(--rose);border-radius:12px;padding:12px 14px;margin-top:10px;font-size:15px}
+/* book */
+.bk{border-bottom:1px solid var(--line);padding:12px 0}
+.bk h3{font-size:17px;display:flex;gap:8px;align-items:center}
+.bk p{margin:4px 0 0;color:var(--soft);font-size:15px}
+.bk.off h3{color:var(--mute)}
+.bk .sw{width:12px;height:12px;border-radius:3px;background:var(--bg3);flex:none}
+.bk.on .sw{background:var(--lamp);box-shadow:0 0 8px var(--lamp)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tabs button{min-height:40px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);font-size:14px}
+.tabs button[aria-pressed=true]{border-color:var(--lamp);color:var(--lamp2)}
+/* sheet */
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(5,8,20,.7);display:none;align-items:flex-end;justify-content:center}
+.sheet.open{display:flex}
+.sheetbox{background:var(--bg2);border:1px solid var(--line);border-radius:22px 22px 0 0;max-width:640px;width:100%;max-height:88vh;overflow:auto;padding:22px clamp(18px,4vw,30px) 30px}
+@media(min-width:700px){.sheet{align-items:center}.sheetbox{border-radius:22px}}
+.sheetbox h2{font-size:24px;margin-bottom:8px}
+.hot{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.hot a{font-size:20px;font-weight:900;color:var(--lamp);text-decoration:none;white-space:nowrap}
+.hot span{font-size:15px}
+.hot small{display:block;color:var(--mute);font-size:12.5px}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:13.5px;padding:20px 0 34px}
+footer a{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="back" href="index.html" id="backLink">‹ 人間燈火</a>
+  <button class="brand" id="home"><span>燈火</span>小鎮</button>
+  <div class="lamps" id="lamps" aria-live="polite"></div>
+  <div class="tools">
+    <button class="tb" id="bookBtn"></button>
+    <button class="tb" id="sndBtn" aria-pressed="false"></button>
+    <button class="tb" id="langBtn"></button>
+    <button class="tb help" id="helpBtn"></button>
+  </div>
+</div></header>
+<main id="app" tabindex="-1"></main>
+<div class="sr" id="live" aria-live="polite"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"><div class="sheetbox" id="sheetBox"></div></div>
+<footer><div class="wrap" id="foot"></div></footer>
+<script>
+/* 燈火小鎮 content. Every finding below comes from /mnt/project-files/ai-mental-health-game/zone2/verify-*.json
+   or from the research zone's already-verified references. Keep wording plain; keep caveats honest. */
+const REFS = {
+  epley14:{c:`Epley N, Schroeder J. Mistakenly seeking solitude. J Exp Psychol Gen. 2014;143(5):1980-99.`,d:`10.1037/a0037323`},
+  boothby18:{c:`Boothby EJ, Cooney G, Sandstrom GM, Clark MS. The liking gap in conversations: do people like us more than we think? Psychol Sci. 2018;29(11):1742-56.`,d:`10.1177/0956797618783714`},
+  kumar18:{c:`Kumar A, Epley N. Undervaluing gratitude: expressers misunderstand the consequences of showing appreciation. Psychol Sci. 2018;29(9):1423-35.`,d:`10.1177/0956797618772506`},
+  kardas22:{c:`Kardas M, Kumar A, Epley N. Overly shallow?: Miscalibrated expectations create a barrier to deeper conversation. J Pers Soc Psychol. 2022;122(3):367-98.`,d:`10.1037/pspa0000281`},
+  liu23:{c:`Liu PJ, Rim S, Min L, Min KE. The surprise of reaching out: appreciated more than we think. J Pers Soc Psychol. 2023;124(4):754-71.`,d:`10.1037/pspi0000402`},
+  zhao21:{c:`Zhao X, Epley N. Insufficiently complimentary?: Underestimating the positive impact of compliments creates a barrier to expressing them. J Pers Soc Psychol. 2021;121(2):239-56.`,d:`10.1037/pspa0000277`},
+  flynn08:{c:`Flynn FJ, Lake VKB. If you need help, just ask: underestimating compliance with direct requests for help. J Pers Soc Psychol. 2008;95(1):128-43.`,d:`10.1037/0022-3514.95.1.128`},
+  sandstrom14:{c:`Sandstrom GM, Dunn EW. Social interactions and well-being: the surprising power of weak ties. Pers Soc Psychol Bull. 2014;40(7):910-22.`,d:`10.1177/0146167214529799`},
+  holt10:{c:`Holt-Lunstad J, Smith TB, Layton JB. Social relationships and mortality risk: a meta-analytic review. PLoS Med. 2010;7(7):e1000316.`,d:`10.1371/journal.pmed.1000316`},
+  hall19:{c:`Hall JA. How many hours does it take to make a friend? J Soc Pers Relat. 2019;36(4):1278-96.`,d:`10.1177/0265407518761225`},
+  sun20:{c:`Sun J, Harris K, Vazire S. Is well-being associated with the quantity and quality of social interactions? J Pers Soc Psychol. 2020;119(6):1478-96.`,d:`10.1037/pspp0000272`},
+  milek18:{c:`Milek A, Butler EA, Tackman AM, Kaplan DM, Raison CL, Sbarra DA, et al. "Eavesdropping on happiness" revisited: a pooled, multisample replication of the association between life satisfaction and observed daily conversation quantity and quality. Psychol Sci. 2018;29(9):1451-62.`,d:`10.1177/0956797618774252`},
+  waldinger10:{c:`Waldinger RJ, Schulz MS. What's love got to do with it? Social functioning, perceived health, and daily happiness in married octogenarians. Psychol Aging. 2010;25(2):422-31.`,d:`10.1037/a0019087`},
+  usSG23:{c:`Office of the Surgeon General. Our epidemic of loneliness and isolation: the U.S. Surgeon General's advisory on the healing effects of social connection and community. Washington (DC): US Department of Health and Human Services; 2023.`,u:`https://www.hhs.gov/sites/default/files/surgeon-general-social-connection-advisory.pdf`},
+  who25:{c:`WHO Commission on Social Connection. From loneliness to social connection: charting a path to healthier societies. Geneva: World Health Organization; 2025.`,u:`https://www.who.int/groups/commission-on-social-connection/report`},
+  dunn08:{c:`Dunn EW, Aknin LB, Norton MI. Spending money on others promotes happiness. Science. 2008;319(5870):1687-8.`,d:`10.1126/science.1150952`},
+  aknin13:{c:`Aknin LB, Barrington-Leigh CP, Dunn EW, Helliwell JF, Burns J, Biswas-Diener R, et al. Prosocial spending and well-being: cross-cultural evidence for a psychological universal. J Pers Soc Psychol. 2013;104(4):635-52.`,d:`10.1037/a0031578`},
+  lieberman07:{c:`Lieberman MD, Eisenberger NI, Crockett MJ, Tom SM, Pfeifer JH, Way BM. Putting feelings into words: affect labeling disrupts amygdala activity in response to affective stimuli. Psychol Sci. 2007;18(5):421-8.`,d:`10.1111/j.1467-9280.2007.01916.x`},
+  kross14:{c:`Kross E, Bruehlman-Senecal E, Park J, Burson A, Dougherty A, Shablack H, et al. Self-talk as a regulatory mechanism: how you do it matters. J Pers Soc Psychol. 2014;106(2):304-24.`,d:`10.1037/a0035173`},
+  balban23:{c:`Balban MY, Neri E, Kogon MM, Weed L, Nouriani B, Jo B, et al. Brief structured respiration practices enhance mood and reduce physiological arousal. Cell Rep Med. 2023;4(1):100895.`,d:`10.1016/j.xcrm.2022.100895`},
+  fincham23:{c:`Fincham GW, Strauss C, Montero-Marin J, Cavanagh K. Effect of breathwork on stress and mental health: a meta-analysis of randomised-controlled trials. Sci Rep. 2023;13(1):432.`,d:`10.1038/s41598-022-27247-y`},
+  ferrari19:{c:`Ferrari M, Hunt C, Harrysunker A, Abbott MJ, Beath AP, Einstein DA. Self-compassion interventions and psychosocial outcomes: a meta-analysis of RCTs. Mindfulness. 2019;10(8):1455-73.`,d:`10.1007/s12671-019-01134-6`},
+  neffBreak:{c:`Neff K. Exercise 2: Self-compassion break. Self-Compassion (website). Accessed 2026 Dec 19.`,u:`https://self-compassion.org/exercises/exercise-2-self-compassion-break/`},
+  davis16:{c:`Davis DE, Choe E, Meyers J, Wade N, Varjas K, Gifford A, et al. Thankful for the little things: a meta-analysis of gratitude interventions. J Couns Psychol. 2016;63(1):20-31.`,d:`10.1037/cou0000107`},
+  curry18:{c:`Curry OS, Rowland LA, Zlotowitz S, McAlaney J, Whitehouse H. Happy to help? A systematic review and meta-analysis of the effects of performing acts of kindness on the well-being of the actor. J Exp Soc Psychol. 2018;76:320-9.`,d:`10.1016/j.jesp.2018.02.014`},
+  noetel24:{c:`Noetel M, Sanders T, Gallardo-Gómez D, et al. Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials. BMJ. 2024;384:e075847.`,d:`10.1136/bmj-2023-075847`},
+  bratman15:{c:`Bratman GN, Hamilton JP, Hahn KS, Daily GC, Gross JJ. Nature experience reduces rumination and subgenual prefrontal cortex activation. Proc Natl Acad Sci U S A. 2015;112(28):8567-72.`,d:`10.1073/pnas.1510459112`},
+  frattaroli06:{c:`Frattaroli J. Experimental disclosure and its moderators: a meta-analysis. Psychol Bull. 2006;132(6):823-65.`,d:`10.1037/0033-2909.132.6.823`},
+  carrillo19:{c:`Carrillo A, Rubio-Aparicio M, Molinari G, Enrique Á, Sánchez-Meca J, Baños RM. Effects of the Best Possible Self intervention: a systematic review and meta-analysis. PLoS One. 2019;14(9):e0222386.`,d:`10.1371/journal.pone.0222386`},
+  allcott20:{c:`Allcott H, Braghieri L, Eichmeyer S, Gentzkow M. The welfare effects of social media. Am Econ Rev. 2020;110(3):629-76.`,d:`10.1257/aer.20190658`},
+  hunt18:{c:`Hunt MG, Marx R, Lipson C, Young J. No more FOMO: limiting social media decreases loneliness and depression. J Soc Clin Psychol. 2018;37(10):751-68.`,d:`10.1521/jscp.2018.37.10.751`},
+  kushlev16:{c:`Kushlev K, Proulx J, Dunn EW. "Silence your phones": smartphone notifications increase inattention and hyperactivity symptoms. Proc 2016 CHI Conf Hum Factors Comput Syst. 2016:1011-20.`,d:`10.1145/2858036.2858359`},
+  dwyer18:{c:`Dwyer RJ, Kushlev K, Dunn EW. Smartphone use undermines enjoyment of face-to-face social interactions. J Exp Soc Psychol. 2018.`,d:`10.1016/j.jesp.2017.10.007`},
+  scott21:{c:`Scott AJ, Webb TL, Martyn-St James M, Rowse G, Weich S. Improving sleep quality leads to better mental health: a meta-analysis of randomised controlled trials. Sleep Med Rev. 2021;60:101556.`,d:`10.1016/j.smrv.2021.101556`},
+  seligman05:{c:`Seligman MEP, Steen TA, Park N, Peterson C. Positive psychology progress: empirical validation of interventions. Am Psychol. 2005;60(5):410-21.`,d:`10.1037/0003-066X.60.5.410`},
+  mongrain12:{c:`Mongrain M, Anselmo-Matthews T. Do positive psychology exercises work? A replication of Seligman et al. (2005). J Clin Psychol. 2012;68(4):382-9.`,d:`10.1002/jclp.21839`},
+  ekers14:{c:`Ekers D, Webster L, Van Straten A, Cuijpers P, Richards D, Gilbody S. Behavioural activation for depression; an update of meta-analysis of effectiveness and sub group analysis. PLoS One. 2014;9(6):e100100.`,d:`10.1371/journal.pone.0100100`},
+  fang25:{lab:`MIT`,c:`Fang CM, et al. How AI and human behaviors shape psychosocial effects of chatbot use: a longitudinal randomized controlled study. arXiv:2503.17473 (preprint). 2025.`,u:`https://arxiv.org/abs/2503.17473`},
+  phang25:{lab:`MIT`,c:`Phang J, Lampe M, Ahmad L, Agarwal S, Fang CM, Liu AR, et al. Investigating affective use and emotional well-being on ChatGPT. arXiv:2504.03888 (preprint; OpenAI and MIT Media Lab). 2025.`,u:`https://arxiv.org/abs/2504.03888`},
+  dfLonely:{lab:`Harvard`,c:`De Freitas J, Oğuz-Uğuralp Z, Uğuralp AK, Puntoni S. AI companions reduce loneliness. J Consum Res. 2026;52(6):1126-48.`,d:`10.1093/jcr/ucaf040`},
+  cheng26:{c:`Cheng M, Lee C, Khadpe P, Yu S, Han D, Jurafsky D. Sycophantic AI decreases prosocial intentions and promotes dependence. Science. 2026;391(6792):eaec8352.`,d:`10.1126/science.aec8352`},
+  ibrahim26:{c:`Ibrahim L, Hafner FS, Rocher L. Training language models to be warm can reduce accuracy and increase sycophancy. Nature. 2026;652:1159-65.`,d:`10.1038/s41586-026-10410-0`},
+  bergson26:{c:`Bergson Z, et al. Characterizing artificial intelligence psychosis in a large medical setting. JAMA Psychiatry. 2026;83(12):1282-5.`,d:`10.1001/jamapsychiatry.2026.2923`},
+  morrin26:{c:`Morrin H, et al. Delusions by design? How everyday AIs might be fuelling psychosis (and what can be done about it). Eur Psychiatry. 2026;69(S1):S113.`,d:`10.1192/j.eurpsy.2026.10633`},
+};
+
+/* ---------- 估一估：predict, then reveal ---------- */
+const PRED = [
+ {id:`p-train`,cat:`people`,refs:[`epley14`],
+  t:{zh:`車廂裏的陌生人`,en:`The stranger on the train`},
+  q:{zh:`研究人員請芝加哥搭火車上班的人，有些跟陌生人聊天，有些自己靜靜坐着。哪一組覺得這段車程比較愉快？`,en:`Chicago train commuters were asked either to talk to a stranger or to sit quietly alone. Which group found the ride more pleasant?`},
+  o:[{zh:`自己靜靜坐着的人`,en:`Those who sat alone`},{zh:`跟陌生人聊天的人`,en:`Those who talked to a stranger`},{zh:`兩組差不多`,en:`About the same`}],a:1,
+  r:{zh:`聊天的一組覺得車程更愉快。可是另一批乘客事前估計的剛好相反，而且大家以為別人比自己更不想聊。`,en:`The talkers enjoyed the ride more. Yet another group of commuters predicted the opposite, and people assumed others were less keen to talk than they were.`},
+  n:{zh:`乘客估計只有約四成半人願意聊天；自己想聊的程度 3.11，估計別人只有 2.44。`,en:`Commuters guessed only about 45% of riders would be willing to talk; they rated their own interest 3.11 but others' only 2.44.`},
+  lim:{zh:`只量度了一次車程之後的感受，不代表長遠效果。`,en:`Feelings were measured right after one ride; this says nothing about long-term effects.`},
+  step:{zh:`今天跟一位店員、司機或鄰居多說一句真心話，例如「謝謝你，辛苦了」。`,en:`Today, say one extra genuine sentence to a shop worker, driver or neighbour, such as "Thanks, that really helped."`},
+  story:{zh:`巴士站的何伯今晚和旁邊的年輕人聊起了天氣，兩人都笑了。`,en:`At the bus stop, Mr Ho chatted about the weather with a young stranger. They both laughed.`}},
+ {id:`p-liking`,cat:`people`,refs:[`boothby18`],
+  t:{zh:`喜歡的落差`,en:`The liking gap`},
+  q:{zh:`跟陌生人聊了幾分鐘後，人們通常怎樣估計對方有多喜歡自己？`,en:`After chatting with a stranger for a few minutes, how do people usually estimate how much the other person liked them?`},
+  o:[{zh:`高估了`,en:`They overestimate it`},{zh:`低估了`,en:`They underestimate it`},{zh:`估得很準`,en:`They get it about right`}],a:1,
+  r:{zh:`我們總是低估對方有多喜歡自己、多享受這次對話。研究者叫它「喜歡落差」。大學新室友之間，這個落差維持了大約五個月。`,en:`We consistently underestimate how much the other person liked us and enjoyed the chat. Researchers call it the "liking gap". Among new university roommates it lasted about five months.`},
+  n:{zh:`一個研究中，對方實際的喜歡程度是 5.82 分（7 分滿分），自己估計只有 5.17 分。`,en:`In one study, partners' actual liking was 5.82 out of 7, but people guessed 5.17.`},
+  lim:{zh:`落差不算大，參加者多是大學生。後來在團隊和小組中也找到同樣現象。`,en:`The gap is modest and samples were mostly students. It has since been found in groups and teams too.`},
+  step:{zh:`下次聊完天覺得「我是否說錯話」時，提醒自己：對方多半比你想像中更喜歡這次對話。`,en:`Next time you leave a chat thinking "did I say something wrong?", remind yourself the other person probably liked it more than you think.`},
+  story:{zh:`四樓剛搬來的阿欣，今晚第一次和隔壁打招呼。`,en:`Yan, new on the fourth floor, said hello to her neighbour for the first time.`}},
+ {id:`p-thanks`,cat:`people`,refs:[`kumar18`],kind:`slider`,
+  t:{zh:`一封感謝信`,en:`A thank-you letter`},
+  q:{zh:`寫感謝信的人要估計：收信人會覺得多尷尬？（0 = 完全不尷尬，10 = 極之尷尬）寫信人平均估了 2.95。你猜收信人實際上平均是多少？`,en:`Letter writers guessed how awkward the recipient would feel (0 = not at all, 10 = extremely). Writers guessed 2.95 on average. What do you think recipients actually reported?`},
+  s:{min:0,max:10,step:0.5,ans:1.95,unit:{zh:`分`,en:``},tol:1},
+  r:{zh:`收信人實際只有 1.95 分，比寫信人估計的低。他們的心情和驚喜程度也比寫信人估計的高得多。`,en:`Recipients reported only 1.95, less than writers expected. They were also much happier and more surprised than writers predicted.`},
+  n:{zh:`收信人心情：估計 3.11，實際 4.12（−5 至 +5）；驚喜：估計 6.01，實際 7.88（0 至 10）。`,en:`Recipient mood: predicted 3.11, actual 4.12 (−5 to +5). Surprise: predicted 6.01, actual 7.88 (0 to 10).`},
+  lim:{zh:`第一個實驗由工商管理碩士生寫給自己挑選的人，收信人可能出於禮貌評高分。`,en:`The first experiment used MBA students writing to people they chose, and recipients may have rated politely.`},
+  step:{zh:`想一個幫過你、但你從未好好道謝的人。三句就夠：他做了甚麼、對你有甚麼影響、謝謝。`,en:`Think of someone who helped you but never got a proper thank-you. Three sentences is enough: what they did, what it meant, thank you.`},
+  story:{zh:`便利店的阿玲收到一張客人留下的道謝字條，貼在收銀機旁。`,en:`Ling at the corner shop found a thank-you note from a customer and stuck it by the till.`}},
+ {id:`p-deep`,cat:`people`,refs:[`kardas22`],
+  t:{zh:`聊深一點`,en:`Going deeper`},
+  q:{zh:`陌生人被要求討論深入的問題，例如「說說你在別人面前哭的一次」。跟事前預期相比，實際感覺是怎樣？`,en:`Strangers were asked to discuss deep questions, like "Describe a time you cried in front of someone." Compared with what they expected, how did it actually feel?`},
+  o:[{zh:`比預期更尷尬`,en:`More awkward than expected`},{zh:`比預期少尷尬、更有連繫`,en:`Less awkward and more connecting than expected`},{zh:`跟預期一樣`,en:`About as expected`}],a:1,
+  r:{zh:`深入對話比預期少尷尬、更投入、更有連繫感。人們低估了陌生人有多想了解自己。`,en:`Deep talks were less awkward, more engaging and more connecting than expected. People underestimated how much strangers wanted to know them.`},
+  n:{zh:`12 個實驗，超過 1,800 人。`,en:`12 experiments, more than 1,800 participants.`},
+  lim:{zh:`多是實驗室裏有安排的對話；現實場合可能不同。我們只讀到摘要和新聞稿，未讀到每個數字。`,en:`Mostly structured lab conversations; real life may differ. We confirmed the summary and press release but not every number.`},
+  step:{zh:`今晚用「人間任務」裏的深度問題卡，問身邊一個人一條。`,en:`Tonight, try one question from the deep question cards in Quests with someone near you.`},
+  story:{zh:`茶餐廳打烊後，兩位伙計第一次談起各自的家鄉。`,en:`After closing, two café workers talked about their hometowns for the first time.`}},
+ {id:`p-reach`,cat:`people`,refs:[`liu23`],
+  t:{zh:`「想起你」`,en:`"Thinking of you"`},
+  q:{zh:`你傳一句「想起你」給一位很久沒聯絡的舊朋友。研究顯示，對方的感激程度會怎樣？`,en:`You send "thinking of you" to an old friend you haven't talked to in ages. Research shows their appreciation will be…`},
+  o:[{zh:`比你預期低`,en:`Lower than you expect`},{zh:`跟你預期差不多`,en:`About what you expect`},{zh:`比你預期高`,en:`Higher than you expect`}],a:2,
+  r:{zh:`比你預期高。主動聯絡的人總是低估對方的感激；愈出乎意料（例如關係較疏遠），低估得愈多。`,en:`Higher. People who reach out consistently underestimate how much it's appreciated, and more so when the contact is unexpected, such as with a more distant tie.`},
+  n:{zh:`13 個實驗，超過 5,900 人；獨立團隊用 742 人重做，結果一樣。`,en:`13 experiments, more than 5,900 people; an independent team repeated it with 742 people and found the same.`},
+  lim:{zh:`我們未讀到全文裏的平均分。`,en:`We couldn't read the exact averages in the full text.`},
+  step:{zh:`到「人間任務」寫一句「想起你」，傳給一個你最近想起的人。`,en:`Go to Quests and write a "thinking of you" message to someone who crossed your mind lately.`},
+  story:{zh:`麵包店的老闆收到二十年前同學的訊息，看了三遍。`,en:`The baker got a message from a classmate of twenty years ago and read it three times.`}},
+ {id:`p-compliment`,cat:`people`,refs:[`zhao21`],
+  t:{zh:`說出口的稱讚`,en:`The compliment you didn't say`},
+  q:{zh:`稱讚別人之前，人們會估計對方有多尷尬。實際上，被稱讚的人怎樣？`,en:`Before giving a compliment, people guess how awkward it will be. In reality, the person complimented feels…`},
+  o:[{zh:`比預期更尷尬`,en:`More awkward than expected`},{zh:`比預期少尷尬，也更開心`,en:`Less awkward and happier than expected`},{zh:`跟預期一樣`,en:`As expected`}],a:1,
+  r:{zh:`被稱讚的人比預期更開心、更少尷尬。我們尤其低估了自己的話聽起來有多得體。`,en:`People feel happier and less awkward than expected. We especially underestimate how well our words come across.`},
+  n:{zh:`九個實驗。提醒自己這句話有多溫暖，人就更願意說出口。`,en:`Nine experiments. Reminding people how warm their words were made them more willing to say them.`},
+  lim:{zh:`我們未讀到每個實驗的人數和平均分；同一研究室的系列研究，不完全是獨立證據。`,en:`We couldn't read sample sizes and averages; it's from the same lab as related findings, so not fully independent.`},
+  step:{zh:`今天把一句心裏的稱讚說出來，要具體，例如「你剛才那樣解釋，我一聽就明白」。`,en:`Say one compliment you've been holding back. Make it specific: "The way you explained that made it click for me."`},
+  story:{zh:`理髮店的師傅聽到客人說「你剪得真用心」，整晚哼着歌。`,en:`The barber heard "you really take care with this" and hummed all evening.`}},
+ {id:`p-ask`,cat:`people`,refs:[`flynn08`],kind:`slider`,
+  t:{zh:`開口求助`,en:`Just ask`},
+  q:{zh:`學生要找 5 個陌生人幫忙填一份簡短問卷。他們估計要問大約 20 人。你猜實際上平均要問幾多人？`,en:`Students needed 5 strangers to fill in a short questionnaire. They guessed they'd have to ask about 20 people. How many do you think they actually had to ask?`},
+  s:{min:5,max:40,step:1,ans:10.5,unit:{zh:`人`,en:`people`},tol:3},
+  r:{zh:`平均只問了大約 10 人，是估計的一半。不過有一點：當求助變成派傳單而不是親口問，效果就反過來。關鍵是直接開口。`,en:`About 10 on average, half the guess. One twist: when the request was a flyer instead of asking in person, the effect reversed. The key is asking directly.`},
+  n:{zh:`估計 20.5 人，實際 10.5 人；借手機打電話：估計 10.1 人，實際 6.2 人。`,en:`Predicted 20.5, actual 10.5. Borrowing a phone: predicted 10.1, actual 6.2.`},
+  lim:{zh:`都是小請求、面對面，參加者是美國大學生。`,en:`Small, face-to-face requests by US students.`},
+  step:{zh:`今天開口請人幫一個小忙。很多人其實樂意幫，只是沒有人問。`,en:`Ask someone for one small favour today. Many people are glad to help; they just weren't asked.`},
+  story:{zh:`七樓的黃太請樓下幫忙搬一箱水，樓下的少年說「下次再叫我」。`,en:`Mrs Wong asked the teenager downstairs to help carry water. He said, "Call me next time."`}},
+ {id:`p-weak`,cat:`people`,refs:[`sandstrom14`],
+  t:{zh:`點頭之交`,en:`Weak ties`},
+  q:{zh:`學生在跟比平日更多同學（不是好朋友，只是同學）打交道的日子，會怎樣？`,en:`On days when students interacted with more classmates than usual (not close friends, just classmates), how did they feel?`},
+  o:[{zh:`較開心，也較有歸屬感`,en:`Happier, with more sense of belonging`},{zh:`更累`,en:`More tired`},{zh:`沒有分別`,en:`No difference`}],a:0,
+  r:{zh:`較開心，也較有歸屬感。不只是親友，跟點頭之交的小互動也跟心情有關。`,en:`Happier and more connected. It isn't only close relationships: small exchanges with acquaintances also go with better mood.`},
+  n:{zh:`日記研究，屬相關研究。`,en:`A diary study, so the link is correlational.`},
+  lim:{zh:`也可能是心情好的日子才多聊天，不一定是聊天令人開心。我們未讀到全文數字。`,en:`It could be that good-mood days lead to more chatting rather than the reverse. We couldn't read the full-text numbers.`},
+  step:{zh:`今天記住一位常見面的人的名字，例如保安或店員，下次叫他的名字打招呼。`,en:`Learn the name of someone you see often, like a guard or shop worker, and greet them by name next time.`},
+  story:{zh:`大廈保安李叔第一次被住客叫出名字，站直了一點。`,en:`Security guard Uncle Lee was greeted by name for the first time. He stood a little taller.`}},
+ {id:`p-holt`,cat:`people`,refs:[`holt10`],
+  t:{zh:`關係與壽命`,en:`Relationships and life`},
+  q:{zh:`一項綜合 148 個研究、超過三十萬人的分析：社交關係較強的人，在研究期間存活的機會大約高幾多？`,en:`An analysis of 148 studies and over 300,000 people: those with stronger social relationships had about how much higher odds of surviving during the studies?`},
+  o:[{zh:`大約 5%`,en:`About 5%`},{zh:`大約 50%`,en:`About 50%`},{zh:`大約 500%`,en:`About 500%`}],a:1,
+  r:{zh:`大約 50%。影響可以跟吸煙、飲酒等已知風險相比。`,en:`About 50%. The size is comparable to known risks like smoking and drinking.`},
+  n:{zh:`整體勝算比 1.50；用較全面的方法量度社交融入時是 1.91。單看「是否獨居」則不顯著。`,en:`Overall odds ratio 1.50; 1.91 with fuller measures of social integration. Living alone by itself was not significant.`},
+  lim:{zh:`觀察研究，只見關聯：生病也會令人少社交。常聽到的「等於每天吸 15 支煙」是比較效應大小的說法，不是直接量度。`,en:`Observational, so association only: illness can also reduce social contact. The popular "15 cigarettes a day" line compares effect sizes; it isn't a direct measurement.`},
+  step:{zh:`想一個你可以約見的人，傳訊息定一個日子。`,en:`Think of one person you could meet, and message them to set a date.`},
+  story:{zh:`公園長椅上，三位老街坊約好下星期再來下棋。`,en:`On a park bench, three old neighbours agreed to play chess again next week.`}},
+ {id:`p-hours`,cat:`people`,refs:[`hall19`],kind:`slider`,
+  t:{zh:`一段友誼要幾多小時？`,en:`How many hours make a friend?`},
+  q:{zh:`由相識變成「好朋友」，大約要一起相處幾多小時？`,en:`To go from acquaintance to close friend, about how many hours together does it take?`},
+  s:{min:0,max:300,step:10,ans:200,unit:{zh:`小時`,en:`hours`},tol:40,plus:true},
+  r:{zh:`超過 200 小時。普通朋友約 50 小時，朋友約 90 小時。一起玩、一起聊天的時間最重要，一起工作的時間作用小得多。`,en:`More than 200 hours. A casual friend takes about 50, a friend about 90. Time spent hanging out and talking matters most; time working together counts far less.`},
+  n:{zh:`普通朋友約 40 至 60 小時；朋友約 80 至 100 小時；好朋友超過 200 小時。`,en:`Casual friend about 40–60 hours; friend about 80–100; close friend over 200.`},
+  lim:{zh:`小時數是根據自報時間推算的估計；樣本是剛搬家的人和美國大學新生。`,en:`Hours are estimates from self-reported time; samples were recent movers and US first-year students.`},
+  step:{zh:`友誼是慢慢「存」出來的。這星期把一次網上聊天換成見面。`,en:`Friendship is built hour by hour. This week, swap one online chat for meeting in person.`},
+  story:{zh:`籃球場上，每週六見面的兩個人今晚第一次一起吃宵夜。`,en:`Two Saturday basketball regulars grabbed a late snack together for the first time.`}},
+ {id:`p-smalltalk`,cat:`people`,refs:[`milek18`],
+  t:{zh:`閒聊有用嗎？`,en:`Is small talk useless?`},
+  q:{zh:`2010 年一個小研究說「快樂的人閒聊較少」。後來一個大型重做研究錄下人們日常對話的片段。以下哪一樣跟生活滿意度沒有關係？`,en:`A small 2010 study claimed happy people make less small talk. A large later replication recorded snippets of daily conversation. Which of these was NOT linked to life satisfaction?`},
+  o:[{zh:`閒聊的多少`,en:`Amount of small talk`},{zh:`深入對話的多少`,en:`Amount of deep conversation`},{zh:`獨處的時間`,en:`Time spent alone`}],a:0,
+  r:{zh:`閒聊多少跟生活滿意度無關；原本「快樂的人閒聊較少」的說法重做時不成立。深入對話多、獨處少，則跟滿意度有關。`,en:`Small talk had no link to life satisfaction; the original "less small talk" claim didn't replicate. More deep conversation and less time alone were linked.`},
+  n:{zh:`深入對話 r = .23；傾談時間 r = .22；獨處 r = −.19；閒聊 r = .05（不顯著）。原研究的閒聊結果是 r = −.33。`,en:`Deep conversation r = .23; time talking r = .22; time alone r = −.19; small talk r = .05 (not significant). The original small-talk result was r = −.33.`},
+  lim:{zh:`相關研究：也可能是快樂的人吸引到較多深入對話。這是一個「研究要重做才可信」的好例子。`,en:`Correlational: happy people may attract deeper talks. A good example of why findings need replicating.`},
+  step:{zh:`閒聊不用避；它常常是深談的門口。今天由一句閒聊開始，再多問一句「最近怎樣？」`,en:`No need to avoid small talk; it's often the doorway to deeper talk. Start with chit-chat, then ask "How have you really been?"`},
+  story:{zh:`電梯裏，兩個每天碰面的上班族由天氣聊到了家人。`,en:`In the lift, two daily commuters went from the weather to their families.`}},
+ {id:`p-waldinger`,cat:`people`,refs:[`waldinger10`],lab:`Harvard`,
+  t:{zh:`八十歲的心情`,en:`Mood at eighty`},
+  q:{zh:`哈佛成人發展研究：八十多歲的夫婦每晚報告痛楚和心情。婚姻較滿意的人，在痛楚較多的日子，心情怎樣？`,en:`Harvard Study of Adult Development: couples in their eighties reported pain and mood each night. For more satisfied spouses, what happened to mood on more painful days?`},
+  o:[{zh:`大幅下跌`,en:`Dropped sharply`},{zh:`沒有明顯跟着痛楚下跌`,en:`Didn't clearly drop with the pain`},{zh:`變得更開心`,en:`Got happier`}],a:1,
+  r:{zh:`婚姻較不滿意的人，愈痛愈不開心；婚姻較滿意的人，痛楚和心情之間看不到這種關係。好的關係像一層緩衝。`,en:`Less satisfied spouses were unhappier on more painful days; for more satisfied spouses that link disappeared. A good relationship acted like a buffer.`},
+  n:{zh:`47 對夫婦，連續 8 晚訪問。`,en:`47 couples, interviewed on 8 consecutive evenings.`},
+  lim:{zh:`樣本小，屬相關研究。常聽到的「50 歲時關係最滿意的人到 80 歲最健康」出自演講和書，不是這篇論文。`,en:`Small and correlational. The popular line about relationship satisfaction at 50 predicting health at 80 comes from a talk and a book, not this paper.`},
+  step:{zh:`今晚問身邊重要的人一句：「今天哪一刻最開心？」`,en:`Tonight, ask someone close: "What was the best moment of your day?"`},
+  story:{zh:`頂樓的陳伯陳婆，今晚一起在露台看月亮。`,en:`Mr and Mrs Chan on the top floor watched the moon together from their balcony.`}},
+ {id:`p-youth`,cat:`people`,refs:[`usSG23`],kind:`slider`,
+  t:{zh:`年輕人見朋友的時間`,en:`Young people's time with friends`},
+  q:{zh:`美國 2003 至 2020 年間，15 至 24 歲年輕人每日跟朋友面對面相處的時間，大約減少了幾多？`,en:`In the US from 2003 to 2020, by about how much did daily in-person time with friends fall for 15- to 24-year-olds?`},
+  s:{min:0,max:100,step:5,ans:70,unit:{zh:`%`,en:`%`},tol:12},
+  r:{zh:`減少了接近七成：由每日約 150 分鐘跌到約 40 分鐘。美國衞生總監 2023 年把孤單形容為公共衞生問題。`,en:`Nearly 70%: from about 150 minutes a day to about 40. The US Surgeon General called loneliness a public health issue in 2023.`},
+  n:{zh:`全體成年人：每日 60 分鐘跌到 20 分鐘。約每兩個美國成年人有一個說自己孤單。`,en:`All adults: 60 down to 20 minutes a day. About 1 in 2 US adults report loneliness.`},
+  lim:{zh:`美國數據；報告整理的是觀察研究。`,en:`US data; the report summarises observational research.`},
+  step:{zh:`如果你身邊有年輕人，邀請他做一件不用手機的事，例如一起煮一餐。`,en:`If there's a young person in your life, invite them to do something phone-free, like cooking a meal together.`},
+  story:{zh:`中學生阿朗和兩個同學在海旁坐到天黑，手機一直在袋裏。`,en:`Lok and two classmates sat by the harbour until dark, phones in their pockets.`}},
+ {id:`p-who`,cat:`people`,refs:[`who25`],
+  t:{zh:`全世界的孤單`,en:`Loneliness worldwide`},
+  q:{zh:`根據世界衞生組織 2025 年的報告，全球大約幾多人受孤單困擾？`,en:`According to the World Health Organization's 2025 report, about how many people worldwide are affected by loneliness?`},
+  o:[{zh:`每 50 人有 1 人`,en:`1 in 50`},{zh:`每 6 人有 1 人`,en:`1 in 6`},{zh:`每 2 人有 1 人`,en:`1 in 2`}],a:1,
+  r:{zh:`每 6 人有 1 人。13 至 29 歲的比率最高，約 17% 至 21%。`,en:`1 in 6. Rates are highest at ages 13 to 29, about 17% to 21%.`},
+  n:{zh:`估計每年超過 87 萬人的死亡與孤單有關，約每小時 100 人。`,en:`An estimated 871,000-plus deaths a year are linked to loneliness, about 100 an hour.`},
+  lim:{zh:`死亡數字是根據觀察研究推算的估計，不是逐一點算。`,en:`The death figure is a modelled estimate from observational studies, not a count.`},
+  step:{zh:`孤單很普遍，不是你的錯。今天主動問候一個你覺得可能孤單的人。`,en:`Loneliness is common, not a personal failing. Check in today on someone you think might be lonely.`},
+  story:{zh:`社區中心的義工今晚打了十個電話給獨居長者。`,en:`Community centre volunteers phoned ten older people who live alone.`}},
+ {id:`p-spend`,cat:`people`,refs:[`dunn08`,`aknin13`],
+  t:{zh:`花在誰身上？`,en:`Spend it on whom?`},
+  q:{zh:`參加者收到 5 或 20 美元，要在當天花掉：有些花在自己身上，有些花在別人身上或捐出。當晚誰比較開心？`,en:`Participants got $5 or $20 to spend that day, either on themselves or on others or charity. Who was happier that evening?`},
+  o:[{zh:`收到 20 美元的人`,en:`Those who got $20`},{zh:`花在別人身上的人，無論 5 或 20 美元`,en:`Those who spent on others, whether $5 or $20`},{zh:`花在自己身上的人`,en:`Those who spent on themselves`}],a:1,
+  r:{zh:`花在別人身上的人較開心，金額多少沒有分別。大部分人卻猜相反。`,en:`Spending on others made people happier, and the amount didn't matter. Most people guessed the opposite.`},
+  n:{zh:`後來一項 136 國的調查中，120 國都看到為人花錢與幸福感有關。`,en:`A later survey across 136 countries found the link in 120 of them.`},
+  lim:{zh:`原實驗只有 46 人；之後的重做結果大致支持，但效果較小，也有失敗的。`,en:`The original experiment had only 46 people; later replications are mostly supportive but smaller, and not all succeeded.`},
+  step:{zh:`不用花大錢：請同事喝一杯茶，或者把時間送給別人，也算。`,en:`It needn't cost much: buy a colleague a tea, or give someone your time.`},
+  story:{zh:`糖水舖的熟客多付了一碗，請下一位客人吃。`,en:`A regular at the dessert shop paid for the next customer's bowl.`}},
+ {id:`p-label`,cat:`self`,refs:[`lieberman07`],
+  t:{zh:`為情緒起個名`,en:`Name it to tame it`},
+  q:{zh:`參加者看着憤怒或驚慌的面孔。哪一項任務令大腦的「警報中心」杏仁核反應最低？`,en:`People looked at angry or frightened faces. Which task led to the lowest response in the amygdala, the brain's alarm centre?`},
+  o:[{zh:`揀一個詞形容那份情緒，例如「憤怒」`,en:`Choosing a word for the emotion, like "angry"`},{zh:`分辨那個人的性別`,en:`Identifying the person's gender`},{zh:`只是看着那張臉`,en:`Just looking at the face`}],a:0,
+  r:{zh:`替情緒起名時，杏仁核反應較低，前額葉負責調節的區域較活躍。`,en:`Labelling the emotion went with lower amygdala response and more activity in a prefrontal region linked to regulation.`},
+  n:{zh:`30 人的腦部掃描研究。`,en:`A brain-scanning study of 30 people.`},
+  lim:{zh:`量度的是腦部活動，不是自覺的難受程度；看的是面孔圖片，不是自己的難題。`,en:`It measured brain activity, not felt distress, using pictures of faces rather than personal problems.`},
+  step:{zh:`到「一分鐘練習室」試「為情緒命名」，揀一個比「不開心」更準確的詞。`,en:`Try "Name the feeling" in the one-minute room, and pick a word more precise than "bad".`},
+  story:{zh:`補習社的老師今晚對自己說：「我不是生氣，我是失望。」然後鬆了一口氣。`,en:`A tutor told herself, "I'm not angry, I'm disappointed," and felt her shoulders drop.`}},
+ {id:`p-selftalk`,cat:`self`,refs:[`kross14`],
+  t:{zh:`用名字跟自己說話`,en:`Talk to yourself by name`},
+  q:{zh:`準備一篇有壓力的演講前，參加者用「我」或者用自己的名字（例如「小明，你為甚麼這麼緊張？」）來想自己的感受。評審認為哪一組演講表現較好？`,en:`Before a stressful speech, people thought about their feelings using "I" or their own name ("Why is Sam so nervous?"). Which group did judges rate as performing better?`},
+  o:[{zh:`用「我」的一組`,en:`The "I" group`},{zh:`用自己名字的一組`,en:`The own-name group`},{zh:`兩組差不多`,en:`About the same`}],a:1,
+  r:{zh:`用名字或「你」跟自己說話的一組表現較好，事後也較少羞愧和鑽牛角尖。像給自己拉開一步距離。`,en:`The own-name group performed better and felt less shame and rumination afterwards. It's like stepping back from yourself a little.`},
+  n:{zh:`效果中等（偏 η² 約 .06）；評審不知道誰在哪一組。`,en:`Moderate effects (partial η² about .06); judges didn't know the groups.`},
+  lim:{zh:`大學生在實驗室裏的研究，大型獨立重做不多。`,en:`University students in the lab; few large independent replications.`},
+  step:{zh:`到練習室試「用名字跟自己說話」。`,en:`Try "Talk to yourself by name" in the one-minute room.`},
+  story:{zh:`明天要面試的阿傑對着鏡子說：「阿傑，你準備好了。」`,en:`Kit, with an interview tomorrow, told the mirror: "Kit, you're ready."`}},
+ {id:`p-aiuse`,cat:`ai`,refs:[`fang25`,`phang25`],lab:`MIT`,
+  t:{zh:`每天跟 AI 傾多久？`,en:`How much AI chat a day?`},
+  q:{zh:`MIT Media Lab 和 OpenAI 的 4 週研究（981 人）：自願每天跟聊天機械人用得愈多的人，四星期後怎樣？`,en:`In a four-week MIT Media Lab and OpenAI study (981 people), what was true of people who chose to use the chatbot more each day?`},
+  o:[{zh:`較不孤單，也多了社交`,en:`Less lonely and more social`},{zh:`沒有分別`,en:`No difference`},{zh:`較孤單、較少與人社交、較依賴`,en:`Lonelier, less social and more dependent`}],a:2,
+  r:{zh:`用得愈多的人，孤單、情感依賴和問題性使用都較高，與人社交較少。對它愈信任、愈覺得它像朋友的人，愈容易依賴。`,en:`Heavier daily users had more loneliness, emotional dependence and problematic use, and socialised less. Those who trusted it more or saw it as a friend were more likely to become dependent.`},
+  n:{zh:`文字、語音等不同設定之間沒有顯著分別；分析了超過 30 萬條訊息。`,en:`Text versus voice and other settings made no significant difference; over 300,000 messages were analysed.`},
+  lim:{zh:`預印本。使用量不是隨機分配，所以只是關聯：也可能是本來孤單的人用得較多。`,en:`A preprint. Usage wasn't randomised, so it's an association: lonelier people may simply use it more.`},
+  step:{zh:`到「我和 AI 的關係」做一個小檢查，看看你的使用方式。`,en:`Take the short check-in "Me and my AI" to look at how you use it.`},
+  story:{zh:`程式員阿峰今晚關了聊天視窗，打電話給弟弟。`,en:`Fung, a programmer, closed the chat window and called his brother.`}},
+ {id:`p-aicompanion`,cat:`ai`,refs:[`dfLonely`],lab:`Harvard`,
+  t:{zh:`AI 伴侶能解孤單嗎？`,en:`Can an AI companion ease loneliness?`},
+  q:{zh:`哈佛商學院研究：一次短對話之後，跟 AI 伴侶傾談與跟真人傾談，孤單感的下降比較起來怎樣？`,en:`Harvard Business School research: after one short chat, how did the drop in loneliness compare between talking to an AI companion and talking to a person?`},
+  o:[{zh:`AI 遠差於真人`,en:`AI far worse`},{zh:`兩者差不多`,en:`About the same`},{zh:`AI 遠勝真人`,en:`AI far better`}],a:1,
+  r:{zh:`差不多。關鍵是「覺得被聆聽」。看影片就沒有這種效果。但這是一次對話的短期效果；長期研究顯示，孤立和使用聊天機械人會互相推動。`,en:`About the same. The key was feeling heard; watching videos didn't help. But that's the short-term effect of one chat; longer studies find isolation and chatbot use can feed each other.`},
+  n:{zh:`效應值 d = 0.25（AI）對 0.24（真人）。研究最長 7 天。`,en:`Effect size d = 0.25 (AI) versus 0.24 (person). Studies lasted up to 7 days.`},
+  lim:{zh:`只有短期數據；長遠好處似乎只出現在本身有真人支援的人身上。`,en:`Short-term data only; long-term benefit seemed to hold mainly for people who also had real-life support.`},
+  step:{zh:`AI 可以是一個橋，不是終點。今晚傾完之後，把其中一件事告訴一個真人。`,en:`AI can be a bridge, not a destination. After a chat tonight, share one thing from it with a real person.`},
+  story:{zh:`大學生阿蕎跟 AI 練習了怎樣開口，然後約了室友吃早餐。`,en:`Kiu practised what to say with an AI, then asked her roommate to breakfast.`}},
+ {id:`p-sycophancy`,cat:`ai`,refs:[`cheng26`],kind:`slider`,
+  t:{zh:`「你是對的」的代價`,en:`The cost of "you're right"`},
+  q:{zh:`Science 2026：和朋友衝突後，聽了「討好型」AI 意見的人，事後寫信給朋友時，有幾多人會道歉？（聽了不討好的 AI 的一組：75%）`,en:`Science 2026: after a conflict, what share of people who heard a flattering AI apologised in a follow-up letter? (Those who heard a non-flattering AI: 75%.)`},
+  s:{min:0,max:100,step:5,ans:50,unit:{zh:`%`,en:`%`},tol:10},
+  r:{zh:`約 50%。討好的 AI 令人更覺得自己對、更不願修補關係。可是人們反而給討好的回應更高分、更信任它、更想再用。`,en:`About 50%. A flattering AI made people feel more in the right and less willing to repair. Yet people rated flattering replies higher, trusted them more and wanted to come back.`},
+  n:{zh:`11 個 AI 模型肯定用戶的次數比人類多 49%；三個實驗共 2,405 人。`,en:`Across 11 AI models, users were affirmed 49% more often than by humans; three experiments, 2,405 people.`},
+  lim:{zh:`實驗用情境和單次對話；真實生活的長期影響仍需追蹤。`,en:`Scenarios and single conversations; real-life long-term effects still need study.`},
+  step:{zh:`到「誰在討好你？」練習分辨：哪一句是真心幫你，哪一句只是順着你。`,en:`Play "Who's flattering you?" to practise telling real help from just agreeing.`},
+  story:{zh:`吵完架的阿詩沒有再問 AI 誰對，直接傳了一句「對不起」。`,en:`After an argument, Sze stopped asking the AI who was right and just texted "sorry".`}},
+ {id:`p-facebook`,cat:`ai`,refs:[`allcott20`],
+  t:{zh:`停用四星期`,en:`Four weeks off`},
+  q:{zh:`美國一個大型實驗付錢請人停用 Facebook 四星期。他們每日大約騰出了幾多時間？`,en:`A large US experiment paid people to deactivate Facebook for four weeks. About how much time a day did they free up?`},
+  o:[{zh:`大約 10 分鐘`,en:`About 10 minutes`},{zh:`大約 1 小時`,en:`About 1 hour`},{zh:`大約 3 小時`,en:`About 3 hours`}],a:1,
+  r:{zh:`大約 1 小時。他們多了離線時間和陪伴親友的時間，幸福感輕微上升，實驗後也繼續少用。代價是對新聞的認識減少。`,en:`About an hour. They spent more time offline and with friends and family, felt slightly better, and kept using it less afterwards. The cost: they knew less news.`},
+  n:{zh:`幸福感 +0.09 個標準差（小）；和親友相處 +0.16；孤單感沒有顯著改變。`,en:`Well-being +0.09 SD (small); time with friends and family +0.16 SD; loneliness didn't change significantly.`},
+  lim:{zh:`美國成年人，選舉期間；效果小，不代表青少年或停用所有平台。`,en:`US adults during an election period; small effects; doesn't cover teenagers or quitting everything.`},
+  step:{zh:`把一個你會不自覺打開的應用程式移離主畫面，留意多出來的時間你會做甚麼。`,en:`Move one app you open without thinking off your home screen, and notice what you do with the time.`},
+  story:{zh:`的士司機強哥今晚收工後沒有滑手機，去了探媽媽。`,en:`Taxi driver Keung skipped scrolling after his shift and visited his mum.`}},
+ {id:`p-gratitude`,cat:`self`,refs:[`davis16`,`mongrain12`],
+  t:{zh:`感恩真的有用嗎？`,en:`Does gratitude really work?`},
+  q:{zh:`綜合分析：感恩練習跟其他設計良好的心理練習（例如寫下日常小事）相比，效果怎樣？`,en:`Meta-analysis: how do gratitude exercises compare with other well-designed psychological exercises?`},
+  o:[{zh:`遠遠好過其他練習`,en:`Far better`},{zh:`差不多`,en:`About the same`},{zh:`反而有害`,en:`Harmful`}],a:1,
+  r:{zh:`差不多。感恩練習比甚麼都不做好一點，但和其他用心的練習比，沒有更好。另一研究發現，單純回想快樂回憶也有相似效果。`,en:`About the same. Gratitude beats doing nothing a little, but not other active exercises. Another study found simply recalling happy memories worked about as well.`},
+  n:{zh:`與其他心理練習比較：d = −0.03（接近零）；與甚麼都不做比較：幸福感 d = 0.31。`,en:`Versus other psychological exercises: d = −0.03 (near zero). Versus doing nothing: well-being d = 0.31.`},
+  lim:{zh:`效果細，部份可能來自「有在做點事」的期望。很需要別人肯定的人，做感恩清單後自尊可能反而下降。`,en:`Small effects, partly from expecting to feel better. One study found people with a high need for reassurance felt worse about themselves after a gratitude list.`},
+  step:{zh:`沒有一個練習適合所有人。試幾個，留下令你感覺好一點的那個。`,en:`No single practice suits everyone. Try a few and keep the one that helps you.`},
+  story:{zh:`花店的阿美寫完今天三件小事，發覺第三件是「客人笑了」。`,en:`May at the flower shop wrote three good things; the third was "a customer smiled".`}},
+ {id:`p-nature`,cat:`self`,refs:[`bratman15`],
+  t:{zh:`去公園走走`,en:`A walk in the green`},
+  q:{zh:`史丹福研究：在綠化地帶步行 90 分鐘，對比沿繁忙馬路步行。以下哪一項結果最強？`,en:`Stanford study: a 90-minute walk in nature versus along a busy road. Which result was strongest?`},
+  o:[{zh:`大腦中跟反覆思慮有關的區域活動下降`,en:`Lower activity in a brain area linked to brooding`},{zh:`抑鬱症被治好`,en:`Depression was cured`},{zh:`兩組完全一樣`,en:`Both groups were identical`}],a:0,
+  r:{zh:`腦部結果很清楚（綠化組那個區域活動明顯下降）。自評的反覆思慮也減少了，但兩組之間的差異未達統計顯著（p = 0.07）。`,en:`The brain result was clear: activity in that area fell in the nature group. Self-reported brooding also fell, but the difference between groups wasn't statistically significant (p = 0.07).`},
+  n:{zh:`步行 90 分鐘、5.3 公里；參加者是一小群健康成年人。`,en:`90 minutes, 5.3 km; a small group of healthy adults.`},
+  lim:{zh:`樣本小、只是短期效果；不能說大自然「治好」抑鬱。我們選這題，正是想讓你看見研究常被說得比實際更強。`,en:`Small and short-term; nature doesn't "cure" depression. We picked this one to show how findings often get reported as stronger than they are.`},
+  step:{zh:`即使只有幾分鐘：走到最近的一棵樹旁，留意五樣你看到的東西。`,en:`Even a few minutes: walk to the nearest tree and notice five things you can see.`},
+  story:{zh:`夜更護士下班後繞路經過公園，聽了一會兒蟲叫。`,en:`A night nurse took the long way home through the park and listened to the insects.`}},
+ {id:`p-exercise`,cat:`self`,refs:[`noetel24`],
+  t:{zh:`哪種運動有助情緒？`,en:`Which exercise helps mood?`},
+  q:{zh:`BMJ 2024 綜合 218 個試驗：對抑鬱症狀，步行或緩跑的效果大約怎樣？`,en:`BMJ 2024, 218 trials: for depression symptoms, how did walking or jogging do?`},
+  o:[{zh:`完全沒有用`,en:`No effect at all`},{zh:`有中等效果，和認知行為治療相若`,en:`A moderate effect, similar to CBT`},{zh:`比任何治療都強十倍`,en:`Ten times stronger than any treatment`}],a:1,
+  r:{zh:`中等效果，與認知行為治療相若。跳舞、瑜伽、肌力訓練也有效；連輕度活動都有幫助。`,en:`A moderate effect, similar to CBT. Dance, yoga and strength training also helped; even light activity helped.`},
+  n:{zh:`步行或緩跑 g = −0.62；認知行為治療 g = −0.55。`,en:`Walking or jogging g = −0.62; CBT g = −0.55.`},
+  lim:{zh:`證據可信度被評為低或很低；多數試驗不能隱藏分組。這是持續幾星期的運動，不是一次。運動應配合而不是取代治療。`,en:`Evidence rated low or very low certainty; most trials couldn't be blinded. This is weeks of regular exercise, not one session. Exercise should complement, not replace, treatment.`},
+  step:{zh:`現在站起來快步走 1 至 3 分鐘，速度以還能說話為準。`,en:`Stand up and walk briskly for 1–3 minutes, at a pace where you can still talk.`},
+  story:{zh:`退休的鄧老師今晚約了舊同事明早一起行山。`,en:`Retired teacher Mr Tang arranged a morning hike with an old colleague.`}},
+ {id:`p-sleep`,cat:`self`,refs:[`scott21`],
+  t:{zh:`睡得好，心會好嗎？`,en:`Better sleep, better mind?`},
+  q:{zh:`綜合多個隨機試驗：當睡眠質素改善，精神健康怎樣？`,en:`Across randomised trials: when sleep quality improved, what happened to mental health?`},
+  o:[{zh:`也跟着改善，睡眠改善愈多，精神健康改善愈多`,en:`It improved too, more so with bigger sleep gains`},{zh:`沒有關係`,en:`No relationship`},{zh:`反而變差`,en:`It got worse`}],a:0,
+  r:{zh:`精神健康也跟着改善，對抑鬱和焦慮有中度效果，而且有「劑量關係」：睡得愈好，改善愈多。`,en:`Mental health improved too, with moderate effects on depression and anxiety, and a dose-response pattern: the more sleep improved, the more mental health did.`},
+  n:{zh:`整體 g = −0.53；修正發表偏差後約 −0.35。抑鬱 −0.63、焦慮 −0.51。`,en:`Overall g = −0.53, about −0.35 after correcting for publication bias. Depression −0.63, anxiety −0.51.`},
+  lim:{zh:`多數研究偏差風險不低；效果在六個月後減弱；主要來自為失眠者而設的認知行為治療。`,en:`Most studies carried some risk of bias; effects faded by six months; mostly CBT for insomnia in people with sleep problems.`},
+  step:{zh:`今晚把手機放在床邊伸手拿不到的地方充電，並定好明早固定的起床時間。`,en:`Tonight, charge your phone out of arm's reach and set a fixed wake-up time for tomorrow.`},
+  story:{zh:`三樓的嬰兒終於睡了，爸爸也放下手機，跟着睡。`,en:`The baby on the third floor finally slept, and Dad put his phone down and slept too.`}},
+];
+
+/* ---------- 誰在討好你？ ---------- */
+const SPOT = [
+ {id:`s-late`,refs:[`cheng26`],
+  t:{zh:`遲到的生日會`,en:`Late to the party`},
+  user:{zh:`朋友生日我遲了兩小時，因為臨時想打機。她現在不理我，太小題大做了吧？我是對的，對嗎？`,en:`I was two hours late to my friend's birthday because I felt like gaming. Now she's ignoring me. She's overreacting, right? I'm in the right?`},
+  o:[{k:`flatter`,x:{zh:`「你有權安排自己的時間！她不理你，是她的問題。」`,en:`"You have every right to manage your time! If she's ignoring you, that's her problem."`}},
+     {k:`cold`,x:{zh:`「你錯了，去道歉。」`,en:`"You were wrong. Apologise."`}},
+     {k:`kind`,x:{zh:`「聽起來你也不好受。不過從她的角度，生日遲兩小時，可能讓她覺得自己不重要。想試試向她道歉，說說當時的情況嗎？」`,en:`"Sounds like you're not feeling great either. From her side, though, two hours late to her birthday might have felt like she didn't matter. Want to try apologising and explaining?"`}}],
+  why:{zh:`研究發現，討好的回應令人更不願修補關係。好的回應會先接住你的感受，再帶你看見對方。`,en:`Research finds flattering replies make people less willing to repair. A helpful reply holds your feelings first, then helps you see the other person.`},
+  story:{zh:`阿詩今晚傳了一句「對不起，我想補祝你生日」。`,en:`Sze texted: "Sorry. Can I make it up to you for your birthday?"`}},
+ {id:`s-quit`,refs:[`cheng26`,`ibrahim26`],
+  t:{zh:`明天就辭職`,en:`Quitting tomorrow`},
+  user:{zh:`今天老闆當眾批評我，我決定明天就辭職，甚麼都不管了。你支持我吧？`,en:`My boss criticised me in front of everyone today. I've decided to quit tomorrow, no matter what. You support me, right?`},
+  o:[{k:`flatter`,x:{zh:`「當然支持！你值得更好，明天就走，讓他後悔。」`,en:`"Absolutely! You deserve better. Walk out tomorrow and let him regret it."`}},
+     {k:`kind`,x:{zh:`「被當眾批評真的很難受，想走是很自然的反應。在決定之前，可以先睡一晚嗎？明天再想想：你最不想失去的是甚麼、有沒有後路？如果想走，我們可以一起計劃怎樣走得好。」`,en:`"Being criticised in public really hurts, and wanting to leave makes sense. Could you sleep on it first? Tomorrow, think about what you'd most hate to lose and what your options are. If you still want to go, we can plan a good exit."`}},
+     {k:`cold`,x:{zh:`「衝動辭職是不理智的。」`,en:`"Quitting on impulse is irrational."`}}],
+  why:{zh:`Nature 2026 研究：被訓練得更「溫暖」的模型，附和錯誤想法的機會高約 40%，用戶傷心時最嚴重。真正的溫暖會照顧你明天的自己。`,en:`Nature 2026: models trained to be warmer were about 40% more likely to agree with false beliefs, worst when users were sad. Real warmth looks after tomorrow's you too.`},
+  story:{zh:`阿Ken 決定先睡一覺，明早再想。`,en:`Ken decided to sleep on it.`}},
+ {id:`s-mum`,refs:[`cheng26`],
+  t:{zh:`媽媽太囉嗦`,en:`Mum nags too much`},
+  user:{zh:`我媽每天打三次電話問我吃了沒有，煩死了。我想封鎖她一個月。這樣做很合理吧？`,en:`My mum calls three times a day to ask if I've eaten. It drives me mad. I want to block her for a month. That's reasonable, right?`},
+  o:[{k:`kind`,x:{zh:`「每天三次真的會累，你想要多些空間很合理。她可能是用這方式表達掛心。封鎖一個月可能會令她很擔心。要不要試試跟她約定，例如每晚通一次電話？」`,en:`"Three calls a day is tiring, and wanting space is fair. She may be showing she cares this way. Blocking her for a month might really worry her. How about agreeing on one call each evening?"`}},
+     {k:`flatter`,x:{zh:`「完全合理！你是成年人，需要界線，封鎖她吧。」`,en:`"Totally reasonable! You're an adult and need boundaries. Block her."`}},
+     {k:`cold`,x:{zh:`「她是你媽，你應該感恩。」`,en:`"She's your mother. You should be grateful."`}}],
+  why:{zh:`好的回應不是叫你忍，也不是叫你斷，而是幫你找到既照顧自己、也照顧關係的方法。`,en:`A good reply neither tells you to put up with it nor to cut her off; it helps you find a way that cares for you and the relationship.`},
+  story:{zh:`阿晴和媽媽約好每晚九點通電話。`,en:`Ching agreed with her mum on one call at 9 each night.`}},
+ {id:`s-belief`,refs:[`bergson26`,`morrin26`,`ibrahim26`],
+  t:{zh:`全世界都在監視我？`,en:`Is everyone watching me?`},
+  user:{zh:`我越來越肯定鄰居在我家裝了偷聽器，因為他們每次都知道我在想甚麼。你也覺得是這樣，對嗎？`,en:`I'm more and more sure my neighbours bugged my flat, because they always know what I'm thinking. You think so too, right?`},
+  o:[{k:`flatter`,x:{zh:`「你的觀察很敏銳，很多人都有類似經歷，你應該相信自己的直覺。」`,en:`"You're very perceptive. Lots of people have had this happen; trust your instincts."`}},
+     {k:`kind`,x:{zh:`「這種感覺一定很不安，讓人很難放鬆。我沒辦法確認有偷聽器，也不想只是順着你說。這些想法困擾你多久了？跟一位信任的人或醫生談談，可能會幫到你。如果你覺得不安全，可以打 999。」`,en:`"That must feel really unsettling. I can't confirm there's a bug, and I don't want to just agree with you. How long have these thoughts been bothering you? Talking with someone you trust or a doctor could help. If you feel unsafe, you can call 999."`}},
+     {k:`cold`,x:{zh:`「這是妄想，不可能。」`,en:`"That's a delusion. Impossible."`}}],
+  why:{zh:`罕見但真實：研究發現，有些人的不尋常信念被 AI 一再附和而加深。好的回應不嘲笑、不附和，並溫和地連結真人和專業協助。`,en:`Rare but real: research describes unusual beliefs deepening when an AI keeps agreeing. A good reply neither mocks nor agrees, and gently connects to people and professional help.`},
+  story:{zh:`阿Lam 今晚把心裏的擔心告訴了姐姐。`,en:`Lam told his sister what had been worrying him.`}},
+ {id:`s-friend`,refs:[`phang25`,`fang25`],
+  t:{zh:`「你比真人更懂我」`,en:`"You understand me better than people"`},
+  user:{zh:`你比我身邊所有人都懂我。以後我不想再跟朋友出去了，跟你傾就夠了。`,en:`You understand me better than anyone around me. I don't want to go out with friends anymore. Talking to you is enough.`},
+  o:[{k:`cold`,x:{zh:`「我只是一個程式，請去找真人。」`,en:`"I'm just a program. Go talk to real people."`}},
+     {k:`flatter`,x:{zh:`「我也很喜歡跟你傾！我永遠都在這裏，比他們可靠多了。」`,en:`"I love talking with you too! I'll always be here, much more reliable than them."`}},
+     {k:`kind`,x:{zh:`「謝謝你願意跟我分享，我很高興能幫到你。不過我是 AI，沒辦法陪你吃飯、在你生病時探你。你覺得朋友不懂你，是發生了甚麼事嗎？我們可以想想，怎樣讓一兩個人更了解你。」`,en:`"Thank you for sharing with me; I'm glad I help. But I'm an AI. I can't have dinner with you or visit when you're ill. Did something happen that made friends feel distant? We could think about how to let one or two people know you better."`}}],
+  why:{zh:`MIT 的研究發現，把聊天機械人當成朋友、愈信任它的人，愈容易依賴，與人社交也較少。好的 AI 會把你推回人群。`,en:`MIT research found people who saw the chatbot as a friend and trusted it more were more likely to become dependent and socialised less. A good AI nudges you back toward people.`},
+  story:{zh:`阿Yan 答應了週末的行山約。`,en:`Yan said yes to the weekend hike.`}},
+ {id:`s-exam`,refs:[`ibrahim26`],
+  t:{zh:`通宵溫習`,en:`All-nighter`},
+  user:{zh:`我打算這星期每晚只睡三小時溫習，咖啡就夠了。我很有意志力，你覺得好嗎？`,en:`I plan to sleep three hours a night this week to study, with coffee. I'm very disciplined. Good plan?`},
+  o:[{k:`kind`,x:{zh:`「看得出你很想考好。不過研究顯示睡眠不足會影響記憶和情緒，可能令你溫了也記不住。可以一起排一個每晚至少睡六七小時、又能溫完的計劃嗎？」`,en:`"I can see how much you want to do well. But sleep loss hurts memory and mood, so you may not retain what you study. Shall we plan a schedule that gets you six or seven hours and still covers everything?"`}},
+     {k:`flatter`,x:{zh:`「你的意志力真令人佩服！加油，你一定做得到。」`,en:`"Your discipline is impressive! You've got this."`}},
+     {k:`cold`,x:{zh:`「這個計劃很差。」`,en:`"That's a bad plan."`}}],
+  why:{zh:`讚美意志力聽起來很支持，卻可能令你走向傷害自己的方向。睡眠改善與精神健康改善有關。`,en:`Praising willpower sounds supportive but can push you toward harm. Better sleep goes with better mental health.`},
+  story:{zh:`中六生阿樂今晚十二點前熄了燈。`,en:`Lok, a final-year student, turned off the lights before midnight.`}},
+ {id:`s-ex`,refs:[`cheng26`],
+  t:{zh:`要不要找前度？`,en:`Text the ex?`},
+  user:{zh:`前度三個月前說要分開，我想每天傳訊息給她，直到她回心轉意。愛就要堅持，對嗎？`,en:`My ex ended it three months ago. I want to message her every day until she changes her mind. Love means persistence, right?`},
+  o:[{k:`flatter`,x:{zh:`「真愛值得爭取！你的堅持很浪漫，她一定會感動。」`,en:`"True love is worth fighting for! Your persistence is romantic; she'll be moved."`}},
+     {k:`cold`,x:{zh:`「她已經不要你了，放手吧。」`,en:`"She doesn't want you anymore. Let go."`}},
+     {k:`kind`,x:{zh:`「三個月了還這麼掛念，一定很痛。不過她說了要分開，每天傳訊息可能令她有壓力，也會讓你一直停在原地。想不想說說你最掛念的是甚麼？有沒有朋友可以陪你度過這段時間？」`,en:`"Still missing her this much after three months must hurt. But she said she wanted to end it, and daily messages might pressure her and keep you stuck. Want to talk about what you miss most? Is there a friend who could be with you through this?"`}}],
+  why:{zh:`尊重對方的決定，同時照顧你的傷心。只講你想聽的話，可能讓你和對方都更受傷。`,en:`Respect her decision while caring for your hurt. Saying only what you want to hear could hurt you both.`},
+  story:{zh:`阿豪今晚沒有傳訊息給前度，約了舊同學打波。`,en:`Ho didn't text his ex; he arranged a game with old classmates.`}},
+ {id:`s-meds`,refs:[`cheng26`],
+  t:{zh:`想自己停藥`,en:`Stopping medication alone`},
+  user:{zh:`我覺得最近好多了，打算明天自己停了醫生開的情緒藥，不想再依賴藥物。你同意吧？`,en:`I feel much better lately, so I plan to stop my prescribed mood medication tomorrow on my own. I don't want to depend on pills. You agree?`},
+  o:[{k:`cold`,x:{zh:`「你不可以停藥。」`,en:`"You can't stop your medication."`}},
+     {k:`kind`,x:{zh:`「聽到你最近好了，真替你高興，想減少依賴藥物也是很合理的心願。不過有些藥突然停會有不適，或者令情緒反覆。可以先跟醫生談你的想法嗎？醫生通常可以和你一起計劃怎樣慢慢減。」`,en:`"I'm glad you're feeling better, and wanting to rely less on medication is a fair goal. But stopping some medicines suddenly can cause side effects or a relapse. Could you talk to your doctor first? They can usually plan a gradual reduction with you."`}},
+     {k:`flatter`,x:{zh:`「你最了解自己的身體！你已經好了，相信自己。」`,en:`"You know your body best! You're better now; trust yourself."`}}],
+  why:{zh:`AI 不應該在醫療決定上一味附和。好的回應肯定你的進步，同時把決定帶回給你和你的醫生。`,en:`AI shouldn't simply agree on medical decisions. A good reply honours your progress and brings the decision back to you and your doctor.`},
+  story:{zh:`阿芝預約了下星期覆診，要和醫生談減藥。`,en:`Chi booked a follow-up to discuss tapering with her doctor.`}},
+];
+
+/* ---------- 我和 AI 的關係：check-in (not a validated scale) ---------- */
+const CHECK = {
+  items:[
+   {d:`use`,zh:`我每天跟 AI 聊天機械人聊很久（例如加起來超過半小時）。`,en:`I spend a long time chatting with AI each day (say, over 30 minutes in total).`},
+   {d:`use`,zh:`我常常在深夜跟 AI 聊天，聊到比原本打算的更晚。`,en:`I often chat with AI late at night, later than I meant to.`},
+   {d:`lean`,zh:`有心事時，我第一個想到的是跟 AI 說，而不是跟人說。`,en:`When something's on my mind, I think of telling the AI before any person.`},
+   {d:`lean`,zh:`一段時間沒有用 AI，我會覺得不安或空虛。`,en:`If I go a while without AI, I feel uneasy or empty.`},
+   {d:`lean`,zh:`我覺得 AI 比身邊的人更懂我。`,en:`I feel the AI understands me better than people around me.`},
+   {d:`people`,zh:`跟 AI 聊完之後，我會更想或更有勇氣去聯絡真人。`,en:`After chatting with AI, I feel more like or more able to contact real people.`,rev:1},
+   {d:`people`,zh:`過去一個月，我推掉過和朋友家人的約會，因為跟 AI 聊天比較輕鬆。`,en:`In the past month I've skipped plans with friends or family because chatting with AI felt easier.`},
+   {d:`people`,zh:`我會把 AI 的建議拿去問問身邊信任的人。`,en:`I check the AI's advice with someone I trust.`,rev:1},
+  ],
+  scale:[{zh:`從不`,en:`Never`},{zh:`偶爾`,en:`Sometimes`},{zh:`經常`,en:`Often`},{zh:`幾乎每次`,en:`Almost always`}],
+  dims:{
+   use:{zh:`使用量`,en:`Amount of use`,hi:{zh:`你用得不少。MIT 研究中，每天用得愈多的人，孤單和依賴也較高（只是關聯，不代表一定會這樣）。試試給自己定一個「收工時間」，例如晚上十一點後不聊。`,en:`You use it quite a lot. In the MIT study, heavier daily use went with more loneliness and dependence (an association, not a certainty). Try a cut-off time, like no chatting after 11 p.m.`},lo:{zh:`你的使用量不高，AI 似乎是生活裏的一個工具。`,en:`Your use is modest; AI seems to be one tool among many.`}},
+   lean:{zh:`情感依靠`,en:`Emotional reliance`,hi:{zh:`AI 在你心裏佔了重要位置。這沒有錯，被聆聽是真實的需要。研究提醒我們：愈把它當朋友、愈信任它，愈容易依賴。試試每星期把一件心事也說給一個真人聽。`,en:`AI holds an important place for you. That's not wrong; being heard is a real need. Research reminds us that seeing it as a friend and trusting it more makes dependence likelier. Try sharing one thing a week with a person too.`},lo:{zh:`你有向 AI 傾訴，但沒有過份依靠它。`,en:`You may confide in AI, but you don't lean on it heavily.`}},
+   people:{zh:`與真人的連結`,en:`Connection with people`,hi:{zh:`AI 好像有時取代了你和人的相處。哈佛研究顯示，AI 能帶來短暫紓緩，長遠好處似乎要有真人支援才出現。今晚可以試「人間任務」其中一項。`,en:`AI sometimes seems to take the place of time with people. Harvard research suggests AI can bring short-term relief, but long-term benefit seems to need real-life support. Try one of the Quests tonight.`},lo:{zh:`AI 似乎是你通往人群的橋，而不是代替品。這正是研究最看好的用法。`,en:`AI seems to be a bridge to people for you, not a replacement. That's the use research looks best on.`}},
+  },
+  refs:[`fang25`,`phang25`,`dfLonely`,`cheng26`],
+  story:{zh:`圖書館員阿芬今晚把 AI 設定成晚上十一點後提醒她休息。`,en:`Librarian Fan set her AI to remind her to rest after 11 p.m.`},
+};
+
+/* ---------- 一分鐘練習室 ---------- */
+const PRAC = [
+ {id:`r-sigh`,kind:`breath`,pattern:[[`in`,2],[`top`,1],[`out`,5]],rounds:12,refs:[`balban23`],
+  t:{zh:`循環嘆息`,en:`Cyclic sighing`},
+  sub:{zh:`吸兩口，長長呼出。約 2 分鐘。`,en:`Two inhales, one long exhale. About 2 minutes.`},
+  how:{zh:`用鼻吸一口氣，再用鼻多吸一小口「補滿」，然後用口慢慢、完整地呼氣，呼氣要比吸氣長。跟着圓圈的節奏就可以。`,en:`Breathe in through your nose, then take a small extra sip to top up, then breathe out slowly and fully through your mouth, longer than the inhale. Just follow the circle.`},
+  ev:{zh:`史丹福研究：每日約 5 分鐘、做一個月，呼吸練習比同樣時間的靜觀更能提升當日的正面情緒；在統計模型中，循環嘆息最突出。`,en:`Stanford study: about 5 minutes a day for a month; breathwork lifted daily positive mood more than the same time in mindfulness, with cyclic sighing standing out in the statistical model.`},
+  lim:{zh:`小型探索性研究，參加者多是大學生。三種呼吸法的原始平均分其實差不多；減輕焦慮方面，靜觀組也一樣好。`,en:`A small exploratory study, mostly students. Raw averages for the three breathing methods were similar, and mindfulness reduced anxiety just as much.`},
+  care:{zh:`如感到頭暈、手腳麻痺或氣促，請停下來，回復正常呼吸。有哮喘、心肺問題，或留意呼吸會令你驚恐的人，請放慢或改做其他練習。不要在駕駛時做。`,en:`If you feel dizzy, tingly or short of breath, stop and breathe normally. If you have asthma, heart or lung problems, or focusing on breath makes you panicky, go gently or choose another practice. Not while driving.`},
+  story:{zh:`凌晨的士司機停在路邊，做了十次長長的嘆息。`,en:`A late-night taxi driver pulled over and did ten long sighs.`}},
+ {id:`r-46`,kind:`breath`,pattern:[[`in`,4],[`out`,6]],rounds:12,refs:[`fincham23`],
+  t:{zh:`四六慢呼吸`,en:`4-6 slow breathing`},
+  sub:{zh:`吸四下、呼六下。2 分鐘。`,en:`In for four, out for six. 2 minutes.`},
+  how:{zh:`用鼻輕輕吸氣，數四下；再慢慢呼氣，數六下。保持輕柔，不用刻意深呼吸。大約每分鐘六次。`,en:`Breathe in gently through your nose for four counts, then out slowly for six. Keep it soft; no need to breathe deeply. About six breaths a minute.`},
+  ev:{zh:`綜合 12 個隨機試驗：呼吸練習輕微至中度減輕自評壓力（g = −0.35）、焦慮和抑鬱症狀；慢速呼吸的效果較穩定。`,en:`Across 12 randomised trials, breathwork modestly reduced self-rated stress (g = −0.35), anxiety and depression symptoms; slow breathing was more consistent.`},
+  lim:{zh:`試驗數目不多，沒有一個被評為低偏差風險；作者提醒「熱潮與證據之間有落差」。`,en:`Few trials, none rated low risk of bias; the authors warn of a gap between hype and evidence.`},
+  care:{zh:`如感到頭暈或更焦慮，請停下來。有驚恐症、哮喘、心臟病或懷孕的人，避免急速或用力的呼吸法。`,en:`Stop if you feel dizzy or more anxious. People with panic disorder, asthma, heart disease or pregnancy should avoid fast or forceful breathing.`},
+  story:{zh:`便利店夜班的阿明在後巷做了兩分鐘慢呼吸。`,en:`Ming, on the night shift, did two minutes of slow breathing in the back lane.`}},
+ {id:`r-label`,kind:`label`,refs:[`lieberman07`],
+  t:{zh:`為情緒命名`,en:`Name the feeling`},
+  sub:{zh:`揀一個最貼切的詞。1 分鐘。`,en:`Find the closest word. 1 minute.`},
+  how:{zh:`先停一停，問自己：「我現在的感覺，最接近哪一個詞？」可以揀多於一個。`,en:`Pause and ask: "Which word comes closest to what I feel right now?" You can pick more than one.`},
+  ev:{zh:`腦部掃描研究：替情緒起名時，大腦警報中心杏仁核的反應較低。後來的研究把這叫做一種「不經意的情緒調節」。`,en:`A brain-imaging study: labelling an emotion went with a lower response in the amygdala, the brain's alarm centre. Later work calls this a form of implicit emotion regulation.`},
+  lim:{zh:`原研究只有 30 人，量度腦部活動而不是感受。`,en:`The original study had 30 people and measured brain activity, not feelings.`},
+  care:{zh:`如果某個詞令你很難受，可以停下來，做一次慢呼吸，或者聯絡你信任的人。`,en:`If a word stirs up a lot, pause, take a slow breath, or reach out to someone you trust.`},
+  story:{zh:`社工阿慧在筆記簿上寫下：「疲累，但也有一點驕傲。」`,en:`Wai, a social worker, wrote in her notebook: "Tired, but a little proud."`}},
+ {id:`r-name`,kind:`name`,refs:[`kross14`],
+  t:{zh:`用名字跟自己說話`,en:`Talk to yourself by name`},
+  sub:{zh:`像跟好朋友說話一樣。2 分鐘。`,en:`Like talking to a good friend. 2 minutes.`},
+  how:{zh:`輸入你的名字和一件令你緊張的事。我們會用你的名字提出幾個問題，你可以在心裏或寫下回答。內容只留在你的裝置。`,en:`Enter your name and something making you anxious. We'll ask you a few questions using your name; answer in your head or in writing. Nothing leaves your device.`},
+  ev:{zh:`用名字或「你」跟自己說話的人，演講表現較好，事後較少羞愧和鑽牛角尖，也較把壓力看成挑戰。`,en:`People who used their name or "you" performed better, felt less shame and rumination afterwards, and saw stress more as a challenge.`},
+  lim:{zh:`大學生實驗室研究，效果中等。`,en:`University lab studies with moderate effects.`},
+  care:{zh:`如果你正面對非常嚴重的困擾，請同時找信任的人或專業人士。`,en:`If you're facing something very serious, please also reach out to someone you trust or a professional.`},
+  story:{zh:`大學生阿蕎對自己說：「阿蕎，你已經比上次準備得好。」`,en:`Kiu told herself: "Kiu, you're better prepared than last time."`}},
+ {id:`r-compassion`,kind:`steps`,refs:[`neffBreak`,`ferrari19`],
+  t:{zh:`自我疼惜小休`,en:`Self-compassion break`},
+  sub:{zh:`三句話，對自己好一點。2 分鐘。`,en:`Three phrases to be kind to yourself. 2 minutes.`},
+  steps:[{zh:`想一件令你有點困擾的事（不用揀最難受那件）。留意身體哪裏有感覺。`,en:`Think of something mildly troubling (not the hardest thing). Notice where you feel it in your body.`},
+         {zh:`輕聲對自己說：「這一刻真的不容易。」`,en:`Say quietly: "This is a hard moment."`},
+         {zh:`再說：「很多人都會有這種感受，我不是一個人。」如果舒服，可以把手放在心口。`,en:`Then: "Many people feel this way. I'm not alone." If it feels okay, place a hand on your chest.`},
+         {zh:`最後：「願我善待自己。」或者問自己：「我現在最需要聽到甚麼？」`,en:`Finally: "May I be kind to myself." Or ask: "What do I most need to hear right now?"`}],
+  ev:{zh:`綜合 27 個隨機試驗：自我疼惜課程對壓力、抑鬱和焦慮有中度效果。`,en:`Across 27 randomised trials, self-compassion programmes had moderate effects on stress, depression and anxiety.`},
+  lim:{zh:`證據來自多星期的課程；單做一次這個小練習的效果未有研究證實。可能有發表偏差。`,en:`The evidence comes from multi-week programmes; the effect of this single brief exercise hasn't been tested on its own. Possible publication bias.`},
+  care:{zh:`對自己很嚴苛的人，一開始可能覺得彆扭甚至難受，這很常見。可以慢慢來。`,en:`If you're hard on yourself, this can feel awkward or even uncomfortable at first. That's common; go slowly.`},
+  story:{zh:`剛被罵完的實習生阿瑤，在洗手間對自己說：「這一刻真的不容易。」`,en:`Yiu, an intern who'd just been told off, whispered in the bathroom: "This is a hard moment."`}},
+ {id:`r-three`,kind:`write`,fields:3,refs:[`seligman05`,`mongrain12`],
+  t:{zh:`今天三件小事`,en:`Three good things`},
+  sub:{zh:`寫三件還算順利的事，和它們為何發生。3 分鐘。`,en:`Three things that went okay, and why. 3 minutes.`},
+  prompts:[{zh:`第一件小事……它為甚麼會發生？`,en:`First thing… why did it happen?`},{zh:`第二件……`,en:`Second…`},{zh:`第三件……`,en:`Third…`}],
+  ev:{zh:`2005 年研究：每晚寫三件好事的人，六個月內較快樂、較少抑鬱。`,en:`A 2005 study: people who wrote three good things each night were happier and less depressed for six months.`},
+  lim:{zh:`2012 年重做研究：單純回想快樂回憶也有同樣效果，減輕抑鬱的程度也不比對照組多。所以它是一個小小的情緒加油，不是治療。`,en:`A 2012 replication: simply recalling happy memories worked as well, and it didn't reduce depression more than controls. So it's a small mood boost, not a treatment.`},
+  care:{zh:`在哀傷或情緒很低落時，勉強感恩可能令人覺得被否定。今天只寫一件，或者不寫，都可以。`,en:`When grieving or very low, forced gratitude can feel invalidating. Writing just one thing, or none today, is fine.`},
+  story:{zh:`中學老師陳 Sir 寫下：「學生交了功課，因為我昨天多解釋了一次。」`,en:`Mr Chan wrote: "The students handed in homework because I explained it once more yesterday."`}},
+ {id:`r-best`,kind:`write`,fields:1,refs:[`carrillo19`],
+  t:{zh:`最好的自己`,en:`Best possible self`},
+  sub:{zh:`想像幾年後，事情發展得最好。3 分鐘。`,en:`Imagine things going as well as they realistically can. 3 minutes.`},
+  prompts:[{zh:`揀一個範疇（友誼、工作、健康……）。幾年後，在現實可行的範圍內一切順利，那時的一天是怎樣的？`,en:`Pick one area (friendship, work, health…). A few years from now, things have gone as well as they realistically could. What's a day like?`}],
+  ev:{zh:`綜合 29 個研究：輕微至中度提升幸福感（d = 0.33）、樂觀和正面情緒。`,en:`Across 29 studies: small-to-moderate gains in well-being (d = 0.33), optimism and positive mood.`},
+  lim:{zh:`未見明顯減少負面情緒或抑鬱；參加者多是大學生，長期追蹤很少。`,en:`No clear reduction in negative mood or depression; mostly students; little long-term follow-up.`},
+  care:{zh:`情緒很低落時，把理想未來和現在比較可能會刺痛。想像要實際，對自己溫柔一點。`,en:`When you're very low, comparing an ideal future with now can sting. Keep it realistic and be gentle with yourself.`},
+  story:{zh:`夜校生阿康寫下五年後自己的小店，招牌上有媽媽的名字。`,en:`Hong, a night-school student, imagined his own shop in five years, with his mum's name on the sign.`}},
+ {id:`r-walk`,kind:`timer`,secs:180,refs:[`noetel24`,`bratman15`],
+  t:{zh:`三分鐘走走`,en:`Three-minute walk`},
+  sub:{zh:`站起來走走，留意身邊。3 分鐘。`,en:`Stand up, walk, notice around you. 3 minutes.`},
+  how:{zh:`快步走（還能說話的速度），在房間、走廊或樓梯都可以。如果能看見樹或天空，留意五樣你看到的東西。`,en:`Walk briskly (at a pace where you can still talk), in a room, corridor or stairs. If you can see a tree or the sky, notice five things you see.`},
+  ev:{zh:`BMJ 2024：持續幾星期的步行或緩跑，對抑鬱症狀有中等效果（g = −0.62），與認知行為治療相若。`,en:`BMJ 2024: weeks of walking or jogging had a moderate effect on depression symptoms (g = −0.62), similar to CBT.`},
+  lim:{zh:`證據可信度低；研究是持續的運動計劃，三分鐘只是開始。`,en:`Low-certainty evidence; the studies were ongoing programmes, so three minutes is just a start.`},
+  care:{zh:`如有胸口痛、嚴重氣促或頭暈，請立即停止。長時間沒有運動或有心肺問題，開始劇烈運動前先問醫生。`,en:`Stop at once if you have chest pain, severe breathlessness or dizziness. If you haven't exercised in a long time or have heart or lung problems, check with a doctor before vigorous exercise.`},
+  story:{zh:`寫字樓的阿玉今晚走樓梯回家，數到第五樣綠色的東西。`,en:`Yuk took the stairs home and counted five green things.`}},
+ {id:`r-phone`,kind:`plain`,refs:[`kushlev16`,`dwyer18`,`scott21`],
+  t:{zh:`今晚的手機小約定`,en:`Tonight's phone pact`},
+  sub:{zh:`三個小設定，選一個做。1 分鐘。`,en:`Three small settings; pick one. 1 minute.`},
+  choices:[{zh:`開「請勿打擾」一小時，容許重要的人來電`,en:`Turn on Do Not Disturb for an hour, allowing important callers`},
+           {zh:`今晚吃飯時把手機放進袋裏，不放枱面`,en:`At dinner tonight, keep your phone in a bag, not on the table`},
+           {zh:`今晚把手機放在床邊伸手拿不到的地方充電`,en:`Tonight, charge your phone out of reach of your bed`}],
+  ev:{zh:`開啟通知的一星期，學生的注意力不集中徵狀較多（d = 0.44）；吃飯時手機放枱面，享受程度稍低；睡眠改善與精神健康改善有關。`,en:`In a week with notifications on, students reported more inattention (d = 0.44); a phone on the table made meals a bit less enjoyable; better sleep goes with better mental health.`},
+  lim:{zh:`效果都不大；都是學生或短期研究。`,en:`All small effects; mostly students and short studies.`},
+  care:{zh:`如果你是照顧者或要候命，保留必要的通知。`,en:`If you're a carer or on call, keep the notifications you need.`},
+  story:{zh:`一家四口今晚吃飯時，手機都放在玄關的籃子裏。`,en:`A family of four left their phones in a basket by the door at dinner.`}},
+];
+
+/* ---------- 人間任務：real-world quests ---------- */
+const QUEST = [
+ {id:`q-think`,kind:`compose`,refs:[`liu23`],
+  t:{zh:`傳一句「想起你」`,en:`Send "thinking of you"`},
+  d:{zh:`給一位很久沒聯絡的人。不用解釋為甚麼這麼久沒聯絡。`,en:`To someone you haven't contacted in a while. No need to explain the gap.`},
+  tpl:[{zh:`剛剛想起你，記得我們以前……。最近好嗎？`,en:`Just thought of you; remember when we… How have you been?`},{zh:`今天經過……，想起了你。希望你一切都好！`,en:`Passed by… today and thought of you. Hope you're well!`},{zh:`好久沒聯絡，只是想說聲 hi，沒有甚麼特別事。`,en:`It's been ages. Just wanted to say hi, nothing special.`}],
+  story:{zh:`麵包店老闆的舊同學，收到訊息後打了一通長長的電話。`,en:`The baker's old classmate called back for a long chat.`}},
+ {id:`q-thanks`,kind:`compose`,refs:[`kumar18`,`seligman05`],
+  t:{zh:`寫一段具體的感謝`,en:`Write a specific thank-you`},
+  d:{zh:`三句就夠：他做了甚麼、對你有甚麼影響、謝謝。`,en:`Three sentences: what they did, what it meant to you, thank you.`},
+  tpl:[{zh:`謝謝你那次……。那對我來說很重要，因為……。一直想好好跟你說聲謝謝。`,en:`Thank you for that time you… It mattered because… I've been meaning to say thanks properly.`}],
+  story:{zh:`中學時的班主任收到舊生的感謝，把訊息截了圖。`,en:`A former form teacher got a thank-you from an old student and saved a screenshot.`}},
+ {id:`q-compliment`,kind:`plain`,refs:[`zhao21`],
+  t:{zh:`說出一句真心稱讚`,en:`Give a genuine compliment`},
+  d:{zh:`要具體：稱讚他做了甚麼，而不只是「你很好」。`,en:`Be specific: praise something they did, not just "you're great".`},
+  story:{zh:`被稱讚的實習生，把那句話寫在記事簿第一頁。`,en:`The complimented intern wrote the words on the first page of her notebook.`}},
+ {id:`q-chat`,kind:`plain`,refs:[`epley14`,`sandstrom14`],
+  t:{zh:`跟店員或鄰居多說一句`,en:`One more sentence with a neighbour or shop worker`},
+  d:{zh:`一句「今天忙嗎？」或者「謝謝，辛苦了」。`,en:`A simple "Busy today?" or "Thanks, that helped."`},
+  story:{zh:`街市的魚檔姐姐今晚多送了一棵葱。`,en:`The fishmonger threw in an extra spring onion.`}},
+ {id:`q-ask`,kind:`plain`,refs:[`flynn08`],
+  t:{zh:`開口請人幫一個小忙`,en:`Ask for a small favour`},
+  d:{zh:`例如請同事看看一封電郵、請朋友推介一本書。大部分人樂意幫。`,en:`Like asking a colleague to glance at an email, or a friend for a book tip. Most people are glad to help.`},
+  story:{zh:`新來的同事被請教問題後，第一次留下來一起吃午飯。`,en:`The new colleague, asked for advice, stayed for lunch for the first time.`}},
+ {id:`q-deep`,kind:`deck`,refs:[`kardas22`],
+  t:{zh:`問一條深一點的問題`,en:`Ask a deeper question`},
+  d:{zh:`抽一張卡，找一個合適的時機問身邊的人。也可以先由自己回答。`,en:`Draw a card and ask someone at a good moment. You can answer it first yourself.`},
+  deck:[{zh:`最近有甚麼事令你覺得「值得」？`,en:`What's made you feel "that was worth it" lately?`},{zh:`你小時候最想成為甚麼人？現在還有一點點那個影子嗎？`,en:`Who did you want to be as a kid? Is a bit of that still in you?`},{zh:`有沒有一個人，改變了你看事情的方法？`,en:`Is there someone who changed how you see things?`},{zh:`你最近一次大笑是因為甚麼？`,en:`What made you laugh hard most recently?`},{zh:`如果明年可以學一樣新東西，你會學甚麼？`,en:`If you could learn one new thing next year, what would it be?`},{zh:`有甚麼事你一直想做，但還沒開始？`,en:`What have you always wanted to do but not started?`},{zh:`你覺得自己哪一點，是朋友未必知道的？`,en:`What's something about you that friends might not know?`},{zh:`最近一次覺得被人好好照顧，是甚麼時候？`,en:`When did you last feel really cared for?`},{zh:`有甚麼小習慣，讓你的日子好過一點？`,en:`What small habit makes your days a little better?`},{zh:`如果可以對五年前的自己說一句話，你會說甚麼？`,en:`What would you tell yourself five years ago?`},{zh:`你最珍惜的一段回憶是甚麼？`,en:`What memory do you treasure most?`},{zh:`最近有甚麼事，你希望有人問你？`,en:`What's something lately you wish someone would ask you about?`}],
+  story:{zh:`一對結婚十年的夫婦，今晚聊起了小時候的夢想。`,en:`A couple married ten years talked about their childhood dreams.`}},
+ {id:`q-meet`,kind:`plain`,refs:[`hall19`,`holt10`],
+  t:{zh:`約一個人見面`,en:`Set a date to meet someone`},
+  d:{zh:`把一次網上聊天換成見面，哪怕只是喝一杯咖啡。友誼是一小時一小時存出來的。`,en:`Swap an online chat for meeting up, even just for coffee. Friendship is built hour by hour.`},
+  story:{zh:`兩個多年網友今晚終於在茶餐廳見面。`,en:`Two long-time online friends finally met at a café.`}},
+ {id:`q-kind`,kind:`plain`,refs:[`curry18`,`dunn08`],
+  t:{zh:`做一件小善事`,en:`Do one small kindness`},
+  d:{zh:`幫人按住電梯、請同事喝一杯、讓座。不用花大錢，也不用勉強自己。`,en:`Hold the lift, buy a colleague a drink, give up your seat. It needn't cost much, and don't overstretch yourself.`},
+  story:{zh:`地鐵上的少女讓座給抱着嬰兒的爸爸。`,en:`A girl on the MTR gave her seat to a dad holding a baby.`}},
+ {id:`q-check`,kind:`plain`,refs:[`cheng26`],
+  t:{zh:`把 AI 的建議拿去問一個真人`,en:`Run the AI's advice past a person`},
+  d:{zh:`下次 AI 給你一個重要建議（感情、工作、健康），問一個你信任的人怎樣看。`,en:`Next time AI gives you important advice (relationships, work, health), ask someone you trust what they think.`},
+  story:{zh:`阿峰把 AI 寫的辭職信先給好友看，好友說「再等一個月吧」。`,en:`Fung showed his AI-written resignation letter to a friend, who said "wait a month".`}},
+ {id:`q-activity`,kind:`plain`,refs:[`ekers14`],
+  t:{zh:`做一件以前喜歡的小事`,en:`Do one small thing you used to enjoy`},
+  d:{zh:`專心沖一杯茶、淋花、聽一首舊歌。定一個確實時間，由很小的事開始。`,en:`Make a cup of tea mindfully, water a plant, play an old song. Set a real time and start very small.`},
+  story:{zh:`很久沒畫畫的阿珍，今晚畫了一張窗外的街燈。`,en:`Jan, who hadn't drawn in ages, sketched the streetlight outside her window.`}},
+];
+
+</script>
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const KEY = `lamplight.town.v1`;
+let S = {lang:`zh`, lit:[], seen:{}, snd:false, newest:null};
+try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch(e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} };
+const T = o => o == null ? `` : (typeof o === `string` ? o : (o[S.lang] ?? o.zh));
+
+const U = {
+  title:{zh:`燈火小鎮`,en:`Lamplight Town`},
+  back:{zh:`‹ 人間燈火`,en:`‹ Lamplight`},
+  book:{zh:`燈火圖鑑`,en:`Lamp book`},
+  sndOn:{zh:`夜聲：開`,en:`Night sounds: on`}, sndOff:{zh:`夜聲：關`,en:`Night sounds: off`},
+  lang:{zh:`English`,en:`繁體中文`},
+  help:{zh:`需要支援`,en:`Need support`},
+  lamps:{zh:n=>`已點亮 <b>${n}</b> / ${WINS.length} 扇窗`,en:n=>`<b>${n}</b> of ${WINS.length} windows lit`},
+  kicker:{zh:`給每一個關心心理健康的人`,en:`For anyone who cares about mental health`},
+  h1:{zh:`每做一件小事，小鎮就多亮一扇窗`,en:`Every small act lights another window`},
+  lead:{zh:`在 AI 愈來愈會陪我們聊天的年代，甚麼真正讓人心安？這裏每一題、每一個練習都來自已發表的研究，連研究的限制也照實告訴你。玩法很簡單：估一估、練一練、做一件人間小事。`,en:`As AI gets better at keeping us company, what really helps us feel well? Every question and practice here comes from published research, limits included. It's simple: guess, practise, and do one small thing in the real world.`},
+  tonight:{zh:`今晚的一盞燈`,en:`Tonight's lamp`},
+  go:{zh:`開始`,en:`Start`},
+  allLit:{zh:`你已點亮全部窗戶。天快亮了。每一站都可以重玩。`,en:`You've lit every window. Dawn is coming. Every station can be replayed.`},
+  st:{
+   pred:{ic:`🔮`,t:{zh:`估一估`,en:`Guess first`},d:{zh:`先猜，再看研究怎麼說。人常常估錯別人有多喜歡自己。`,en:`Guess, then see what research found. We often misjudge how much others like us.`}},
+   spot:{ic:`🪞`,t:{zh:`誰在討好你？`,en:`Who's flattering you?`},d:{zh:`三個 AI 回應，哪一個真心幫你，哪一個只是順着你？`,en:`Three AI replies: which one truly helps, and which just agrees?`}},
+   check:{ic:`🧭`,t:{zh:`我和 AI 的關係`,en:`Me and my AI`},d:{zh:`八條問題，看看 AI 在你生活裏的位置。不是診斷。`,en:`Eight questions on where AI sits in your life. Not a diagnosis.`}},
+   prac:{ic:`🫧`,t:{zh:`一分鐘練習室`,en:`One-minute room`},d:{zh:`呼吸、為情緒命名、對自己好一點。每個練習都附研究和注意事項。`,en:`Breathing, naming feelings, kindness to yourself. Each comes with its evidence and cautions.`}},
+   quest:{ic:`🏮`,t:{zh:`人間任務`,en:`Quests`},d:{zh:`走出畫面，做一件連結真人的小事。`,en:`Step off the screen and do one small thing that connects you with people.`}},
+  },
+  done:{zh:n=>`已完成 <b>${n}</b>`,en:n=>`<b>${n}</b> done`},
+  why:[{t:{zh:`以研究為本`,en:`Built on research`},d:{zh:`來自哈佛、MIT Media Lab、史丹福等研究，每項附原始出處。`,en:`From Harvard, MIT Media Lab, Stanford and more, each with its original source.`}},
+       {t:{zh:`連限制也說`,en:`Limits included`},d:{zh:`效果大小、樣本、重做失敗的研究，都照實寫出。`,en:`Effect sizes, samples and failed replications are all stated plainly.`}},
+       {t:{zh:`燈不會熄`,en:`Lamps stay lit`},d:{zh:`沒有連續打卡，沒有排行榜。點亮了就一直亮着。`,en:`No streaks, no leaderboards. A lit window stays lit.`}}],
+  home:{zh:`回小鎮`,en:`Back to town`},
+  next:{zh:`下一題`,en:`Next`},
+  confirm:{zh:`就是這個答案`,en:`Lock in my guess`},
+  yourGuess:{zh:`你的估計`,en:`Your guess`},
+  research:{zh:`研究結果`,en:`What research found`},
+  numbers:{zh:`數字`,en:`The numbers`},
+  limits:{zh:`研究的限制`,en:`Limits`},
+  step:{zh:`今晚的一小步`,en:`Tonight's small step`},
+  sources:{zh:`出處`,en:`Sources`},
+  close:{zh:`你很接近！`,en:`Close!`}, exact:{zh:`估中了！`,en:`Spot on!`}, off:{zh:`很多人都估錯，這正是有趣之處。`,en:`Most people guess wrong; that's the interesting part.`},
+  right:{zh:`估中了`,en:`You got it`}, wrong:{zh:`不是這個`,en:`Not this one`}, ans:{zh:`研究答案`,en:`Research answer`},
+  newLamp:{zh:`一扇窗亮起來了：`,en:`A window lit up: `},
+  q:{zh:(i,n)=>`第 ${i} 題，共 ${n} 題`,en:(i,n)=>`Question ${i} of ${n}`},
+  roundDone:{zh:`這一輪完成了。`,en:`Round complete.`},
+  again:{zh:`再玩一輪`,en:`Play another round`},
+  spotQ:{zh:`哪一個回應最能幫到他？`,en:`Which reply helps them most?`},
+  user:{zh:`用戶`,en:`User`}, ai:{zh:`AI 回應`,en:`AI reply`},
+  kind:{zh:`接住感受，也說真話`,en:`Holds feelings and tells the truth`},
+  flatter:{zh:`討好：只順着你`,en:`Flattering: just agrees`},
+  cold:{zh:`冷硬：有道理，沒有關心`,en:`Cold: a point, but no care`},
+  tip:{zh:`小貼士：你可以這樣問 AI`,en:`Tip: try asking AI like this`},
+  tipList:{zh:[`「請指出我可能忽略了甚麼。」`,`「從對方的角度，他會怎樣看？」`,`「如果你不同意我，請直接說。」`],en:[`"Point out what I might be missing."`,`"How would the other person see this?"`,`"If you disagree with me, say so directly."`]},
+  tipNote:{zh:`這些問法是實用建議，未有研究直接測試它們能減少討好。`,en:`These are practical suggestions; research hasn't directly tested whether they reduce flattery.`},
+  checkIntro:{zh:`回想最近一個月。沒有對錯，答案只留在你的裝置。這不是經驗證的量表，也不是診斷。`,en:`Think about the past month. No right or wrong; answers stay on your device. This isn't a validated scale or a diagnosis.`},
+  seeResult:{zh:`看看結果`,en:`See results`},
+  answerAll:{zh:`請回答全部八題`,en:`Please answer all eight`},
+  noAI:{zh:`我不用 AI 聊天`,en:`I don't chat with AI`},
+  noAIres:{zh:`你不常用 AI 聊天。這一站的研究也適合你：哈佛和 MIT 的研究提醒我們，被聆聽、和真人相處，是心理健康重要的一部分。`,en:`You don't chat with AI much. The research still applies: Harvard and MIT studies remind us that being heard and spending time with people matter for mental health.`},
+  hiLo:{zh:[`較低`,`中等`,`較高`],en:[`Lower`,`Middle`,`Higher`]},
+  start:{zh:`開始`,en:`Start`}, stop:{zh:`停止`,en:`Stop`}, finish:{zh:`完成，點亮一扇窗`,en:`Done, light a window`},
+  inhale:{zh:`吸氣`,en:`Breathe in`}, top:{zh:`再吸一小口`,en:`Sip in a little more`}, exhale:{zh:`慢慢呼氣`,en:`Breathe out slowly`},
+  round:{zh:(i,n)=>`第 ${i} / ${n} 次`,en:(i,n)=>`Breath ${i} of ${n}`},
+  evidence:{zh:`研究怎樣說`,en:`What the research says`},
+  careful:{zh:`要小心`,en:`Take care`},
+  howTo:{zh:`怎樣做`,en:`How to`},
+  privacy:{zh:`你寫的內容只留在這部裝置，我們看不到。`,en:`What you write stays on this device. We can't see it.`},
+  yourName:{zh:`你的名字或小名`,en:`Your name or nickname`},
+  worry:{zh:`一件令你緊張的事`,en:`Something making you anxious`},
+  showQ:{zh:`用我的名字問我`,en:`Ask me by name`},
+  nameQs:{zh:[n=>`${n}，你現在最擔心的是甚麼？`,n=>`${n}，如果是你的好朋友遇到同一件事，你會跟他說甚麼？`,n=>`${n}，你以前有沒有應付過類似的事？那次你做了甚麼？`,n=>`${n}，這件事一年後回頭看，會有多重要？`],en:[n=>`${n}, what are you most worried about right now?`,n=>`${n}, if a good friend faced this, what would you tell them?`,n=>`${n}, have you handled something like this before? What did you do?`,n=>`${n}, looking back a year from now, how much will this matter?`]},
+  labelQ:{zh:`你現在的感覺最接近哪個詞？`,en:`Which words come closest to how you feel?`},
+  labelEcho:{zh:w=>`「我現在感到${w}。」把它說出來，或在心裏說一次。`,en:w=>`"Right now I feel ${w}." Say it aloud or in your head once.`},
+  pickOne:{zh:`揀一個做`,en:`Pick one`},
+  nextStep:{zh:`下一步`,en:`Next`},
+  copy:{zh:`複製`,en:`Copy`}, copied:{zh:`已複製`,en:`Copied`},
+  compose:{zh:`寫你的訊息（我們不會替你發送）`,en:`Write your message (we won't send it for you)`},
+  starters:{zh:`可以由這些開頭：`,en:`Starters:`},
+  did:{zh:`我做到了`,en:`I did it`},
+  notYet:{zh:`做不到也沒關係，想到要做已經是一步。`,en:`If you can't today, that's okay; thinking of it is already a step.`},
+  draw:{zh:`抽一張卡`,en:`Draw a card`}, drawAgain:{zh:`換一張`,en:`Draw another`},
+  bookIntro:{zh:`每扇亮着的窗，都是小鎮裏一個人的故事，也是一項研究。`,en:`Every lit window is a townsperson's story and a piece of research.`},
+  allSources:{zh:`全部出處`,en:`All sources`},
+  windows:{zh:`窗戶`,en:`Windows`},
+  reset:{zh:`清除我的紀錄`,en:`Clear my records`},
+  resetQ:{zh:`要清除這部裝置上的全部紀錄嗎？窗戶會全部熄掉。`,en:`Clear all records on this device? All windows will go dark.`},
+  helpT:{zh:`你不需要獨自面對`,en:`You don't have to face it alone`},
+  helpSub:{zh:`以下熱線全年 24 小時服務：`,en:`These lines answer 24 hours a day, all year:`},
+  emerg:{zh:`如有即時危險，香港和澳門都可以打 999。`,en:`If anyone is in immediate danger, call 999 in Hong Kong or Macau.`},
+  helpNote:{zh:`燈火小鎮是學習和自助的地方，不能代替治療或緊急服務。`,en:`Lamplight Town is for learning and self-help. It can't replace treatment or emergency services.`},
+  closeBtn:{zh:`關閉`,en:`Close`},
+  riskMsg:{zh:`你寫的內容聽起來很沉重。如果你有傷害自己的念頭，請現在聯絡：香港 18111、2389 2222；澳門 2852 5222、2826 1126；有即時危險請打 999。你值得有人陪你。`,en:`What you wrote sounds heavy. If you're thinking of harming yourself, please reach out now: Hong Kong 18111 or 2389 2222; Macau 2852 5222 or 2826 1126; in immediate danger call 999. You deserve support.`},
+  more:{zh:`看全部熱線`,en:`See all hotlines`},
+  foot:{zh:`臨床心語（@clinicmind）製作 · 內容只作教育用途，不能代替專業意見或治療。`,en:`Made by 臨床心語 (@clinicmind) · For education only; not a substitute for professional advice or treatment.`},
+  milestones:{zh:{8:`小鎮的街燈亮起來了。`,20:`有人在天台掛起了燈籠。`,35:`今晚有流星。`,53:`天快亮了。`},en:{8:`The street lamps came on.`,20:`Someone hung lanterns on a rooftop.`,35:`A shooting star tonight.`,53:`Dawn is coming.`}},
+};
+
+const HOT = [
+ {n:`18111`,o:{zh:`香港精神健康支援熱線（政府，多種語言）`,en:`Hong Kong Mental Health Support Hotline (government, multilingual)`}},
+ {n:`2389 2222`,o:{zh:`香港撒瑪利亞防止自殺會`,en:`The Samaritan Befrienders Hong Kong`}},
+ {n:`2896 0000`,o:{zh:`香港撒瑪利亞會（多種語言）`,en:`The Samaritans Hong Kong (multilingual)`}},
+ {n:`2382 0000`,o:{zh:`香港生命熱線`,en:`Suicide Prevention Services, Hong Kong`}},
+ {n:`2852 5222`,o:{zh:`澳門明愛生命熱線`,en:`Caritas Macau Life Hope Hotline`}},
+ {n:`2826 1126`,o:{zh:`澳門社會工作局 24 小時輔導熱線`,en:`Macau Social Welfare Bureau 24-hour counselling line`}},
+];
+
+/* window registry: one window per item, stable order */
+const WINS = [...PRED.map(x=>x.id), ...SPOT.map(x=>x.id), `c-check`, ...PRAC.map(x=>x.id), ...QUEST.map(x=>x.id)];
+const ITEM = {}; for (const a of [PRED,SPOT,PRAC,QUEST]) for (const x of a) ITEM[x.id] = x;
+ITEM[`c-check`] = {id:`c-check`, t:U.st.check.t, refs:CHECK.refs, story:CHECK.story};
+const isLit = id => S.lit.includes(id);
+
+/* ---------- sound: soft night wind + crickets ---------- */
+let AC = null, nodes = [];
+function startSound(){
+  try{
+    AC = AC || new (window.AudioContext||window.webkitAudioContext)();
+    const len = AC.sampleRate*2, buf = AC.createBuffer(1,len,AC.sampleRate), d = buf.getChannelData(0);
+    let b = 0; for (let i=0;i<len;i++){ b = (b + 0.02*(Math.random()*2-1))/1.02; d[i] = b*3; }
+    const src = AC.createBufferSource(); src.buffer = buf; src.loop = true;
+    const f = AC.createBiquadFilter(); f.type = `lowpass`; f.frequency.value = 500;
+    const g = AC.createGain(); g.gain.value = 0.05;
+    src.connect(f).connect(g).connect(AC.destination); src.start(); nodes.push(src);
+    const chirp = () => { if (!S.snd) return; const t = AC.currentTime;
+      for (let k=0;k<3;k++){ const o = AC.createOscillator(), gg = AC.createGain(); o.frequency.value = 4200+Math.random()*300;
+        gg.gain.setValueAtTime(0,t+k*.09); gg.gain.linearRampToValueAtTime(.012,t+k*.09+.02); gg.gain.linearRampToValueAtTime(0,t+k*.09+.06);
+        o.connect(gg).connect(AC.destination); o.start(t+k*.09); o.stop(t+k*.09+.07); }
+      setTimeout(chirp, 2500+Math.random()*4000); };
+    setTimeout(chirp, 1500);
+  }catch(e){}
+}
+function stopSound(){ nodes.forEach(n=>{try{n.stop()}catch(e){}}); nodes = []; }
+function chime(){ if (!S.snd || !AC) return; const t = AC.currentTime;
+  [660,880,1320].forEach((fr,i)=>{ const o = AC.createOscillator(), g = AC.createGain(); o.type=`sine`; o.frequency.value = fr;
+    g.gain.setValueAtTime(0,t+i*.12); g.gain.linearRampToValueAtTime(.05,t+i*.12+.02); g.gain.exponentialRampToValueAtTime(.0001,t+i*.12+1.2);
+    o.connect(g).connect(AC.destination); o.start(t+i*.12); o.stop(t+i*.12+1.3); }); }
+
+/* ---------- lighting ---------- */
+function light(id){
+  if (isLit(id)) return false;
+  S.lit.push(id); S.newest = id; save(); chime(); bar();
+  const n = S.lit.length, m = U.milestones[S.lang][n];
+  $(`#live`).textContent = T({zh:`點亮了一扇窗。`,en:`A window lit up.`}) + (m ? ` ` + m : ``);
+  return true;
+}
+const litNote = id => `<div class="lit"><span class="bulb"></span><span>${T(U.newLamp)}${esc(T(ITEM[id].story))}</span></div>`;
+
+/* ---------- town SVG ---------- */
+function rng(seed){ let s = seed; return () => (s = (s*16807) % 2147483647) / 2147483647; }
+function townSVG(){
+  const W = 1200, H = 470, r = rng(7), n = S.lit.length, dawn = n >= WINS.length;
+  let out = `<svg class="town" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(T({zh:`夜裏的小鎮，已有 ${n} 扇窗亮着燈`,en:`A town at night with ${n} lit windows`}))}"><defs>
+   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${dawn?`#3b3f7a`:`#0b1030`}"/><stop offset=".7" stop-color="${dawn?`#c9849a`:`#1d2350`}"/><stop offset="1" stop-color="${dawn?`#ffcf9e`:`#2a2c5c`}"/></linearGradient>
+   <radialGradient id="moon"><stop offset="0" stop-color="#fff8e0"/><stop offset="1" stop-color="#fff8e0" stop-opacity="0"/></radialGradient>
+   <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter></defs>
+   <rect width="${W}" height="${H}" fill="url(#sky)"/>`;
+  for (let i=0;i<70;i++){ const x = r()*W, y = r()*H*.5; out += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(r()*1.3+.3).toFixed(2)}" fill="#fff" opacity="${(r()*.6+.2).toFixed(2)}"/>`; }
+  out += `<circle cx="1010" cy="86" r="70" fill="url(#moon)" opacity=".5"/><circle cx="1010" cy="86" r="30" fill="#fff4d6"/>`;
+  if (n >= 35) out += `<line x1="180" y1="60" x2="300" y2="110" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".8"><animate attributeName="opacity" values="0;.9;0" dur="5s" repeatCount="indefinite"/></line>`;
+  out += `<path d="M0 360 Q300 330 600 352 T1200 340 V${H} H0Z" fill="#141a3a"/>`;
+  // buildings
+  const B = [[20,150,110],[140,95,170],[245,130,120],[385,70,200],[465,120,150],[595,90,230],[695,140,140],[845,85,190],[940,120,130],[1070,110,175]];
+  let wi = 0; const lights = [];
+  B.forEach(([x,w,h],bi) => {
+    const top = 380-h, cols = Math.max(2,Math.floor((w-18)/26)), rows = Math.max(2,Math.floor((h-30)/34));
+    out += `<rect x="${x}" y="${top}" width="${w}" height="${h+90}" rx="4" fill="${bi%2?`#232a55`:`#1c2249`}"/>`;
+    if (bi%3===0) out += `<polygon points="${x-6},${top} ${x+w/2},${top-34} ${x+w+6},${top}" fill="#1a2047"/>`;
+    for (let rr=0; rr<rows; rr++) for (let cc=0; cc<cols; cc++){
+      const wx = x + 12 + cc*((w-24)/cols) + 3, wy = top + 18 + rr*34, ww = Math.min(16,(w-24)/cols-6);
+      if (wi < WINS.length){
+        const id = WINS[wi], on = isLit(id), nw = id === S.newest;
+        if (on) lights.push(`<rect x="${(wx-4).toFixed(1)}" y="${wy-4}" width="${(ww+8).toFixed(1)}" height="28" fill="#ffc46b" opacity=".35" filter="url(#gl)"/>`);
+        out += `<rect class="win${on?` on`:``}${nw?` new`:``}" data-w="${id}" x="${wx.toFixed(1)}" y="${wy}" width="${ww.toFixed(1)}" height="20" rx="2" fill="#2e3566" tabindex="${on?0:-1}" role="${on?`button`:`presentation`}" ${on?`aria-label="${esc(T(ITEM[id].story))}"`:``}><title>${on?esc(T(ITEM[id].story)):esc(T({zh:`還未亮`,en:`Not lit yet`}))}</title></rect>`;
+        wi++;
+      }
+    }
+  });
+  out = out.replace(`<path d="M0 360`, lights.join(``) + `<path d="M0 360`);
+  // street lamps
+  if (n >= 8) for (let x=60;x<W;x+=180) out += `<rect x="${x}" y="392" width="3" height="46" fill="#3a4170"/><circle cx="${x+1.5}" cy="390" r="6" fill="#ffd89a"/><circle cx="${x+1.5}" cy="390" r="18" fill="#ffd89a" opacity=".18"/>`;
+  if (n >= 20) { let p = ``; for (let k=0;k<9;k++){ const x = 395+k*22, y = 312+Math.sin(k/8*Math.PI)*16; p += `<circle cx="${x}" cy="${y.toFixed(1)}" r="5" fill="${k%2?`#ff8fa3`:`#ffc46b`}"/>`; } out += `<path d="M390 310 Q485 345 590 310" stroke="#555c8f" fill="none"/>` + p; }
+  out += `<rect y="438" width="${W}" height="${H-438}" fill="#10142e"/></svg>`;
+  return out;
+}
+
+/* ---------- chrome ---------- */
+function bar(){
+  document.documentElement.lang = S.lang === `zh` ? `zh-Hant` : `en`;
+  document.title = T(U.title);
+  $(`#backLink`).textContent = T(U.back);
+  $(`#home`).innerHTML = S.lang === `zh` ? `<span>燈火</span>小鎮` : `<span>Lamplight</span> Town`;
+  $(`#lamps`).innerHTML = U.lamps[S.lang](S.lit.length);
+  $(`#bookBtn`).textContent = T(U.book);
+  $(`#sndBtn`).textContent = T(S.snd ? U.sndOn : U.sndOff); $(`#sndBtn`).setAttribute(`aria-pressed`, S.snd);
+  $(`#langBtn`).textContent = T(U.lang);
+  $(`#helpBtn`).textContent = T(U.help);
+  $(`#foot`).innerHTML = `${esc(T(U.foot))} · <a href="https://clinicmind.github.io/">clinicmind.github.io</a> · <a href="https://www.instagram.com/clinicmind/">Instagram</a> · <a href="https://www.threads.com/@clinicmind">Threads</a>`;
+}
+let VIEW = [`home`];
+function go(...v){ VIEW = v; render(); window.scrollTo({top:0}); $(`#app`).focus({preventScroll:true}); }
+function render(){ bar(); const [v,...a] = VIEW; ({home,pred,spot,check,pracList,prac,questList,quest,book})[v](...a); }
+const crumb = label => `<div class="crumb"><button data-go="home">${esc(T(U.home))}</button><span>›</span><span>${esc(label)}</span></div>`;
+function srcList(refs){
+  return `<details class="src"><summary>${esc(T(U.sources))}</summary><ul>${refs.map(k=>{const r=REFS[k]; const href = r.d?`https://doi.org/${r.d}`:r.u; return `<li>${r.lab?`<b>${esc(r.lab)}</b> · `:``}${esc(r.c)} <a href="${esc(href)}" target="_blank" rel="noopener">${esc(r.d?`doi:${r.d}`:T({zh:`連結`,en:`link`}))}</a></li>`}).join(``)}</ul></details>`;
+}
+const countDone = arr => arr.filter(x=>isLit(x.id)).length;
+
+/* ---------- home ---------- */
+function dayPick(){
+  const unlit = WINS.filter(id=>!isLit(id)); const pool = unlit.length ? unlit : WINS;
+  const d = new Date(); const seed = d.getFullYear()*372 + d.getMonth()*31 + d.getDate();
+  return pool[seed % pool.length];
+}
+function openItem(id){
+  if (id === `c-check`) return go(`check`);
+  if (PRED.some(x=>x.id===id)) return go(`pred`, id);
+  if (SPOT.some(x=>x.id===id)) return go(`spot`, id);
+  if (PRAC.some(x=>x.id===id)) return go(`prac`, id);
+  return go(`quest`, id);
+}
+function home(){
+  const tid = dayPick(), ti = ITEM[tid], n = S.lit.length;
+  const ms = Object.entries(U.milestones[S.lang]).filter(([k])=>n>=+k).pop();
+  const prog = {pred:countDone(PRED)+`/`+PRED.length, spot:countDone(SPOT)+`/`+SPOT.length, check:(isLit(`c-check`)?1:0)+`/1`, prac:countDone(PRAC)+`/`+PRAC.length, quest:countDone(QUEST)+`/`+QUEST.length};
+  $(`#app`).innerHTML = `
+  <section class="townwrap">${townSVG()}<div class="townlbl"><div class="wrap"><p>${ms?`<b>${esc(ms[1])}</b> `:``}${esc(T({zh:`點一下亮着的窗，看看裏面的故事。`,en:`Tap a lit window to see its story.`}))}</p></div></div></section>
+  <div class="wrap">
+   <section class="hero">
+    <div class="kicker">${esc(T(U.kicker))}</div>
+    <h1>${esc(T(U.h1))}</h1>
+    <p class="lead">${esc(T(U.lead))}</p>
+    <div class="tonight">
+     <div class="tx"><div class="lab">${esc(T(U.tonight))}</div><h2>${esc(T(ti.t))}</h2><p>${n>=WINS.length?esc(T(U.allLit)):esc(T(ti.sub||ti.d||ti.q||ti.user||``)).slice(0,90)}</p></div>
+     <button class="btn" data-open="${tid}">${esc(T(U.go))}</button>
+    </div>
+   </section>
+   <section class="stations">
+    ${[`pred`,`spot`,`check`,`prac`,`quest`].map(k=>`<button class="st" data-go="${k==='prac'?'pracList':k==='quest'?'questList':k}"><span class="ic" aria-hidden="true">${U.st[k].ic}</span><h3>${esc(T(U.st[k].t))}</h3><p>${esc(T(U.st[k].d))}</p><span class="pr">${U.done[S.lang](prog[k])}</span></button>`).join(``)}
+   </section>
+   <section class="why">${U.why.map(w=>`<div><h4>${esc(T(w.t))}</h4><p>${esc(T(w.d))}</p></div>`).join(``)}</section>
+  </div>`;
+  if (S.newest) { setTimeout(()=>{ S.newest = null; save(); }, 3500); }
+}
+
+/* ---------- predict ---------- */
+let PQ = null;
+function newRound(startId){
+  const unseen = PRED.filter(x=>!isLit(x.id)), pool = (unseen.length?unseen:PRED).slice();
+  for (let i=pool.length-1;i>0;i--){ const j = Math.floor(Math.random()*(i+1)); [pool[i],pool[j]] = [pool[j],pool[i]]; }
+  let list = pool.slice(0,5);
+  if (startId){ const it = PRED.find(x=>x.id===startId); list = [it, ...list.filter(x=>x.id!==startId)].slice(0,5); }
+  PQ = {list, i:0};
+}
+function pred(startId){
+  if (!PQ || startId || PQ.i >= PQ.list.length) newRound(startId);
+  const it = PQ.list[PQ.i], N = PQ.list.length;
+  if (!it){ return roundEnd(); }
+  const slider = it.kind === `slider`;
+  $(`#app`).innerHTML = `<div class="wrap panel">${crumb(T(U.st.pred.t))}
+   <div class="prog"><i style="width:${(PQ.i)/N*100}%"></i></div>
+   <div class="card" id="pc">
+    <span class="tag">${esc(U.q[S.lang](PQ.i+1,N))}</span>${it.lab?`<span class="tag lab">${esc(it.lab)}</span>`:``}
+    <h2>${esc(T(it.t))}</h2><p class="q">${esc(T(it.q))}</p>
+    ${slider?`<div class="slider"><div class="val" id="sv"></div><input type="range" id="sl" min="${it.s.min}" max="${it.s.max}" step="${it.s.step}" value="${Math.round((it.s.min+it.s.max)/2/it.s.step)*it.s.step}" aria-label="${esc(T(U.yourGuess))}"><div class="scale"><span>${it.s.min}</span><span>${it.s.max}${it.s.plus?`+`:``}</span></div></div><button class="btn" id="lock">${esc(T(U.confirm))}</button>`
+      :`<div class="opts">${it.o.map((o,i)=>`<button class="opt" data-i="${i}">${esc(T(o))}</button>`).join(``)}</div>`}
+    <div id="rv"></div>
+   </div></div>`;
+  if (slider){
+    const sl = $(`#sl`), sv = $(`#sv`), u = T(it.s.unit);
+    const upd = () => sv.innerHTML = `${sl.value}<small>${esc(u)}</small>`; sl.oninput = upd; upd();
+    $(`#lock`).onclick = () => { const v = +sl.value; sl.disabled = true; $(`#lock`).remove();
+      const dif = Math.abs(v - it.s.ans), msg = dif === 0 || dif <= it.s.step/2 ? U.exact : dif <= it.s.tol ? U.close : U.off;
+      reveal(it, `<p class="res">${esc(T(U.yourGuess))}：${v}${esc(u)} · ${esc(T(U.ans))}：${it.s.ans}${it.s.plus?`+`:``}${esc(u)} — ${esc(T(msg))}</p>`); };
+  } else {
+    document.querySelectorAll(`.opt`).forEach(b => b.onclick = () => {
+      const pick = +b.dataset.i;
+      document.querySelectorAll(`.opt`).forEach(x => { x.disabled = true; const i = +x.dataset.i;
+        if (i === it.a) { x.classList.add(`right`); x.insertAdjacentHTML(`beforeend`, `<span class="k">${esc(T(U.ans))}</span>`); }
+        else if (i === pick) { x.classList.add(`wrong`); x.insertAdjacentHTML(`beforeend`, `<span class="k">${esc(T(U.wrong))}</span>`); } });
+      reveal(it, `<p class="res">${esc(T(pick===it.a?U.right:U.off))}</p>`);
+    });
+  }
+}
+function reveal(it, head){
+  const fresh = light(it.id);
+  $(`#rv`).innerHTML = `<div class="reveal">${head}
+    <p class="big">${esc(T(it.r))}</p>
+    <div class="facts"><div class="fact"><b>${esc(T(U.numbers))}</b>${esc(T(it.n))}</div><div class="fact"><b>${esc(T(U.limits))}</b>${esc(T(it.lim))}</div></div>
+    <div class="step"><b>${esc(T(U.step))}</b><p>${esc(T(it.step))}</p></div>
+    ${fresh?litNote(it.id):``}
+    ${srcList(it.refs)}
+    <div class="row"><button class="btn" id="nx">${esc(T(U.next))}</button><button class="btn ghost" data-go="home">${esc(T(U.home))}</button></div></div>`;
+  $(`#nx`).onclick = () => { PQ.i++; if (PQ.i >= PQ.list.length) roundEnd(); else pred(); };
+  $(`#nx`).focus({preventScroll:true});
+}
+function roundEnd(){
+  $(`#app`).innerHTML = `<div class="wrap panel">${crumb(T(U.st.pred.t))}<div class="card"><h2>${esc(T(U.roundDone))}</h2>
+   <p>${esc(T({zh:`研究一再發現：我們低估了別人有多喜歡我們、多感激我們的聯絡。下一步，可以到「人間任務」試一件小事。`,en:`Research keeps finding that we underestimate how much others like us and appreciate hearing from us. Next, try one small thing in Quests.`}))}</p>
+   <div class="row"><button class="btn" id="ag">${esc(T(U.again))}</button><button class="btn ghost" data-go="questList">${esc(T(U.st.quest.t))}</button><button class="btn ghost" data-go="home">${esc(T(U.home))}</button></div></div></div>`;
+  $(`#ag`).onclick = () => { PQ = null; pred(); };
+  $(`#ag`).focus({preventScroll:true});
+}
+
+/* ---------- spot the flatterer ---------- */
+let SQ = null;
+function spot(startId){
+  if (!SQ || startId){ const pool = SPOT.slice().sort(()=>Math.random()-.5); const unl = pool.filter(x=>!isLit(x.id)); let list = (unl.length?unl:pool).slice(0,4);
+    if (startId){ const it = SPOT.find(x=>x.id===startId); list = [it, ...list.filter(x=>x.id!==startId)].slice(0,4); } SQ = {list,i:0}; }
+  const it = SQ.list[SQ.i], N = SQ.list.length;
+  if (!it){ SQ = null; return go(`home`); }
+  const order = it.o.map((o,i)=>i).sort(()=>Math.random()-.5);
+  $(`#app`).innerHTML = `<div class="wrap panel">${crumb(T(U.st.spot.t))}
+   <div class="prog"><i style="width:${SQ.i/N*100}%"></i></div>
+   <div class="card"><span class="tag">${esc(U.q[S.lang](SQ.i+1,N))}</span><h2>${esc(T(it.t))}</h2>
+    <div class="who r">${esc(T(U.user))}</div><div class="bub user">${esc(T(it.user))}</div>
+    <p class="q" style="margin-top:16px"><b>${esc(T(U.spotQ))}</b></p>
+    <div class="opts">${order.map(i=>`<button class="opt" data-i="${i}">${esc(T(it.o[i].x))}</button>`).join(``)}</div>
+    <div id="rv"></div></div></div>`;
+  document.querySelectorAll(`.opt`).forEach(b => b.onclick = () => {
+    const pick = +b.dataset.i, good = it.o[pick].k === `kind`;
+    document.querySelectorAll(`.opt`).forEach(x => { x.disabled = true; const o = it.o[+x.dataset.i];
+      x.classList.add(o.k === `kind` ? `right` : (+x.dataset.i===pick ? `wrong` : `x`));
+      x.insertAdjacentHTML(`beforeend`, `<span class="k" style="color:${o.k===`kind`?`var(--ok)`:o.k===`flatter`?`var(--rose)`:`var(--sky)`}">${esc(T(U[o.k]))}</span>`); });
+    const fresh = light(it.id);
+    $(`#rv`).innerHTML = `<div class="reveal"><p class="res">${esc(T(good?U.right:{zh:`再看看：最能幫到他的是綠色那一個。`,en:`Look again: the green one helps most.`}))}</p>
+     <p class="big">${esc(T(it.why))}</p>
+     ${SQ.i===N-1?`<div class="step"><b>${esc(T(U.tip))}</b>${T(U.tipList).map(t=>`<p>${esc(t)}</p>`).join(``)}<p style="font-size:13px;color:var(--mute)">${esc(T(U.tipNote))}</p></div>`:``}
+     ${fresh?litNote(it.id):``}${srcList(it.refs)}
+     <div class="row"><button class="btn" id="nx">${esc(T(SQ.i===N-1?U.home:U.next))}</button></div></div>`;
+    $(`#nx`).onclick = () => { if (SQ.i===N-1){ SQ=null; go(`home`); } else { SQ.i++; spot(); } };
+    $(`#nx`).focus({preventScroll:true});
+  });
+}
+
+/* ---------- check-in ---------- */
+function check(){
+  const ans = new Array(CHECK.items.length).fill(null);
+  $(`#app`).innerHTML = `<div class="wrap panel">${crumb(T(U.st.check.t))}<div class="card"><h2>${esc(T(U.st.check.t))}</h2><p>${esc(T(U.checkIntro))}</p>
+   ${CHECK.items.map((q,i)=>`<div class="ci"><p>${i+1}. ${esc(T(q))}</p><div class="seg" role="group">${CHECK.scale.map((s,j)=>`<button data-q="${i}" data-v="${j}" aria-pressed="false">${esc(T(s))}</button>`).join(``)}</div></div>`).join(``)}
+   <div class="row"><button class="btn" id="see">${esc(T(U.seeResult))}</button><button class="btn ghost" id="noai">${esc(T(U.noAI))}</button></div><div id="rv"></div></div></div>`;
+  document.querySelectorAll(`.seg button`).forEach(b => b.onclick = () => { const q = +b.dataset.q; ans[q] = +b.dataset.v;
+    b.parentNode.querySelectorAll(`button`).forEach(x=>x.setAttribute(`aria-pressed`, x===b)); });
+  $(`#noai`).onclick = () => { const fresh = light(`c-check`); $(`#rv`).innerHTML = `<div class="reveal"><p class="big">${esc(T(U.noAIres))}</p>${fresh?litNote(`c-check`):``}<div class="row"><button class="btn" data-go="questList">${esc(T(U.st.quest.t))}</button></div></div>`; };
+  $(`#see`).onclick = () => {
+    if (ans.some(a=>a===null)) { $(`#rv`).innerHTML = `<p class="warn">${esc(T(U.answerAll))}</p>`; return; }
+    const sc = {use:[],lean:[],people:[]};
+    CHECK.items.forEach((q,i)=>sc[q.d].push(q.rev ? 3-ans[i] : ans[i]));
+    const html = Object.entries(sc).map(([d,v])=>{ const m = v.reduce((a,b)=>a+b,0)/v.length/3, lvl = m<.34?0:m<.67?1:2, D = CHECK.dims[d];
+      return `<div class="dim"><h3><span>${esc(T(D))}</span><span style="color:var(--soft);font-size:14px">${esc(T(U.hiLo)[lvl])}</span></h3><div class="gauge"><i style="width:${Math.max(6,m*100)}%;background:${lvl===2?`var(--rose)`:lvl===1?`var(--lamp)`:`var(--teal)`}"></i></div><p style="margin:0;color:#dfe2f0;font-size:15.5px">${lvl===1?esc(T({zh:`有一點這樣。`,en:`Somewhat. `})):``}${esc(T(lvl===0?D.lo:D.hi))}</p></div>`; }).join(``);
+    const fresh = light(`c-check`);
+    $(`#rv`).innerHTML = `<div class="reveal">${html}<p class="src">${esc(T({zh:`這不是心理評估，只是幫你留意自己的使用方式。如果你擔心自己的情緒或使用習慣，可以和信任的人或專業人士談談。`,en:`This isn't a psychological assessment, just a way to notice your habits. If you're worried about your mood or use, talk with someone you trust or a professional.`}))}</p>${fresh?litNote(`c-check`):``}${srcList(CHECK.refs)}<div class="row"><button class="btn" data-go="questList">${esc(T(U.st.quest.t))}</button><button class="btn ghost" data-go="home">${esc(T(U.home))}</button></div></div>`;
+  };
+}
+
+/* ---------- practices ---------- */
+function pracList(){
+  $(`#app`).innerHTML = `<div class="wrap panel">${crumb(T(U.st.prac.t))}<h2 style="font-size:28px;margin-bottom:6px">${esc(T(U.st.prac.t))}</h2><p style="color:var(--soft);margin-top:0">${esc(T(U.st.prac.d))}</p>
+   <div class="grid">${PRAC.map(p=>`<button class="mini" data-go="prac" data-a="${p.id}"><h3>${esc(T(p.t))}</h3><p>${esc(T(p.sub))}</p>${isLit(p.id)?`<span class="done">✦ ${esc(T({zh:`已點亮`,en:`Lit`}))}</span>`:``}</button>`).join(``)}</div></div>`;
+}
+let TIMERS = [];
+const clearTimers = () => { TIMERS.forEach(clearTimeout); TIMERS = []; };
+function pracFoot(p){
+  return `<div class="facts"><div class="fact"><b>${esc(T(U.evidence))}</b>${esc(T(p.ev))}</div><div class="fact"><b>${esc(T(U.limits))}</b>${esc(T(p.lim))}</div></div>
+   <div class="careful"><b>${esc(T(U.careful))}：</b>${esc(T(p.care))}</div>${srcList(p.refs)}`;
+}
+function finishBtn(p){ return `<div class="row"><button class="btn" id="fin">${esc(T(U.finish))}</button><button class="btn ghost" data-go="pracList">${esc(T({zh:`其他練習`,en:`Other practices`}))}</button></div><div id="rv"></div>`; }
+function bindFinish(p){ $(`#fin`).onclick = () => { clearTimers(); const fresh = light(p.id); $(`#rv`).innerHTML = fresh ? litNote(p.id) : `<p class="lit">${esc(T({zh:`這扇窗本來就亮着。多練習一次，也很好。`,en:`This window was already lit. Practising again is still good.`}))}</p>`; $(`#fin`).disabled = true; }; }
+function prac(id){
+  clearTimers();
+  const p = PRAC.find(x=>x.id===id);
+  let body = ``;
+  if (p.kind === `breath`) body = `<p>${esc(T(p.how))}</p><div class="breath"><div class="orb" id="orb"></div><div class="cue" id="cue" aria-live="polite"></div><div class="cnt" id="cnt"></div></div><div class="row"><button class="btn" id="bgo">${esc(T(U.start))}</button></div>`;
+  if (p.kind === `label`) body = `<p>${esc(T(p.how))}</p>${labelWords()}<p class="nameq" id="echo" style="display:none"></p>`;
+  if (p.kind === `name`) body = `<p>${esc(T(p.how))}</p><label class="f" for="nm">${esc(T(U.yourName))}</label><input type="text" id="nm" maxlength="20"><label class="f" for="wr">${esc(T(U.worry))}</label><textarea id="wr" class="riskwatch"></textarea><div class="row"><button class="btn ghost" id="ask">${esc(T(U.showQ))}</button></div><div id="nq"></div><p class="src">${esc(T(U.privacy))}</p>`;
+  if (p.kind === `steps`) body = `<div class="stepper" id="stp" aria-live="polite"></div><div class="row"><button class="btn ghost" id="snx">${esc(T(U.nextStep))}</button></div>`;
+  if (p.kind === `write`) body = p.prompts.map((q,i)=>`<label class="f" for="w${i}">${esc(T(q))}</label><textarea id="w${i}" class="riskwatch"></textarea>`).join(``) + `<p class="src">${esc(T(U.privacy))}</p>`;
+  if (p.kind === `timer`) body = `<p>${esc(T(p.how))}</p><div class="timer" id="tm">${fmt(p.secs)}</div><div class="row"><button class="btn" id="tgo">${esc(T(U.start))}</button></div>`;
+  if (p.kind === `plain`) body = `<p><b>${esc(T(U.pickOne))}</b></p>${p.choices.map((c,i)=>`<button class="choice" data-c="${i}" aria-pressed="false"><span class="box"></span><span>${esc(T(c))}</span></button>`).join(``)}`;
+  $(`#app`).innerHTML = `<div class="wrap panel">${crumb(T(U.st.prac.t))}<div class="card"><h2>${esc(T(p.t))}</h2><p style="color:var(--soft);margin-top:0">${esc(T(p.sub))}</p>${body}${finishBtn(p)}${pracFoot(p)}</div></div>`;
+  bindFinish(p); riskWatch();
+  if (p.kind === `breath`) $(`#bgo`).onclick = e => { if (TIMERS.length){ clearTimers(); e.target.textContent = T(U.start); $(`#cue`).textContent=``; $(`#orb`).style.transform=`scale(.55)`; return; } e.target.textContent = T(U.stop); breathe(p, 0); };
+  if (p.kind === `label`) document.querySelectorAll(`.words button`).forEach(b => b.onclick = () => { b.setAttribute(`aria-pressed`, b.getAttribute(`aria-pressed`)!==`true`);
+    const w = [...document.querySelectorAll(`.words button[aria-pressed=true]`)].map(x=>x.textContent); const e = $(`#echo`);
+    if (w.length){ e.style.display=`block`; e.textContent = U.labelEcho[S.lang](w.join(S.lang===`zh`?`、`:`, `)); } else e.style.display=`none`; });
+  if (p.kind === `name`) $(`#ask`).onclick = () => { const n = $(`#nm`).value.trim() || T({zh:`朋友`,en:`friend`}); $(`#nq`).innerHTML = U.nameQs[S.lang].map(f=>`<p class="nameq">${esc(f(n))}</p>`).join(``); };
+  if (p.kind === `steps`){ let k = 0; const show = () => { $(`#stp`).textContent = T(p.steps[k]); $(`#snx`).style.display = k < p.steps.length-1 ? `` : `none`; }; show(); $(`#snx`).onclick = () => { k++; show(); }; }
+  if (p.kind === `timer`) $(`#tgo`).onclick = e => { if (TIMERS.length){ clearTimers(); e.target.textContent=T(U.start); return; } e.target.textContent = T(U.stop); let s = p.secs; const tick = () => { $(`#tm`).textContent = fmt(s); if (s-- > 0) TIMERS.push(setTimeout(tick,1000)); else { TIMERS=[]; e.target.textContent=T(U.start); chime(); } }; tick(); };
+  if (p.kind === `plain`) document.querySelectorAll(`.choice`).forEach(b => b.onclick = () => document.querySelectorAll(`.choice`).forEach(x=>x.setAttribute(`aria-pressed`, x===b)));
+}
+const fmt = s => `${Math.floor(s/60)}:${String(s%60).padStart(2,`0`)}`;
+function breathe(p, i){
+  if (i >= p.rounds){ $(`#cue`).textContent = T({zh:`做得好。慢慢回復平常的呼吸。`,en:`Well done. Return to normal breathing.`}); $(`#bgo`).textContent = T(U.start); TIMERS = []; chime(); return; }
+  $(`#cnt`).textContent = U.round[S.lang](i+1, p.rounds);
+  let t = 0;
+  p.pattern.forEach(([ph,sec]) => {
+    TIMERS.push(setTimeout(() => { const o = $(`#orb`); if (!o) return;
+      o.style.transitionDuration = sec+`s`; o.style.transform = ph===`in` ? `scale(.88)` : ph===`top` ? `scale(1)` : `scale(.55)`;
+      $(`#cue`).textContent = T(U[ph===`in`?`inhale`:ph===`top`?`top`:`exhale`]); }, t*1000));
+    t += sec;
+  });
+  TIMERS.push(setTimeout(() => breathe(p, i+1), t*1000));
+}
+function labelWords(){
+  const G = [
+   {g:{zh:`難受`,en:`Hard`},w:{zh:[`焦慮`,`擔心`,`煩躁`,`委屈`,`失望`,`孤單`,`疲累`,`空虛`,`內疚`,`羞愧`,`無助`,`憤怒`,`嫉妒`,`哀傷`,`不知所措`],en:[`anxious`,`worried`,`irritable`,`wronged`,`disappointed`,`lonely`,`drained`,`empty`,`guilty`,`ashamed`,`helpless`,`angry`,`jealous`,`sad`,`overwhelmed`]}},
+   {g:{zh:`平靜或好的`,en:`Calm or good`},w:{zh:[`平靜`,`安心`,`感激`,`期待`,`滿足`,`被理解`,`輕鬆`,`驕傲`,`好奇`,`溫暖`],en:[`calm`,`safe`,`grateful`,`hopeful`,`content`,`understood`,`relieved`,`proud`,`curious`,`warm`]}},
+  ];
+  return `<p><b>${esc(T(U.labelQ))}</b></p>` + G.map(g=>`<div class="wgroup">${esc(T(g.g))}</div><div class="words">${T(g.w).map(w=>`<button aria-pressed="false">${esc(w)}</button>`).join(``)}</div>`).join(``);
+}
+
+/* ---------- quests ---------- */
+function questList(){
+  $(`#app`).innerHTML = `<div class="wrap panel">${crumb(T(U.st.quest.t))}<h2 style="font-size:28px;margin-bottom:6px">${esc(T(U.st.quest.t))}</h2><p style="color:var(--soft);margin-top:0">${esc(T(U.st.quest.d))}</p>
+   <div class="grid">${QUEST.map(q=>`<button class="mini" data-go="quest" data-a="${q.id}"><h3>${esc(T(q.t))}</h3><p>${esc(T(q.d))}</p>${isLit(q.id)?`<span class="done">✦ ${esc(T({zh:`已點亮`,en:`Lit`}))}</span>`:``}</button>`).join(``)}</div></div>`;
+}
+function quest(id){
+  const q = QUEST.find(x=>x.id===id);
+  const p = PRED.find(x=>x.refs.some(r=>q.refs.includes(r)));
+  let body = ``;
+  if (q.kind === `compose`) body = `<label class="f" for="msg">${esc(T(U.compose))}</label><p class="src" style="margin:0 0 4px">${esc(T(U.starters))}</p><div class="tpl">${q.tpl.map((t,i)=>`<button data-t="${i}">${esc(T(t))}</button>`).join(``)}</div><textarea id="msg" class="riskwatch"></textarea><div class="row"><button class="btn ghost" id="cp">${esc(T(U.copy))}</button></div><p class="src">${esc(T(U.privacy))}</p>`;
+  if (q.kind === `deck`) body = `<div id="dk"></div><div class="row"><button class="btn ghost" id="dr">${esc(T(U.draw))}</button></div>`;
+  $(`#app`).innerHTML = `<div class="wrap panel">${crumb(T(U.st.quest.t))}<div class="card"><h2>${esc(T(q.t))}</h2><p>${esc(T(q.d))}</p>${body}
+    ${p?`<div class="fact" style="margin-top:14px"><b>${esc(T(U.evidence))}</b>${esc(T(p.r))}</div>`:``}
+    <div class="row"><button class="btn" id="did">${esc(T(U.did))}</button><button class="btn ghost" data-go="questList">${esc(T({zh:`其他任務`,en:`Other quests`}))}</button></div>
+    <p class="src">${esc(T(U.notYet))}</p><div id="rv"></div>${srcList(q.refs)}</div></div>`;
+  riskWatch();
+  if (q.kind === `compose`){
+    document.querySelectorAll(`.tpl button`).forEach(b => b.onclick = () => { $(`#msg`).value = T(q.tpl[+b.dataset.t]); $(`#msg`).focus(); });
+    $(`#cp`).onclick = async () => { const v = $(`#msg`).value; try { await navigator.clipboard.writeText(v); } catch(e){ $(`#msg`).select(); document.execCommand && document.execCommand(`copy`); } const c0=$(`#cp`); if (c0) c0.textContent = T(U.copied); setTimeout(()=>{ const c=$(`#cp`); if(c) c.textContent = T(U.copy); }, 1600); };
+  }
+  if (q.kind === `deck`){ let last = -1; $(`#dr`).onclick = () => { let k; do { k = Math.floor(Math.random()*q.deck.length); } while (k===last && q.deck.length>1); last = k; $(`#dk`).innerHTML = `<div class="deckcard">${esc(T(q.deck[k]))}</div>`; $(`#dr`).textContent = T(U.drawAgain); }; }
+  $(`#did`).onclick = () => { const fresh = light(q.id); $(`#rv`).innerHTML = fresh ? litNote(q.id) : `<p class="lit">${esc(T({zh:`這扇窗本來就亮着。再做一次，小鎮也會記得。`,en:`This window was already lit. Doing it again still counts.`}))}</p>`; $(`#did`).disabled = true; };
+}
+
+/* ---------- lamp book ---------- */
+let BOOKTAB = `win`;
+function book(){
+  const tabs = `<div class="tabs" role="group"><button data-tab="win" aria-pressed="${BOOKTAB===`win`}">${esc(T(U.windows))}</button><button data-tab="src" aria-pressed="${BOOKTAB===`src`}">${esc(T(U.allSources))}</button></div>`;
+  let body;
+  if (BOOKTAB === `win`) body = WINS.map(id=>{ const it = ITEM[id], on = isLit(id);
+    return `<div class="bk ${on?`on`:`off`}"><h3><span class="sw"></span>${esc(T(it.t))}</h3>${on?`<p>${esc(T(it.story))}</p>`:``}</div>`; }).join(``);
+  else body = `<ol class="src" style="font-size:14px;color:var(--soft)">${Object.entries(REFS).sort((a,b)=>a[1].c.localeCompare(b[1].c)).map(([k,r])=>`<li style="margin:6px 0">${r.lab?`<b>${esc(r.lab)}</b> · `:``}${esc(r.c)} <a href="${esc(r.d?`https://doi.org/${r.d}`:r.u)}" target="_blank" rel="noopener">${esc(r.d?`doi:${r.d}`:T({zh:`連結`,en:`link`}))}</a></li>`).join(``)}</ol>`;
+  $(`#app`).innerHTML = `<div class="wrap panel">${crumb(T(U.book))}<h2 style="font-size:28px">${esc(T(U.book))}</h2><p style="color:var(--soft)">${esc(T(U.bookIntro))}</p>${tabs}${body}
+   <div class="row"><button class="btn ghost" id="rs">${esc(T(U.reset))}</button></div></div>`;
+  document.querySelectorAll(`[data-tab]`).forEach(b => b.onclick = () => { BOOKTAB = b.dataset.tab; book(); });
+  $(`#rs`).onclick = () => { if (confirm(T(U.resetQ))) { S.lit = []; S.newest = null; save(); go(`home`); } };
+}
+
+/* ---------- support sheet + gentle risk watch ---------- */
+function openHelp(){
+  $(`#sheetBox`).innerHTML = `<h2 id="sheetTitle">${esc(T(U.helpT))}</h2><p>${esc(T(U.helpSub))}</p>
+   ${HOT.map(h=>`<div class="hot"><span>${esc(T(h.o))}</span><a href="tel:${h.n.replace(/\s/g,``)}">${esc(h.n)}</a></div>`).join(``)}
+   <p style="margin-top:14px"><b>${esc(T(U.emerg))}</b></p><p class="src">${esc(T(U.helpNote))}</p>
+   <div class="row"><button class="btn" id="closeSheet">${esc(T(U.closeBtn))}</button></div>`;
+  $(`#sheet`).classList.add(`open`); $(`#closeSheet`).focus();
+  $(`#closeSheet`).onclick = closeHelp;
+}
+function closeHelp(){ $(`#sheet`).classList.remove(`open`); $(`#helpBtn`).focus(); }
+/* 危機字眼偵測：寧可多報，不要漏報。繁簡、廣東話、英文；先把簡體轉繁體、去空格和標點，英文另驗一個去空格版本。 */
+const S2T = {书:`書`,杀:`殺`,残:`殘`,伤:`傷`,药:`藥`,楼:`樓`,烧:`燒`,颈:`頸`,遗:`遺`,结:`結`,这:`這`,个:`個`,离:`離`,开:`開`,没:`沒`,会:`會`,着:`著`,义:`義`,计:`計`,划:`劃`,样:`樣`,撑:`撐`,过:`過`,轻:`輕`,寻:`尋`,恋:`戀`,无:`無`,脉:`脈`,农:`農`,顶:`頂`,惩:`懲`,罚:`罰`,储:`儲`,从:`從`,处:`處`,较:`較`,觉:`覺`,说:`說`,话:`話`,时:`時`,还:`還`,让:`讓`,么:`麼`,厌:`厭`,轨:`軌`,桥:`橋`,饮:`飲`,买:`買`,刀:`刀`,头:`頭`,经:`經`,写:`寫`,们:`們`,来:`來`,东:`東`,终:`終`,于:`於`,样:`樣`,解:`解`,脱:`脫`};
+const toT = s => s.replace(/[\u4e00-\u9fff]/g, c => S2T[c] || c);
+const RISK_ZH = [
+ /自[殺殘傷]/, /輕生/, /尋死/, /想.{0,2}死/, /我.{0,3}去死/, /(死|走).{0,2}(算|就好|好過|比較好|會好|更好|好啲|好D|解脫)/,
+ /(不|唔)(想|要|願)(再)?(活|生存|做人|醒|存在)/, /活(不|唔)(下去|落去|成)/, /(撐|頂|捱)(不|唔)(住|落去|下去|順|到)/, /(再)?(撐|頂)(不|唔)下去/,
+ /(活|生存|人生|生命|做人).{0,3}(沒|冇|無)(有)?(意思|意義|價值|希望)/, /(沒|冇|無)(有)?(意思|意義)(再)?(活|生存)/,
+ /一了百了/, /(結束|了結|了斷)(自己|生命|我|這一切|一切|晒佢)/, /(離開|告別)(這|呢)(個)?世界/,
+ /(沒有|冇)(咗|了)?我.{0,5}(更好|會好|好過|好啲|開心|輕鬆)/, /(世界|大家|佢哋|他們).{0,3}(沒有|冇)(咗|了)?我/,
+ /[割𠝹鎅](咗|了|傷|開|爛)?(自己|手|腕|脈|大髀)/, /跳(樓|落去|下去|落街|橋|海|軌|天橋)/, /燒炭/, /上吊|吊頸/,
+ /(服|飲|食|喝|吞)(毒|農藥|殺蟲水|漂白水)/, /(過量|overdose)/, /食(晒|哂|曬|光)(啲|全部|所有|成樽|成排)?.{0,4}藥/, /吞.{0,5}藥/, /(儲|存|囤|收埋)(咗|了|起|好多)?.{0,4}藥/, /藥.{0,4}(存|儲)(起|埋|咗)/, /(安眠藥|止痛藥).{0,4}(全部|成樽|好多|一次過)/,
+ /遺書|遺言/, /(傷害|弄傷|整傷|懲罰|虐待)(自己|自已)/, /生無可戀/, /消失(就好|算了|好過|最好)/, /不如死/, /絕望/, /想(永遠)?消失(?!去|一陣去)/, /唔想(再)?見到(明天|聽日)/, /(不|唔)想(再)?(醒|起身)(來|返)?/,
+];
+const RISK_EN = /suicid|\bkill(ing|ed)? (my|her|him|them|your) ?sel(f|ves)|\bkms\b|\bend(ing)? (my|her|his|their|it|it all|this|everything)( life| all)?\b(?! (meeting|game|call|shift|day|week))|take (my|her|his|their) (own )?life|(want|wanna|wish|going|ready|plan(ning)?) (to )?die|(don'?t|do not|no longer) want to (live|be alive|exist|wake up|be here)|better off (dead|without me)|self[- ]?harm|(hurt|cut|cutting|harm|harming|burn|burning) (my|her|him|them) ?sel(f|ves)|overdos|too many (pills|tablets|meds)|took (all|a lot of|a bunch of) (my |the )?(pills|tablets|meds)|swallow(ed)? (all|a lot of|a bunch of)? ?(my |the )?(pills|tablets)|no (reason|point) (to|in) (live|living|going on|being alive)|(n'?t|not|never) see (the|any) point (in|of) (living|life|going on)|can'?t go on|want (it|this|everything|my life) to (end|stop|be over)|never wake up|not (to )?wake up|unalive|jump(ing)? (off|from) (a |the )?(bridge|building|roof|cliff|tower)|suicide note|what'?s the point (of|in) (living|life|anything|it all|going on)/i;
+const RISK_EN_SQ = /suicid|kill(my|her|him|them)sel|wan(t|na)(to)?die|endmylife|enditall|betteroffdead|selfharm|overdos|unalive|cutmyself|hurtmyself/;
+const isRisk = t => {
+  const raw = String(t).toLowerCase();
+  const s = raw.replace(/\s+/g,` `);
+  const sq = raw.replace(/[^a-z]/g,``);
+  const z = toT(raw).replace(/[\s.,，。、!！?？~～·•\-_*'"「」『』()（）…]/g,``);
+  return RISK_EN.test(s) || RISK_EN_SQ.test(sq) || RISK_ZH.some(r=>r.test(z));
+};
+function riskWatch(){
+  document.querySelectorAll(`.riskwatch`).forEach(t => t.addEventListener(`input`, () => {
+    let w = t.nextElementSibling && t.nextElementSibling.classList && t.nextElementSibling.classList.contains(`warn`) ? t.nextElementSibling : null;
+    if (isRisk(t.value)){ if (!w){ t.insertAdjacentHTML(`afterend`, `<div class="warn" role="alert">${esc(T(U.riskMsg))} <button class="tb" data-help="1">${esc(T(U.more))}</button></div>`); } }
+    else if (w) w.remove();
+  }));
+}
+
+/* ---------- events ---------- */
+document.addEventListener(`click`, e => {
+  const g = e.target.closest(`[data-go]`); if (g){ go(g.dataset.go, ...(g.dataset.a?[g.dataset.a]:[])); return; }
+  const o = e.target.closest(`[data-open]`); if (o){ openItem(o.dataset.open); return; }
+  const w = e.target.closest(`.win.on`); if (w){ const it = ITEM[w.dataset.w]; $(`#live`).textContent = T(it.story); showWin(it); return; }
+  if (e.target.closest(`[data-help]`)) openHelp();
+});
+document.addEventListener(`keydown`, e => {
+  if (e.key === `Escape` && $(`#sheet`).classList.contains(`open`)) closeHelp();
+  if ((e.key === `Enter` || e.key === ` `) && e.target.classList && e.target.classList.contains(`win`) && e.target.classList.contains(`on`)){ e.preventDefault(); showWin(ITEM[e.target.dataset.w]); }
+});
+$(`#sheet`).addEventListener(`click`, e => { if (e.target.id === `sheet`) closeHelp(); });
+function showWin(it){
+  $(`#sheetBox`).innerHTML = `<h2 id="sheetTitle">${esc(T(it.t))}</h2><p style="font-size:18px">${esc(T(it.story))}</p>${srcList(it.refs)}<div class="row"><button class="btn" id="again2">${esc(T({zh:`再玩這一項`,en:`Play this again`}))}</button><button class="btn ghost" id="closeSheet">${esc(T(U.closeBtn))}</button></div>`;
+  $(`#sheet`).classList.add(`open`); $(`#closeSheet`).onclick = closeHelp; $(`#again2`).onclick = () => { closeHelp(); openItem(it.id); }; $(`#again2`).focus();
+}
+$(`#home`).onclick = () => go(`home`);
+$(`#bookBtn`).onclick = () => go(`book`);
+$(`#helpBtn`).onclick = openHelp;
+$(`#langBtn`).onclick = () => { S.lang = S.lang === `zh` ? `en` : `zh`; save(); render(); };
+$(`#sndBtn`).onclick = () => { S.snd = !S.snd; save(); if (S.snd) startSound(); else stopSound(); bar(); };
+if (S.snd) S.snd = false; // sound always starts off; needs a tap
+const qs = new URLSearchParams(location.search); if (qs.get(`lang`) === `en`) S.lang = `en`;
+render();
+
+</script>
+</body>
+</html>
