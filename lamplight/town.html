@@ -45,7 +45,8 @@ h1,h2,h3{line-height:1.15;margin:0}
 /* town */
 .townwrap{position:relative;background:var(--deep)}
 .town{display:block;width:100%;height:auto;max-height:62vh}
-.win{cursor:pointer;transition:fill .8s ease}
+.win{transition:fill .8s ease}
+.win.on{cursor:pointer}
 .win.on{fill:var(--lamp)}
 .win.new{animation:glow 1.6s ease 2}
 @keyframes glow{50%{fill:#fff7d6}}
