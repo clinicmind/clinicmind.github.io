@@ -399,7 +399,7 @@ const REFS = {
   hB7:{grp:`human`,c:`Personality traits and cortical structure link childhood maltreatment to impulsivity. Eur J Psychotraumatol. 2026;17(1). (Title and journal confirmed; abstract not yet read.)`,d:`10.1080/20008066.2026.2684215`},
   hA11:{grp:`human`,c:`Palmer CF, et al. Brain-computer interfaces for psychiatric disorders: state of the field and future directions. Front Psychiatry. 2026;17.`,d:`10.3389/fpsyt.2026.1968424`},
 
-  twSurvey:{c:`中華民國諮商心理師公會全國聯合會。成人心理健康、社會情緒與求助行為調查（2026 年 9 至 11 月，2,168 份有效問卷）。中央通訊社報導，2026 年 12 月 18 日。`,u:`https://www.cna.com.tw/news/ahel/202612180119.aspx`},
+  twSurvey:{c:`中華民國諮商心理師公會全國聯合會。成人心理健康、社會情緒與求助行為調查（2026 年 9 至 11 月，2,168 份有效問卷）。中央通訊社報導，2026 年 12 月 18 日。`,u:`https://www.cna.com.tw/news/ahel/202612180119.aspx`,k:`台灣 臺灣 Taiwan survey 調查`},
   ueda26:{c:`Ueda M, Birnbaum ML, Liu Y, Yu Q, Tian X, Mirer A, et al. Help-seeking in the age of AI: cross-sectional survey of the use and perceptions of AI-based mental health support among US adults. JMIR Ment Health. 2026;13:e88196.`,d:`10.2196/88196`},
   russell26:{c:`Russell AM, Bergman BG, Donaldson SI, Allem JP. Generative AI chatbot use for mental health support, symptoms, and help-seeking in young adults. JAMA Netw Open. 2026;9(11):e2647599.`,d:`10.1001/jamanetworkopen.2026.47599`},
   barShachar26:{c:`Bar-Shachar Y, Rafael D, Goel A, Klein A, Gurevych I, Atzil-Slonim D. Evaluating large language models versus human therapists in generating interventions for patients with depression in psychodynamic psychotherapy. J Consult Clin Psychol. 2026 [Epub 2026 Oct 29].`,d:`10.1037/ccp0001034`},
@@ -1407,7 +1407,7 @@ function openHelp(){ openSheet(`<h2 id="sheetTitle" tabindex="-1">${esc(T(UI.hel
 let libLab = `all`, libQ = ``;
 function libList(){
   const q = libQ.trim().toLowerCase();
-  const ok = k => (libLab===`all` || (REFS[k].lab||`other`)===libLab) && (!q || REFS[k].c.toLowerCase().includes(q));
+  const ok = k => (libLab===`all` || (REFS[k].lab||`other`)===libLab) && (!q || (REFS[k].c+` `+(REFS[k].k||``)).toLowerCase().includes(q));
   const html = LIBGRP.map(g=>{ const ks = Object.keys(REFS).filter(k=>(REFS[k].grp||`ai`)===g.id && ok(k)); if(!ks.length) return ``; return `<h3 style="margin-top:18px">${esc(T(g.t))} <span class="cnt">${ks.length}</span></h3>${g.p?`<p style="color:var(--soft);font-size:15px">${esc(T(g.p))}</p>`:``}<ol class="refs">${ks.map(k=>`<li>${labTag(k)}${refLink(k)}</li>`).join(``)}</ol>` }).join(``);
   $(`libList`).innerHTML = html || `<p>${esc(S.lang===`zh`?`沒有符合的研究。`:`No matching studies.`)}</p>`;
 }
