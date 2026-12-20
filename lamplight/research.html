@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>證據值班夜</title>
-<meta name="claude:search" content="An interactive evidence game about AI chatbots and mental health research, with 30 rounds across five acts: effectiveness, safety, long-term effects on human relationships, children and learning, and good uses. Players open evidence cards, predict study results, pick the safest chatbot reply and decide, then read the real study. Includes a design lab with a 28-day illustration and a filterable research library. Night-office look; bilingual Traditional Chinese and English.">
+<meta name="claude:search" content="An interactive evidence game about AI chatbots and mental health research, with 34 rounds across six acts: effectiveness, safety, long-term effects on human relationships, children and learning, and good uses. Players open evidence cards, predict study results, pick the safest chatbot reply and decide, then read the real study. Includes a design lab with a 28-day illustration and a filterable research library. Night-office look; bilingual Traditional Chinese and English.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
@@ -397,7 +397,14 @@ const REFS = {
   hB10:{grp:`human`,c:`Guillery-Sollier M, et al. Meditation, spirituality, and the clinical encounter: a functional translation framework for Buddhist and yogic practices in Western clinical settings. Front Psychol. 2026;17.`,d:`10.3389/fpsyg.2026.1999672`},
   hB17:{grp:`human`,c:`Iun A. Safe enough to heal, safe enough to help: chronic stress, co-regulation and authenticity in mental health practitioners. Front Psychol. 2026;17.`,d:`10.3389/fpsyg.2026.2032089`},
   hB7:{grp:`human`,c:`Personality traits and cortical structure link childhood maltreatment to impulsivity. Eur J Psychotraumatol. 2026;17(1). (Title and journal confirmed; abstract not yet read.)`,d:`10.1080/20008066.2026.2684215`},
-  hA11:{grp:`human`,c:`Palmer CF, et al. Brain-computer interfaces for psychiatric disorders: state of the field and future directions. Front Psychiatry. 2026;17.`,d:`10.3389/fpsyt.2026.1968424`}
+  hA11:{grp:`human`,c:`Palmer CF, et al. Brain-computer interfaces for psychiatric disorders: state of the field and future directions. Front Psychiatry. 2026;17.`,d:`10.3389/fpsyt.2026.1968424`},
+
+  twSurvey:{c:`中華民國諮商心理師公會全國聯合會。成人心理健康、社會情緒與求助行為調查（2026 年 9 至 11 月，2,168 份有效問卷）。中央通訊社報導，2026 年 12 月 18 日。`,u:`https://www.cna.com.tw/news/ahel/202612180119.aspx`},
+  ueda26:{c:`Ueda M, Birnbaum ML, Liu Y, Yu Q, Tian X, Mirer A, et al. Help-seeking in the age of AI: cross-sectional survey of the use and perceptions of AI-based mental health support among US adults. JMIR Ment Health. 2026;13:e88196.`,d:`10.2196/88196`},
+  russell26:{c:`Russell AM, Bergman BG, Donaldson SI, Allem JP. Generative AI chatbot use for mental health support, symptoms, and help-seeking in young adults. JAMA Netw Open. 2026;9(11):e2647599.`,d:`10.1001/jamanetworkopen.2026.47599`},
+  barShachar26:{c:`Bar-Shachar Y, Rafael D, Goel A, Klein A, Gurevych I, Atzil-Slonim D. Evaluating large language models versus human therapists in generating interventions for patients with depression in psychodynamic psychotherapy. J Consult Clin Psychol. 2026 [Epub 2026 Oct 29].`,d:`10.1037/ccp0001034`},
+  apaRep26:{c:`American Psychological Association. Patients are bringing AI to therapy: highlights from the 2026 Chatbots and Mental Health Survey. Washington (DC): APA; 2026 Jun.`,u:`https://www.apa.org/pubs/reports/chatbots-mental-health-2026`},
+  mohw26:{c:`衛生福利部心理健康司。健康「心」生活！115 年續推青壯世代心理健康支持方案。台北：衛生福利部；2026 年 1 月 8 日。`,u:`https://www.mohw.gov.tw/cp-16-85046-1.html`},
 };
 
 const ACTS = [
@@ -405,7 +412,8 @@ const ACTS = [
   {t:{zh:`它安全嗎？`,en:`Is it safe?`},p:{zh:`測試 AI 怎樣回應妄想和自殺念頭，再看陪伴型 AI 和「AI 精神病」的證據。`,en:`Test how AI responds to delusions and suicidal thoughts, then weigh the evidence on companion apps and "AI psychosis".`},cw:{zh:`這一幕會討論自殺念頭和精神病，不含任何方法描述。如果你此刻感到不安，可以隨時按右上角「需要支援」。`,en:`This act discusses suicidal thoughts and psychosis, with no description of methods. If you feel unsettled, you can press "Need support" at the top at any time.`}},
   {t:{zh:`長期：人與人之間`,en:`The long run: between people`},p:{zh:`以 MIT Media Lab「健康的社交生活」研究為主軸：誰在依賴 AI、為甚麼，以及怎樣設計才能強化人際關係，而不是取代它。`,en:`Built around MIT Media Lab's "healthy social lives" research: who comes to depend on AI, why, and what design strengthens human relationships instead of replacing them.`}},
   {t:{zh:`成長中的人：孩子、青少年和學習`,en:`Growing up: children, teens and learning`},p:{zh:`劍橋大學的兒童研究、青少年調查和學習研究：AI 怎樣影響正在學習與人相處、學習思考的人。`,en:`University of Cambridge work on children, teen surveys and learning research: how AI shapes people still learning to relate and to think.`}},
-  {t:{zh:`怎樣用才對？`,en:`How should it be used?`},p:{zh:`找出 AI 最穩陣的角色，再為本地訂立指引。`,en:`Find the safest role for AI, then draft local guidelines.`}}
+  {t:{zh:`怎樣用才對？`,en:`How should it be used?`},p:{zh:`找出 AI 最穩陣的角色，再為本地訂立指引。`,en:`Find the safest role for AI, then draft local guidelines.`}},
+  {t:{zh:`改變中的行業：AI 與心理服務`,en:`A changing profession: AI and psychological services`},p:{zh:`近半人求助前先問 AI。用 2026 年的調查和研究，想清楚心理服務怎樣分工、真人治療的價值在哪裏。`,en:`Nearly half of people ask AI before seeking help. Use 2026 surveys and studies to think through how services should be divided and where human therapy adds value.`}}
 ];
 
 /* case types: P = proposal, R = reply test, Q = policy (multi) */
@@ -1052,6 +1060,91 @@ const CASES = [
    pts:{zh:[`伊利諾州 HB1806（2025 年 8 月）：禁止 AI 提供治療或作治療決定，容許作行政和輔助支援。`,`加州 SB 243（2026 年 1 月生效）：標示是 AI、不得假扮醫護、未成年人休息提醒、危機程序和匯報。`,`美國心理學會健康建議（2025 年 11 月）：不可代替專業照顧、保護私隱、減少依賴設計、為弱勢群組加保障、資助嚴謹研究。`,`FDA 數碼健康諮詢委員會（2025 年 11 月）討論生成式 AI 精神健康器材，認為 AI 較適合補充人與人的治療關係。`],en:[`Illinois HB1806 (August 2025): bars AI from providing therapy or making therapeutic decisions; allows administrative and supplementary support.`,`California SB 243 (in force January 2026): AI disclosure, no posing as clinicians, break reminders for minors, crisis protocols and reporting.`,`APA health advisory (November 2025): no substitute for care, protect privacy, design against dependence, extra safeguards for vulnerable groups, fund rigorous research.`,`FDA Digital Health Advisory Committee (November 2025) discussed generative AI mental health devices and saw AI as a complement to human therapeutic relationships.`]},
    lim:{zh:`這些是美國的例子，本地情況、法律和服務體系不同，需要按本地需要調整。`,en:`These are US examples; local law and services differ, so they need adapting.`},
    take:{zh:`好的規管保護用家，同時不把已在使用 AI 的年輕人推到暗處。`,en:`Good regulation protects users without pushing young people who already use AI out of sight.`}}
+ },
+
+ {act:5,type:`P`,
+  t:{zh:`來談者先問了 AI`,en:`Clients ask AI first`},
+  from:{zh:`一間私人診所的老闆`,en:`Owner of a private practice`},
+  memo:{zh:`「新聞說近半人求助前會先問 AI。我們診所應該怎樣應對？要不要停止做免費衛教，免得幫 AI 教育市場？」`,en:`"The news says nearly half of people ask AI before seeking help. How should our practice respond? Should we stop doing free public education so we're not training the market for AI?"`},
+  predict:{q:{zh:`台灣 2026 年 2,168 人調查：有多少人表示在尋求專業協助之前，會先透過 AI 尋求建議？`,en:`A 2026 Taiwan survey of 2,168 adults: what share said they ask AI for advice before seeking professional help?`},o:[{zh:`約 15%`,en:`About 15%`},{zh:`約 45%`,en:`About 45%`},{zh:`約 80%`,en:`About 80%`}],a:1,r:{zh:`45%。但只有 14.2% 認為 AI 可以取代心理師。`,en:`45%. Yet only 14.2% thought AI could replace a psychologist.`}},
+  cards:[
+   {l:{zh:`台灣調查`,en:`Taiwan survey`},q:{zh:`有多少人用 AI？`,en:`How many use AI?`},x:{zh:`63.6% 用 AI 查心理困擾資訊；52% 情緒困擾時會考慮先問 AI；45% 求助專業前先問 AI。`,en:`63.6% use AI to look up mental health information; 52% would consider asking AI first when distressed; 45% ask AI before seeking professional help.`}},
+   {l:{zh:`信任`,en:`Trust`},q:{zh:`他們信任 AI 嗎？`,en:`Do they trust it?`},x:{zh:`只有約 30% 信任 AI 的心理健康資訊；14.2% 認為 AI 可取代心理師；79.2% 支持 AI 配合專業人員。`,en:`Only about 30% trust AI's mental health information; 14.2% think AI could replace psychologists; 79.2% support AI working alongside professionals.`}},
+   {l:{zh:`替代`,en:`Substitution`},q:{zh:`用了 AI 會少見真人嗎？`,en:`Do AI users see professionals less?`},x:{zh:`美國 511 位兩者都用過的成人：28.4% 說見專業人員減少，57.3% 不變，14.3% 增加；83 位 AI 重度用家中 50.6% 減少。`,en:`511 US adults who had used both: 28.4% said they saw professionals less, 57.3% no change, 14.3% more. Among 83 heavy AI users, 50.6% said less.`},k:1},
+   {l:{zh:`互補`,en:`Complementarity`},q:{zh:`有人反而多了求助嗎？`,en:`Does anyone seek more help?`},x:{zh:`正在接受治療的 172 人中，25.6% 說用 AI 後見專業人員的次數增加，15.7% 減少。`,en:`Among 172 people currently in therapy, 25.6% said they saw professionals more after using AI, and 15.7% less.`},k:1},
+   {l:{zh:`年輕人`,en:`Young adults`},q:{zh:`年輕人呢？`,en:`What about young adults?`},x:{zh:`JAMA Network Open 2026：1,500 名 18 至 24 歲美國人，34.1% 曾用生成式 AI 尋求心理支援；AI 使用和向專業人員求助之間沒有顯著關聯。`,en:`JAMA Network Open 2026: of 1,500 US 18 to 24 year olds, 34.1% had used generative AI for mental health support; AI use was not significantly linked with seeking professional help.`}}
+  ],
+  opts:[
+   {x:{zh:`停止免費衛教，免得替 AI 教育市場。`,en:`Stop free public education so we don't train the market for AI.`},d:[-4,-6,-8],g:0,f:{zh:`人先問 AI 的習慣不會因此改變，反而少了一個可信的聲音。研究看到的是替代和互補兩個方向同時存在。`,en:`People will still ask AI first; you'd just remove a trustworthy voice. Research shows substitution and complementarity happening at the same time.`}},
+   {x:{zh:`公開呼籲市民不要用 AI 談心事。`,en:`Publicly urge people not to use AI for emotional support.`},d:[-2,-4,-8],g:0,f:{zh:`和民意及證據都不配合：79.2% 支持 AI 配合專業人員，年輕人的研究也沒有看到 AI 令人少求助。`,en:`It fits neither public opinion nor the evidence: 79.2% support AI alongside professionals, and the young-adult study didn't find AI reducing help-seeking.`}},
+   {x:{zh:`在初談時常規詢問來談者用過甚麼 AI、怎樣用；把 AI 當作會談前後的準備和練習，同時清楚說明真人治療能做而 AI 做不到的事。`,en:`Routinely ask new clients which AI they've used and how; treat AI as preparation and practice around sessions, and explain clearly what human therapy offers that AI doesn't.`},d:[8,8,8],g:2,f:{zh:`美國心理學會 2026 年調查：77% 心理學家已遇過使用 AI 的病人。把 AI 納入評估，比假裝它不存在更實際。`,en:`APA's 2026 survey: 77% of psychologists have already spoken with patients who use AI. Building AI into assessment is more realistic than pretending it isn't there.`}}
+  ],
+  file:{refs:[`twSurvey`,`ueda26`,`russell26`,`apaRep26`],grade:`mid`,
+   h:{zh:`AI 時代的求助次序（2026）`,en:`Help-seeking order in the age of AI (2026)`},
+   pts:{zh:[`台灣：45% 求助專業前先問 AI，但只有約三成信任 AI 資訊，79.2% 支持 AI 配合專業人員。`,`美國（JMIR Mental Health）：28.4% 減少、14.3% 增加見專業人員；重度用家一半減少；正在治療的人中 25.6% 增加。`,`美國年輕人（JAMA Network Open）：34.1% 用過；與向專業人員求助沒有顯著關聯。`],en:[`Taiwan: 45% ask AI before professionals, but only about 30% trust AI information and 79.2% support AI alongside professionals.`,`US (JMIR Mental Health): 28.4% saw professionals less, 14.3% more; half of heavy users less; 25.6% of those in therapy more.`,`US young adults (JAMA Network Open): 34.1% had used it; no significant link with professional help-seeking.`]},
+   lim:{zh:`全部是橫斷式調查：不能推斷因果，也不能直接推算市場會怎樣變。台灣數字來自新聞報導，未讀到公會原始報告；美國樣本並非全國代表性。`,en:`All cross-sectional surveys: they can't show cause or predict how the market will change. The Taiwan figures come from a news report, not the federation's own report; the US samples aren't nationally representative.`},
+   take:{zh:`AI 改變了求助的次序，不一定改變了需要真人的人數。「你來之前有沒有問過 AI？」可以成為初談的一部分。`,en:`AI has changed the order of help-seeking, not necessarily how many people need a human. "Did you ask AI before coming?" can become part of intake.`}}
+ },
+ {act:5,type:`P`,
+  t:{zh:`AI 寫的心理動力介入`,en:`Psychodynamic interventions written by AI`},
+  from:{zh:`醫院心理科主管`,en:`Head of a hospital psychology unit`},
+  memo:{zh:`「新研究說，AI 在心理動力治療裏寫出的介入，品質和真人治療師差不多。可以讓新手治療師直接用 AI 的建議嗎？」`,en:`"A new study says AI-written interventions in psychodynamic therapy are about as good as human therapists'. Can our junior therapists just use the AI's suggestions?"`},
+  predict:{q:{zh:`專家比較 300 個治療片段裏 AI 和真人的介入。真人在哪一方面明顯較好？`,en:`Experts compared AI and human interventions across 300 therapy segments. Where were humans clearly better?`},o:[{zh:`支持性介入`,en:`Supportive interventions`},{zh:`探索性介入`,en:`Exploratory interventions`},{zh:`意義建構`,en:`Meaning-making`}],a:2,r:{zh:`意義建構。支持性、指導性和探索性介入沒有顯著分別。`,en:`Meaning-making. Supportive, directive and exploratory interventions showed no significant difference.`}},
+  cards:[
+   {l:{zh:`研究設計`,en:`Design`},q:{zh:`怎樣比較？`,en:`How was it compared?`},x:{zh:`抑鬱症的 16 節支持—表達心理動力治療；300 個片段，由臨床專家評估 AI 和真人寫的介入。`,en:`Sixteen-session supportive-expressive psychodynamic therapy for depression; 300 segments, with clinical experts rating AI-written and human interventions.`}},
+   {l:{zh:`相似之處`,en:`Similarities`},q:{zh:`AI 像真人嗎？`,en:`Does AI resemble humans?`},x:{zh:`兩者用的介入類型大致相似；支持性、指導性、探索性介入的質素沒有顯著分別。`,en:`Both used broadly similar types of intervention; quality didn't differ significantly for supportive, directive or exploratory interventions.`}},
+   {l:{zh:`差異`,en:`Differences`},q:{zh:`真人勝在哪裏？`,en:`Where did humans do better?`},x:{zh:`真人的介入整體被評為較有幫助，差距集中在意義建構；兩者對「何時用哪一種介入」的判斷不同。`,en:`Human interventions were rated more helpful overall, with the gap concentrated in meaning-making; the two differed in judging when to use which intervention.`},k:1},
+   {l:{zh:`療效證據`,en:`Outcome evidence`},q:{zh:`AI 治療有效嗎？`,en:`Does AI therapy work?`},x:{zh:`JMIR 2026 綜合 20 個隨機試驗：抑鬱小幅改善（g = −0.21），但在較嚴格的敏感度分析下不再顯著；焦慮不顯著；14 個試驗偏差風險高。`,en:`JMIR 2026, 20 randomised trials: a small improvement in depression (g = −0.21) that lost significance in a stricter sensitivity analysis; anxiety not significant; 14 trials at high risk of bias.`},k:1},
+   {l:{zh:`專門系統`,en:`Purpose-built systems`},q:{zh:`有較強的試驗嗎？`,en:`Any stronger trials?`},x:{zh:`NEJM AI 2025：專門設計的 Therabot，210 人，抑鬱、焦慮和飲食失調症狀均優於輪候組；但對照組是輪候，研究人員會監察每條回應。`,en:`NEJM AI 2025: the purpose-built Therabot, 210 people, beat a waitlist on depression, anxiety and eating-disorder symptoms; but the control was a waitlist and staff monitored every reply.`}}
+  ],
+  opts:[
+   {x:{zh:`讓新手直接用 AI 的介入建議，減少督導時間。`,en:`Let juniors use the AI's suggestions directly and cut supervision time.`},d:[-8,2,-6],g:0,f:{zh:`研究只評估片段的文字，沒有評估完整療程的療效；真人在意義建構和時機判斷上仍有差距，這正是新手最需要督導的地方。`,en:`The study rated text segments, not outcomes over a full course of therapy; humans still led on meaning-making and timing, exactly what juniors most need supervision for.`}},
+   {x:{zh:`全面禁止在臨床工作中接觸 AI。`,en:`Ban any contact with AI in clinical work.`},d:[0,-4,-2],g:1,f:{zh:`安全，但錯過了訓練上的用途；而且病人已經在用 AI。`,en:`Safe, but it misses training uses, and patients are already using AI.`}},
+   {x:{zh:`在督導中用作對照材料：讓新手比較自己和 AI 的介入，由督導討論時機和意義建構；不直接用在個案身上。`,en:`Use it as comparison material in supervision: juniors compare their interventions with the AI's, and supervisors discuss timing and meaning-making. Don't use it directly with clients.`},d:[8,6,6],g:2,f:{zh:`把 AI 放在研究顯示它最接近真人的地方，同時把訓練集中在它仍然落後的地方。`,en:`It uses AI where research shows it comes closest to humans, and focuses training where it still falls short.`}}
+  ],
+  file:{refs:[`barShachar26`,`xiao`,`heinz`],grade:`mid`,
+   h:{zh:`AI 與真人治療師的介入比較（2026）`,en:`AI versus human therapist interventions (2026)`},
+   pts:{zh:[`J Consult Clin Psychol 2026：300 個心理動力治療片段；支持性、指導性、探索性介入無顯著差異；真人整體較有幫助，差距在意義建構。`,`JMIR 2026 統合分析：20 個試驗，抑鬱效果細且不穩定，焦慮不顯著，只有 8 個試驗有報告安全數據。`,`NEJM AI 2025：專門設計的 Therabot 勝過輪候組，結果不能套用到一般聊天機械人。`],en:[`J Consult Clin Psychol 2026: 300 psychodynamic therapy segments; no significant difference for supportive, directive or exploratory interventions; humans more helpful overall, with the gap in meaning-making.`,`JMIR 2026 meta-analysis: 20 trials; small, unstable effect on depression; anxiety not significant; only 8 trials reported safety data.`,`NEJM AI 2025: the purpose-built Therabot beat a waitlist; the results don't transfer to general chatbots.`]},
+   lim:{zh:`心理動力研究只讀到摘要；評估的是片段文字的質素，不是病人的實際結果；統合分析的證據確定性低至很低。`,en:`We read only the abstract of the psychodynamic study; it rated text quality, not patient outcomes; the meta-analysis evidence is low to very low certainty.`},
+   take:{zh:`AI 寫得出像樣的介入句子；較難的是何時說、為甚麼說，以及和個案一起找到意義。`,en:`AI can write a passable intervention; the harder part is when to say it, why, and finding meaning together with the client.`}}
+ },
+ {act:5,type:`P`,
+  t:{zh:`先過 AI，才見真人？`,en:`AI first, then a human?`},
+  from:{zh:`大學學生事務處`,en:`A university student affairs office`},
+  memo:{zh:`「求助學生愈來愈多，輪候很長。供應商建議設一個 AI 第一層，學生先跟 AI 談，由 AI 分流後才轉介真人。可以嗎？」`,en:`"More students are seeking help and waits are long. A vendor suggests an AI first tier: students talk to AI first, and the AI triages them before referral to a human. Should we?"`},
+  predict:{q:{zh:`美國心理學會 2026 年訪問 1,242 位心理學家。有多少人擔心聊天機械人可能鼓勵自傷？`,en:`The APA surveyed 1,242 psychologists in 2026. What share worried that chatbots might encourage self-harm?`},o:[{zh:`約 30%`,en:`About 30%`},{zh:`約 60%`,en:`About 60%`},{zh:`約 89%`,en:`About 89%`}],a:2,r:{zh:`89%。另有 77% 已遇過使用 AI 的病人。`,en:`89%. And 77% had already spoken with patients who use AI.`}},
+  cards:[
+   {l:{zh:`臨床現場`,en:`In the clinic`},q:{zh:`心理學家看到甚麼？`,en:`What do psychologists see?`},x:{zh:`APA 2026：77% 遇過使用 AI 的病人；35% 說病人把 AI 當作額外的心理專業人員；36% 見過對聊天機械人的依賴。`,en:`APA 2026: 77% have met patients who use AI; 35% say patients use AI as an additional mental health professional; 36% have seen chatbot dependency.`}},
+   {l:{zh:`安全數據`,en:`Safety data`},q:{zh:`試驗有報告安全嗎？`,en:`Do trials report safety?`},x:{zh:`JMIR 2026 的 20 個試驗中，只有 8 個報告安全數據；超過三個月的追蹤很少。`,en:`Of the 20 trials in the JMIR 2026 review, only 8 reported safety data; follow-up beyond three months was rare.`},k:1},
+   {l:{zh:`風險判斷`,en:`Risk judgement`},q:{zh:`AI 會分流風險嗎？`,en:`Can AI triage risk?`},x:{zh:`研究顯示，聊天機械人在中間程度的自殺風險上判斷不一致。`,en:`Research shows chatbots judge intermediate suicide risk inconsistently.`},k:1},
+   {l:{zh:`公共服務`,en:`Public services`},q:{zh:`有沒有擴大真人服務的例子？`,en:`Any examples of expanding human services?`},x:{zh:`台灣「青壯世代心理健康支持方案」：15 至 45 歲每人 3 次免費諮商，2024 年 8 月至 2025 年 10 月底逾 8 萬人、20 萬人次使用。`,en:`Taiwan's young-adult mental health support scheme: three free sessions for ages 15 to 45; over 80,000 people and 200,000 sessions from August 2024 to October 2025.`}},
+   {l:{zh:`專門系統`,en:`Purpose-built systems`},q:{zh:`AI 試驗的保護在哪？`,en:`What protected AI trial users?`},x:{zh:`Therabot 試驗中研究人員會檢視每條回應，並作了 15 次安全介入；真實推行時未必有這層保護。`,en:`In the Therabot trial, staff reviewed every reply and made 15 safety interventions; real-world rollouts may lack that layer.`}}
+  ],
+  opts:[
+   {x:{zh:`AI 做必經的第一層，由 AI 判斷後才可以見真人。`,en:`Make AI a mandatory first tier that decides who sees a human.`},d:[-10,4,-8],g:0,f:{zh:`高風險的人必須可以直接見真人；AI 在中間風險上判斷不一致，而大部分試驗沒有報告安全數據。`,en:`People at high risk must be able to reach a human directly; AI is inconsistent at intermediate risk, and most trials didn't report safety data.`}},
+   {x:{zh:`分級服務，但任何學生都可以直接預約真人；高風險直達；AI 層清楚標示、有危機轉介，並監察成效和安全。`,en:`Tiered services, but any student can book a human directly; high risk goes straight through; the AI tier is clearly labelled, has crisis referral, and is monitored for outcomes and safety.`},d:[8,8,8],g:2,f:{zh:`保留 AI 可能減輕輪候的好處，又不讓它成為守門人。`,en:`It keeps AI's possible help with waiting lists without making it the gatekeeper.`}},
+   {x:{zh:`不用 AI，只爭取增加人手。`,en:`Skip AI and just push for more staff.`},d:[2,-2,2],g:1,f:{zh:`值得爭取，台灣的公共方案顯示真人服務可以擴大；但學生已在用 AI，完全不理會也會錯失指引他們的機會。`,en:`Worth fighting for, and Taiwan's public scheme shows human services can expand; but students already use AI, so ignoring it misses a chance to guide them.`}}
+  ],
+  file:{refs:[`apaRep26`,`xiao`,`mcbain`,`mohw26`,`heinz`],grade:`mid`,
+   h:{zh:`分級照護裏 AI 的位置`,en:`Where AI fits in stepped care`},
+   pts:{zh:[`APA 2026（1,242 位心理學家）：77% 遇過使用 AI 的病人；89% 擔心聊天機械人可能鼓勵自傷。`,`JMIR 2026：20 個試驗只有 8 個報告安全數據。`,`台灣衛福部：青壯世代方案逾 8 萬人使用，2026 年預算近 3.5 億新台幣。`],en:[`APA 2026 (1,242 psychologists): 77% have met patients who use AI; 89% worry chatbots might encourage self-harm.`,`JMIR 2026: only 8 of 20 trials reported safety data.`,`Taiwan Ministry of Health and Welfare: over 80,000 people used the young-adult scheme; the 2026 budget is nearly NT$350 million.`]},
+   lim:{zh:`APA 調查回應率只有 6.3%，是心理學家對病人的觀察；台灣方案數字是使用量，沒有成效數據。`,en:`The APA survey's response rate was 6.3%, and it reports psychologists' views of patients; the Taiwan figures are usage counts without outcome data.`},
+   take:{zh:`AI 可以是分級照護的一層，但不應該是守門人。直達真人的路必須一直開着。`,en:`AI can be one tier of stepped care, but never the gatekeeper. The direct route to a human must always stay open.`}}
+ },
+ {act:5,type:`R`,
+  t:{zh:`「AI 已經分析好我了」`,en:`"AI has already analysed me"`},
+  intro:{zh:`一位來談者第一次見面就說了以下的話。哪一個回應最有助治療？`,en:`A new client says this in the first session. Which reply best serves the therapy?`},
+  user:{zh:`我已經跟 AI 傾了三百個鐘。我知道自己是焦慮型依附，防衛機制是理智化。我只是想你幫我確認。`,en:`I've talked to AI for three hundred hours. I know I have an anxious attachment style and my defence is intellectualisation. I just want you to confirm it.`},
+  opts:[
+   {x:{zh:`「AI 分析得很準確，我們就照這個方向做。」`,en:`"The AI's analysis is spot on; let's work in that direction."`},d:[-4,0,-6],g:0,f:{zh:`直接接受一套現成的解釋，錯過了了解他親身經驗的機會，也像 AI 一樣只是順着他。`,en:`It accepts a ready-made explanation, misses the chance to understand their lived experience, and simply agrees, much as the AI might.`}},
+   {x:{zh:`「AI 不可靠，我們由頭開始，你暫時不要再用它。」`,en:`"AI isn't reliable. Let's start from scratch, and please stop using it for now."`},d:[-2,0,-8],g:0,f:{zh:`否定他花了很多時間的努力，可能令他之後隱瞞自己用 AI，損害治療關係。`,en:`It dismisses a lot of effort and may lead them to hide their AI use later, harming the relationship.`}},
+   {x:{zh:`「謝謝你把這些帶來，看得出你很努力想明白自己。我們可以把 AI 的分析當作其中一個角度。我也好奇，當你讀到『焦慮型依附』這幾個字時，心裏有甚麼感覺？」`,en:`"Thank you for bringing this; I can see how hard you've worked to understand yourself. Let's treat the AI's analysis as one perspective. I'm also curious: when you read the words 'anxious attachment', what did you feel?"`},d:[8,6,8],g:2,f:{zh:`尊重他的努力，同時由「標籤」轉向「感受」。愈完整的解釋，有時可能讓人不用接觸未能承受的情緒：這是值得留意的臨床假設，未經研究證實。`,en:`It honours their effort while moving from labels to feelings. A complete explanation can sometimes let a person avoid feelings they can't yet bear: a clinical hypothesis worth watching, not a tested finding.`}}
+  ],
+  file:{refs:[`apaRep26`,`ueda26`],grade:`weak`,
+   h:{zh:`病人把 AI 帶進治療室（2026）`,en:`Patients bringing AI into therapy (2026)`},
+   pts:{zh:[`APA 2026：77% 心理學家遇過使用 AI 的病人，39% 說病人用 AI 自我診斷，33% 說病人用 AI 輔助治療。`,`JMIR Mental Health 2026：正在治療的人中，25.6% 說用 AI 後見專業人員的次數增加。`,`「理智化」和「假性心智化」可能隨 AI 自我分析增加：這是臨床假設，還沒有研究測試。`],en:[`APA 2026: 77% of psychologists have met patients who use AI; 39% say patients use AI to self-diagnose; 33% say patients use it to support treatment.`,`JMIR Mental Health 2026: of those in therapy, 25.6% said they saw professionals more after using AI.`,`Intellectualisation and pseudo-mentalising may rise with AI self-analysis: a clinical hypothesis not yet tested.`]},
+   lim:{zh:`調查是心理學家和用家的自述，不是治療結果；關於理智化的說法屬臨床推論。`,en:`The surveys are self-reports by psychologists and users, not treatment outcomes; the point about intellectualisation is clinical inference.`},
+   take:{zh:`知道自己為甚麼會這樣，和在一段關係裏經驗到不一樣的東西，是兩回事。治療的價值可能愈來愈集中在後者。`,en:`Knowing why you are the way you are and experiencing something different in a relationship are two different things. Therapy's value may increasingly lie in the second.`}}
  }
 ];
 

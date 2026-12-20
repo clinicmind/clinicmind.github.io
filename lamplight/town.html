@@ -259,6 +259,8 @@ const REFS = {
   ibrahim26:{c:`Ibrahim L, Hafner FS, Rocher L. Training language models to be warm can reduce accuracy and increase sycophancy. Nature. 2026;652:1159-65.`,d:`10.1038/s41586-026-10410-0`},
   bergson26:{c:`Bergson Z, et al. Characterizing artificial intelligence psychosis in a large medical setting. JAMA Psychiatry. 2026;83(12):1282-5.`,d:`10.1001/jamapsychiatry.2026.2923`},
   morrin26:{c:`Morrin H, et al. Delusions by design? How everyday AIs might be fuelling psychosis (and what can be done about it). Eur Psychiatry. 2026;69(S1):S113.`,d:`10.1192/j.eurpsy.2026.10633`},
+  twSurvey:{c:`中華民國諮商心理師公會全國聯合會。成人心理健康、社會情緒與求助行為調查（2026 年 9 至 11 月，2,168 份有效問卷）。中央通訊社報導，2026 年 12 月 18 日。`,u:`https://www.cna.com.tw/news/ahel/202612180119.aspx`},
+  ueda26:{c:`Ueda M, Birnbaum ML, Liu Y, Yu Q, Tian X, Mirer A, et al. Help-seeking in the age of AI: cross-sectional survey of the use and perceptions of AI-based mental health support among US adults. JMIR Ment Health. 2026;13:e88196.`,d:`10.2196/88196`},
 };
 
 /* ---------- 估一估：predict, then reveal ---------- */
@@ -488,6 +490,24 @@ const PRED = [
   lim:{zh:`多數研究偏差風險不低；效果在六個月後減弱；主要來自為失眠者而設的認知行為治療。`,en:`Most studies carried some risk of bias; effects faded by six months; mostly CBT for insomnia in people with sleep problems.`},
   step:{zh:`今晚把手機放在床邊伸手拿不到的地方充電，並定好明早固定的起床時間。`,en:`Tonight, charge your phone out of arm's reach and set a fixed wake-up time for tomorrow.`},
   story:{zh:`三樓的嬰兒終於睡了，爸爸也放下手機，跟着睡。`,en:`The baby on the third floor finally slept, and Dad put his phone down and slept too.`}},
+ {id:`p-askfirst`,cat:`ai`,refs:[`twSurvey`],kind:`slider`,
+  t:{zh:`先問 AI，再找人？`,en:`Ask AI first, then a person?`},
+  q:{zh:`台灣 2026 年訪問 2,168 位成年人：你估計有幾多人說，在尋求專業協助之前，會先問 AI 意見？`,en:`A 2026 Taiwan survey of 2,168 adults: what share do you think said they ask AI for advice before seeking professional help?`},
+  s:{min:0,max:100,step:5,ans:45,unit:{zh:`%`,en:`%`},tol:10},
+  r:{zh:`45%。不過只有約三成人信任 AI 的心理健康資訊，只有 14.2% 認為 AI 可以取代心理師，79.2% 支持 AI 和專業人員一起提供服務。`,en:`45%. But only about 30% trust AI's mental health information, only 14.2% think AI can replace a psychologist, and 79.2% support AI working alongside professionals.`},
+  n:{zh:`63.6% 用 AI 查心理困擾資訊；52% 情緒困擾時會考慮先問 AI；17.2% 願意付費用 AI。`,en:`63.6% use AI to look up mental health information; 52% would consider asking AI first when upset; 17.2% would pay for AI.`},
+  lim:{zh:`數字來自新聞報導，我們未讀到公會的原始報告，抽樣方法未能核對。`,en:`The figures come from a news report; we couldn't read the association's own report or check its sampling.`},
+  step:{zh:`先問 AI 沒有錯。如果它的回應令你覺得「這件事要找人談」，那就是 AI 用得好的時候。`,en:`Asking AI first is fine. If its reply makes you feel "I should talk to someone about this", that's AI used well.`},
+  story:{zh:`夜班保安阿勤問完 AI 之後，預約了社區中心的輔導員。`,en:`After asking AI, night guard Kan booked a counsellor at the community centre.`}},
+ {id:`p-helpchange`,cat:`ai`,refs:[`ueda26`],
+  t:{zh:`用了 AI，少見輔導員？`,en:`Using AI, seeing counsellors less?`},
+  q:{zh:`美國 511 位同時用過 AI 和真人心理服務的成年人：開始用 AI 之後，見真人專業人員的次數怎樣變？`,en:`511 US adults who had used both AI and human mental health services: after starting AI, how did their visits to professionals change?`},
+  o:[{zh:`大部分人減少了`,en:`Most went less`},{zh:`大部分人不變，約四分一減少`,en:`Most didn't change; about a quarter went less`},{zh:`大部分人增加了`,en:`Most went more`}],a:1,
+  r:{zh:`57.3% 不變，28.4% 減少，14.3% 增加。用得最多的 83 人中，一半減少了；但正在接受治療的人中，四分一反而多了求助。AI 對求助可以是替代，也可以是推動。`,en:`57.3% no change, 28.4% less, 14.3% more. Among the 83 heaviest users, half went less; but among people already in therapy, a quarter sought help more. AI can replace help-seeking, or encourage it.`},
+  n:{zh:`重度用家 50.6% 減少；正在治療的 172 人中 25.6% 增加、15.7% 減少。`,en:`Heavy users: 50.6% less. Of 172 people in therapy: 25.6% more, 15.7% less.`},
+  lim:{zh:`橫斷式網上調查，18 至 49 歲，樣本不代表全國，是自己估計的改變，不能推斷因果。`,en:`A cross-sectional online survey of 18 to 49 year olds, not nationally representative, with self-estimated change; it can't show cause.`},
+  step:{zh:`見輔導員或醫生前，可以用 AI 幫你整理想談的三件事，帶去見真人。`,en:`Before seeing a counsellor or doctor, use AI to list three things you want to talk about, and bring them to the person.`},
+  story:{zh:`大學生阿彤把和 AI 整理好的三個問題，帶去了第一次輔導。`,en:`Tung, a student, brought three questions sorted out with AI to her first counselling session.`}},
 ];
 
 /* ---------- 誰在討好你？ ---------- */
@@ -807,7 +827,7 @@ const U = {
   riskMsg:{zh:`你寫的內容聽起來很沉重。如果你有傷害自己的念頭，請現在聯絡：香港 18111、2389 2222；澳門 2852 5222、2826 1126；有即時危險請打 999。你值得有人陪你。`,en:`What you wrote sounds heavy. If you're thinking of harming yourself, please reach out now: Hong Kong 18111 or 2389 2222; Macau 2852 5222 or 2826 1126; in immediate danger call 999. You deserve support.`},
   more:{zh:`看全部熱線`,en:`See all hotlines`},
   foot:{zh:`臨床心語（@clinicmind）製作 · 內容只作教育用途，不能代替專業意見或治療。`,en:`Made by 臨床心語 (@clinicmind) · For education only; not a substitute for professional advice or treatment.`},
-  milestones:{zh:{8:`小鎮的街燈亮起來了。`,20:`有人在天台掛起了燈籠。`,35:`今晚有流星。`,53:`天快亮了。`},en:{8:`The street lamps came on.`,20:`Someone hung lanterns on a rooftop.`,35:`A shooting star tonight.`,53:`Dawn is coming.`}},
+  milestones:{zh:{8:`小鎮的街燈亮起來了。`,20:`有人在天台掛起了燈籠。`,35:`今晚有流星。`,55:`天快亮了。`},en:{8:`The street lamps came on.`,20:`Someone hung lanterns on a rooftop.`,35:`A shooting star tonight.`,55:`Dawn is coming.`}},
 };
 
 const HOT = [
