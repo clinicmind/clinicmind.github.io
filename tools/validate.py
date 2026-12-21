@@ -9,9 +9,9 @@
   (c) 沒有 kind=deal、沒有 deal_platforms、family topics 沒有「優惠」
   (d) 在架培訓的 format 不含「實體／現場／面授」，除非同時含「線上」
   (e) 每則有來源網址（case 的 posts[].url、family 的 url、會議的 url）
-  (f) generated_at 不早於上一個提交（需 --prev-dir）
+  (f) generated_at 不早於上一個版本（需 --prev-dir；在 GitHub Actions 自動取得）
   (g) 任一集合數量比上一個提交減少超過 5 項，而提交訊息沒有 [remove]，
-      就失敗（需 --prev-dir 與 --message）
+      就失敗（需 --prev-dir 與 --message；在 GitHub Actions 自動取得）
   (h) 新條目（first_seen_at 在 2026-11-20 之後）必須有 evidence_quote，
       且不多於 40 字
   (i) 培訓 event_date 必須是 ISO 日期（YYYY-MM-DD）、空白或「隨選」（警告）
@@ -23,15 +23,24 @@
   python3 tools/validate.py [--data-dir site/data] [--prev-dir DIR]
                             [--message "提交訊息"]
 
+在 GitHub Actions 沒有給 --prev-dir 時，自動和「真站現在的版本」比較
+（version.json 的 sha），所以一次壞推送被擋下後，再推一次也不會蒙混過關。
+取不到真站版本時改用這次推送之前的提交；兩者都取不到只警告，不擋部署。
+
 結束碼：0 = 通過（可帶警告）；1 = 失敗。
 已知舊問題（舊條目缺 evidence_quote、event_date 舊格式等）列為警告，不算失敗。
 """
 
 import argparse
+import io
 import json
 import os
 import re
+import subprocess
 import sys
+import tarfile
+import tempfile
+import urllib.request
 from datetime import date
 
 ERRORS = []
@@ -68,6 +77,65 @@ def collect_urls_from_case(case):
     return urls
 
 
+LIVE_VERSION_URL = "https://clinicmind.github.io/psypick/data/version.json"
+SHA = re.compile(r"^[0-9a-f]{40}$")
+
+
+def git(*args):
+    return subprocess.run(("git",) + args, stdout=subprocess.PIPE,
+                          stderr=subprocess.DEVNULL, check=True,
+                          timeout=120).stdout
+
+
+def live_sha():
+    """真站現在部署的提交；PSYPICK_LIVE_SHA 供測試使用。"""
+    if "PSYPICK_LIVE_SHA" in os.environ:
+        return os.environ["PSYPICK_LIVE_SHA"]
+    try:
+        with urllib.request.urlopen(LIVE_VERSION_URL, timeout=20) as r:
+            return json.load(r).get("sha") or ""
+    except Exception:
+        return ""
+
+
+def ci_baseline(data_dir, out_dir):
+    """把比較基準的 data 目錄解到 out_dir，回傳 (基準 sha, 之後的提交訊息)。
+
+    取不到就回傳 ("", "")，由呼叫者警告。
+    """
+    event = {}
+    try:
+        event = load_json(os.environ["GITHUB_EVENT_PATH"])
+    except Exception:
+        pass
+    try:
+        git("fetch", "--quiet", "--depth=50", "origin",
+            os.environ.get("GITHUB_SHA") or "HEAD")
+    except Exception:
+        pass
+    for sha in (live_sha(), event.get("before") or ""):
+        if not SHA.match(sha) or set(sha) == {"0"}:
+            continue
+        try:
+            try:
+                git("cat-file", "-e", sha + "^{commit}")
+            except Exception:
+                git("fetch", "--quiet", "--depth=1", "origin", sha)
+            with tarfile.open(fileobj=io.BytesIO(
+                    git("archive", sha, "--", data_dir))) as tar:
+                tar.extractall(out_dir, filter="data")
+        except Exception:
+            continue
+        messages = [c.get("message") or "" for c in event.get("commits") or []]
+        try:
+            messages.append(git("log", "--format=%B",
+                                sha + "..HEAD").decode("utf-8"))
+        except Exception:
+            pass
+        return sha, "\n".join(messages)
+    return "", ""
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data-dir", default="site/data")
@@ -77,6 +145,17 @@ def main():
                     help="本次提交訊息（供 (g) 檢查 [remove]）")
     args = ap.parse_args()
     data_dir = args.data_dir
+
+    baseline_tmp = None
+    if not args.prev_dir and os.environ.get("GITHUB_ACTIONS") == "true":
+        baseline_tmp = tempfile.TemporaryDirectory()
+        sha, message = ci_baseline(data_dir, baseline_tmp.name)
+        if sha:
+            args.prev_dir = os.path.join(baseline_tmp.name, data_dir)
+            args.message = args.message or message
+            print("比較基準：%s" % sha)
+        else:
+            warn("g", "取不到上一個版本，這次沒有做 (f)(g) 比較")
 
     # ---------- (a) JSON 可解析 ----------
     index = family = figures = conferences = None

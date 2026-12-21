@@ -10,7 +10,7 @@
 
 1. 例行工作只寫 `psypick/data/` 與 `psypick/posters/`。
 2. 寫入前讀最新檔。不可以用舊副本。
-3. 一則一檔。不手改由腳本產生的檔（`index.json`、`family.json`、`version.json`）。
+3. 一則一檔。不手改由腳本產生的檔（`index.json`、`index-lite.json`、`family-lite.json`、`version.json`）。`family.json`、`figures.json`、`conferences.json` 是整檔維護，做法見第 2、3 節。
 4. 推送後看兩樣：Actions 是綠色；真網站 `version.json` 的提交編號等於剛才的提交。
 5. 還原時，取壞提交的上一個提交的內容。在提交訊息寫明來源 SHA。
 6. 不代 Gu 登入、不代 Gu 提交表格、不引入收費服務。
@@ -83,7 +83,7 @@
 
 5. **一項一提交**：提交訊息寫明任務或來源（例：「巡查上架 2026-11-21 週五組」）。任一集合一次減少超過 5 項，提交訊息要加 `[remove]`，並先通知 Gu。
 6. **推送後核實**：推送到 `main` 後等部署完成（通常 1–3 分鐘），讀真站 `version.json`：SHA 等於剛才的提交、六個數字正確；再開新條目頁面抽查一次（網址格式：`https://clinicmind.github.io/psypick/#/case/<slug>`）。兩樣都對才算完成（鐵則 4）。
-7. **留紀錄與匯報**：巡查紀錄 inbox JSON 推去舊 repo 的 `muse-inbox` 分支；照第 7 節格式向 Gu 匯報。
+7. **留紀錄與匯報**：巡查紀錄 inbox JSON 推去舊 repo 的 `muse-inbox` 分支；照第 8 節格式向 Gu 匯報。
 
 ## 4. 條目欄位（case 檔）
 
@@ -123,7 +123,7 @@ inbox 紀錄（巡查存檔）另有 `evidence_quote`、`page_date`、`source`�
 
 - 部署流程 `.github/workflows/pages.yml`：推送到 `main` 後先跑 `build.py` 產生索引，再跑 `validate.py`，全過才部署。檢查失敗就不部署，真網站不變。
 - `validate.py` 規則：(a) 所有 JSON 可解析；(b) index 的 slug 與 case 檔一一對應；(c) 沒有 `kind=deal`、沒有 `deal_platforms`、family 主題沒有「優惠」；(d) 在架培訓形式不含「實體／現場／面授」，除非同時含「線上」；(e) 每則有來源網址；(f) `generated_at` 不早於上一個提交；(g) 任一集合數量比上一個提交減少超過 5 項而提交訊息沒有 `[remove]` 就失敗；(h) 2026-11-20 之後的新條目必須有 `evidence_quote` 且不多於 40 字；(i) 培訓 `event_date` 必須是 ISO 日期、空白或「隨選」（警告）；(j) 迷幻藥／氯胺酮相關條目不可以有 `poster` 欄位；(k) `first_seen_at` 在 2026-11-24 之後的新條目，`category` 必須是「研究與證據／臨床實務／AI 與倫理／進修培訓」之一（舊條目只警告）。
-- 注意：(f)、(g) 需要 `--prev-dir` 與 `--message` 參數，CI 現時未有帶，所以 (g) 在 CI 未啟用。防整檔覆蓋靠鐵則 2 與第 3 節流程自律；大量刪除仍要照 `[remove]` 標記，先通知 Gu。
+- (f)、(g) 在部署時自動和真站現在的版本比較（`validate.py` 自己取，不用改 workflow）。被擋下後再推一次也不會過；確定要大量刪除時，先通知 Gu，再在提交訊息加 `[remove]`。本地跑時不做這兩項，除非給 `--prev-dir` 與 `--message`。測試：`python3 tools/test_validate_baseline.py`。鐵則 2 仍然要守。
 - `tools/linkcheck.py` 每週自動跑一次：失效連結只報告，不自動下架。
 - 把檢查交給腳本做，不要把幾百 KB 的 JSON 讀入對話。這是最大的 token 節省。
 
