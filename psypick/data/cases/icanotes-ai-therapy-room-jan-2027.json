@@ -1,0 +1,76 @@
+{
+  "title_zh": "免費線上研討會：治療室中的 AI——文件、同意與責任（October Boyles）",
+  "title_en": "Free Webinar: AI in the Therapy Room — Documentation, Consent, and Liability (October Boyles)",
+  "summary_zh": "ICANotes 免費 60 分鐘線上直播研討會，2027 年 1 月 6 日美東時間 13:00（港澳 1 月 7 日 02:00），由 October Boyles 主講。內容包括審閱與簽署 AI 輔助紀錄、AI 錄音與轉錄的知情同意（包括個案拒絕時如何處理）、查核 AI 供應商的資料保留與模型訓練政策，以及臨床責任歸屬。報名者可獲錄影。",
+  "summary_en": "A free 60-minute live webinar from ICANotes on 6 January 2027, 1:00 PM ET (7 January 02:00 Macau time), led by October Boyles. It covers reviewing and signing AI-assisted notes, informed consent for AI recording and transcription (including when clients decline), vetting AI vendors on data retention and model training, and where clinical liability sits. Registrants receive the recording.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦方為電子病歷供應商，屬廠商主辦的專業培訓資訊；內容以美國 HIPAA 與州法為框架，非研究證據，利益關係須留意。",
+  "ethics_flags": [
+    "廠商主辦"
+  ],
+  "psych_concepts": [],
+  "caution": "主辦方 ICANotes 為電子病歷供應商，內容可能帶產品推廣角度。法律框架為美國 HIPAA 與州法，港澳執業須另按本地私隱與專業守則判斷。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無標示發佈日期；活動日期、免費、線上形式及錄影安排已核實",
+  "brief_zh": [
+    "2027-01-06 美東 13:00 線上直播 60 分鐘，免費；港澳 1 月 7 日 02:00",
+    "AI 紀錄審閱簽署、知情同意、供應商查核、責任歸屬",
+    "報名可獲錄影；無標示 CE"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "AI 倫理",
+    "AI 紀錄",
+    "知情同意",
+    "臨床責任"
+  ],
+  "population": [
+    "心理治療師",
+    "輔導員",
+    "臨床督導",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "個案拒絕 AI 錄音時，你的同意流程如何保障其選擇不受影響？",
+    "你查核 AI 供應商時，資料保留與模型訓練兩項會問甚麼具體問題？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "ICANotes",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "無標示",
+    "language": "英文",
+    "event_date": "2027-01-06",
+    "deadline": "",
+    "audience_level": "治療師、輔導員、臨床督導及實務負責人",
+    "topic": "AI 文件、同意與臨床責任",
+    "signup_url": "https://www.icanotes.com/ai-in-the-therapy-room-webinar/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.icanotes.com/ai-in-the-therapy-room-webinar/",
+      "author_handle": "",
+      "author_name": "ICANotes",
+      "title": "AI in the Therapy Room: What Clinicians Need to Know About Documentation, Consent, and Liability",
+      "content": "主辦方（電子病歷供應商）官方活動頁。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-22T13:24:50+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "icanotes-ai-therapy-room-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Free live webinar"
+}

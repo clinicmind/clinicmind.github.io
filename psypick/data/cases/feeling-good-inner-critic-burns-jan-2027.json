@@ -1,0 +1,73 @@
+{
+  "title_zh": "免費線上研討會：安撫內在批判者——TEAM-CBT 自我批判工作（David Burns、Jill Levitt）",
+  "title_en": "Free Webinar: Silence Your Inner Critic and Discover a Hidden Source of Joy (David Burns & Jill Levitt)",
+  "summary_zh": "Feeling Good Institute 免費 2 小時互動線上研討會，2027 年 1 月 14 日美西時間 9:00–11:00（港澳 1 月 15 日 01:00–03:00），由 David Burns 與 Jill Levitt 主持。用 TEAM-CBT 技巧處理自我批判與完美主義，包括 Positive Reframing、辨識認知扭曲、Paradoxical Double Standard 與 Acceptance Paradox，附練習與現場示範。治療師可獲 2 CE（須全程直播參加並完成課後問卷）；報名者可獲錄影。",
+  "summary_en": "A free 2-hour interactive webinar from the Feeling Good Institute on 14 January 2027, 9:00–11:00 AM PT (15 January 01:00–03:00 Macau time), led by David Burns and Jill Levitt. It applies TEAM-CBT techniques to self-criticism and perfectionism, including Positive Reframing, identifying cognitive distortions, the Paradoxical Double Standard Technique and the Acceptance Paradox, with exercises and live demonstrations. Therapists can earn 2 CEs by attending live and completing the post-event survey; registrants receive the recording.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦方培訓頁，屬專業培訓資訊，非療效研究證據。頁面對 Feeling Great app 的成效宣稱為主辦方宣稱，未在此核實。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "對象同時開放公眾，深度按入門至中階理解。CE 認可須按執照類別在原頁核對。頁面含主辦方產品成效宣稱，不宜當研究證據引用。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無標示發佈日期；活動日期、免費、線上形式、CE 及錄影安排已核實",
+  "brief_zh": [
+    "2027-01-14 美西 9:00–11:00 線上直播，免費；港澳 1 月 15 日 01:00–03:00",
+    "TEAM-CBT 處理自我批判：Positive Reframing、認知扭曲、Acceptance Paradox",
+    "2 CE 只限全程直播＋完成問卷；報名可獲錄影"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "自我批判",
+    "TEAM-CBT",
+    "完美主義",
+    "David Burns"
+  ],
+  "population": [
+    "心理治療師",
+    "輔導員",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "個案的自我批判背後常藏着甚麼正向價值？你如何用 Positive Reframing 揭示而不淡化痛苦？",
+    "當個案認為放下自我批判等於放棄卓越時，你如何處理這個兩難？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Feeling Good Institute",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "2 CE（全程直播＋完成課後問卷）",
+    "language": "英文",
+    "event_date": "2027-01-14",
+    "deadline": "",
+    "audience_level": "治療師、精神健康專業人員（亦開放公眾）",
+    "topic": "TEAM-CBT 與自我批判",
+    "signup_url": "https://feelinggoodinstitute.com/for-cbt-therapists/live-webinar/silence-your-inner-critic-and-discover-a-hidden-source-of-joy--a-free-interactive-webinar-for-therapists-2-ces-and-the-general-public"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://feelinggoodinstitute.com/for-cbt-therapists/live-webinar/silence-your-inner-critic-and-discover-a-hidden-source-of-joy--a-free-interactive-webinar-for-therapists-2-ces-and-the-general-public",
+      "author_handle": "",
+      "author_name": "Feeling Good Institute",
+      "title": "Silence Your Inner Critic and Discover a Hidden Source of Joy - A FREE Interactive Webinar for Therapists (2 CEs) and the General Public",
+      "content": "主辦方官方培訓頁。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-22T13:24:50+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "feeling-good-inner-critic-burns-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "2 Continuing Education Units (CEs)"
+}

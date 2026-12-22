@@ -1,0 +1,75 @@
+{
+  "title_zh": "免費錄播培訓：情緒聚焦治療的刻意練習（Rhonda Goldman、Alexandre Vaz）",
+  "title_en": "Free On-Demand Training: Emotion-Focused Therapy Deliberate Practice (Rhonda N. Goldman & Alexandre Vaz)",
+  "summary_zh": "Sentio University 免費隨選錄播培訓，由資深 EFT 培訓師 Rhonda N. Goldman 與 Alexandre Vaz 主講，配合 APA 出版的《Deliberate Practice in Emotion-Focused Therapy》。示範把 EFT 核心技巧拆成可反覆練習的單位：即時分辨原發與繼發情緒、辨識椅子工作標記、空椅對話處理未了結感受、雙椅對話處理自我批判分裂，以及高情感時刻的同理肯定與同理推測。對象為持牌臨床人員、博士後、實習生與進階受訓者；全片免費觀看與分享，配套書籍另售。",
+  "summary_en": "A free on-demand training from Sentio University led by senior EFT trainer Rhonda N. Goldman with Alexandre Vaz, accompanying the APA book Deliberate Practice in Emotion-Focused Therapy. It demonstrates core EFT skills broken into rehearsable units: tracking primary versus secondary emotion in real time, identifying chair-work markers, empty-chair dialogue for unresolved feelings, two-chair dialogue for self-critical splits, and empathic affirmation and conjecture at high-affect moments. Designed for licensed clinicians, postdocs, interns and advanced trainees; the full webinar is free to watch and share, and the companion book is sold separately.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓機構官方頁，屬專業培訓資訊；刻意練習為訓練方法宣稱，非療效研究證據。配套書籍與督導課程為付費產品。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "免費部分為示範錄播，完整練習在付費配套書內。刻意練習屬技巧訓練方法，不取代完整 EFT 培訓與督導。",
+  "verify_needed": true,
+  "verify_reason": "頁面無標示發佈日期；免費、隨選形式與對象已核實",
+  "brief_zh": [
+    "隨選錄播，免費觀看與分享，可用於督導小組",
+    "EFT 技巧拆解練習：原發／繼發情緒、椅子工作標記、空椅與雙椅對話",
+    "對象：持牌臨床人員、實習生、進階受訓者與督導；配套書另售"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "情緒聚焦治療",
+    "EFT",
+    "刻意練習",
+    "椅子工作",
+    "督導"
+  ],
+  "population": [
+    "心理治療師",
+    "輔導員",
+    "實習生",
+    "臨床督導"
+  ],
+  "supervision_questions": [
+    "你目前最不穩定的 EFT 技巧是哪一項？如何把它拆成可反覆練習的單位？",
+    "在督導小組用刻意練習時，如何給回饋而不變成表現評核？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Sentio University",
+    "format": "線上錄播（隨選）",
+    "price": "免費（配套書另售）",
+    "price_tier": "免費",
+    "ce_credits": "無標示",
+    "language": "英文",
+    "event_date": "隨選",
+    "deadline": "",
+    "audience_level": "持牌臨床人員、博士後、實習生、進階受訓者與督導",
+    "topic": "EFT 刻意練習",
+    "signup_url": "https://sentio.org/free-therapist-training/emotion-focused-therapy-deliberate-practice"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://sentio.org/free-therapist-training/emotion-focused-therapy-deliberate-practice",
+      "author_handle": "",
+      "author_name": "Sentio University",
+      "title": "Emotion-Focused Therapy Deliberate Practice: Free Training",
+      "content": "主辦方官方培訓頁。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-22T13:24:50+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "sentio-eft-deliberate-practice-goldman-vaz",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "The full webinar is free to watch"
+}
