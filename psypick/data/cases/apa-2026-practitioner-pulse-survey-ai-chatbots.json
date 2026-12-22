@@ -1,0 +1,64 @@
+{
+  "title_zh": "APA 2026 執業調查：七成心理師推薦數碼工具，只有 4% 推薦 AI 聊天機械人",
+  "title_en": "APA 2026 Licensed Practitioner Pulse Survey: Psychologists Wary of AI Chatbots",
+  "summary_zh": "APA 2026 年執業心理師脈搏調查（2026 年 9 月，n=1,083）顯示，70% 受訪者過去 12 個月曾向個案推薦數碼心理健康工具，最常見是正念或冥想應用程式（57%），但只有 4% 推薦 AI 聊天機械人。最大憂慮是 AI 缺乏足夠規管（72%）與敏感資料外洩（71%）。同時 43% 心理師至少每月在工作中使用 AI，主要用於寫作協助與文章或數據摘要。",
+  "summary_en": "APA's 2026 Licensed Practitioner Pulse Survey (September 2026, n=1,083) found 70% of licensed psychologists had recommended digital mental health tools in the past 12 months, most commonly mindfulness or meditation apps (57%), but only 4% had recommended AI-powered chatbots. Leading concerns were lack of AI regulation (72%) and sensitive data breaches (71%), while 43% used AI at least monthly in their own work.",
+  "category": "AI 與倫理",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "APA 官方年度執業調查，機率抽樣但完成率 5.1%，屬描述性調查而非療效證據",
+  "ethics_flags": [
+    "AI 規管不足",
+    "資料私隱"
+  ],
+  "psych_concepts": [],
+  "caution": "美國持牌心理師樣本，不能直接推論港澳台執業者態度；調查量度的是推薦行為與態度，不是聊天機械人的療效或安全性。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "70% 推薦數碼工具，僅 4% 推薦 AI 聊天機械人",
+    "憂慮首位：缺乏規管 72%、資料外洩 71%",
+    "43% 至少每月在工作中使用 AI",
+    "完成率 5.1%，解讀須留意無回應偏差"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "AI 與倫理",
+    "APA",
+    "聊天機械人",
+    "數碼心理健康",
+    "執業調查"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "你向個案推薦數碼工具時，用甚麼準則區分有界工具與生成式聊天機械人？",
+    "個案已在使用 AI 聊天機械人時，你如何在治療中討論其用途與風險？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.apa.org/news/press/releases/2026/12/psychologists-wary-chatbots",
+      "author_handle": "",
+      "author_name": "American Psychological Association",
+      "title": "Licensed psychologists embrace technology in mental health care, remain wary of AI chatbots",
+      "content": "APA 官方新聞稿，附調查方法與完成率。",
+      "posted_at": "2026-12-16T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-22T02:01:39+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "apa-2026-practitioner-pulse-survey-ai-chatbots",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "only 4% chose AI-powered chatbots"
+}

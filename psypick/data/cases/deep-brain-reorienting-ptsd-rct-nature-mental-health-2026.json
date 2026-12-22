@@ -1,0 +1,61 @@
+{
+  "title_zh": "Deep Brain Reorienting 治療 PTSD 隨機試驗：八節後症狀降 42%，對照為等候名單",
+  "title_en": "Deep Brain Reorienting for PTSD: Randomized Controlled Trial in Nature Mental Health",
+  "summary_zh": "Nature Mental Health 發表 Deep Brain Reorienting（DBR）治療 PTSD 的隨機對照試驗：124 名成人隨機分配至八節每週視像 DBR 或等候名單。DBR 組 CAPS-5 總分治療後下降 42%、三個月跟進下降 49%，等候組分別下降 12% 與 16%，組間效應量 d=1.10 與 1.26。74 名 PTSD 參加者的 7-T fMRI 顯示，治療後小腦與腦幹等低層腦區與高層腦區的連接有所逆轉。",
+  "summary_en": "Nature Mental Health published a randomized trial of Deep Brain Reorienting for PTSD: 124 adults were randomized to eight weekly videoconference DBR sessions or waitlist. CAPS-5 scores fell 42% post-treatment and 49% at three months in the DBR group versus 12% and 16% on waitlist (d=1.10 and 1.26), with 7-T fMRI in 74 participants showing reversed cerebrocerebellar connectivity.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "隨機對照試驗但對照為等候名單而非既有療法，單一試驗須複製",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "等候名單對照不能證明 DBR 優於 CBT、EMDR 等既有療法；樣本多為女性且不少有複雜解離共病，屬身體取向新療法，臨床採用前應等候複製與直接比較試驗。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "124 人隨機分配，113 人完成前後評估",
+    "CAPS-5 降幅 42% 對等候組 12%",
+    "三個月跟進效應量 d=1.26",
+    "對照是等候名單，不是既有 PTSD 療法"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "心理治療",
+    "PTSD",
+    "身體取向治療",
+    "隨機試驗"
+  ],
+  "population": [
+    "成人",
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "新療法只有等候名單對照證據時，你如何向個案交代證據強度？",
+    "身體取向介入處理早期威脅反應時，督導應監察哪些風險？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.nature.com/articles/s44220-026-00756-9",
+      "author_handle": "",
+      "author_name": "Nature Mental Health",
+      "title": "Reversal of cerebrocerebellar and brainstem network alterations following Deep Brain Reorienting therapy in PTSD: a randomized controlled trial using 7-T fMRI",
+      "content": "期刊原文，Kearney 等，Western University 團隊。",
+      "posted_at": "2026-12-11T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-22T02:01:39+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "deep-brain-reorienting-ptsd-rct-nature-mental-health-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Published: 11 December 2026"
+}

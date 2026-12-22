@@ -1,0 +1,61 @@
+{
+  "title_zh": "文化調適 DBT 單次介入：為黑人女性發展情緒調節技能方案",
+  "title_en": "Culturally Adapted DBT-Informed Single-Session Intervention for Black Women",
+  "summary_zh": "研究團隊結合 DBT 情緒調節技能、單次介入形式與社區參與方法，發展首個為黑人女性而設的文化調適 DBT 情緒技能單次介入。方案經文獻回顧、專家諮詢及兩組焦點小組（n=9）迭代而成，最終為 60 分鐘、線上、由臨床人員帶領，涵蓋生物社會模式與身份相關種族壓力、情緒信念、身體與情緒脆弱性及行動計劃；參加者認為方案高度可接受且具文化相關性。",
+  "summary_en": "Researchers combined DBT emotion regulation skills, a single-session format and community-based participatory methods to develop the first culturally adapted DBT emotion skills single-session intervention for Black women. Built through literature review, expert consultation and two focus groups (n=9), the final 60-minute virtual clinician-led session was rated highly acceptable and culturally relevant.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "介入發展與可接受性研究，焦點小組 n=9，未有療效試驗結果",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "這是方案發展研究，不是療效證據；文化調適內容針對美國黑人女性的種族壓力經驗，移植到其他族群須重新調適與驗證。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "60 分鐘線上單次介入，臨床人員帶領",
+    "兩組焦點小組 n=9 參與迭代發展",
+    "四個模組加技能練習行動計劃",
+    "參加者評為高度可接受、具文化相關性"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "單次介入",
+    "文化調適",
+    "情緒調節"
+  ],
+  "population": [
+    "成人",
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "你使用的 DBT 技能教材，有否檢視其文化假設與個案的生活處境？",
+    "單次介入的行動計劃如何與後續治療銜接？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/jclp.70256",
+      "author_handle": "",
+      "author_name": "Journal of Clinical Psychology",
+      "title": "The Development of a Culturally-Adapted Dialectical Behavioral Therapy-Informed Single-Session Intervention: Encouraging Flexible Control",
+      "content": "Wiley 期刊原文頁，附治療師材料補充檔說明。",
+      "posted_at": "2026-12-19T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-22T02:01:39+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "culturally-adapted-dbt-single-session-black-women-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "First published: 19 December 2026"
+}

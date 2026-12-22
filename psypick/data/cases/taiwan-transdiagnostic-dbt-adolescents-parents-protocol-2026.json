@@ -1,0 +1,62 @@
+{
+  "title_zh": "台灣跨診斷 DBT 技能訓練試驗方案：青少年與家長，15 週對照薩提爾團體",
+  "title_en": "Transdiagnostic DBT Skills Training for Adolescents and Parents: Taiwan Trial Protocol",
+  "summary_zh": "馬偕紀念醫院團隊發表試驗方案：12–18 歲有抑鬱、焦慮或 ADHD 相關情緒障礙的青少年，將分配到文化調適的 DBT 技能訓練團體或薩提爾取向團體，兩組均為 15 次每週 120 分鐘封閉團體，並有照顧者參與。研究為三年、單中心、評估者盲法、部分隨機病人偏好試驗，計劃招募 160 人，主要結果為盲法評估的抑鬱與焦慮嚴重程度。作者指這將是首個評估華語青少年文化調適跨診斷 DBT 技能團體的對照試驗。",
+  "summary_en": "A Mackay Memorial Hospital team published a protocol allocating adolescents aged 12-18 with depressive, anxiety or ADHD-related emotional disorders to culturally adapted DBT skills training or a Satir-based group, each 15 weekly 120-minute closed sessions with caregiver participation. The three-year, single-centre, assessor-blinded, partially randomized patient preference trial plans to enrol 160 participants.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "試驗方案論文，尚無結果；部分隨機偏好設計有其方法學取捨",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "這是研究方案而非結果報告，療效未明；部分隨機、部分按偏好分配的設計有助招募，但解讀結果時須留意選擇偏差。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "12–18 歲青少年，計劃招募 160 人",
+    "DBT 技能團體對照薩提爾團體，各 15 週",
+    "照顧者參與，評估者盲法",
+    "試驗註冊 NCT06566235"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "兒童心理",
+    "青少年",
+    "台灣",
+    "試驗方案"
+  ],
+  "population": [
+    "兒童青少年",
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "青少年 DBT 團體加入照顧者參與，對團體動力與保密有何影響？",
+    "偏好分配設計在你的服務場景是否可行，代價是甚麼？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://link.springer.com/article/10.1186/s40359-026-06122-9",
+      "author_handle": "",
+      "author_name": "BMC Psychology",
+      "title": "Transdiagnostic dialectical behavior therapy skills training for adolescents and parents: protocol for a partially randomized patient preference trial comparing with an active control",
+      "content": "開放取用方案論文，團隊來自台北馬偕紀念醫院。",
+      "posted_at": "2026-12-15T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-22T02:01:39+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "taiwan-transdiagnostic-dbt-adolescents-parents-protocol-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Published: 15 December 2026"
+}

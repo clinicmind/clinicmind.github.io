@@ -1,0 +1,64 @@
+{
+  "title_zh": "烏干達六週團體人際心理治療先導試驗：抑鬱分數大降，評估條件亦影響結果",
+  "title_en": "Group Interpersonal Psychotherapy for Depression in Uganda: Pilot Cluster Randomized Trial",
+  "summary_zh": "烏干達 Mayuge 的先導群組隨機試驗將村莊分配至六週團體人際心理治療（IPT-G）或加強常規治療，共 292 名 PHQ-9 分數達 10 或以上的女性參加者隨機分配。三個月時 IPT-G 組平均 PHQ-9 為 3.19，常規治療組為 10.97，調整後差異 −7.78 分。研究同時測試評估條件：強調保密與如實作答的隨機提示令差異收窄但未消除，作者建議日後以標準化、獨立的結果評估作進一步驗證。",
+  "summary_en": "A pilot cluster randomized trial in Mayuge, Uganda randomized villages to six-week group interpersonal psychotherapy or enhanced treatment as usual, enrolling 292 female participants with PHQ-9 scores of 10 or above. At three months mean PHQ-9 was 3.19 versus 10.97 (adjusted difference -7.78); a randomized confidentiality prompt attenuated but did not eliminate the difference.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "先導群組隨機試驗，追溯註冊，自我報告結果受評估條件影響，效應量異常大須謹慎",
+  "ethics_flags": [
+    "利益衝突已披露"
+  ],
+  "psych_concepts": [],
+  "caution": "先導試驗且追溯註冊，效應量異常大；多名作者受僱於推行該模式的機構 StrongMinds（已披露）。結果不宜直接推論其他文化與服務系統。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "292 人隨機分配，263 人有三個月數據",
+    "三個月 PHQ-9：3.19 對 10.97",
+    "保密提示令組間差異收窄",
+    "追溯註冊 PACTR202606549854263"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "心理治療",
+    "人際心理治療",
+    "抑鬱",
+    "隨機試驗",
+    "任務分擔"
+  ],
+  "population": [
+    "成人",
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "你的服務如何確保結果評估獨立於治療提供者？",
+    "自我報告量表在團體治療中受社會期許影響時，你如何解讀分數變化？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0353831",
+      "author_handle": "",
+      "author_name": "PLOS ONE",
+      "title": "Group interpersonal psychotherapy for depression in Mayuge, Uganda: Treatment effects and outcome assessment conditions in a pilot cluster randomized trial",
+      "content": "開放取用原文，附利益衝突與資助披露。",
+      "posted_at": "2026-12-10T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-22T02:01:39+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "group-ipt-depression-uganda-pilot-cluster-rct-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Published: December 10, 2026"
+}

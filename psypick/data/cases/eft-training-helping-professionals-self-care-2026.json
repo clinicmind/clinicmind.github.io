@@ -1,0 +1,61 @@
+{
+  "title_zh": "誰照顧照顧者？情緒聚焦培訓如何改變助人專業人員的界線",
+  "title_en": "Who Cares for the Carers: Emotion-Focused Training for Helping Professionals",
+  "summary_zh": "一項縱貫質性研究分析 917 名助人專業人員參加 14 日線上情緒聚焦培訓前、後及兩個月跟進的 3,170 則開放式回應。參加者由抽象地期望內心平靜與設立界線，逐步走向主動學習技能，跟進時界線設立（尤其專業範疇）進一步鞏固；培訓所教的具體練習在培訓後上升，之後大致維持在同一水平。",
+  "summary_en": "A longitudinal qualitative study analysed 3,170 open-ended responses from 917 helping professionals before, after and two months following a 14-day online emotion-focused training. Participants moved from abstract hopes for inner peace and boundaries toward active skill use, with boundary-setting consolidating further at follow-up, while use of taught practices plateaued after the programme.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "縱貫質性研究，嵌套於混合方法評估，無對照組，不能證明因果療效",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "質性自我報告研究，沒有對照組；結果反映參加者經驗軌跡，不等於倦怠或同情疲勞的量化改善。屬 Greenberg 系情緒聚焦取向的培訓應用。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "917 名助人專業人員，3,170 則開放式回應",
+    "14 日線上情緒聚焦培訓，三個時間點",
+    "界線設立在跟進期繼續鞏固",
+    "具體練習使用量培訓後趨平"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "情緒取向治療",
+    "助人專業人員",
+    "倦怠",
+    "自我照顧",
+    "質性研究"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "你的自我照顧計劃中，界線設立與具體練習哪一項較難維持？",
+    "督導如何把治療師福祉目標轉化為可觀察的行為改變？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43208732/",
+      "author_handle": "",
+      "author_name": "Nursing Research and Practice",
+      "title": "Who Cares for the Carers? Why Helping Professionals Struggle to Care for Themselves",
+      "content": "PubMed 摘要頁，作者包括 EFT Institute Slovakia 成員。",
+      "posted_at": "2026-12-17T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-22T02:01:39+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "eft-training-helping-professionals-self-care-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "3170 open-ended responses"
+}
