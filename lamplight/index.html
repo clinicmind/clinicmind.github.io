@@ -447,13 +447,15 @@ function fly(to, ms, then){
   const step = t => { const k = Math.min(1,(t-t0)/ms), e = k<.5 ? 4*k*k*k : 1-Math.pow(-2*k+2,3)/2; setBox(from.map((v,i)=>v+(to[i]-v)*e)); if (k<1) raf = requestAnimationFrame(step); else if (then) then(); };
   raf = requestAnimationFrame(step);
 }
-let camAt = null;
+let camAt = null, cutT = 0;
 function moveTo(name, via){
   const inCafe = n => n && n.startsWith(`cafe`);
+  // a quick tap can arrive while the last move is still running: stop it, and finish a cut that was waiting
+  cancelAnimationFrame(raf); if (cutT){ clearTimeout(cutT); cutT = 0; setBox(box(camAt)); $(`#stage`).classList.remove(`cut`); }
   if (!camNow || still() || camAt === null){ setBox(box(name)); }
-  else if (inCafe(name) !== inCafe(camAt)){ const st = $(`#stage`); st.classList.add(`cut`); setTimeout(()=>{ setBox(box(name)); st.classList.remove(`cut`); }, 380); }
+  else if (inCafe(name) !== inCafe(camAt)){ const st = $(`#stage`); st.classList.add(`cut`); cutT = setTimeout(()=>{ cutT = 0; setBox(box(name)); st.classList.remove(`cut`); }, 380); }
   else if (via) fly(box(via), 1100, () => fly(box(name), 1500));
-  else if (name !== camAt) fly(box(name), 1300);
+  else fly(box(name), name !== camAt ? 1300 : 500);
   camAt = name;
 }
 
