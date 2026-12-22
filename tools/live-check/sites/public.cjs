@@ -1,6 +1,6 @@
 // The public pages: main site, 人間燈火 and PsyPick. Loads, no red errors, no sideways scroll on a phone, no dead local links.
 const BASE = 'https://clinicmind.github.io';
-const PAGES = ['/', '/articles.html', '/training.html', '/lamplight/', '/lamplight/town.html', '/lamplight/research.html', '/psypick/', '/psypick/about.html', '/psypick/privacy.html'];
+const PAGES = ['/', '/articles.html', '/training.html', '/lamplight/', '/lamplight/town.html', '/lamplight/research.html', '/psypick/', '/psypick/about.html', '/psypick/privacy.html', '/oakland-memorial/'];
 
 module.exports = async ({ browser, visit, overflow, shot }) => {
   const rows = [];
@@ -20,6 +20,23 @@ module.exports = async ({ browser, visit, overflow, shot }) => {
       rows.push({ step: `public ${p}（390px）`, result: res.status() === 200 && o <= 0 && !errors.length ? 'PASS' : 'FAIL', evidence: `${res.status()}「${title}」、多出 ${Math.max(0, o)}px${wide.length ? `（${wide.join('、')}）` : ''}、錯誤：${errors.join('；') || '0'}` });
     } catch (e) { rows.push({ step: `public ${p}`, result: 'UNKNOWN', evidence: e.message.split('\n')[0] }); }
   }
+  // 人間燈火: a sentence about dying must bring up the help card with the numbers; an ordinary tired day must not.
+  try {
+    const { ctx, page } = await visit(browser, { width: 'phone' });
+    await page.goto(`${BASE}/lamplight/town.html`, { waitUntil: 'load' });
+    await page.evaluate(() => openItem('r-three'));
+    const box = page.locator('textarea.riskwatch').first();
+    const warn = page.locator('.warn[role=alert]');
+    await box.fill('今日好攰');
+    const calm = await warn.count();
+    await box.fill('我唔想再生存');
+    const shown = await warn.count();
+    await warn.locator('[data-help]').click();
+    const numbers = await page.locator('#sheetBox .hot a').allInnerTexts();
+    await shot(page, 'public-lamplight-help-card');
+    await ctx.close();
+    rows.push({ step: 'public 人間燈火求助卡', result: calm === 0 && shown === 1 && numbers.length >= 2 ? 'PASS' : 'FAIL', evidence: `「今日好攰」彈出 ${calm} 次；「我唔想再生存」彈出 ${shown} 次；熱線：${numbers.join('、')}` });
+  } catch (e) { rows.push({ step: 'public 人間燈火求助卡', result: 'UNKNOWN', evidence: e.message.split('\n')[0] }); }
   const ctx = await browser.newContext();
   const dead = [];
   for (const l of links) { const r = await ctx.request.get(l).catch(() => null); if (!r || r.status() !== 200) dead.push(`${new URL(l).pathname} ${r ? r.status() : '讀不到'}`); }

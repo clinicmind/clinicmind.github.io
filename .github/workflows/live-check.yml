@@ -19,8 +19,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/pw" playwright@1.63.0
-      - run: npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium
+      # The runner already has Google Chrome, so no browser is downloaded; the font is for the Chinese screenshots.
+      - run: PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/pw" playwright@1.63.0
+      - run: sudo timeout 90 apt-get install -y -qq --no-install-recommends fonts-noto-cjk >/dev/null || echo "no Chinese font: screenshots only"
       - name: Serve the preview branch, if one is asked for
         run: |
           ref=$(node -p "require('./tools/live-check/request.json').previewRef || ''")

@@ -1,1 +1,1 @@
-{ "sites": ["practice", "public", "preview"], "previewRef": "claude/visitor-counter", "note": "M-034 again, and the visitor counter preview" }
+{ "sites": ["practice", "practice-more", "public", "preview"], "previewRef": "claude/visitor-counter", "note": "M-034, M-033, M-030 step 5, M-027, and the visitor counter preview" }

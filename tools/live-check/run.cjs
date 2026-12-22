@@ -34,7 +34,7 @@ const shot = (page, name) => page.screenshot({ path: `${OUT}/${name}.png`, fullP
 
 (async () => {
   const started = Date.now();
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({ channel: 'chrome' });
   const rows = [];
   for (const site of req.sites) {
     const checks = require(`./sites/${site}.cjs`);
