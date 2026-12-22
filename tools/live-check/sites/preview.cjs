@@ -12,9 +12,10 @@ module.exports = async ({ browser, visit, overflow, shot }) => {
     const o = await overflow(page);
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
     await page.screenshot({ path: `out/preview${p.replace(/[/.]/g, '-')}-${width}.png` });
-    const cookies = (await ctx.cookies()).length;
+    const cookies = [...new Set((await ctx.cookies()).map((c) => c.domain))];
+    const ours = cookies.filter((d) => /127\.0\.0\.1|cloudflare/.test(d)); // PsyPick's adverts set Google's own cookie, with or without the counter
     await ctx.close();
-    rows.push({ step: `預覽 ${p}（${width}）`, result: res.status() === 200 && beacon === 1 && !cookies ? 'PASS' : 'FAIL', evidence: `計數 ${beacon} 個、cookie ${cookies} 個、多出 ${Math.max(0, o)}px、錯誤 ${log.errors.join('；').slice(0, 200) || 0}；${line}` });
+    rows.push({ step: `預覽 ${p}（${width}）`, result: res.status() === 200 && beacon === 1 && !ours.length ? 'PASS' : 'FAIL', evidence: `計數 ${beacon} 個、計數的 cookie ${ours.length} 個${cookies.length ? `（廣告的：${cookies.join('、')}）` : ''}、多出 ${Math.max(0, o)}px、錯誤 ${log.errors.join('；').slice(0, 200) || 0}；${line}` });
   }
   return rows;
 };
