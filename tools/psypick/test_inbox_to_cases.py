@@ -117,6 +117,10 @@ class Base(unittest.TestCase):
         return len(os.listdir(os.path.join(self.data, "cases")))
 
 
+# 11-24 同日人手寫入、不是由轉換器產生的條目（2d199b7），格式不同，不適用反推比對。
+HAND_WRITTEN = {"revolve-trauma-ecology-integration-model"}
+
+
 class TestConverter(Base):
     def test_roundtrip_existing_1124(self):
         """11-24 上架的條目反推成 inbox 再轉換，應與現有檔 0 差異。"""
@@ -125,7 +129,8 @@ class TestConverter(Base):
         for fn in sorted(os.listdir(cases_dir)):
             c = conv.load_json(os.path.join(cases_dir, fn))
             if (c.get("first_seen_at") or "").startswith("2026-11-24") \
-                    and "poster" not in c:
+                    and "poster" not in c \
+                    and c["slug"] not in HAND_WRITTEN:
                 originals.append(c)
         self.assertGreater(len(originals), 0)
         kinds, levels = conv.load_config(REAL_DATA)

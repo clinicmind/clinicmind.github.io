@@ -122,7 +122,7 @@ inbox 紀錄（巡查存檔）另有 `evidence_quote`、`page_date`、`source`�
 ## 6. 檢查閘
 
 - 部署流程 `.github/workflows/pages.yml`：推送到 `main` 後先跑 `build.py` 產生索引，再跑 `validate.py`，全過才部署。檢查失敗就不部署，真網站不變。
-- `validate.py` 規則：(a) 所有 JSON 可解析；(b) index 的 slug 與 case 檔一一對應；(c) 沒有 `kind=deal`、沒有 `deal_platforms`、family 主題沒有「優惠」；(d) 在架培訓形式不含「實體／現場／面授」，除非同時含「線上」；(e) 每則有來源網址；(f) `generated_at` 不早於上一個提交；(g) 任一集合數量比上一個提交減少超過 5 項而提交訊息沒有 `[remove]` 就失敗；(h) 2026-11-20 之後的新條目必須有 `evidence_quote` 且不多於 40 字；(i) 培訓 `event_date` 必須是 ISO 日期、空白或「隨選」（警告）；(j) 迷幻藥／氯胺酮相關條目不可以有 `poster` 欄位；(k) `first_seen_at` 在 2026-11-24 之後的新條目，`category` 必須是「研究與證據／臨床實務／AI 與倫理／進修培訓」之一（舊條目只警告）。
+- `validate.py` 規則：(a) 所有 JSON 可解析；(b) index 的 slug 與 case 檔一一對應；(c) 沒有 `kind=deal`、沒有 `deal_platforms`、family 主題沒有「優惠」；(d) 在架培訓形式不含「實體／現場／面授」，除非同時含「線上」；(e) 每則有來源網址；(f) `generated_at` 不早於上一個提交；(g) 任一集合數量比上一個提交減少超過 5 項而提交訊息沒有 `[remove]` 就失敗；(h) 2026-11-20 之後的新條目必須有 `evidence_quote` 且不多於 40 字；(i) 培訓 `event_date` 必須是 ISO 日期、空白或「隨選」（警告）；(j) 迷幻藥／氯胺酮相關條目不可以有 `poster` 欄位；(k) `first_seen_at` 在 2026-11-24 之後的新條目，`category` 必須是「研究與證據／臨床實務／AI 與倫理／進修培訓」之一（舊條目只警告）；(l) 賞金獵人（`kind=bounty`）必須有 `bounty` 物件和 `reward`，親子活動（`kind=activity`）必須有 `activity.date_start`。
 - (f)、(g) 在部署時自動和真站現在的版本比較（`validate.py` 自己取，不用改 workflow）。被擋下後再推一次也不會過；確定要大量刪除時，先通知 Gu，再在提交訊息加 `[remove]`。本地跑時不做這兩項，除非給 `--prev-dir` 與 `--message`。測試：`python3 tools/test_validate_baseline.py`。鐵則 2 仍然要守。
 - `tools/linkcheck.py` 每週自動跑一次：失效連結只報告，不自動下架。
 - 把檢查交給腳本做，不要把幾百 KB 的 JSON 讀入對話。這是最大的 token 節省。

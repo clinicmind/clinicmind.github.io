@@ -18,6 +18,8 @@
   (j) 迷幻藥／氯胺酮相關條目不可以有 poster 欄位
   (k) 新條目（first_seen_at 在 2026-11-24 之後）的 category 必須是
       「研究與證據／臨床實務／AI 與倫理／進修培訓」之一；舊條目只警告
+  (l) family 的賞金獵人（kind=bounty）必須有 bounty 物件和 reward，
+      親子活動（kind=activity）必須有 activity.date_start
 
 用法：
   python3 tools/validate.py [--data-dir site/data] [--prev-dir DIR]
@@ -289,6 +291,11 @@ def main():
         for it in family.get("items") or []:
             if not it.get("url"):
                 err("e", "family slug=%s 沒有 url" % it.get("slug"))
+            # (l) 漏了這些，網頁整頁載入失敗或過了期也不會收起
+            if it.get("kind") == "bounty" and not (it.get("bounty") or {}).get("reward"):
+                err("l", "family slug=%s 是賞金獵人，但沒有 bounty.reward" % it.get("slug"))
+            if it.get("kind") == "activity" and not (it.get("activity") or {}).get("date_start"):
+                err("l", "family slug=%s 是親子活動，但沒有 activity.date_start" % it.get("slug"))
     # conferences (e)
     if conferences is not None:
         for it in conferences.get("items") or []:

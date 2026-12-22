@@ -218,6 +218,26 @@
 
   // T3-5：培訓倒數——取 event_date 與 deadline 中較近的未來日期；
   // 7 日內用警示色（.hot）。已過期或無日期就不顯示。
+  // 親子活動、賞金獵人、會議「過期未」一律按訪客當天的日期計，不用資料檔內的 today／ended：
+  // 那兩個欄位只在整檔更新時才變，兩次更新之間過了期的項目會照樣當作未結束。
+  function localToday() {
+    var n = new Date();
+    return n.getFullYear() + "-" + String(n.getMonth() + 1).padStart(2, "0") + "-" + String(n.getDate()).padStart(2, "0");
+  }
+  // 最後一天仍算未結束；沒有日期（例如長期招募）就跟資料檔。
+  function famEnded(it, today) {
+    var a = it.activity || {}, last = a.date_end || a.date_start || (it.bounty || {}).deadline || "";
+    return !!it.ended || (/^\d{4}-\d{2}-\d{2}/.test(last) && last.slice(0, 10) < today);
+  }
+  function datedFam(d) {
+    d.today = localToday();
+    (d.items || []).forEach(function (it) {
+      // 一則漏了 bounty 資料，曾令整頁賞金獵人載入失敗（2026-12-04 起）。
+      if (it.kind === "bounty" && !it.bounty) it.bounty = {};
+      it.ended = famEnded(it, d.today);
+    });
+    return d;
+  }
   function dayDiff(iso) {
     var d = new Date(String(iso).slice(0, 10) + "T00:00:00");
     if (isNaN(d)) return null;
@@ -545,7 +565,8 @@
       if (c.caution) aside += '<div class="panel"><h4>' + t("caution") + "</h4><p>" + esc(c.caution) + "</p></div>";
       if (safeUrl(c.hero_media)) aside += '<img class="detail-hero" src="' + esc(c.hero_media) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">';
 
-      var rel = (c.related || []).length ? '<h3 class="section-title">' + t("related") + "</h3>" + grid(c.related) : "";
+      var relList = (c.related || []).filter(function (r) { return DATA.cases.some(function (x) { return x.slug === r.slug; }); });
+      var rel = relList.length ? '<h3 class="section-title">' + t("related") + "</h3>" + grid(relList) : "";
       app.innerHTML = '<div class="detail-page"><p style="margin-top:16px"><a href="#/" id="back">' + t("back") + '</a></p><div class="detail-layout"><div>' + main + "</div><aside>" + aside + "</aside></div>" + rel + "</div>";
       document.getElementById("back").addEventListener("click", goBack);
       window.scrollTo(0, 0);
@@ -591,11 +612,11 @@
     if (FAM) return Promise.resolve(FAM);
     // T3-7：列表先讀 family-lite.json；詳情／求助頁才按需讀完整版（loadFamilyFull）。
     return getJSON("data/family-lite.json").catch(function () { return getJSON("data/family.json"); })
-      .then(function (d) { FAM = d; FAMFULL = !!(d && d.devhelp); return d; });
+      .then(function (d) { FAM = datedFam(d); FAMFULL = !!(d && d.devhelp); return d; });
   }
   function loadFamilyFull() {
     if (FAM && FAMFULL) return Promise.resolve(FAM);
-    return getJSON("data/family.json").then(function (d) { FAM = d; FAMFULL = true; return d; });
+    return getJSON("data/family.json").then(function (d) { FAM = datedFam(d); FAMFULL = true; return d; });
   }
   function addDays(iso, n) { var d = new Date(iso + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); }
   function actRange(it) { var a = it.activity || {}; return [a.date_start || "", a.date_end || a.date_start || ""]; }
@@ -865,11 +886,11 @@
   var CONF = null, cState = { when: "upcoming", region: null, domain: null, online: false };
   function loadConf() {
     if (CONF) return Promise.resolve(CONF);
-    return getJSON("data/conferences.json").then(function (d) { CONF = d; return d; });
+    return getJSON("data/conferences.json").then(function (d) { CONF = d; CONF.today = localToday(); return d; });
   }
   function confSpan(c) { return c.start === c.end ? c.start : c.start + " – " + c.end; }
   function confNote(c) {
-    var today = CONF.today || new Date().toISOString().slice(0, 10);
+    var today = CONF.today;
     if (c.end < today) return t("cEnded");
     if (c.start <= today) return t("cToday");
     var n = Math.round((new Date(c.start + "T00:00:00Z") - new Date(today + "T00:00:00Z")) / 86400000);
