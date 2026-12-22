@@ -83,6 +83,12 @@ module.exports = async ({ browser, shot }) => {
     await go('#did'); const end = await page.locator('#panel').innerText(); await ctx.close();
     return [/亮/.test(end) && !lost.length && !errs.length, `${end.split('\n')[0]}；沒有焦點框的位置 ${[...new Set(lost)].join('、') || 0}；錯誤 ${errs.join('；') || 0}`];
   });
+  await step('連續快按，鏡頭仍停在對的一幕', async () => {
+    const { ctx, page, errs } = await open(`${U}?lang=zh`, { reduced: false });
+    for (let i = 0; i < 25 && !(await page.locator('#did').count()); i++) { await page.evaluate(() => (document.querySelector('.opt') ?? document.querySelector('#next')).click()); await page.waitForTimeout(120); }
+    await page.waitForTimeout(1200); const c = await cam(page); await pic(page, '05-fast'); await ctx.close();
+    return [Math.abs(c[0] + c[2] / 2 - 600) < 3 && !errs.length, `鏡頭中心 ${Math.round(c[0] + c[2] / 2)}（街道是 600）；錯誤 ${errs.join('；') || 0}`];
+  });
   await step('減少動態：鏡頭直接切到阿欣', async () => {
     const { ctx, page } = await open(`${U}?lang=zh`);
     await say(page, '好朋友阿欣'); await say(page, '有點煩'); await say(page, '我瞓唔著'); await page.waitForTimeout(500); const c = await cam(page); await ctx.close();
