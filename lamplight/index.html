@@ -34,7 +34,7 @@ h1,h2,h3,p{margin:0}
 .tb{min-height:44px;padding:6px 15px;border-radius:999px;border:1px solid var(--line);background:#1d1a42;font-size:14.5px}
 .tb.help{background:var(--rose);border-color:var(--rose);color:#3a0d17;font-weight:800}
 /* picture */
-#stage{position:relative;height:clamp(230px,38svh,420px);overflow:hidden;background:#161434}
+#stage{position:relative;height:clamp(220px,33svh,420px);overflow:hidden;background:#161434}
 #stage svg{display:block;width:100%;height:100%;transition:opacity .35s}
 #stage.cut svg{opacity:0}
 #clock{position:absolute;left:max(16px,3vw);bottom:12px;font-size:34px;font-weight:800;line-height:1;letter-spacing:.02em;font-variant-numeric:tabular-nums;background:rgba(18,15,46,.82);padding:9px 13px;border-radius:12px}
@@ -48,7 +48,7 @@ h1,h2,h3,p{margin:0}
 /* panel */
 .panel{max-width:620px;margin:0 auto;padding:22px max(18px,4vw) 40px;animation:in .5s ease}
 @keyframes in{from{opacity:0;transform:translateY(8px)}}
-h1{font-size:clamp(28px,7.4vw,40px);font-weight:900;line-height:1.22;text-wrap:balance;margin-bottom:12px}
+h1{font-size:clamp(28px,7.4vw,40px);font-weight:900;line-height:1.22;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere;margin-bottom:12px}
 .say{font-size:18px;margin:0 0 12px}
 .ask{font-size:21px;font-weight:800;margin:22px 0 12px;line-height:1.35}
 .draft{border:1.5px solid var(--phone);border-radius:24px;padding:12px 20px;margin:14px 0 18px;background:#12102e;font-size:18.5px}
@@ -199,11 +199,11 @@ function sceneSVG(){
   <g id="streetG">
    <rect x="-400" y="-900" width="2000" height="1900" fill="url(#gSky)"/><g class="nightOnly">${stars}<circle cx="600" cy="-150" r="120" fill="url(#gLamp)" opacity=".35"/><circle cx="600" cy="-150" r="42" fill="#fff0cd"/><circle cx="586" cy="-160" r="8" fill="#eedcb0"/><circle cx="614" cy="-138" r="5" fill="#eedcb0"/></g>
    <rect class="dawnOnly" x="-400" y="-900" width="2000" height="1900" fill="url(#gDawn)"/>
-   ${far}
+   ${far}<rect class="dawnOnly" x="470" y="-900" width="260" height="1800" fill="url(#gDawn)" fill-opacity=".62"/>
    <path d="M470 270Q600 330 730 262M470 288Q600 366 730 300" fill="none" stroke="#12122c" stroke-width="4"/>
-   <rect x="-400" y="-900" width="870" height="1800" fill="#3a2f63"/><rect x="436" y="-900" width="34" height="1800" fill="#564685"/>
+   <rect x="-400" y="-900" width="870" height="1800" fill="#3a2f63"/><rect x="436" y="-900" width="34" height="1800" fill="#564685"/><rect class="dawnOnly" x="-400" y="-900" width="870" height="1800" fill="#b08fb0"/><rect class="dawnOnly" x="436" y="-900" width="34" height="1800" fill="#e3b5b0"/>
    <path d="M-400 -240H470M-400 20H470M-400 270H470M-400 640H470" stroke="#2d2450" stroke-width="10"/>
-   <rect x="730" y="-900" width="870" height="1800" fill="#27466a"/><rect x="730" y="-900" width="30" height="1800" fill="#3d678f"/>
+   <rect x="730" y="-900" width="870" height="1800" fill="#27466a"/><rect x="730" y="-900" width="30" height="1800" fill="#3d678f"/><rect class="dawnOnly" x="730" y="-900" width="870" height="1800" fill="#7fa6bd"/><rect class="dawnOnly" x="730" y="-900" width="30" height="1800" fill="#b9cdd3"/>
    <path d="M730 -240H1600M730 20H1600M730 270H1600M730 640H1600" stroke="#1d3655" stroke-width="10"/>
    ${L}${R}
    <!-- Ching's room -->
@@ -224,10 +224,10 @@ function sceneSVG(){
     <rect class="yShade" x="810" y="330" width="300" height="260" fill="#101c33"/></g>
    <path d="M810 330h300v260h-300z" fill="none" stroke="#6f9ac2" stroke-width="9"/><path d="M786 594h348v14h-348z" fill="#6f9ac2"/>
    <!-- street -->
-   <rect x="-400" y="900" width="2000" height="700" fill="#1a1a3a"/><path d="M-400 900h2000v22h-2000z" fill="#4a4674"/><path d="M470 960h260M470 1000h260M470 1040h260" stroke="#53507f" stroke-width="16"/>
+   <rect x="-400" y="900" width="2000" height="700" fill="#1a1a3a"/><path d="M-400 900h2000v22h-2000z" fill="#4a4674"/><path class="dawnOnly" d="M-400 922h2000v700h-2000z" fill="#6f6788"/><path d="M470 960h260M470 1000h260M470 1040h260" stroke="#53507f" stroke-width="16"/>
    <path d="M770 742h440l24 54h-488z" fill="#c9566a"/><path d="M826 742h55l3 54h-61zM936 742h55l3 54h-61zM1046 742h55l3 54h-61z" fill="#f5e6d2"/><rect x="780" y="796" width="420" height="104" fill="#c98f4f"/><path d="M780 796h420v14h-420z" fill="#8d5a35"/><path d="M800 850h150M800 880h150" stroke="#8d5a35" stroke-width="6"/><path d="M812 848q14 -26 28 0M850 848q14 -26 28 0M888 848q14 -26 28 0" fill="#f3cf8e"/><rect x="1000" y="816" width="80" height="84" fill="#8d5a35"/>
    <text x="990" y="726" text-anchor="middle" font-size="44" font-weight="900" fill="#ffe0a6" class="sign"></text>
-   <circle cx="600" cy="640" r="190" fill="url(#gLamp)" opacity=".55"/><path d="M596 640h8v262h-8z" fill="#11112a"/><path d="M582 628h36l10 26h-56z" fill="#ffe9b8"/><path d="M590 900h20l6 12h-32z" fill="#11112a"/>
+   <g class="nightOnly"><circle cx="600" cy="640" r="190" fill="url(#gLamp)" opacity=".55"/></g><path d="M596 640h8v262h-8z" fill="#11112a"/><path d="M582 628h36l10 26h-56z" fill="#ffe9b8"/><path d="M590 900h20l6 12h-32z" fill="#11112a"/>
    <rect class="dawnTint" x="-400" y="-900" width="2000" height="2500" fill="#ffb98a"/>
   </g>
   <g id="cafeG">
