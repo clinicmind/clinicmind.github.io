@@ -116,6 +116,12 @@ module.exports = async ({ browser, shot }) => {
     await page.locator('#libSearch').fill('Gadhachanda'); await page.waitForTimeout(300); await pic(page, '11-library'); await ctx.close();
     return [!miss.length && !/Muvvala SB, et al/.test(t) && !errs.length, `欠 ${miss.join('、') || 0}；錯誤 ${errs.join('；') || 0}`];
   });
+  await step('研究圖書館：逐個搜尋五項更正', async () => {
+    const { ctx, page, errs } = await open(`${U}research.html?lang=zh`); const out = []; let ok = true;
+    await page.locator('#libBtn').click();
+    for (const [q, n] of [['Heinz', 1], ['McBain', 3], ['relational lens', 1], ['Koegel', 1], ['Gadhachanda', 1]]) { await page.locator('#libSearch').fill(q); await page.waitForTimeout(250); const d = await page.locator('#sheetBox li, #sheet li, dialog li').allInnerTexts(); const doi = [...new Set(d.join(' ').match(/10\.\d{4,}\/\S+/g) ?? [])]; if (doi.length !== n) ok = false; out.push(`${q} ${doi.length} 項（${doi.join('、')}）`); }
+    await ctx.close(); return [ok && !errs.length, `${out.join('；')}；錯誤 ${errs.join('；') || 0}`];
+  });
   for (const p of ['index.html', 'town.html', 'research.html']) await step(`${p} 四個寬度：橫向捲動、按鈕高度、錯誤`, async () => {
     const out = []; let ok = true;
     for (const [w, h] of SIZES) { const { ctx, page, errs } = await open(`${U}${p}?lang=zh`, { w, h }); const o = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth); const s = await small(page); if (o > 0 || s.length || errs.length) ok = false; out.push(`${w}：多出 ${o}px、矮按鈕 ${s.join('、') || 0}、錯誤 ${errs.join('；') || 0}`); if (w === 1440 || w === 390) await pic(page, `12-${p.replace('.html', '')}-${w}`); await ctx.close(); }
