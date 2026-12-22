@@ -16,12 +16,11 @@ async function visit(browser, { width = 'desktop', seed = {}, mutate } = {}) {
   await ctx.addInitScript((s) => { for (const [k, v] of Object.entries(s)) if (localStorage.getItem(k) === null) localStorage.setItem(k, v); }, seed);
   await ctx.route('**/*', async (route) => {
     const r = route.request();
-    if (!['GET', 'HEAD'].includes(r.method())) { log.blocked.push(`${r.method()} ${new URL(r.url()).host}`); return route.abort(); }
+    if (!['GET', 'HEAD'].includes(r.method())) { log.blocked.push(`${r.method()} ${new URL(r.url()).host}`); return route.abort().catch(() => {}); }
     if (mutate && ['script', 'stylesheet', 'document'].includes(r.resourceType())) {
-      const res = await route.fetch();
-      return route.fulfill({ response: res, body: mutate(await res.text()) });
+      try { const res = await route.fetch(); return await route.fulfill({ response: res, body: mutate(await res.text()) }); } catch { return; } // the visit ended first
     }
-    return route.continue();
+    return route.continue().catch(() => {});
   });
   const page = await ctx.newPage();
   page.on('pageerror', (e) => log.errors.push(`pageerror: ${e.message}`));
