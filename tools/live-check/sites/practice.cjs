@@ -55,6 +55,8 @@ const checks = [
     async run({ v, shot, width, dry }) {
       const { ctx, page } = await v({ seed: guest('zh-Hant'), width });
       await page.goto(`${BASE}/s/foundations/m/intake/drills/easy`);
+      await page.locator('.aim-box summary').first().waitFor({ timeout: 10000 }).catch(() => {});
+      if (width === 'phone') await page.locator('.aim-box summary').first().click().catch(() => {}); // folded on a phone by design
       const input = page.locator('.aim-row input').first();
       await input.waitFor({ timeout: 10000 }).catch(async (e) => { await shot(page, `practice-3-aim-${width}-missing`); throw e; });
       const m = await siteInput(input);
