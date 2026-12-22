@@ -7,7 +7,7 @@ on:
     branches: [claude/live-check]
 concurrency:
   group: live-check
-  cancel-in-progress: true
+  cancel-in-progress: false # two sessions may ask at the same time: the second waits
 permissions:
   contents: write # only to store the result on refs/live-check/latest
 jobs:
