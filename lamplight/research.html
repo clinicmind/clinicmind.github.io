@@ -1169,7 +1169,7 @@ function chrome(){
   document.documentElement.lang = S.lang===`zh` ? `zh-Hant` : `en`;
   document.title = T(UI.brand);
   $(`home`).textContent = T(UI.brand);
-  $(`backHub`).textContent = S.lang===`zh` ? `‹ 人間燈火` : `‹ Lamplight`; $(`backHub`).href = S.lang===`zh` ? `index.html` : `index.html?lang=en`;
+  $(`backHub`).textContent = S.lang===`zh` ? `‹ 人間燈火` : `‹ Lamplight`; $(`backHub`).href = `index.html?lang=${S.lang}`;
   $(`libBtn`).textContent = T(UI.lib);
   $(`helpBtn`).textContent = T(UI.help);
   $(`langBtn`).textContent = T(UI.langBtn);
@@ -1188,7 +1188,7 @@ function chrome(){
 }
 
 /* ---------- title ---------- */
-const SCENE = `<svg class="scene" viewBox="0 0 520 420" role="img" aria-label="A night office: rain on the window, city lights, a desk lamp shining on case files and a laptop with a chat window">
+const SCENE = () => `<svg class="scene" viewBox="0 0 520 420" role="img" aria-label="${esc(T({zh:`夜裏的辦公室：窗外下雨，遠處有城市燈光，枱燈照着個案文件和開着聊天視窗的手提電腦`,en:`A night office: rain on the window, city lights, a desk lamp shining on case files and a laptop with a chat window`}))}">
 <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2a36"/><stop offset="1" stop-color="#1d4a57"/></linearGradient>
 <linearGradient id="lampL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd7c9" stop-opacity=".55"/><stop offset="1" stop-color="#ff6f61" stop-opacity="0"/></linearGradient>
 <clipPath id="win"><rect x="40" y="30" width="440" height="230" rx="10"/></clipPath></defs>
@@ -1225,13 +1225,14 @@ function renderTitle(){
   const started = S.log.length>0 && S.log.length<CASES.length;
   $(`app`).innerHTML = `<section class="hero"><div class="wrap">
     <div><div class="kicker">${esc(T(UI.kicker))}</div><h1>${esc(T(UI.title))}</h1><p class="lead">${esc(T(UI.lead))}</p>
-    <div class="cta">${started?`<button class="btn" id="resume" type="button">${esc(T(UI.resume))}</button><button class="btn ghost" id="start" type="button">${esc(T(UI.restart))}</button>`:`<button class="btn" id="start" type="button">${esc(T(UI.start))}</button>`}<button class="btn ghost" id="toLab" type="button">${esc(T(LABUI.title))}</button></div>
+    <div class="cta">${started?`<button class="btn" id="resume" type="button">${esc(T(UI.resume))}</button><button class="btn ghost" id="start" type="button">${esc(T(UI.restart))}</button>`:`<button class="btn" id="start" type="button">${esc(T(UI.start))}</button><button class="btn ghost" id="taste" type="button">${esc(T({zh:`只有五分鐘？先試一關`,en:`Five minutes? Try one round`}))}</button>`}<button class="btn ghost" id="toLab" type="button">${esc(T(LABUI.title))}</button></div>
     <p class="note">${esc(T(UI.note))}</p></div>
-    <div>${SCENE}</div></div></section>
+    <div>${SCENE()}</div></div></section>
     <section class="wrap"><div class="acts">${ACTS.map((a,i)=>`<button class="act" type="button" data-act="${i}"><span class="n">${esc(fmt(T(UI.actN),{n:i+1}))}</span><h3>${esc(T(a.t))}</h3><p>${esc(T(a.p))}</p></button>`).join(``)}</div>
     <div class="how">${UI.how.map(h=>`<div><b>${esc(T(h.b))}</b>${esc(T(h.t))}</div>`).join(``)}</div></section>`;
   $(`start`).onclick = () => { const keep = {lang:S.lang,sound:S.sound}; S = Object.assign(fresh(),keep); goAct(0) };
   if($(`resume`)) $(`resume`).onclick = () => { S.screen=`case`; render() };
+  if($(`taste`)) $(`taste`).onclick = () => { const keep = {lang:S.lang,sound:S.sound}; S = Object.assign(fresh(),keep); S.ci = CASES.length-1; S.seenAct = CASES[S.ci].act; resetCase(); S.screen = `case`; S.taste = true; render() };
   $(`toLab`).onclick = () => { S.screen=`lab`; render() };
   document.querySelectorAll(`[data-act]`).forEach(b=>b.onclick=()=>{
     const a = +b.dataset.act; const first = CASES.findIndex(c=>c.act===a);
@@ -1325,7 +1326,7 @@ function outcome(c){
   return `<section class="outcome" id="outcome" aria-labelledby="vh"><div class="verdict"><h3 id="vh" tabindex="-1">${esc(T(v))}</h3><div class="deltas">${deltas}</div></div><p class="fb">${esc(fb)}</p>
    <div class="file"><div class="study"><span class="grade g-${f.grade}">${esc(T(UI.grade[f.grade]))}</span><h4>${esc(T(UI.fileT))}：${esc(T(f.h))}</h4><ul>${T(f.pts).map(p=>`<li>${esc(p)}</li>`).join(``)}</ul><p class="cite" style="margin-top:12px">${f.refs.map(k=>labTag(k)+refLink(k)).join(`<br>`)}</p></div>
    <div><div class="take"><div class="t1">${esc(T(UI.takeT))}</div><p>${esc(T(f.take))}</p></div><p class="lim"><b>${esc(T(UI.limT))}</b>${esc(T(f.lim))}</p></div></div>
-   <div class="next"><button class="btn" id="nextBtn" type="button">${esc(T(last?UI.toEnd:UI.next))}</button></div></section>`;
+   <div class="next"><button class="btn" id="nextBtn" type="button">${esc(T(S.taste?{zh:`由第一幕開始值班`,en:`Start the shift from Act 1`}:last?UI.toEnd:UI.next))}</button>${S.taste?`<button class="btn ghost" id="tasteHome" type="button">${esc(T({zh:`今晚先到這裏`,en:`That's enough for tonight`}))}</button>`:``}</div></section>`;
 }
 
 function bindCase(c){
@@ -1345,6 +1346,7 @@ function bindCase(c){
   });
   if($(`submitQ`)) $(`submitQ`).onclick = () => { if(S.multi.length===3) decide(c,null) };
   if($(`nextBtn`)) $(`nextBtn`).onclick = next;
+  if($(`tasteHome`)) $(`tasteHome`).onclick = () => { S = Object.assign(fresh(),{lang:S.lang,sound:S.sound}); render(true) };
 }
 
 function decide(c,i){
@@ -1370,6 +1372,7 @@ function decide(c,i){
 }
 
 function next(){
+  if(S.taste){ S = Object.assign(fresh(),{lang:S.lang,sound:S.sound}); goAct(0); return }
   if(S.ci>=CASES.length-1){ S.screen=`end`; save(); render(); return }
   const nc = CASES[S.ci+1];
   S.ci++; resetCase();
@@ -1538,7 +1541,7 @@ function start(d){
   let ok = load(d);
   if(!ok){ try{ ok = load(JSON.parse(localStorage.getItem(KEY)||`null`)) }catch(e){} }
   S.sound = false; // audio needs a click each visit
-  if(new URLSearchParams(location.search).get(`lang`)===`en`) S.lang=`en`;
+  const ql = new URLSearchParams(location.search).get(`lang`); if(ql===`en`||ql===`zh`) S.lang=ql;
   render();
 }
 window.claude?.hot?.snapshot?.(()=>S);

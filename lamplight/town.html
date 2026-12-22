@@ -45,6 +45,8 @@ h1,h2,h3{line-height:1.15;margin:0}
 /* town */
 .townwrap{position:relative;background:var(--deep)}
 .town{display:block;width:100%;height:auto;max-height:62vh}
+@media (max-width:760px){.townscroll{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}.town{width:1200px;max-height:none}}
+.num summary{cursor:pointer;font-weight:700;min-height:32px;display:flex;align-items:center}
 .win{transition:fill .8s ease}
 .win.on{cursor:pointer}
 .win.on{fill:var(--lamp)}
@@ -212,7 +214,7 @@ footer a{color:var(--soft)}
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"><div class="sheetbox" id="sheetBox"></div></div>
 <footer><div class="wrap" id="foot"></div></footer>
 <script>
-/* 燈火小鎮 content. Every finding below comes from /mnt/project-files/ai-mental-health-game/zone2/verify-*.json
+/* 燈火小鎮 content.  Every finding below comes from /mnt/project-files/ai-mental-health-game/zone2/verify-*.json
    or from the research zone's already-verified references. Keep wording plain; keep caveats honest. */
 const REFS = {
   epley14:{c:`Epley N, Schroeder J. Mistakenly seeking solitude. J Exp Psychol Gen. 2014;143(5):1980-99.`,d:`10.1037/a0037323`},
@@ -749,7 +751,7 @@ const U = {
   lamps:{zh:n=>`已點亮 <b>${n}</b> / ${WINS.length} 扇窗`,en:n=>`<b>${n}</b> of ${WINS.length} windows lit`},
   kicker:{zh:`給每一個關心心理健康的人`,en:`For anyone who cares about mental health`},
   h1:{zh:`每做一件小事，小鎮就多亮一扇窗`,en:`Every small act lights another window`},
-  lead:{zh:`在 AI 愈來愈會陪我們聊天的年代，甚麼真正讓人心安？這裏每一題、每一個練習都來自已發表的研究，連研究的限制也照實告訴你。玩法很簡單：估一估、練一練、做一件人間小事。`,en:`As AI gets better at keeping us company, what really helps us feel well? Every question and practice here comes from published research, limits included. It's simple: guess, practise, and do one small thing in the real world.`},
+  lead:{zh:`猜一題、練一分鐘，或者走出畫面做一件小事。揀你今晚想做的。`,en:`Guess one question, practise for a minute, or step off the screen and do one small thing. Pick what suits you tonight.`},
   tonight:{zh:`今晚的一盞燈`,en:`Tonight's lamp`},
   go:{zh:`開始`,en:`Start`},
   allLit:{zh:`你已點亮全部窗戶。天快亮了。每一站都可以重玩。`,en:`You've lit every window. Dawn is coming. Every station can be replayed.`},
@@ -769,7 +771,7 @@ const U = {
   confirm:{zh:`就是這個答案`,en:`Lock in my guess`},
   yourGuess:{zh:`你的估計`,en:`Your guess`},
   research:{zh:`研究結果`,en:`What research found`},
-  numbers:{zh:`數字`,en:`The numbers`},
+  numbers:{zh:`想看研究數字`,en:`Show the numbers`},
   limits:{zh:`研究的限制`,en:`Limits`},
   step:{zh:`今晚的一小步`,en:`Tonight's small step`},
   sources:{zh:`出處`,en:`Sources`},
@@ -840,8 +842,10 @@ const HOT = [
 ];
 
 /* window registry: one window per item, stable order */
-const WINS = [...PRED.map(x=>x.id), ...SPOT.map(x=>x.id), `c-check`, ...PRAC.map(x=>x.id), ...QUEST.map(x=>x.id)];
+const WINS = [...PRED.map(x=>x.id), ...SPOT.map(x=>x.id), `c-check`, ...PRAC.map(x=>x.id), ...QUEST.map(x=>x.id), `n-ching`]; // new windows go last, so lit ones never move
+const DAWN = 55; // stays at 55: anyone who already reached dawn keeps it
 const ITEM = {}; for (const a of [PRED,SPOT,PRAC,QUEST]) for (const x of a) ITEM[x.id] = x;
+ITEM[`n-ching`] = {id:`n-ching`, t:{zh:`凌晨 1:47`,en:`1:47 am`}, sub:{zh:`一個約三分鐘的故事。這一句，你會傳給誰？`,en:`A three-minute story. Who do you send it to?`}, refs:[`liu23`,`kardas22`,`dfLonely`,`cheng26`], story:{zh:`阿晴和阿欣的窗隔着一條街，今晚兩扇都亮着。`,en:`Ching and Yan live across the street from each other. Tonight both windows are lit.`}};
 ITEM[`c-check`] = {id:`c-check`, t:U.st.check.t, refs:CHECK.refs, story:CHECK.story};
 const isLit = id => S.lit.includes(id);
 
@@ -883,8 +887,8 @@ const litNote = id => `<div class="lit"><span class="bulb"></span><span>${T(U.ne
 /* ---------- town SVG ---------- */
 function rng(seed){ let s = seed; return () => (s = (s*16807) % 2147483647) / 2147483647; }
 function townSVG(){
-  const W = 1200, H = 470, r = rng(7), n = S.lit.length, dawn = n >= WINS.length;
-  let out = `<svg class="town" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(T({zh:`夜裏的小鎮，已有 ${n} 扇窗亮着燈`,en:`A town at night with ${n} lit windows`}))}"><defs>
+  const W = 1200, H = 470, r = rng(7), n = S.lit.length, dawn = n >= DAWN;
+  let out = `<svg class="town" viewBox="0 0 ${W} ${H}" role="group" aria-label="${esc(T({zh:`夜裏的小鎮，已有 ${n} 扇窗亮着燈`,en:`A town at night with ${n} lit windows`}))}"><defs>
    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${dawn?`#3b3f7a`:`#0b1030`}"/><stop offset=".7" stop-color="${dawn?`#c9849a`:`#1d2350`}"/><stop offset="1" stop-color="${dawn?`#ffcf9e`:`#2a2c5c`}"/></linearGradient>
    <radialGradient id="moon"><stop offset="0" stop-color="#fff8e0"/><stop offset="1" stop-color="#fff8e0" stop-opacity="0"/></radialGradient>
    <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter></defs>
@@ -905,7 +909,7 @@ function townSVG(){
       if (wi < WINS.length){
         const id = WINS[wi], on = isLit(id), nw = id === S.newest;
         if (on) lights.push(`<rect x="${(wx-4).toFixed(1)}" y="${wy-4}" width="${(ww+8).toFixed(1)}" height="28" fill="#ffc46b" opacity=".35" filter="url(#gl)"/>`);
-        out += `<rect class="win${on?` on`:``}${nw?` new`:``}" data-w="${id}" x="${wx.toFixed(1)}" y="${wy}" width="${ww.toFixed(1)}" height="20" rx="2" fill="#2e3566" tabindex="${on?0:-1}" role="${on?`button`:`presentation`}" ${on?`aria-label="${esc(T(ITEM[id].story))}"`:``}><title>${on?esc(T(ITEM[id].story)):esc(T({zh:`還未亮`,en:`Not lit yet`}))}</title></rect>`;
+        out += `<rect class="win${on?` on`:``}${nw?` new`:``}" data-w="${id}" x="${wx.toFixed(1)}" y="${wy}" width="${ww.toFixed(1)}" height="20" rx="2" fill="#2e3566" ${on?`tabindex="0" role="button" aria-label="${esc(T(ITEM[id].t))}"`:`aria-hidden="true"`}><title>${on?esc(T(ITEM[id].story)):esc(T({zh:`還未亮`,en:`Not lit yet`}))}</title></rect>`;
         wi++;
       }
     }
@@ -922,7 +926,7 @@ function townSVG(){
 function bar(){
   document.documentElement.lang = S.lang === `zh` ? `zh-Hant` : `en`;
   document.title = T(U.title);
-  $(`#backLink`).textContent = T(U.back);
+  $(`#backLink`).textContent = T(U.back); $(`#backLink`).href = `index.html?lang=${S.lang}`;
   $(`#home`).innerHTML = S.lang === `zh` ? `<span>燈火</span>小鎮` : `<span>Lamplight</span> Town`;
   $(`#lamps`).innerHTML = U.lamps[S.lang](S.lit.length);
   $(`#bookBtn`).textContent = T(U.book);
@@ -942,11 +946,14 @@ const countDone = arr => arr.filter(x=>isLit(x.id)).length;
 
 /* ---------- home ---------- */
 function dayPick(){
+  if (!isLit(`n-ching`)) return `n-ching`;
+  const easy = [`p-liking`,`p-train`,`q-chat`,`p-thanks`,`p-aicompanion`].filter(id=>!isLit(id)); if (easy.length && S.lit.length < 8) return easy[0];
   const unlit = WINS.filter(id=>!isLit(id)); const pool = unlit.length ? unlit : WINS;
   const d = new Date(); const seed = d.getFullYear()*372 + d.getMonth()*31 + d.getDate();
   return pool[seed % pool.length];
 }
 function openItem(id){
+  if (id === `n-ching`){ location.href = `index.html?lang=${S.lang}`; return; }
   if (id === `c-check`) return go(`check`);
   if (PRED.some(x=>x.id===id)) return go(`pred`, id);
   if (SPOT.some(x=>x.id===id)) return go(`spot`, id);
@@ -958,7 +965,7 @@ function home(){
   const ms = Object.entries(U.milestones[S.lang]).filter(([k])=>n>=+k).pop();
   const prog = {pred:countDone(PRED)+`/`+PRED.length, spot:countDone(SPOT)+`/`+SPOT.length, check:(isLit(`c-check`)?1:0)+`/1`, prac:countDone(PRAC)+`/`+PRAC.length, quest:countDone(QUEST)+`/`+QUEST.length};
   $(`#app`).innerHTML = `
-  <section class="townwrap">${townSVG()}<div class="townlbl"><div class="wrap"><p>${ms?`<b>${esc(ms[1])}</b> `:``}${esc(T({zh:`點一下亮着的窗，看看裏面的故事。`,en:`Tap a lit window to see its story.`}))}</p></div></div></section>
+  <section class="townwrap"><div class="townscroll" id="ts">${townSVG()}</div><div class="townlbl"><div class="wrap"><p>${S.newest && ITEM[S.newest] ? `<b>${esc(T(U.newLamp))}</b>${esc(T(ITEM[S.newest].story))}` : `${ms?`<b>${esc(ms[1])}</b> `:``}${esc(n ? T({zh:`點一下亮着的窗，看看裏面的故事。`,en:`Tap a lit window to see its story.`}) : T({zh:`鎮上的人都睡了。做一件小事，第一扇窗就會亮起來。`,en:`The town is asleep. Do one small thing and the first window lights up.`}))}`}</p></div></div></section>
   <div class="wrap">
    <section class="hero">
     <div class="kicker">${esc(T(U.kicker))}</div>
@@ -974,6 +981,7 @@ function home(){
    </section>
    <section class="why">${U.why.map(w=>`<div><h4>${esc(T(w.t))}</h4><p>${esc(T(w.d))}</p></div>`).join(``)}</section>
   </div>`;
+  const ts = $(`#ts`), nw = $(`.win.new`) || $(`.win.on`); if (ts && nw && ts.scrollWidth > ts.clientWidth) ts.scrollLeft = +nw.getAttribute(`x`)/1200*ts.scrollWidth - ts.clientWidth/2;
   if (S.newest) { setTimeout(()=>{ S.newest = null; save(); }, 3500); }
 }
 
@@ -1020,7 +1028,7 @@ function reveal(it, head){
   const fresh = light(it.id);
   $(`#rv`).innerHTML = `<div class="reveal">${head}
     <p class="big">${esc(T(it.r))}</p>
-    <div class="facts"><div class="fact"><b>${esc(T(U.numbers))}</b>${esc(T(it.n))}</div><div class="fact"><b>${esc(T(U.limits))}</b>${esc(T(it.lim))}</div></div>
+    <div class="facts"><div class="fact"><b>${esc(T(U.limits))}</b>${esc(T(it.lim))}</div><details class="fact num"><summary>${esc(T(U.numbers))}</summary>${esc(T(it.n))}</details></div>
     <div class="step"><b>${esc(T(U.step))}</b><p>${esc(T(it.step))}</p></div>
     ${fresh?litNote(it.id):``}
     ${srcList(it.refs)}
@@ -1243,7 +1251,8 @@ $(`#helpBtn`).onclick = openHelp;
 $(`#langBtn`).onclick = () => { S.lang = S.lang === `zh` ? `en` : `zh`; save(); render(); };
 $(`#sndBtn`).onclick = () => { S.snd = !S.snd; save(); if (S.snd) startSound(); else stopSound(); bar(); };
 if (S.snd) S.snd = false; // sound always starts off; needs a tap
-const qs = new URLSearchParams(location.search); if (qs.get(`lang`) === `en`) S.lang = `en`;
+const qs = new URLSearchParams(location.search).get(`lang`); if (qs === `en` || qs === `zh`) S.lang = qs;
+if (S.newest && !ITEM[S.newest]) S.newest = null;
 render();
 
 </script>
