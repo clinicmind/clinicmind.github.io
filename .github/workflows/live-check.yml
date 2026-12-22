@@ -21,7 +21,7 @@ jobs:
           node-version: 22
       # The runner already has Google Chrome, so no browser is downloaded; the font is for the Chinese screenshots.
       - run: PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/pw" playwright@1.63.0
-      - run: sudo timeout 90 apt-get install -y -qq --no-install-recommends fonts-noto-cjk >/dev/null || echo "no Chinese font: screenshots only"
+      - run: sudo timeout 90 apt-get install -y -qq --no-install-recommends fonts-noto-cjk >/dev/null || echo "no Chinese font, only the screenshots suffer"
       - name: Serve the preview branch, if one is asked for
         run: |
           ref=$(node -p "require('./tools/live-check/request.json').previewRef || ''")
