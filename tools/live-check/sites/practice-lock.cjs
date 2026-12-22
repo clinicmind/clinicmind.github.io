@@ -11,15 +11,15 @@ module.exports = async ({ browser, visit, overflow, shot }) => {
     const seen = {}; const wrong = []; let mods = 0;
     for (const l of ['en', 'zh-Hant', 'zh-Hans']) {
       const st = await (await get(`/content/${l}/stages.json`)).json();
-      for (const s of (Array.isArray(st) ? st : st.stages)) {
-        const ix = await (await get(`/content/${l}/${s.slug}/index.json`)).json();
-        for (const m of (Array.isArray(ix) ? ix : ix.modules)) {
+      for (const { stage } of st) {
+        const ix = await (await get(`/content/${l}/${stage}/index.json`)).json();
+        for (const m of ix.modules) {
           mods++;
           for (const f of ['module', 'models']) {
-            const r = await get(`/content/${l}/${s.slug}/${m.slug}/${f}.json`);
-            const open = s.slug === 'foundations' && m.slug === 'intake';
+            const r = await get(`/content/${l}/${stage}/${m.slug}/${f}.json`);
+            const open = stage === 'foundations' && m.slug === 'intake';
             const k = `${open ? 'Intake' : '其他'} ${r.status()}`; seen[k] = (seen[k] ?? 0) + 1;
-            if (r.status() !== (open ? 200 : 401)) wrong.push(`${l}/${s.slug}/${m.slug}/${f} ${r.status()}`);
+            if (r.status() !== (open ? 200 : 401)) wrong.push(`${l}/${stage}/${m.slug}/${f} ${r.status()}`);
           }
         }
       }
