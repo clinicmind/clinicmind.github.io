@@ -12,11 +12,12 @@ module.exports = async ({ browser, visit, overflow, shot }) => {
       await page.waitForTimeout(1200);
       const o = await overflow(page);
       const title = await page.title();
+      const wide = o > 0 ? await page.evaluate(() => { const w = document.documentElement.clientWidth; return [...document.querySelectorAll('body *')].filter((e) => e.getBoundingClientRect().right > w + 0.5).slice(-3).map((e) => `${e.tagName}.${e.className}`.slice(0, 60)); }) : [];
       const errors = [...new Set(log.errors)];
       for (const h of await page.locator('a[href]').evaluateAll((as) => as.map((a) => a.href))) if (h.startsWith(BASE)) links.add(h.split('#')[0]);
       await shot(page, `public${p.replace(/[/.]/g, '-')}`);
       await ctx.close();
-      rows.push({ step: `public ${p}（390px）`, result: res.status() === 200 && o <= 0 && !errors.length ? 'PASS' : 'FAIL', evidence: `${res.status()}「${title}」、多出 ${Math.max(0, o)}px、錯誤：${errors.join('；') || '0'}` });
+      rows.push({ step: `public ${p}（390px）`, result: res.status() === 200 && o <= 0 && !errors.length ? 'PASS' : 'FAIL', evidence: `${res.status()}「${title}」、多出 ${Math.max(0, o)}px${wide.length ? `（${wide.join('、')}）` : ''}、錯誤：${errors.join('；') || '0'}` });
     } catch (e) { rows.push({ step: `public ${p}`, result: 'UNKNOWN', evidence: e.message.split('\n')[0] }); }
   }
   const ctx = await browser.newContext();

@@ -1,1 +1,1 @@
-{ "sites": ["practice", "public"], "note": "M-034" }
+{ "sites": ["practice", "public", "preview"], "previewRef": "claude/visitor-counter", "note": "M-034 again, and the visitor counter preview" }

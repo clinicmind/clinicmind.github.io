@@ -56,7 +56,7 @@ const checks = [
       const { ctx, page } = await v({ seed: guest('zh-Hant'), width });
       await page.goto(`${BASE}/s/foundations/m/intake/drills/easy`);
       const input = page.locator('.aim-row input').first();
-      await input.waitFor({ timeout: 10000 });
+      await input.waitFor({ timeout: 10000 }).catch(async (e) => { await shot(page, `practice-3-aim-${width}-missing`); throw e; });
       const m = await siteInput(input);
       if (!dry) await shot(page, `practice-3-aim-${width}`);
       await ctx.close();
@@ -137,7 +137,7 @@ module.exports = async ({ browser, visit, overflow, shot }) => {
   }
   await ctx.close();
   rows.push({ step: 'practice 手機 390px 不用左右捲', result: wide.length ? 'FAIL' : 'PASS', evidence: wide.join('；') || '7 頁都沒有多出闊度' });
-  rows.push({ step: 'practice 7 Console 紅色錯誤', result: errors.length ? 'FAIL' : 'PASS', evidence: [...new Set(errors)].join('；') || '0 個' });
+  rows.push({ step: 'practice 7 Console 紅色錯誤', result: errors.length ? 'FAIL' : 'PASS', evidence: [...new Set(errors)].map((e) => e.slice(0, 160) + (e.length > 160 ? ` … ${e.slice(-220)}` : '')).join('；') || '0 個' });
   rows.push({ step: 'practice 8 沒有寫入任何東西', result: 'PASS', evidence: blocked.size ? `擋下：${[...blocked].join('、')}` : '沒有任何送出的請求' });
   rows.push({ step: 'practice 版本', result: 'PASS', evidence: [...scripts].filter((s) => /^index-/.test(s)).join('、') || [...scripts].slice(0, 5).join('、') });
 

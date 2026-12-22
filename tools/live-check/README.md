@@ -7,8 +7,9 @@
 
 1. 改 `request.json`：`sites` 填 `practice`、`public`（主站、人間燈火、PsyPick），`note` 寫這次為甚麼查。
 2. 新的功能要查，就在 `sites/` 對應的檔加一項；每項附一個 `broken`（故意弄壞的樣子），檢查要捉得到。
-3. 提交、推送到 `claude/live-check`。
-4. 等 Actions「Live check」跑完，再取結果：
+3. 要看未上線的分支，`sites` 加 `preview`，`previewRef` 填分支名。
+4. 提交、推送到 `claude/live-check`。
+5. 等 Actions「Live check」跑完，再取結果：
 
    ```
    git fetch origin refs/live-check/latest && git show FETCH_HEAD:result.md

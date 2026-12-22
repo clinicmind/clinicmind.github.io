@@ -24,7 +24,8 @@ async function visit(browser, { width = 'desktop', seed = {}, mutate } = {}) {
   });
   const page = await ctx.newPage();
   page.on('pageerror', (e) => log.errors.push(`pageerror: ${e.message}`));
-  page.on('console', (m) => { if (m.type() === 'error') log.errors.push(`console: ${m.text()}`); });
+  // A request this check blocked itself (the visitor counter's POST) also logs ERR_FAILED: not the site's error.
+  page.on('console', (m) => { if (m.type() === 'error' && !(log.blocked.length && /net::ERR_FAILED/.test(m.text()))) log.errors.push(`console: ${m.text()}`); });
   page.on('request', (r) => { if (r.resourceType() === 'script') log.scripts.add(r.url().split('/').pop()); });
   return { ctx, page, log };
 }

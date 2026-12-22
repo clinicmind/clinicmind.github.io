@@ -21,6 +21,15 @@ jobs:
           node-version: 22
       - run: npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/pw" playwright@1.63.0
       - run: npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium
+      - name: Serve the preview branch, if one is asked for
+        run: |
+          ref=$(node -p "require('./tools/live-check/request.json').previewRef || ''")
+          [ -n "$ref" ] || exit 0
+          git fetch -q --depth 1 origin "refs/heads/$ref"
+          git worktree add -q "$RUNNER_TEMP/preview" FETCH_HEAD
+          python3 "$RUNNER_TEMP/preview/tools/psypick/build.py" --data-dir "$RUNNER_TEMP/preview/psypick/data" || true
+          (cd "$RUNNER_TEMP/preview" && nohup python3 -m http.server 8080 >/dev/null 2>&1 &)
+          sleep 2
       - name: Check
         env:
           NODE_PATH: ${{ runner.temp }}/pw/node_modules
