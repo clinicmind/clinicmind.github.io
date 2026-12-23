@@ -56,7 +56,7 @@ button.main{background:var(--act);color:var(--on)}
 .seg{display:flex;flex-wrap:wrap;gap:8px}.seg button[aria-pressed=true]{background:var(--act);color:var(--on)}
 :is(a,button,input,select,summary,.drag):focus-visible{outline:3px solid var(--clayfill);outline-offset:2px}
 .err{color:var(--clay);font-weight:700;min-height:0}.err:empty{display:none}
-svg{display:block;width:100%;overflow:visible}svg text{font-family:inherit;font-size:14px;fill:var(--ink)}
+svg{display:block;width:100%;overflow:visible}svg:not(#fig) text{font-family:inherit;font-size:14px;fill:var(--ink)}
 .drag{touch-action:pan-y;cursor:ew-resize}
 .reads{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0}
 .reads div{background:var(--card);padding:12px 14px}.reads dt{font-size:14px;color:var(--ink2)}.reads dd{margin:0;font-size:24px;font-weight:700;line-height:1.3}
@@ -74,7 +74,7 @@ details>div{display:grid;gap:14px;padding-bottom:18px}
 .proof{display:grid;gap:10px;margin:0;padding:0;list-style:none}.proof li{display:grid;grid-template-columns:1.6em 1fr;margin:0}.proof b{color:var(--act)}
 @media(max-width:560px){nav a{font-size:15px}.big input{width:7.6rem}h2{font-size:23px}.reads dd{font-size:21px}}
 .paper{background:#FFFFFF;border:1px solid var(--line);border-radius:10px;overflow:auto;max-height:76vh;overscroll-behavior-x:contain}
-.paper svg{margin:auto}.paper svg text{fill:inherit;font-size:inherit}
+.paper.fit{max-height:none}.paper svg{margin:auto}
 .paper g[data-id]{cursor:pointer}.paper g[data-id]:focus-visible{outline:none}.paper g[data-id]:focus-visible .hit{stroke:#C19875;stroke-width:3}
 .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .panel{background:var(--soft);border-radius:10px;padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
@@ -331,7 +331,7 @@ function build(live) {
 const FONT = 'font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif"';
 function draw() {
   const b = build(true), s = $("fig"), room = $("paper").clientWidth - 2, k = Math.min(1.25, Math.max(room / b.W, .1)), z = fit ? Math.max(k, .5) : 1;
-  s.setAttribute("viewBox", `0 0 ${b.W} ${b.H}`); s.style.width = Math.round(b.W * z) + "px"; s.style.height = Math.round(b.H * z) + "px"; s.innerHTML = b.body;
+  $("paper").classList.toggle("fit", fit); s.setAttribute("viewBox", `0 0 ${b.W} ${b.H}`); s.style.width = Math.round(b.W * z) + "px"; s.style.height = Math.round(b.H * z) + "px"; s.innerHTML = b.body;
   $("undo").disabled = !past.length; $("redo").disabled = !next.length; $("size").textContent = fit ? "實際大小" : "縮至一頁"; $("words").textContent = words();
 }
 /* 編輯面板 */
