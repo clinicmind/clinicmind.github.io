@@ -68,6 +68,12 @@
 - [當個案說：「我問過 AI 了。」](https://clinicmind.github.io/ai-in-therapy.html)：寫給臨床工作者，從功能與個案概念化理解 AI 在個案心理循環中的角色
 - [其他心理知識](https://clinicmind.github.io/articles.html)：依問題分類的文章索引
 
+## 給專業人員的工具
+
+- [臨床工具箱](https://clinicmind.github.io/toolbox/)：給臨床心理工作者和實習生的免費網頁工具，內容只留在使用者的裝置上，不作診斷
+- [分數尺](https://clinicmind.github.io/toolbox/score-ruler.html)：標準分、T 分數和百分等級換算，信賴區間，可靠改變，實足年齡
+- [家庭圖](https://clinicmind.github.io/toolbox/genogram.html)：點選人物和關係，自動排好家庭圖，可下載圖片或文字版
+
 ## 自助資源
 
 - [自助資源](https://clinicmind.github.io/resources.html)：PC-PTSD-5、PHQ-9、GAD-7、PGSI（賭博問題）自我評量（只在瀏覽器計算、不傳送），穩定練習、書籍影片，以及澳門、台灣、香港求助專線
