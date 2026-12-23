@@ -7,6 +7,7 @@
   "kind": "research",
   "evidence_level": 2,
   "evidence_note": "目標試驗模擬觀察研究（JAMA Psychiatry，2026-08-26 線上刊出；DOI: 10.1001/jamapsychiatry.2026.2574；JAMA 原文頁被 Cloudflare 阻擋，數字經 JAMA 摘要、多倫多大學報道與 Psychiatric Times 三方交叉核對）",
+  "evidence_quote": "mortality was lower with GLP-1RA",
   "ethics_flags": [],
   "psych_concepts": [],
   "caution": "觀察性目標試驗模擬，不能完全排除未量度的混雜因素（例如服藥依從性、生活方式）；須以前瞻隨機試驗確認因果；JAMA 原文頁未能直接讀取，數字經三個來源交叉核對；對照藥為另一類已知有心血管效益的藥物（SGLT2 抑制劑），不是安慰劑；嚴重精神疾病患者預期壽命本已較一般人短 10 至 25 年。",

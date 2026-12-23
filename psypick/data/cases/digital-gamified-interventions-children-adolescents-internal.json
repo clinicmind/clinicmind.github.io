@@ -7,6 +7,7 @@
   "kind": "research",
   "evidence_level": 3,
   "evidence_note": "同儕審查系統性回顧及統合分析（J Med Internet Res 2026;28:e106933，2026-11-13；27 項研究，N=28,777）",
+  "evidence_quote": "A total of 27 studies (N=28,777",
   "ethics_flags": [],
   "psych_concepts": [],
   "caution": "統合分析只納入五項對照研究，預測區間包含零，未來同類研究效果仍不確定；敘述綜合指結構化治療內容及臨床／高危樣本效果較佳，但未作調節因子檢驗；參與度及依從性不足常見，遊戲化不等於療效保證。",

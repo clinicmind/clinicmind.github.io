@@ -7,6 +7,7 @@
   "kind": "research",
   "evidence_level": 2,
   "evidence_note": "前瞻性隊列研究（Journal of Affective Disorders，2026-11-05 刊出；DOI: 10.1016/j.jad.2026.122042；UK Biobank，n=368,756；期刊頁未能直接讀取，經 PsyPost 2026-11-05 報道及另外兩篇報道交叉核對數字）",
+  "evidence_quote": "368,756 participants in the UK Biobank",
   "ethics_flags": [
     {
       "flag": "篩檢與標籤",
