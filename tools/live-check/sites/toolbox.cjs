@@ -9,20 +9,22 @@ async function open(visit, browser, p, o = {}) {
   await v.page.goto(B + p, { waitUntil: 'load' }); await v.page.waitForTimeout(800); return v;
 }
 const text = (page, id) => page.locator(`#${id}`).textContent();
+const tab = async (page, id) => { await page.click(`nav a[href="#${id}"]`); await page.locator(`#v-${id}`).waitFor({ state: 'visible' }); };
 const examples = async ({ page }) => {
   const got = {};
   await page.selectOption('#kind', 't'); await page.fill('#score', '70'); got.T70 = await text(page, 's-convert');
-  await page.click('a[href="#range"]'); await page.fill('#r-x', '88'); got.range = await text(page, 's-range');
-  await page.click('a[href="#change"]'); got.phq = await text(page, 'c-verdict'); await page.click('#c-tool [data-v=own]'); got.own = await text(page, 'c-verdict');
-  await page.click('a[href="#age"]'); await page.fill('#a-b', '2012-03-23'); await page.fill('#a-t', '2020-08-21'); got.age = await text(page, 'a-out');
+  await tab(page, 'range'); await page.fill('#r-x', '88'); got.range = await text(page, 's-range');
+  await tab(page, 'change'); got.phq = await text(page, 'c-verdict'); await page.click('#c-tool [data-v=own]'); got.own = await text(page, 'c-verdict');
+  await tab(page, 'age'); await page.fill('#a-b', '2012-03-23'); await page.fill('#a-t', '2020-08-21'); got.age = await text(page, 'a-out');
   got.proof = (await text(page, 'proof')).match(/✓|✗/g).join('');
+  const core = got.own.includes('3.16');
   const ok = got.T70.includes('百分等級為 98') && got.range.includes('79 至 97') && got.phq.startsWith('改善，超出測量誤差') && got.own.includes('3.16') && got.age.startsWith('8 歲 4 個月 28 日') && got.proof === '✓✓✓✓✓';
-  return { ok, evidence: Object.values(got).map((s) => s.slice(0, 60)).join(' ／ ') };
+  return { ok, core, rest: got.phq.startsWith('改善') && got.age.startsWith('8 歲'), evidence: Object.values(got).map((s) => s.slice(0, 60)).join(' ／ ') };
 };
 module.exports = async ({ browser, visit, overflow, shot }) => {
   const rows = [], step = async (name, fn) => { try { const [ok, e] = await fn(); rows.push({ step: name, result: ok ? 'PASS' : 'FAIL', evidence: e }); } catch (e) { rows.push({ step: name, result: 'UNKNOWN', evidence: e.message.split('\n')[0] }); } };
   await step('分數尺：已發表例子', async () => { const v = await open(visit, browser, '/toolbox/score-ruler.html'); const r = await examples(v); await v.ctx.close(); return [r.ok && !v.out.length && !v.log.errors.length, `${r.evidence}；送出 ${v.out.join() || 0}；錯誤 ${only(v.log)}`]; });
-  await step('自我測試：把可靠改變公式改壞', async () => { const v = await open(visit, browser, '/toolbox/score-ruler.html', { mutate: (s) => s.replaceAll('1 - r)', '1 - r * .5)') }); const r = await examples(v); await v.ctx.close(); return [!r.ok, `${r.ok ? '沒有捉到' : '捉到'}；${r.evidence}`]; });
+  await step('自我測試：把可靠改變公式改壞', async () => { const v = await open(visit, browser, '/toolbox/score-ruler.html', { mutate: (s) => s.replaceAll('1 - r)', '1 - r * .5)') }); const r = await examples(v); await v.ctx.close(); return [!r.core && r.rest, `${r.core ? '沒有捉到' : '捉到'}；${r.evidence}`]; });
   await step('分數尺：四個分頁在手機和電腦不多出闊度，深色可讀', async () => {
     const o = [];
     for (const w of ['phone', 'desktop']) { const v = await open(visit, browser, '/toolbox/score-ruler.html', { width: w }); for (const t of ['convert', 'range', 'change', 'age']) { await v.page.click(`nav a[href="#${t}"]`); await v.page.waitForTimeout(150); o.push(await overflow(v.page)); await shot(v.page, `toolbox-${t}-${w}`); } await v.ctx.close(); }
