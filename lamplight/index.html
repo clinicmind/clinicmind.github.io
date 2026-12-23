@@ -406,6 +406,7 @@ const L = {
  hT:{zh:`你不需要獨自面對`,en:`You don't have to face it alone`}, hS:{zh:`以下熱線全年 24 小時服務：`,en:`These lines answer 24 hours a day, all year:`}, hE:{zh:`如有即時危險，香港和澳門都可以打 999。`,en:`If anyone is in immediate danger, call 999 in Hong Kong or Macau.`}, close:{zh:`關閉`,en:`Close`},
  risk:{zh:`你寫的內容聽起來很沉重。如果你有傷害自己的念頭，請現在聯絡：香港 18111、2389 2222；澳門 2852 5222、2826 1126；有即時危險請打 999。你值得有人陪你。`,en:`What you wrote sounds heavy. If you're thinking of harming yourself, please reach out now: Hong Kong 18111 or 2389 2222; Macau 2852 5222 or 2826 1126; in immediate danger call 999. You deserve support.`}, more:{zh:`看全部熱線`,en:`See all hotlines`},
  foot:{zh:`臨床心語（@clinicmind）製作 · 內容只作教育用途，不能代替專業意見或治療。`,en:`Made by 臨床心語 (@clinicmind) · For education only; not a substitute for professional advice or treatment.`},
+  count:{zh:`本網站用 Cloudflare Web Analytics 統計匿名瀏覽次數，不使用 cookie，也不會記下你的答案或你寫的內容。`,en:`We count visits anonymously with Cloudflare Web Analytics. It uses no cookies and never sees your answers or anything you write.`},
  shop:{zh:`麵包`,en:`BAKERY`},
 };
 const HOT = [[`18111`,{zh:`香港精神健康支援熱線（政府，多種語言）`,en:`Hong Kong Mental Health Support Hotline (government, multilingual)`}],[`2389 2222`,{zh:`香港撒瑪利亞防止自殺會`,en:`The Samaritan Befrienders Hong Kong`}],[`2896 0000`,{zh:`香港撒瑪利亞會（多種語言）`,en:`The Samaritans Hong Kong (multilingual)`}],[`2382 0000`,{zh:`香港生命熱線`,en:`Suicide Prevention Services, Hong Kong`}],[`2852 5222`,{zh:`澳門明愛生命熱線`,en:`Caritas Macau Life Hope Hotline`}],[`2826 1126`,{zh:`澳門社會工作局 24 小時輔導熱線`,en:`Macau Social Welfare Bureau 24-hour counselling line`}]];
@@ -502,7 +503,7 @@ function render(focus){
   else if (S.hist.length && !b.end) h += `<button class="lnk" id="backB">${esc(T(L.back))}</button>`;
   $(`#panel`).innerHTML = h; $(`#panel`).className = `panel b-${S.beat}`;
   const home = S.beat === `open` || S.beat === `end`; $(`#more`).hidden = !home; $(`#dTown`).href = town(); $(`#dRes`).href = `research.html?lang=${lang}`;
-  $(`#foot`).innerHTML = `${esc(T(L.foot))} · <a href="https://clinicmind.github.io/">clinicmind.github.io</a> · <a href="https://www.instagram.com/clinicmind/">Instagram</a> · <a href="https://www.threads.com/@clinicmind">Threads</a>`;
+  $(`#foot`).innerHTML = `${esc(T(L.foot))} · <a href="https://clinicmind.github.io/">clinicmind.github.io</a> · <a href="https://www.instagram.com/clinicmind/">Instagram</a> · <a href="https://www.threads.com/@clinicmind">Threads</a><br>${esc(T(L.count))}`;
   bind(b);
   if (focus){ window.scrollTo({top:0}); $(`#panel`).scrollTop = 0; const f = $(`#bh`) || $(`#panel`); f.focus({preventScroll:true}); }
 }
@@ -553,5 +554,6 @@ let rz = 0; addEventListener(`resize`, () => { clearTimeout(rz); rz = setTimeout
 render();
 
 </script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "36f91e88fd374fbf9d9c52d89783ec22", "spa": false}'></script>
 </body>
 </html>

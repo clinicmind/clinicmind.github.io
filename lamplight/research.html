@@ -283,6 +283,7 @@ const UI = {
   emerg:{zh:`如有即時危險，香港和澳門都可以打 999。`,en:`If anyone is in immediate danger, call 999 in Hong Kong or Macau.`},
   helpNote:{zh:`AI 聊天機械人不能代替真人支援。和一位你信任的人說出來，也是一個開始。`,en:`An AI chatbot is not a substitute for human support. Telling someone you trust is a good place to start.`},
   foot1:{zh:`情境和人物均為虛構；研究、數字和規管資料均來自原始文獻或官方來源，於 2026 年 12 月 18 日核對。`,en:`Setting and characters are fictional. Studies, figures and regulations come from primary or official sources, checked on 18 December 2026.`},
+  count:{zh:`本網站用 Cloudflare Web Analytics 統計匿名瀏覽次數，不使用 cookie，也不會記下你的答案或你寫的內容。`,en:`We count visits anonymously with Cloudflare Web Analytics. It uses no cookies and never sees your answers or anything you write.`},
   foot0:{zh:`臨床心語（@clinicmind）製作`,en:`Made by 臨床心語 (@clinicmind)`},
   foot2:{zh:`本網站作教育用途，不構成醫療建議。設計參考 Game-Anything（MIT 授權）「在規則中學習」的理念，程式為原創。`,en:`For education only; not medical advice. Design inspired by the "learn through the rules" idea of Game-Anything (MIT licence); all code is original.`},
   grade:{strong:{zh:`證據較強`,en:`Stronger evidence`},mid:{zh:`中等證據`,en:`Moderate evidence`},weak:{zh:`證據較弱`,en:`Weaker evidence`},pre:{zh:`未經同行評審`,en:`Not peer reviewed`}}
@@ -1184,7 +1185,7 @@ function chrome(){
   $(`meters`).style.display = inGame ? `` : `none`;
   $(`insight`).style.display = inGame ? `` : `none`;
   $(`dots`).style.display = inGame ? `` : `none`;
-  $(`foot`).innerHTML = `<p><b>${esc(T(UI.foot0))}</b> · <a href="https://clinicmind.github.io/">clinicmind.github.io</a> · <a href="https://www.instagram.com/clinicmind/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.threads.com/@clinicmind" target="_blank" rel="noopener">Threads</a></p><p>${esc(T(UI.foot1))}</p><p>${esc(T(UI.foot2))}</p>`;
+  $(`foot`).innerHTML = `<p><b>${esc(T(UI.foot0))}</b> · <a href="https://clinicmind.github.io/">clinicmind.github.io</a> · <a href="https://www.instagram.com/clinicmind/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.threads.com/@clinicmind" target="_blank" rel="noopener">Threads</a></p><p>${esc(T(UI.foot1))}</p><p>${esc(T(UI.foot2))}</p><p>${esc(T(UI.count))}</p>`;
 }
 
 /* ---------- title ---------- */
@@ -1548,5 +1549,6 @@ window.claude?.hot?.snapshot?.(()=>S);
 window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? null);
 }
 </script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "36f91e88fd374fbf9d9c52d89783ec22", "spa": false}'></script>
 </body>
 </html>

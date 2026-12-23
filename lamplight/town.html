@@ -631,7 +631,7 @@ const PRAC = [
  {id:`r-name`,kind:`name`,refs:[`kross14`],
   t:{zh:`用名字跟自己說話`,en:`Talk to yourself by name`},
   sub:{zh:`像跟好朋友說話一樣。2 分鐘。`,en:`Like talking to a good friend. 2 minutes.`},
-  how:{zh:`輸入你的名字和一件令你緊張的事。我們會用你的名字提出幾個問題，你可以在心裏或寫下回答。內容只留在你的裝置。`,en:`Enter your name and something making you anxious. We'll ask you a few questions using your name; answer in your head or in writing. Nothing leaves your device.`},
+  how:{zh:`輸入你的名字和一件令你緊張的事。我們會用你的名字提出幾個問題，你可以在心裏或寫下回答。你寫的內容只留在你的裝置。`,en:`Enter your name and something making you anxious. We'll ask you a few questions using your name; answer in your head or in writing. What you write never leaves your device.`},
   ev:{zh:`用名字或「你」跟自己說話的人，演講表現較好，事後較少羞愧和鑽牛角尖，也較把壓力看成挑戰。`,en:`People who used their name or "you" performed better, felt less shame and rumination afterwards, and saw stress more as a challenge.`},
   lim:{zh:`大學生實驗室研究，效果中等。`,en:`University lab studies with moderate effects.`},
   care:{zh:`如果你正面對非常嚴重的困擾，請同時找信任的人或專業人士。`,en:`If you're facing something very serious, please also reach out to someone you trust or a professional.`},
@@ -829,6 +829,7 @@ const U = {
   riskMsg:{zh:`你寫的內容聽起來很沉重。如果你有傷害自己的念頭，請現在聯絡：香港 18111、2389 2222；澳門 2852 5222、2826 1126；有即時危險請打 999。你值得有人陪你。`,en:`What you wrote sounds heavy. If you're thinking of harming yourself, please reach out now: Hong Kong 18111 or 2389 2222; Macau 2852 5222 or 2826 1126; in immediate danger call 999. You deserve support.`},
   more:{zh:`看全部熱線`,en:`See all hotlines`},
   foot:{zh:`臨床心語（@clinicmind）製作 · 內容只作教育用途，不能代替專業意見或治療。`,en:`Made by 臨床心語 (@clinicmind) · For education only; not a substitute for professional advice or treatment.`},
+  count:{zh:`本網站用 Cloudflare Web Analytics 統計匿名瀏覽次數，不使用 cookie，也不會記下你的答案或你寫的內容。`,en:`We count visits anonymously with Cloudflare Web Analytics. It uses no cookies and never sees your answers or anything you write.`},
   milestones:{zh:{8:`小鎮的街燈亮起來了。`,20:`有人在天台掛起了燈籠。`,35:`今晚有流星。`,55:`天快亮了。`},en:{8:`The street lamps came on.`,20:`Someone hung lanterns on a rooftop.`,35:`A shooting star tonight.`,55:`Dawn is coming.`}},
 };
 
@@ -933,7 +934,7 @@ function bar(){
   $(`#sndBtn`).textContent = T(S.snd ? U.sndOn : U.sndOff); $(`#sndBtn`).setAttribute(`aria-pressed`, S.snd);
   $(`#langBtn`).textContent = T(U.lang);
   $(`#helpBtn`).textContent = T(U.help);
-  $(`#foot`).innerHTML = `${esc(T(U.foot))} · <a href="https://clinicmind.github.io/">clinicmind.github.io</a> · <a href="https://www.instagram.com/clinicmind/">Instagram</a> · <a href="https://www.threads.com/@clinicmind">Threads</a>`;
+  $(`#foot`).innerHTML = `${esc(T(U.foot))} · <a href="https://clinicmind.github.io/">clinicmind.github.io</a> · <a href="https://www.instagram.com/clinicmind/">Instagram</a> · <a href="https://www.threads.com/@clinicmind">Threads</a><br>${esc(T(U.count))}`;
 }
 let VIEW = [`home`];
 function go(...v){ VIEW = v; render(); window.scrollTo({top:0}); $(`#app`).focus({preventScroll:true}); }
@@ -1256,5 +1257,6 @@ if (S.newest && !ITEM[S.newest]) S.newest = null;
 render();
 
 </script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "36f91e88fd374fbf9d9c52d89783ec22", "spa": false}'></script>
 </body>
 </html>
