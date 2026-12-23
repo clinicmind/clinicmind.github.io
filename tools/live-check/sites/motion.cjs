@@ -1,6 +1,8 @@
 // Quiet motion (branch claude/quiet-motion): does it answer the visitor, stay still when asked, and leave the help information alone?
-// Main site and PsyPick come from previewRef; Practice and Lamplight are the live pages with the proposed CSS added in this browser only.
-const B = 'http://127.0.0.1:8080';
+// With previewRef: main site and PsyPick come from that branch; Practice and Lamplight are the live pages with the proposed CSS added in this browser only.
+// Without previewRef: everything is the live site as it is, and Lamplight must have no such motion.
+const LIVE = !JSON.parse(require('node:fs').readFileSync(require('node:path').join(__dirname, '../request.json'), 'utf8')).previewRef;
+const B = LIVE ? 'https://clinicmind.github.io' : 'http://127.0.0.1:8080';
 const LAMP = "/* 建議：人間燈火安靜動效（未套用；交人間燈火頻道決定）。求助視窗 #sheet 不加。 */\n@media screen and (prefers-reduced-motion:no-preference){\n.panel .opt,.panel .btn,.panel .tpl button{transition:border-color .2s,background .2s,transform .18s cubic-bezier(.2,.6,.2,1)}\n.panel :is(.opt,.btn,.tpl button):active{transform:scale(.98)}\n.door{transition:transform .28s cubic-bezier(.2,.6,.2,1),box-shadow .28s cubic-bezier(.2,.6,.2,1)}\n@media (hover:hover){.door:hover{transform:translateY(-2px);box-shadow:0 0 0 1.5px var(--lamp),0 14px 44px rgba(255,196,107,.18)}.door.res:hover{box-shadow:0 0 0 1.5px var(--teal),0 14px 44px rgba(127,224,207,.16)}}\n}\n";
 const PRACTICE = "/* /* ---------- quiet motion (2026-12) ----------\n   Only answers what the learner does: colours ease, a pressed button gives slightly, a drawer opens smoothly.\n   Nothing loops, nothing enters by itself, no new dependency. With reduced motion none of it applies. */\n@media screen and (prefers-reduced-motion: no-preference) {\n  .btn, label.check, .studio-chip, .effort-opt, .prologue-chips .chip {\n    transition: color 140ms ease-out, background-color 140ms ease-out, border-color 140ms ease-out, box-shadow 140ms ease-out, transform 140ms ease-out;\n  }\n  .btn:active:not(:disabled):not([aria-disabled='true']) { transform: scale(0.98); }\n  .meter .seg { transition: background-color 200ms ease-out; }\n  @supports (interpolate-size: allow-keywords) {\n    :is(.guide-drawer, .growth-ahead, .plan-whole) { interpolate-size: allow-keywords; }\n    :is(.guide-drawer, .growth-ahead, .plan-whole)::details-content {\n      block-size: 0; overflow: clip; overflow-clip-margin: 8px;\n      transition: block-size 220ms ease-out, content-visibility 220ms allow-discrete;\n    }\n    :is(.guide-drawer, .growth-ahead, .plan-whole)[open]::details-content { block-size: auto; }\n  }\n}\n";
 const wait = (p, ms) => p.waitForTimeout(ms);
@@ -68,18 +70,18 @@ module.exports = async ({ browser, visit, overflow }) => {
   });
   for (const still of [false, true]) {
     const m = still ? '減少動態' : '一般';
-    await step(`Practice 正式頁＋建議樣式（${m}）`, async () => {
-      const { ctx, page, log } = await open(browser, visit, 'https://practice.clinicmind-inquire.workers.dev/', { still, width: 'phone', add: PRACTICE });
+    await step(`Practice 正式頁${LIVE ? '' : '＋建議樣式'}（${m}）`, async () => {
+      const { ctx, page, log } = await open(browser, visit, 'https://practice.clinicmind-inquire.workers.dev/', { still, width: 'phone', add: LIVE ? undefined : PRACTICE });
       const b = page.locator('.landing-actions .btn').first(); await b.scrollIntoViewIfNeeded(); const box = await b.boundingBox();
       await page.mouse.move(box.x + 10, box.y + 10); await page.mouse.down(); await wait(page, 300); const t = await css(b, 'transform'); await page.screenshot({ path: `out/motion-practice-${still ? 'still' : 'on'}.png` });
       await page.mouse.move(2, 2); await page.mouse.up(); const o = Math.max(0, await overflow(page)); await ctx.close();
       return [!o && !log.errors.length && (still ? t === 'none' : t.includes('0.98')), `按鈕 ${t}；多出 ${o}px；錯誤 ${log.errors.join('；').slice(0, 150) || 0}`];
     });
-    await step(`人間燈火正式頁＋建議樣式（${m}）`, async () => {
-      const { ctx, page } = await open(browser, visit, 'https://clinicmind.github.io/lamplight/', { still, add: LAMP });
+    await step(`人間燈火正式頁${LIVE ? '：沒有加' : '＋建議樣式'}（${m}）`, async () => {
+      const { ctx, page } = await open(browser, visit, 'https://clinicmind.github.io/lamplight/', { still, add: LIVE ? undefined : LAMP });
       const d = page.locator('.door').first(); await d.scrollIntoViewIfNeeded(); await d.hover(); await wait(page, 500); const t = await css(d, 'transform'); await page.screenshot({ path: `out/motion-lamp-${still ? 'still' : 'on'}.png` });
       await page.locator('#helpBtn').click(); await wait(page, 300); const n = await page.evaluate(() => [...document.querySelectorAll('#sheet *')].filter((e) => getComputedStyle(e).transitionProperty.includes('transform') && getComputedStyle(e).transitionDuration !== '0s').length); await ctx.close();
-      return [!n && (still ? t === 'none' : t.endsWith('-2)')), `入口 ${t}；求助視窗內有動效的元素 ${n}`];
+      return [!n && (still || LIVE ? t === 'none' : t.endsWith('-2)')), `入口 ${t}；求助視窗內有動效的元素 ${n}`];
     });
   }
   return rows;
