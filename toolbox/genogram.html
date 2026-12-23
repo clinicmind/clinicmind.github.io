@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>家庭圖｜臨床工具箱｜臨床心語 ClinicMind</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="description" content="給治療師和實習生的免費工具：點選人物加上家人和關係，家庭圖自動排好，可下載圖片或複製文字版。內容只留在您的裝置上，請只用代號。">
+<meta property="og:title" content="家庭圖｜臨床工具箱｜臨床心語 ClinicMind">
+<meta property="og:description" content="給治療師和實習生的免費工具：點選人物加上家人和關係，家庭圖自動排好，可下載圖片或複製文字版。內容只留在您的裝置上，請只用代號。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://clinicmind.github.io/toolbox/genogram.html">
+<meta property="og:site_name" content="臨床心語 ClinicMind">
+<meta property="og:image" content="https://clinicmind.github.io/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#244A42">
+<link rel="canonical" href="https://clinicmind.github.io/toolbox/genogram.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/brand/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet">
+<style>
+/* 顏色和字體沿用主站 assets/brand/tokens.css */
+:root{color-scheme:light dark;--bg:light-dark(#F7F5F0,#0F1F1C);--card:light-dark(#FFFFFF,#162B27);--soft:light-dark(#EDF0EB,#1D3833);--ink:light-dark(#233D37,#E6ECE8);--ink2:light-dark(#536A62,#A9BDB6);--line:light-dark(#D9D7D0,#2A4A44);--edge:light-dark(#6F8A82,#89A49C);--act:light-dark(#2F5D56,#A9CFC3);--on:light-dark(#FFFFFF,#0F1F1C);--clay:light-dark(#875E3F,#D9B596);--clayfill:#C19875;--top:light-dark(#244A42,#0B1816)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif;font-weight:600;line-height:1.2;margin:0}
+h1{font-size:clamp(34px,6vw,50px)}h2{font-size:26px}h3{font-size:17px;margin:0 0 4px}
+p{margin:0;max-width:42rem}a{color:var(--act);text-underline-offset:3px}
+.band{padding-inline:max(5vw,16px)}.in{max-width:1080px;margin:auto}
+header{background:var(--top);color:#F7F5F0;padding-block:clamp(24px,4vw,44px) 0}
+header p{margin-top:10px;color:#D5E0DA}
+nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:26px}
+nav a{display:grid;place-items:center;min-height:52px;padding:6px 4px;border-radius:10px 10px 0 0;color:#F7F5F0;text-decoration:none;font-weight:500;text-align:center;background:rgba(255,255,255,.09)}
+nav a:hover{background:rgba(255,255,255,.18)}
+nav a[aria-current]{background:var(--bg);color:var(--ink);font-weight:700}
+main{padding-block:26px 48px}
+section>p{color:var(--ink2);margin-top:8px}
+.tool,.say,.verdict,details>div{grid-template-columns:minmax(0,1fr)}h1,h2{text-wrap:balance}
+.halo{paint-order:stroke;stroke:var(--bg);stroke-width:6px;stroke-linejoin:round}
+.tool{display:grid;gap:22px;margin-top:20px}
+.row{display:flex;flex-wrap:wrap;gap:14px;align-items:end}
+label,fieldset{display:grid;gap:5px;font-size:15px;font-weight:500;color:var(--ink2);border:0;margin:0;padding:0}
+legend{padding:0;margin-bottom:5px}
+input,select{font:inherit;font-size:17px;color:var(--ink);background:var(--card);border:1.5px solid var(--edge);border-radius:6px;min-height:46px;padding:6px 10px;width:100%}
+input[type=number]{width:7.2rem}.big input{width:9rem;font-size:26px;font-weight:700;min-height:58px}
+input[type=date]{width:11.5rem}select{width:auto;max-width:100%}
+input[type=checkbox]{width:22px;min-height:22px;height:22px;accent-color:var(--act);flex:none}
+.check{display:flex;align-items:center;gap:10px;min-height:44px}
+button{font:inherit;font-weight:500;min-height:46px;padding:8px 18px;border-radius:999px;border:1.5px solid var(--act);background:transparent;color:var(--act);cursor:pointer}
+button.main{background:var(--act);color:var(--on)}
+.seg{display:flex;flex-wrap:wrap;gap:8px}.seg button[aria-pressed=true]{background:var(--act);color:var(--on)}
+:is(a,button,input,select,summary,.drag):focus-visible{outline:3px solid var(--clayfill);outline-offset:2px}
+.err{color:var(--clay);font-weight:700;min-height:0}.err:empty{display:none}
+svg{display:block;width:100%;overflow:visible}svg:not(#fig) text{font-family:inherit;font-size:14px;fill:var(--ink)}
+.drag{touch-action:pan-y;cursor:ew-resize}
+.reads{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0}
+.reads div{background:var(--card);padding:12px 14px}.reads dt{font-size:14px;color:var(--ink2)}.reads dd{margin:0;font-size:24px;font-weight:700;line-height:1.3}
+.verdict{background:var(--soft);border-radius:10px;padding:18px 20px;display:grid;gap:6px}
+.verdict strong{font-size:22px;line-height:1.35}
+.say{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:grid;gap:12px}
+.say output{font-size:17px;max-width:44rem}.say .row{justify-content:space-between;align-items:center}
+.note{font-size:15px;color:var(--ink2)}.warn{border:1.5px solid var(--clayfill);border-radius:10px;padding:14px 18px}
+.warn b{color:var(--clay)}
+.scores{display:flex;flex-wrap:wrap;gap:10px}.scores input{width:5.4rem}
+details{border-top:1px solid var(--line)}summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:500;color:var(--act)}summary::after{content:"＋";margin-left:auto}details[open]>summary::after{content:"－"}
+details>div{display:grid;gap:14px;padding-bottom:18px}
+.low{background:var(--soft);padding-block:36px 48px}.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px 28px;margin:20px 0 30px;padding:0;list-style:none}
+.links p{font-size:15px;color:var(--ink2)}ul{margin:0;padding-left:1.2em}li+li{margin-top:6px}.links li+li{margin-top:0}
+.proof{display:grid;gap:10px;margin:0;padding:0;list-style:none}.proof li{display:grid;grid-template-columns:1.6em 1fr;margin:0}.proof b{color:var(--act)}
+@media(max-width:560px){nav a{font-size:15px}.big input{width:7.6rem}h2{font-size:23px}.reads dd{font-size:21px}}
+.paper{background:#FFFFFF;border:1px solid var(--line);border-radius:10px;overflow:auto;max-height:76vh;overscroll-behavior-x:contain}
+.paper.fit{max-height:none}.paper svg{margin:auto}
+.paper g[data-id]{cursor:pointer}.paper g[data-id]:focus-visible{outline:none}.paper g[data-id]:focus-visible .hit{stroke:#C19875;stroke-width:3}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.panel{background:var(--soft);border-radius:10px;padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.panel h2{font-size:22px}.panel h3{font-size:15px;color:var(--ink2);margin:0 0 8px}
+.flags label{white-space:nowrap}.flags{display:flex;flex-wrap:wrap;gap:4px 18px}
+input[type=text]{width:9rem}input.short{width:5.2rem}
+.rel{list-style:none;padding:0;display:grid;gap:8px}.rel li{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:0}.rel button{min-height:44px}
+textarea{font:15px/1.5 ui-monospace,monospace;color:var(--ink);background:var(--card);border:1.5px solid var(--edge);border-radius:6px;padding:10px;width:100%;min-height:96px}
+button:disabled{opacity:.4;cursor:default}button.del{border-color:var(--clay);color:var(--clay)}
+.home{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 20px;margin-bottom:14px;font-size:15px}.home a{color:#F7F5F0;min-height:44px;display:inline-flex;align-items:center;text-decoration:none}.home a:hover{text-decoration:underline}
+.foot{margin-top:24px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:var(--ink2);display:flex;flex-wrap:wrap;gap:0 20px}.foot a,.foot span{min-height:44px;display:inline-flex;align-items:center}
+</style>
+</head>
+<body>
+<header class="band"><div class="in" style="padding-bottom:26px">
+  <div class="home"><a href="./">← 臨床工具箱</a><a href="../">臨床心語 ClinicMind</a></div>
+  <h1>家庭圖</h1>
+  <p>給治療師和實習生：點一個人，加上家人和關係，圖會自己排好。內容只留在這一頁的記憶體，不上傳、不儲存，重新載入就會消失。</p>
+</div></header>
+<main class="band"><div class="in">
+  <div class="tool" style="margin-top:0">
+    <p class="warn"><b>只用代號。</b>例如「個案」「姊1」「M」。不要寫真實姓名、學校、公司或出生日期。</p>
+    <div class="bar"><button id="undo">復原</button><button id="redo">重做</button><button id="new">開新圖</button><button id="size"></button><span class="note" id="msg" role="status"></span></div>
+    <div class="paper" id="paper"><svg id="fig" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="家庭圖，可用 Tab 逐個選人"></svg></div>
+    <div class="panel" id="panel"></div>
+    <section aria-labelledby="h-out"><h2 id="h-out">帶走這張圖</h2>
+      <div class="bar" style="margin-top:14px"><button class="main" id="png">下載圖片</button><button id="svg">下載 SVG</button><button id="txt">複製文字版</button><button id="data">複製備份碼</button></div>
+      <p class="note" id="outmsg" role="status" style="min-height:1.6em"></p>
+      <details><summary>文字版</summary><div><output id="words" style="white-space:pre-line"></output></div></details>
+      <details><summary>貼上備份碼，繼續上次的圖</summary><div><label for="code">備份碼<textarea id="code" spellcheck="false" autocomplete="off"></textarea></label><div><button id="load">載入</button></div><p class="err" id="e-load" role="alert"></p></div></details>
+    </section>
+  </div>
+</div></main>
+<div class="band low"><div class="in">
+  <h2>用圖時留意</h2>
+  <ul style="margin-top:14px">
+    <li>圖是整理訪談的方法，不是測量工具，不能由圖推斷誰有問題。<a href="https://www.jabfm.org/content/4/5/319.full.pdf">一項基層醫療隨機試驗（1991）</a>也未見例行使用家庭圖會改變醫生的處理。</li>
+    <li>關係線是某個人的看法，寫明是誰的看法，並和當事人一起核對。</li>
+    <li>問創傷和失去前先說明用途，讓對方可以不答。記下支持來源，和困難同樣重要。</li>
+    <li>圖形按本人認同的性別選，不清楚就用菱形。做法參考<a href="https://elsihub.org/sites/default/files/video-transcripts/Bennett%20Slides%20from%2012-1-22.pdf">系譜符號 2022 年修訂的講解</a>。</li>
+    <li>即使用代號，家庭結構加上年齡和經歷仍可能認出人。交出去前再看一次。</li>
+  </ul>
+  <h2 style="margin-top:34px">接下去可以用</h2>
+  <ul class="links">
+    <li><h3><a href="../family.html">給家人與伴侶</a></h3><p>主站上給家人看的文章。</p></li>
+    <li><h3><a href="../eft.html">情緒取向治療</a></h3><p>由依附看伴侶和家人的互動。</p></li>
+    <li><h3><a href="../resources.html#help">求助專線</a></h3><p>澳門、香港和台灣的求助電話。</p></li>
+  </ul>
+  <details><summary>符號依據</summary><div><ul>
+    <li>方形、圓形、去世加叉、長幼由左至右、分居一斜線、離婚兩斜線：<a href="https://und.edu/cfstc/_files/docs/2023-qa-genogram-resource.pdf">北達科他大學教材</a>。</li>
+    <li>同居虛線、領養和寄養虛線、懷孕三角形、個案雙線框：<a href="https://www.washburn.edu/academics/college-schools/applied-studies/departments/social-work/sw-files/genograms_70.pdf">沃什本大學社工系教材</a>。</li>
+    <li>菱形：上面的 2022 年修訂講解。</li>
+    <li>各教材的關係線畫法不一，小圓點（流產）和文字標記是本站的選擇。所以每張圖都附圖例，讀圖的人不用猜。</li>
+    <li>所有圖形由本站自己畫，沒有轉載任何書的圖。</li>
+  </ul></div></details>
+  <p class="note" style="margin-top:20px">供受過訓練的人員輔助使用，不作診斷，不取代臨床判斷和督導。</p>
+  <div class="foot"><span>&copy; 2026 臨床心語 ClinicMind</span><a href="../copyright.html">版權與使用</a><a href="../faq.html#privacy">私隱說明</a><a href="mailto:clinicmind.inquire@gmail.com">回報錯誤</a></div>
+</div></div>
+<script>
+{
+/* 家庭圖的資料和排版。純函數，不碰畫面。 */
+const G = { R: 23, COL: 104, ROW: 178, SHIFT: 12 };
+const newDoc = () => ({ p: { p1: person("p1", "f", "個案") }, u: {}, r: [], index: "p1", seq: 1 });
+function person(id, sex, label) { return { id, sex, label, age: "", dead: false, note: "", flags: [], how: "bio", twin: false, dx: 0 }; }
+const nid = (D, k) => k + (++D.seq);
+const unionsOf = (D, id) => Object.values(D.u).filter(u => u.a === id || u.b === id);
+const parentsOf = (D, id) => Object.values(D.u).find(u => u.kids.includes(id)) || null;
+const other = (u, id) => u.a === id ? u.b : u.a;
+const count = D => Object.keys(D.p).length;
+function addPartner(D, id) {
+  const s = { m: "f", f: "m" }[D.p[id].sex] || "d", b = nid(D, "p"), u = nid(D, "u");
+  D.p[b] = person(b, s, ""); D.u[u] = D.p[id].sex === "f" ? { id: u, a: b, b: id, t: "mar", kids: [] } : { id: u, a: id, b, t: "mar", kids: [] };
+  return b;
+}
+function addChild(D, id, uid) {
+  if (!uid) { uid = nid(D, "u"); D.u[uid] = { id: uid, a: id, b: null, t: "single", kids: [] }; }
+  const c = nid(D, "p"); D.p[c] = person(c, "d", ""); D.u[uid].kids.push(c); return c;
+}
+function addParents(D, id) {
+  if (parentsOf(D, id)) return null;
+  const a = nid(D, "p"), b = nid(D, "p"), u = nid(D, "u");
+  D.p[a] = person(a, "m", "父"); D.p[b] = person(b, "f", "母"); D.u[u] = { id: u, a, b, t: "mar", kids: [id] }; return a;
+}
+function addSibling(D, id, older) {
+  if (!parentsOf(D, id)) addParents(D, id);
+  const u = parentsOf(D, id), c = nid(D, "p"); D.p[c] = person(c, "d", ""); u.kids.splice(u.kids.indexOf(id) + (older ? 0 : 1), 0, c); return c;
+}
+function moveBirth(D, id, d) {
+  const u = parentsOf(D, id); if (!u) return; const i = u.kids.indexOf(id), j = i + d;
+  if (j < 0 || j >= u.kids.length) return; [u.kids[i], u.kids[j]] = [u.kids[j], u.kids[i]]; for (const k of u.kids) D.p[k].twin = false;
+}
+function remove(D, id) {
+  if (count(D) < 2) return false;
+  for (const u of Object.values(D.u)) {
+    u.kids = u.kids.filter(k => k !== id);
+    if (u.a === id) { u.a = u.b; u.b = null; } if (u.b === id) u.b = null;
+    if (!u.b) u.t = "single";
+    if (!u.a || (!u.b && !u.kids.length)) delete D.u[u.id];
+  }
+  for (const u of Object.values(D.u)) if (u.kids.length) D.p[u.kids[0]].twin = false;
+  D.r = D.r.filter(r => r.a !== id && r.b !== id); delete D.p[id];
+  if (D.index === id) D.index = null; return true;
+}
+function generations(D) {
+  const g = {}, start = [D.index, ...Object.keys(D.p)].filter(x => D.p[x]);
+  for (const s of start) {
+    if (s in g) continue; g[s] = 0; const q = [s];
+    const put = (x, v) => { if (x && !(x in g)) { g[x] = v; q.push(x); } };
+    while (q.length) { const x = q.shift(), up = parentsOf(D, x);
+      for (const u of unionsOf(D, x)) { put(other(u, x), g[x]); u.kids.forEach(k => put(k, g[x] + 1)); }
+      if (up) { put(up.a, g[x] - 1); put(up.b, g[x] - 1); up.kids.forEach(k => put(k, g[x])); } }
+  }
+  const lo = Math.min(...Object.values(g)); for (const k in g) g[k] -= lo; return g;
+}
+// 各代由左至右的次序：先放上一代，兄弟姊妹按長幼
+function rowsOf(D, g) {
+  const rows = [], seenP = new Set(), seenU = new Set();
+  const push = id => { if (!id || seenP.has(id)) return; seenP.add(id); (rows[g[id]] ||= []).push(id); };
+  function family(u) { // 放好這對父母和所有子女
+    if (seenU.has(u.id)) return; seenU.add(u.id);
+    for (const x of [u.a, u.b]) if (x) { const up = parentsOf(D, x); if (up) family(up); else push(x); }
+    for (const k of u.kids) {
+      const us = unionsOf(D, k), left = us.filter(v => v.b === k), right = us.filter(v => v.a === k);
+      const mate = v => { const m = other(v, k), up = m && parentsOf(D, m); if (m && !up) push(m); };
+      left.forEach(mate); push(k); right.forEach(mate);
+    }
+    for (const k of u.kids) for (const v of unionsOf(D, k)) family(v);
+  }
+  const tops = Object.values(D.u).sort((x, y) => g[x.a] - g[y.a]);
+  const first = D.index && (parentsOf(D, D.index) || unionsOf(D, D.index)[0]); if (first) family(first);
+  tops.forEach(family); Object.keys(D.p).forEach(push);
+  for (let i = 0; i < rows.length; i++) rows[i] ||= [];
+  return rows;
+}
+// 保持次序、保持最小距離，並盡量貼近目標位置
+function spread(want, gap) {
+  const b = []; want.forEach((w, i) => { b.push({ s: w - i * gap, n: 1 }); while (b.length > 1 && b[b.length - 2].s / b[b.length - 2].n >= b[b.length - 1].s / b[b.length - 1].n) { const c = b.pop(); b[b.length - 1].s += c.s; b[b.length - 1].n += c.n; } });
+  const o = []; for (const c of b) for (let k = 0; k < c.n; k++) o.push(c.s / c.n + o.length * gap); return o;
+}
+function layout(D) {
+  const g = generations(D), rows = rowsOf(D, g), x = {}, us = Object.values(D.u), mid = u => u.b ? (x[u.a] + x[u.b]) / 2 : x[u.a];
+  rows.forEach(r => r.forEach((id, i) => { x[id] = i * G.COL; }));
+  for (let t = 0; t < 240; t++) {
+    const w = {}, add = (id, v, k) => { (w[id] ||= [0, 0]); w[id][0] += v * k; w[id][1] += k; };
+    for (const u of us) { if (!u.kids.length) continue;
+      const m = mid(u), c = (Math.min(...u.kids.map(k => x[k])) + Math.max(...u.kids.map(k => x[k]))) / 2, d = m - c;
+      u.kids.forEach(k => add(k, x[k] + d, 1)); add(u.a, x[u.a] - d, .6); if (u.b) add(u.b, x[u.b] - d, .6); }
+    for (const u of us) if (u.b) { const m = mid(u), h = G.COL / 2 * Math.sign(x[u.b] - x[u.a] || 1); add(u.a, m - h, .35); add(u.b, m + h, .35); }
+    for (const r of rows) { const o = spread(r.map(id => w[id] ? w[id][0] / w[id][1] : x[id]), G.COL); r.forEach((id, i) => { x[id] = o[i]; }); }
+  }
+  const lo = Math.min(...Object.values(x)), pos = {};
+  for (const id in x) pos[id] = { x: Math.round(x[id] - lo) + D.p[id].dx * G.SHIFT, y: g[id] * G.ROW, g: g[id] };
+  return { pos, rows };
+}
+// 匯入時只接受認得的欄位
+const SEX = ["m", "f", "d", "preg", "loss"], UT = ["mar", "coh", "sep", "div", "single"], RT = ["close", "fused", "distant", "conflict", "cut", "harm"], FL = ["mind", "sub", "body", "trauma", "help"];
+function clean(j) {
+  const s = (v, n) => String(v ?? "").slice(0, n), D = { p: {}, u: {}, r: [], index: null, seq: 0 }, ok = i => /^p\d{1,5}$/.test(i) && D.p[i];
+  if (!j || typeof j !== "object" || !j.p) throw Error("格式不對");
+  for (const o of Object.values(j.p).slice(0, 80)) { if (!/^p\d{1,5}$/.test(o.id) || !SEX.includes(o.sex)) throw Error("格式不對");
+    D.p[o.id] = { id: o.id, sex: o.sex, label: s(o.label, 6), age: s(o.age, 3), dead: !!o.dead, note: s(o.note, 8), flags: FL.filter(f => (o.flags || []).includes(f)), how: ["bio", "adopt", "foster"].includes(o.how) ? o.how : "bio", twin: !!o.twin, dx: Math.max(-40, Math.min(40, Math.round(+o.dx || 0))) }; }
+  const born = new Set();
+  for (const o of Object.values(j.u || {})) { if (!/^u\d{1,5}$/.test(o.id) || !UT.includes(o.t) || !ok(o.a) || (o.b && !ok(o.b)) || o.a === o.b) throw Error("格式不對");
+    const kids = (o.kids || []).filter(k => ok(k) && !born.has(k) && k !== o.a && k !== o.b); kids.forEach(k => born.add(k)); D.u[o.id] = { id: o.id, a: o.a, b: o.b || null, t: o.b ? (o.t === "single" ? "mar" : o.t) : "single", kids }; }
+  for (const o of j.r || []) if (ok(o.a) && ok(o.b) && o.a !== o.b && RT.includes(o.t)) D.r.push({ a: o.a, b: o.b, t: o.t });
+  if (!Object.keys(D.p).length) throw Error("沒有人物"); D.index = ok(j.index) ? j.index : null;
+  D.seq = Math.max(...[...Object.keys(D.p), ...Object.keys(D.u)].map(k => +k.slice(1))); return D;
+}
+const $ = i => document.getElementById(i), esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const SHAPE = { m: "方形（男性）", f: "圓形（女性）", d: "菱形（其他或未知）", preg: "三角形（懷孕）", loss: "小圓點（流產）" };
+const UNION = { mar: "結婚", coh: "同居", sep: "分居", div: "離婚" };
+const REL = { close: "親近", fused: "非常緊密", distant: "疏離", conflict: "衝突", cut: "斷絕來往", harm: "傷害" };
+const FLAG = { mind: ["心", "心理困擾", "#5B4B8A"], sub: ["物", "物質使用", "#8A5A1F"], body: ["身", "身體疾病", "#2B6A8F"], trauma: ["創", "創傷經歷", "#A33B2E"], help: ["援", "支持來源", "#2F6B4F"] };
+const INK = "#233D37", MUTE = "#536A62", LINE = { close: "#2F6B4F", fused: "#2F6B4F", distant: "#6B7C76", conflict: "#A33B2E", cut: "#6B7C76", harm: "#A33B2E" };
+let D, sel = "p1", past = [], next = [], fit = true;
+function sample() {
+  const d = newDoc(); Object.assign(d.p.p1, { label: "個案", age: "28", flags: ["mind"] });
+  addParents(d, "p1"); const u = parentsOf(d, "p1"); u.t = "div"; Object.assign(d.p[u.a], { age: "60" }); Object.assign(d.p[u.b], { age: "57", flags: ["body"] });
+  const b = addSibling(d, "p1", false); Object.assign(d.p[b], { sex: "m", label: "弟", age: "24" });
+  const h = addPartner(d, "p1"); Object.assign(d.p[h], { label: "伴侶", age: "31" }); const c = addChild(d, "p1", unionsOf(d, "p1")[0].id); Object.assign(d.p[c], { sex: "m", label: "子", age: "3" });
+  addParents(d, u.b); const v = parentsOf(d, u.b); Object.assign(d.p[v.a], { label: "外公", dead: true, age: "71" }); Object.assign(d.p[v.b], { label: "外婆", age: "80", flags: ["help"], note: "同住照顧" });
+  d.r.push({ a: "p1", b: v.b, t: "close" }, { a: "p1", b: u.b, t: "conflict" }, { a: "p1", b: u.a, t: "cut" }); return d;
+}
+const nameOf = id => D.p[id].label || (D.p[id].sex === "preg" ? "懷孕" : D.p[id].sex === "loss" ? "流產" : "未命名");
+/* 圖形 */
+function symbol(o, x, y, idx) {
+  const R = G.R, st = `fill="#FFFFFF" stroke="${INK}" stroke-width="2.4"`, one = (r, s) => ({
+    m: `<rect x="${x - r}" y="${y - r}" width="${2 * r}" height="${2 * r}" ${s}/>`, f: `<circle cx="${x}" cy="${y}" r="${r}" ${s}/>`,
+    d: `<path d="M${x},${y - r * 1.22}L${x + r * 1.22},${y}L${x},${y + r * 1.22}L${x - r * 1.22},${y}Z" ${s}/>`,
+    preg: `<path d="M${x},${y - r}L${x + r},${y + r * .8}L${x - r},${y + r * .8}Z" ${s}/>`, loss: `<circle cx="${x}" cy="${y - R + 7}" r="7" fill="${INK}" stroke="${INK}"/>` })[o.sex];
+  let h = one(R, st); if (idx && o.sex !== "loss") h += one(R - 5, `fill="none" stroke="${INK}" stroke-width="1.6"`);
+  if (o.dead && o.sex !== "loss") h += `<path d="M${x - R},${y - R}L${x + R},${y + R}M${x + R},${y - R}L${x - R},${y + R}" stroke="${INK}" stroke-width="1.8"/>`;
+  if (o.age && o.sex !== "loss") { const t = `<text x="${x}" y="${y + (o.sex === "preg" ? 11 : 5)}" text-anchor="middle" font-size="14" font-weight="700" fill=`; h += (o.dead ? `${t}"#FFFFFF" stroke="#FFFFFF" stroke-width="6" aria-hidden="true">${esc(o.age)}</text>` : "") + `${t}"${INK}">${esc(o.age)}</text>`; }
+  return h;
+}
+const badges = (o, x, y) => o.flags.map((f, i) => { const bx = x + G.R + 7, by = y - G.R + 2 + i * 19; return `<circle cx="${bx}" cy="${by}" r="9" fill="${FLAG[f][2]}"/><text x="${bx}" y="${by + 4}" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">${FLAG[f][0]}</text>`; }).join("");
+/* 關係線：沿一條曲線取點，再畫成平行線、鋸齒或虛線 */
+const curve = (a, b, c) => s => { const q = 1 - s; return [q * q * a.x + 2 * q * s * c.x + s * s * b.x, q * q * a.y + 2 * q * s * c.y + s * s * b.y]; };
+function bend(a, b, all, taken) { // 選一條不穿過其他人、也不和已有關係線重疊的弧線
+  const flat = Math.abs(a.y - b.y) < 1, tries = flat ? [62, 98, 134, 170].map(h => ({ x: (a.x + b.x) / 2, y: a.y - h - Math.abs(a.x - b.x) * .12 })) : [0, 34, -34, 70, -70, 110, -110, 150, -150, 200, -200, 260, -260].map(l => ({ x: (a.x + b.x) / 2 + l, y: (a.y + b.y) / 2 }));
+  const cost = c => { const f = curve(a, b, c); let bad = 0; for (let i = 3; i < 18; i++) { const [x, y] = f(i / 20); for (const q of all) { if (q === a || q === b) continue; const dx = Math.abs(x - q.x), dy = y - q.y; if (dx < 38 && dy > -36 && dy < 84) bad += 3; } for (const [u, v] of taken) if (Math.hypot(x - u, y - v) < 11) bad += 1; if (x < 14) bad += 2; } return bad; };
+  let best = tries[0], low = Infinity; tries.forEach((c, i) => { const v = cost(c) + i * .4; if (v < low) { low = v; best = c; } }); const f = curve(a, b, best); for (let i = 3; i < 18; i++) taken.push(f(i / 20)); return best;
+}
+function bond(t, a, b, c0, cut0) {
+  const L0 = Math.hypot(b.x - a.x, b.y - a.y) || 1, N = Math.max(12, 2 * Math.round(L0 / 11)), same = Math.abs(a.y - b.y) < 1, cut = cut0 ?? Math.min(.42, (G.R + 10) / L0 * (same ? .75 : 1)), pt = curve(a, b, c0), P = [];
+  for (let i = 0; i <= N; i++) P.push(pt(cut + (1 - 2 * cut) * i / N));
+  const nor = i => { const p = P[Math.max(0, i - 1)], q = P[Math.min(N, i + 1)], l = Math.hypot(q[0] - p[0], q[1] - p[1]) || 1; return [-(q[1] - p[1]) / l, (q[0] - p[0]) / l]; };
+  const poly = f => "M" + P.map((p, i) => { const n = nor(i), o = f(i); return (p[0] + n[0] * o).toFixed(1) + "," + (p[1] + n[1] * o).toFixed(1); }).join("L"), c = LINE[t], s = (d, w, x = "") => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" ${x}/>`;
+  const zig = i => i < 2 || i > N - 2 ? 0 : i % 2 ? 5 : -5;
+  if (t === "close") return s(poly(() => -2.5), 2) + s(poly(() => 2.5), 2);
+  if (t === "fused") return s(poly(() => -4.5), 2) + s(poly(() => 0), 2) + s(poly(() => 4.5), 2);
+  if (t === "distant") return s(poly(() => 0), 2.4, 'stroke-dasharray="2 7" stroke-linecap="round"');
+  if (t === "conflict") return s(poly(zig), 2);
+  const m = N / 2;
+  if (t === "cut") { const d = "M" + P.slice(0, m - 1).map(p => p.map(v => v.toFixed(1)).join()).join("L") + "M" + P.slice(m + 2).map(p => p.map(v => v.toFixed(1)).join()).join("L"); return s(d, 2) + [m - 2, m + 2].map(i => { const k = nor(i); return s(`M${P[i][0] - k[0] * 9},${P[i][1] - k[1] * 9}L${P[i][0] + k[0] * 9},${P[i][1] + k[1] * 9}`, 2.4); }).join(""); }
+  const e = P[N], q = nor(N), dx = q[1], dy = -q[0]; // harm：由 a 指向 b
+  return s(poly(zig), 2.6) + `<path d="M${e[0] + dx * 9},${e[1] + dy * 9}L${e[0] - dx * 5 + q[0] * 7},${e[1] - dy * 5 + q[1] * 7}L${e[0] - dx * 5 - q[0] * 7},${e[1] - dy * 5 - q[1] * 7}Z" fill="${c}"/>`;
+}
+function build(live) {
+  const { pos } = layout(D), ids = Object.keys(D.p), R = G.R, xs = ids.map(i => pos[i].x), x0 = Math.min(...xs), px = 66, py = 88;
+  const at = i => ({ x: pos[i].x - x0 + px, y: pos[i].y + py }), st = `fill="none" stroke="${INK}" stroke-width="2"`; let lines = "", kidsLines = "", nth = {};
+  for (const u of Object.values(D.u)) {
+    const a = at(u.a), b = u.b ? at(u.b) : null, k = nth[u.a] = (nth[u.a] || 0) + 1, k2 = u.b ? (nth[u.b] = (nth[u.b] || 0) + 1) : 1, lv = Math.max(k, k2) - 1, yb = i => at(i).y + (D.p[i].sex === "d" ? R * 1.22 : D.p[i].sex === "preg" ? R * .8 : R), uy = a.y + R + 16 + lv * 10;
+    let mx = a.x, my = yb(u.a);
+    if (b) { const ax = a.x + (k - 1) * 9, bx = b.x + (k2 - 1) * 9; mx = (ax + bx) / 2; my = uy; lines += `<path d="M${ax},${yb(u.a)}V${uy}H${bx}V${yb(u.b)}" ${st} ${u.t === "coh" ? 'stroke-dasharray="6 5"' : ""}/>`;
+      const sl = u.t === "sep" ? [0] : u.t === "div" ? [-4, 4] : []; lines += sl.map(o => `<path d="M${mx - 20 + o - 4},${uy + 9}L${mx - 20 + o + 4},${uy - 9}" ${st}/>`).join(""); }
+    if (u.kids.length) {
+      const sy = at(u.kids[0]).y - R - 26 - lv * 9, drop = {}; let grp = [];
+      u.kids.forEach((c, i) => { if (D.p[c].twin && i) grp.push(c); else grp = [c]; grp.forEach(g => { drop[g] = grp.reduce((s, g2) => s + at(g2).x, 0) / grp.length; }); });
+      const all = u.kids.map(c => drop[c]).concat(mx); kidsLines += `<path d="M${mx},${my}V${sy}M${Math.min(...all)},${sy}H${Math.max(...all)}" ${st}/>`;
+      for (const c of u.kids) { const q = at(c), top = q.y - (D.p[c].sex === "d" ? R * 1.22 : R); kidsLines += `<path d="M${drop[c]},${sy}L${q.x},${top}" ${st} ${D.p[c].how !== "bio" ? 'stroke-dasharray="5 4"' : ""}/>`; }
+    }
+  }
+  const spots = Object.fromEntries(ids.map(i => [i, at(i)])), taken = [], bonds = D.r.map(r => { const a = spots[r.a], b = spots[r.b]; return bond(r.t, a, b, bend(a, b, Object.values(spots), taken)); }).join("");
+  const halo = (x, y, s, a) => `<text x="${x}" y="${y}" ${a} fill="#FFFFFF" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" aria-hidden="true">${s}</text>`;
+  const people = ids.map(i => { const q = at(i), o = D.p[i], t = [o.label, o.note, o.how === "adopt" ? "領養" : o.how === "foster" ? "寄養" : ""].filter(Boolean);
+    return `<g ${live ? `data-id="${i}" tabindex="0" role="button" aria-pressed="${i === sel}" aria-label="${esc(nameOf(i) + (o.age ? " " + o.age + " 歲" : ""))}"` : ""}>` + (live ? `<rect class="hit" x="${q.x - 42}" y="${q.y - 36}" width="84" height="116" rx="10" fill="#FFFFFF" fill-opacity="0"/>` : "") + symbol(o, q.x, q.y, D.index === i) + badges(o, q.x, q.y) +
+      t.map((s, k) => { const x = q.x, y = q.y + R + 36 + k * 17, a = `text-anchor="middle" font-size="${k ? 12 : 14}" font-weight="${k || !o.label ? 400 : 700}"`; return (live && i === sel ? "" : halo(x, y, esc(s), a)) + `<text x="${x}" y="${y}" ${a} fill="${k ? MUTE : INK}">${esc(s)}</text>`; }).join("") + "</g>"; });
+  const glow = live && D.p[sel] ? `<rect x="${at(sel).x - 42}" y="${at(sel).y - 36}" width="84" height="116" rx="10" fill="#F1DFCD"/>` : "";
+  const base = Math.max(...ids.map(i => at(i).y)) + 118, W = Math.max(...ids.map(i => at(i).x + 74), ...taken.map(q => q[0] + 18)), width = Math.max(W, 340);
+  // 圖例：只列用到的
+  const V = Object.values(D.p), U = Object.values(D.u), key = [];
+  for (const s of ["m", "f", "d", "preg", "loss"]) if (V.some(o => o.sex === s)) key.push([(x, y) => `<g transform="translate(${x + 14} ${y}) scale(.42) translate(${-x - 14} ${-y})">${symbol({ sex: s, flags: [] }, x + 14, s === "loss" ? y + 16 : y, false)}</g>`, { m: "男性", f: "女性", d: "其他或未知", preg: "懷孕", loss: "流產" }[s]]);
+  if (V.some(o => o.dead)) key.push([(x, y) => `<path d="M${x + 5},${y - 8}L${x + 23},${y + 8}M${x + 23},${y - 8}L${x + 5},${y + 8}" stroke="${INK}" stroke-width="1.8"/>`, "已去世"]);
+  if (D.index) key.push([(x, y) => `<circle cx="${x + 14}" cy="${y}" r="10" ${st}/><circle cx="${x + 14}" cy="${y}" r="6" ${st}/>`, "個案"]);
+  for (const t of ["mar", "coh", "sep", "div"]) if (U.some(u => u.t === t)) key.push([(x, y) => `<path d="M${x},${y}H${x + 30}" ${st} ${t === "coh" ? 'stroke-dasharray="6 5"' : ""}/>` + (t === "sep" ? [15] : t === "div" ? [11, 19] : []).map(o => `<path d="M${x + o - 4},${y + 8}L${x + o + 4},${y - 8}" ${st}/>`).join(""), UNION[t]]);
+  if (V.some(o => o.how !== "bio")) key.push([(x, y) => `<path d="M${x + 14},${y - 10}V${y + 10}" ${st} stroke-dasharray="5 4"/>`, "領養或寄養"]);
+  for (const t in REL) if (D.r.some(r => r.t === t)) key.push([(x, y) => bond(t, { x, y }, { x: x + (t === "harm" ? 24 : 31), y }, { x: x + 15, y }, 0), REL[t] + (t === "harm" ? "（箭嘴指向受傷害的人）" : "")]);
+  for (const f in FLAG) if (V.some(o => o.flags.includes(f))) key.push([(x, y) => `<circle cx="${x + 14}" cy="${y}" r="9" fill="${FLAG[f][2]}"/><text x="${x + 14}" y="${y + 4}" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">${FLAG[f][0]}</text>`, FLAG[f][1]]);
+  let kx = 18, ky = base + 26, leg = ""; for (const [d, t] of key) { const w = 48 + t.length * 13.5; if (kx > 18 && kx + w > width - 8) { kx = 18; ky += 30; } leg += d(kx, ky) + `<text x="${kx + 37}" y="${ky + 5}" font-size="13" fill="${MUTE}">${t}</text>`; kx += w; }
+  const H = ky + 26;
+  return { W: width, H, body: `<rect width="${width}" height="${H}" fill="#FFFFFF"/>${glow}${kidsLines}${lines}${bonds}${people.join("")}<path d="M18,${base}H${width - 18}" stroke="#D9D7D0"/>${leg}` };
+}
+const FONT = 'font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif"';
+function draw() {
+  const b = build(true), s = $("fig"), room = $("paper").clientWidth - 2, k = Math.min(1.25, Math.max(room / b.W, .1)), z = fit ? Math.max(k, .5) : 1;
+  $("paper").classList.toggle("fit", fit); s.setAttribute("viewBox", `0 0 ${b.W} ${b.H}`); s.style.width = Math.round(b.W * z) + "px"; s.style.height = Math.round(b.H * z) + "px"; s.innerHTML = b.body;
+  $("undo").disabled = !past.length; $("redo").disabled = !next.length; $("size").textContent = fit ? "實際大小" : "縮至一頁"; $("words").textContent = words();
+}
+/* 編輯面板 */
+const opt = (o, v) => Object.entries(o).map(([k, t]) => `<option value="${k}" ${k === v ? "selected" : ""}>${t}</option>`).join("");
+function panel() {
+  if (!D.p[sel]) { $("panel").innerHTML = '<p>點圖上的一個人來編輯。</p>'; return; }
+  const o = D.p[sel], up = parentsOf(D, sel), us = unionsOf(D, sel), i = up ? up.kids.indexOf(sel) : -1, rel = D.r.map((r, k) => [r, k]).filter(([r]) => r.a === sel || r.b === sel), rest = Object.keys(D.p).filter(k => k !== sel), adult = o.sex !== "preg" && o.sex !== "loss";
+  $("panel").innerHTML = `<h2>${esc(nameOf(sel))}</h2>
+  <div class="row"><label for="f-label">代號（最多 6 字）<input id="f-label" type="text" maxlength="6" autocomplete="off" value="${esc(o.label)}"></label><label for="f-age">年齡<input id="f-age" class="short" type="text" inputmode="numeric" maxlength="3" autocomplete="off" value="${esc(o.age)}"></label><label for="f-sex">圖形<select id="f-sex">${opt(SHAPE, o.sex)}</select></label><label for="f-note">備註（最多 8 字）<input id="f-note" type="text" maxlength="8" autocomplete="off" value="${esc(o.note)}"></label></div>
+  <div class="flags"><label class="check" for="f-index"><input id="f-index" type="checkbox" ${D.index === sel ? "checked" : ""}>個案本人</label><label class="check" for="f-dead"><input id="f-dead" type="checkbox" ${o.dead ? "checked" : ""}>已去世</label>${Object.entries(FLAG).map(([k, f]) => `<label class="check" for="f-${k}"><input id="f-${k}" data-flag="${k}" type="checkbox" ${o.flags.includes(k) ? "checked" : ""}>${f[1]}</label>`).join("")}</div>
+  <div><h3>加家人</h3><div class="bar">${adult ? `<button data-do="partner">伴侶</button>${us.length ? us.map(u => `<button data-do="child" data-u="${u.id}">子女${us.length > 1 || !u.b ? "（" + (u.b ? "與" + esc(nameOf(other(u, sel))) : "單親") + "）" : ""}</button>`).join("") : '<button data-do="child">子女</button>'}` : ""}${up ? "" : '<button data-do="parents">父母</button>'}<button data-do="older">兄姊</button><button data-do="younger">弟妹</button></div></div>
+  ${us.some(u => u.b) ? `<div><h3>伴侶關係</h3><ul class="rel">${us.filter(u => u.b).map(u => `<li><label for="u-${u.id}">與${esc(nameOf(other(u, sel)))}</label><select id="u-${u.id}" data-un="${u.id}">${opt(UNION, u.t)}</select></li>`).join("")}</ul></div>` : ""}
+  ${up ? `<div><h3>在兄弟姊妹中</h3><div class="row"><button data-do="earlier" ${i < 1 ? "disabled" : ""}>排前一位</button><button data-do="later" ${i >= up.kids.length - 1 ? "disabled" : ""}>排後一位</button><label for="f-how">親子關係<select id="f-how">${opt({ bio: "親生", adopt: "領養", foster: "寄養" }, o.how)}</select></label>${i > 0 ? `<label class="check" for="f-twin"><input id="f-twin" type="checkbox" ${o.twin ? "checked" : ""}>與前一位是雙胞胎</label>` : ""}</div></div>` : ""}
+  ${rest.length ? `<div><h3>情感關係線</h3><ul class="rel">${rel.map(([r, k]) => `<li><span>${esc(nameOf(r.a))} ${r.t === "harm" ? "→" : "與"} ${esc(nameOf(r.b))}：${REL[r.t]}</span><button data-do="unrel" data-k="${k}">移除</button></li>`).join("")}</ul><div class="row" style="margin-top:10px"><label for="r-to">對象<select id="r-to">${rest.map(k => `<option value="${k}">${esc(nameOf(k))}</option>`).join("")}</select></label><label for="r-t">關係<select id="r-t">${opt(REL)}</select></label><button data-do="rel">加關係線</button></div></div>` : ""}
+  <div class="bar"><button data-do="left">向左移少許</button><button data-do="right">向右移少許</button>${o.dx ? '<button data-do="center">放回原位</button>' : ""}<button class="del" data-do="remove" ${rest.length ? "" : "disabled"}>刪除這個人</button></div>`;
+}
+function change(f, keepPanel) { past.push(JSON.stringify(D)); if (past.length > 100) past.shift(); next = []; const r = f(); if (typeof r === "string" && D.p[r]) sel = r; draw(); if (!keepPanel) panel(); $("msg").textContent = ""; }
+function travel(from, to) { if (!from.length) return; to.push(JSON.stringify(D)); D = JSON.parse(from.pop()); if (!D.p[sel]) sel = D.index || Object.keys(D.p)[0]; draw(); panel(); }
+$("undo").onclick = () => travel(past, next); $("redo").onclick = () => travel(next, past);
+$("new").onclick = () => { change(() => { D = newDoc(); return "p1"; }); $("msg").textContent = "已開新圖。按「復原」可以取回剛才的圖。"; };
+$("size").onclick = () => { fit = !fit; draw(); };
+$("fig").addEventListener("click", e => { const g = e.target.closest("[data-id]"); if (!g) return; sel = g.dataset.id; draw(); panel(); });
+$("fig").addEventListener("keydown", e => { const g = e.target.closest("[data-id]"); if (!g || !(e.key === "Enter" || e.key === " ")) return; e.preventDefault(); sel = g.dataset.id; draw(); panel(); $("f-label").focus(); });
+$("panel").addEventListener("click", e => { const b = e.target.closest("[data-do]"); if (!b) return; const k = b.dataset.do;
+  change(() => ({ partner: () => addPartner(D, sel), child: () => addChild(D, sel, b.dataset.u), parents: () => { addParents(D, sel); }, older: () => addSibling(D, sel, true), younger: () => addSibling(D, sel, false),
+    earlier: () => moveBirth(D, sel, -1), later: () => moveBirth(D, sel, 1), left: () => { D.p[sel].dx = Math.max(-40, D.p[sel].dx - 1); }, right: () => { D.p[sel].dx = Math.min(40, D.p[sel].dx + 1); }, center: () => { D.p[sel].dx = 0; },
+    unrel: () => { D.r.splice(+b.dataset.k, 1); }, rel: () => { const t = $("r-to").value; const k = $("r-t").value; D.r = D.r.filter(r => !(r.t === k && ((r.a === sel && r.b === t) || (k !== "harm" && r.a === t && r.b === sel)))); D.r.push({ a: sel, b: t, t: k }); }, remove: () => { const u = parentsOf(D, sel) || unionsOf(D, sel)[0], go = u && (u.a !== sel ? u.a : u.b); remove(D, sel); return go || D.index || Object.keys(D.p)[0]; } })[k]());
+  const again = $("panel").querySelector(`[data-do="${k}"]`); if (["left", "right", "earlier", "later"].includes(k) && again && !again.disabled) again.focus(); else if (["partner", "child", "older", "younger"].includes(k)) $("f-label").focus({ preventScroll: true }); });
+let typing = null;
+$("panel").addEventListener("input", e => { const t = e.target, f = { "f-label": "label", "f-age": "age", "f-note": "note" }[t.id]; if (!f) return; const key = sel + f; if (typing !== key) { past.push(JSON.stringify(D)); next = []; typing = key; } D.p[sel][f] = t.value; draw(); $("panel").querySelector("h2").textContent = nameOf(sel); });
+$("panel").addEventListener("change", e => { const t = e.target; typing = null; if (t.dataset.flag) return change(() => { const a = D.p[sel].flags, i = a.indexOf(t.dataset.flag); if (i < 0) a.push(t.dataset.flag); else a.splice(i, 1); }, true); if (t.dataset.un) return change(() => { D.u[t.dataset.un].t = t.value; }, true);
+  const f = { "f-sex": () => { D.p[sel].sex = t.value; }, "f-dead": () => { D.p[sel].dead = t.checked; }, "f-index": () => { D.index = t.checked ? sel : null; }, "f-how": () => { D.p[sel].how = t.value; }, "f-twin": () => { D.p[sel].twin = t.checked; } }[t.id]; if (f) change(() => { f(); }, t.id !== "f-sex"); });
+/* 帶走 */
+function words() {
+  const g = generations(D), n = Math.max(...Object.values(g)) + 1, L = [`共 ${count(D)} 人，${n} 代。`], who = id => { const o = D.p[id]; return nameOf(id) + "（" + [{ m: "男", f: "女", d: "性別未註明", preg: "懷孕", loss: "流產" }[o.sex], o.age && o.age + " 歲", o.dead && "已去世", { adopt: "領養", foster: "寄養" }[o.how], ...o.flags.map(f => FLAG[f][1]), o.note].filter(Boolean).join("、") + "）"; };
+  for (const u of Object.values(D.u).sort((a, b) => g[a.a] - g[b.a])) L.push((u.b ? `${who(u.a)}與${who(u.b)}：${UNION[u.t]}` : `${who(u.a)}：單親`) + (u.kids.length ? `。子女由長至幼：${u.kids.map(who).join("；")}。` : "。"));
+  if (!Object.keys(D.u).length) L.push(Object.keys(D.p).map(who).join("；") + "。");
+  if (D.r.length) L.push("情感關係：" + D.r.map(r => `${nameOf(r.a)}${r.t === "harm" ? "對" : "與"}${nameOf(r.b)}${REL[r.t]}`).join("；") + "。"); return L.join("\n");
+}
+const say = t => { $("outmsg").textContent = t; };
+async function copy(t, ok) { try { await navigator.clipboard.writeText(t); say(ok); } catch (_) { return false; } return true; }
+$("txt").onclick = async () => { if (!await copy(words(), "已複製文字版。")) say("未能複製，請打開下面的文字版自行選取。"); };
+$("data").onclick = async () => { const c = JSON.stringify(D); if (!await copy(c, "已複製備份碼。它包含圖上所有內容，請存放在安全的地方。")) { $("code").value = c; $("code").closest("details").open = true; $("code").select(); say("未能自動複製，備份碼已放在下面的格內，請自行複製。"); } };
+$("load").onclick = () => { try { const n = clean(JSON.parse($("code").value)); change(() => { D = n; return D.index || Object.keys(D.p)[0]; }); $("code").value = ""; $("e-load").textContent = ""; say("已載入。"); $("paper").scrollIntoView({ block: "start" }); } catch (_) { $("e-load").textContent = "讀不到這段備份碼。請確認整段都有貼上，由 { 開始，到 } 結束。"; } };
+const file = () => { const b = build(false); return { ...b, xml: `<svg xmlns="http://www.w3.org/2000/svg" width="${b.W}" height="${b.H}" viewBox="0 0 ${b.W} ${b.H}" ${FONT}>${b.body}</svg>` }; };
+async function save(name, blob) {
+  try { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); say("已送出下載：" + name); }
+  catch (_) { say("這裡未能下載。你可以截圖，或複製文字版和備份碼。"); }
+}
+$("svg").onclick = () => save("家庭圖.svg", new Blob([file().xml], { type: "image/svg+xml" }));
+$("png").onclick = () => { const f = file(), im = new Image(), k = Math.min(3, 5000 / Math.max(f.W, f.H)); say("正在製作圖片。");
+  im.onload = () => { const c = document.createElement("canvas"); c.width = f.W * k; c.height = f.H * k; const x = c.getContext("2d"); x.scale(k, k); x.drawImage(im, 0, 0, f.W, f.H); c.toBlob(b => b ? save("家庭圖.png", b) : say("未能製作圖片，請改用 SVG。"), "image/png"); };
+  im.onerror = () => say("未能製作圖片，請改用 SVG。"); im.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(f.xml); };
+let lastW = 0; const ro = new ResizeObserver(() => { const w = $("paper").clientWidth; if (D && w !== lastW) { lastW = w; draw(); } }); ro.observe($("paper"));
+D = sample(); draw(); panel(); $("msg").textContent = "這是虛構例子，可以直接改，或按「開新圖」。";
+}
+</script>
+</body>
+</html>

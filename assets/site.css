@@ -246,3 +246,65 @@ main > .inner { padding: 3.5rem 10%; box-sizing: content-box; }
 main > .inner .kicker { color: var(--cm-accent-text); font-weight: 700; font-size: 0.9rem; letter-spacing: 0.04em; }
 main > .inner h1 { margin: 0.3rem 0 0.8rem; }
 main > .inner .lede { color: var(--text-light); margin-bottom: 0.6rem; }
+
+/* ---- 2026-12 安靜動效（claude/quiet-motion）----
+   參考 Animate UI、Motion Primitives 等元件庫的做法，自己用 CSS 寫，沒有複製程式碼，沒有加套件。
+   原則：只回應使用者的動作；240ms 以內；不循環、不自動播放；求助資訊（.crisis-*、#help）和安定練習（.calm）不加。
+   裝置設定「減少動態」時全部不動；舊瀏覽器看到的是原本的靜態樣子。 */
+:root { --cm-dur-move: 240ms; --cm-shadow-lift: 0 1px 2px rgba(35, 61, 55, 0.06), 0 10px 26px rgba(35, 61, 55, 0.10); }
+
+/* 只有可以按的卡片才有回應。原本不能按的服務卡也會升起，而且是一下子跳 5px（transform 沒有過渡） */
+.service-card:hover { transform: none; }
+@media (hover: hover) {
+    :is(a.service-card, .start-card, .pick-card, .q-list a, .related a):hover { box-shadow: var(--cm-shadow-lift); }
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+    /* 卡片：輕輕升起 2px */
+    :is(a.service-card, .start-card, .pick-card, .q-list a, .related a) {
+        transition: color var(--cm-dur-fast) var(--cm-ease), border-color var(--cm-dur-fast) var(--cm-ease), box-shadow var(--cm-dur-move) var(--cm-ease), transform var(--cm-dur-move) var(--cm-ease);
+    }
+    @media (hover: hover) {
+        :is(a.service-card, .start-card, .pick-card, .q-list a, .related a):hover { transform: translateY(-2px); }
+    }
+
+    /* 按鈕：按下去有一點點回應 */
+    :is(.cta-button, .cta-secondary, .btn-reserve, .topic-chips a, .nl-form button, .finder button, .talk-btn) {
+        transition: color var(--cm-dur-fast) var(--cm-ease), background-color var(--cm-dur-fast) var(--cm-ease), border-color var(--cm-dur-fast) var(--cm-ease), transform var(--cm-dur-fast) var(--cm-ease);
+    }
+    :is(.cta-button, .cta-secondary, .btn-reserve, .topic-chips a, .nl-form button, .finder button, .talk-btn):active { transform: scale(0.98); }
+
+    /* 導覽列：底線由左至右劃出 */
+    @media (min-width: 769px) {
+        #site-nav a:not(.btn-reserve):not(.nav-support) {
+            background: linear-gradient(currentColor, currentColor) 0 100% / 0 1.5px no-repeat;
+            padding-bottom: 3px;
+            transition: color var(--cm-dur-fast) var(--cm-ease), background-size var(--cm-dur-move) var(--cm-ease);
+        }
+        #site-nav a:not(.btn-reserve):not(.nav-support):is(:hover, :focus-visible, [aria-current="page"]) { background-size: 100% 1.5px; }
+    }
+    /* 手機選單和首頁「按主題找」的結果：淡入，不是突然出現 */
+    @media (max-width: 768px) { #site-nav.open { animation: cm-fade 160ms var(--cm-ease); } }
+    .topic-list li { animation: cm-fade var(--cm-dur-move) var(--cm-ease); }
+
+    /* 常見問題、私隱說明、過去培訓：順着打開。自我評量、安定練習、自殺數據頁的摺疊不加 */
+    @supports (interpolate-size: allow-keywords) {
+        :is(.faq-item, .privacy, .past-block) { interpolate-size: allow-keywords; }
+        :is(.faq-item, .privacy, .past-block)::details-content {
+            block-size: 0; overflow: clip; overflow-clip-margin: 8px;
+            transition: block-size var(--cm-dur-move) var(--cm-ease), content-visibility var(--cm-dur-move) allow-discrete;
+        }
+        :is(.faq-item, .privacy, .past-block)[open]::details-content { block-size: auto; }
+    }
+
+    /* 首頁中段的卡片：捲到時淡入。字從一開始就看得見，捲入 140px 後完成；最上面的入口和求助連結不加 */
+    @supports (animation-timeline: view()) {
+        :is(.concern-list > li, .service-grid > *, .approach-list > div, .process .steps > li) {
+            animation: cm-rise linear both;
+            animation-timeline: view();
+            animation-range: entry 0 entry 140px;
+        }
+    }
+}
+@keyframes cm-fade { from { opacity: 0; } }
+@keyframes cm-rise { from { opacity: 0.35; transform: translateY(10px); } }

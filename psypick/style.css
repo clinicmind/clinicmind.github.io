@@ -305,3 +305,33 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 /* 下拉選單也要 44px */
 .frow2 select, select.sel { min-height: var(--cm-tap, 44px); }
 .viewtoggle button.on { color: var(--bg); } /* 深色時主色變淺，白字只有 2.7:1；用底色字，淺深兩色都達 AA */
+
+/* ---- 2026-12 安靜動效（claude/quiet-motion）----
+   自己用 CSS 寫，沒有加套件。只回應使用者的動作，240ms 以內，不循環；親子版的求助資訊（.fam-help*）不加。
+   裝置設定「減少動態」時全部不動。 */
+@media (hover: hover) {
+  .card.sig:hover { border-color: var(--sage); box-shadow: 0 1px 2px rgba(15, 31, 28, .06), 0 10px 26px rgba(15, 31, 28, .10); }
+  .lrow:hover { background: var(--surface-2); }
+}
+@media screen and (prefers-reduced-motion: no-preference) {
+  .card.sig { transition: border-color 150ms var(--cm-ease), box-shadow 240ms var(--cm-ease); }
+  .lrow { transition: background-color 150ms var(--cm-ease); }
+  /* 按下去有一點點回應；收藏星按下縮小，放手彈回 */
+  .chip, .more-btn, .viewtoggle button, .fav-star, .lang-toggle, .help-btn, .ics-btn { transition: color 150ms var(--cm-ease), background-color 150ms var(--cm-ease), border-color 150ms var(--cm-ease), transform 150ms var(--cm-ease); }
+  .chip:active, .more-btn:active, .ics-btn:active { transform: scale(.98); }
+  .fav-star { transition-timing-function: cubic-bezier(.3, 1.6, .6, 1); }
+  .fav-star:active { transform: scale(.82); }
+  /* 親子版分頁：底線由左至右劃出 */
+  .fam-tabs a:not(.on) { background: linear-gradient(var(--sage), var(--sage)) 0 100% / 0 2px no-repeat; transition: color 150ms var(--cm-ease), background-size 240ms var(--cm-ease); }
+  .fam-tabs a:not(.on):is(:hover, :focus-visible) { background-size: 100% 2px; }
+  /* 說明、手機選單、條目內頁：淡入 */
+  .help-pop:not([hidden]), .detail-page { animation: pp-fade 200ms var(--cm-ease); }
+  @media (max-width: 720px) { .header-nav.open { animation: pp-fade 160ms var(--cm-ease); } }
+  /* 歸檔和年齡階段的摺疊：順着打開 */
+  @supports (interpolate-size: allow-keywords) {
+    :is(.archive-fold, .fam-stage) { interpolate-size: allow-keywords; }
+    :is(.archive-fold, .fam-stage)::details-content { block-size: 0; overflow: clip; overflow-clip-margin: 8px; transition: block-size 240ms var(--cm-ease), content-visibility 240ms allow-discrete; }
+    :is(.archive-fold, .fam-stage)[open]::details-content { block-size: auto; }
+  }
+}
+@keyframes pp-fade { from { opacity: 0; } }

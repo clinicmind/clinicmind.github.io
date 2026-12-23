@@ -7,6 +7,7 @@
   "kind": "research",
   "evidence_level": 4,
   "evidence_note": "系統性回顧與統合分析（納入 RCT）；效果量來自作者報告的主要分析",
+  "evidence_quote": "favored conversational interventions",
   "ethics_flags": [],
   "psych_concepts": [],
   "caution": "效果多來自非主動對照，對主動對照無額外效果；證據小且異質。AI 對話工具不能取代危機處理與正式臨床服務。",
