@@ -73,6 +73,8 @@
 - [臨床工具箱](https://clinicmind.github.io/toolbox/)：給臨床心理工作者和實習生的免費網頁工具，內容只留在使用者的裝置上，不作診斷
 - [分數尺](https://clinicmind.github.io/toolbox/score-ruler.html)：標準分、T 分數和百分等級換算，信賴區間，可靠改變，實足年齡
 - [家庭圖](https://clinicmind.github.io/toolbox/genogram.html)：點選人物和關係，自動排好家庭圖，可下載圖片或文字版
+- [暴露練習卡](https://clinicmind.github.io/toolbox/exposure-card.html)：治療師和當事人一起寫預測、做練習、對照結果，須由受過訓練的人員使用
+- [督導提問卡](https://clinicmind.github.io/toolbox/supervision-cards.html)：實習生和治療師準備督導，或在小組抽卡
 
 ## 自助資源
 

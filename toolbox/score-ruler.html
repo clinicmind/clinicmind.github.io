@@ -22,7 +22,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet">
 <style>
 /* 顏色和字體沿用主站 assets/brand/tokens.css */
-:root{color-scheme:light dark;--bg:light-dark(#F7F5F0,#0F1F1C);--card:light-dark(#FFFFFF,#162B27);--soft:light-dark(#EDF0EB,#1D3833);--ink:light-dark(#233D37,#E6ECE8);--ink2:light-dark(#536A62,#A9BDB6);--line:light-dark(#D9D7D0,#2A4A44);--edge:light-dark(#6F8A82,#89A49C);--act:light-dark(#2F5D56,#A9CFC3);--on:light-dark(#FFFFFF,#0F1F1C);--clay:light-dark(#875E3F,#D9B596);--clayfill:#C19875;--top:light-dark(#244A42,#0B1816)}
+:root{color-scheme:light dark;--bg:light-dark(#F7F5F0,#0F1F1C);--card:light-dark(#FFFFFF,#162B27);--soft:light-dark(#EDF0EB,#1D3833);--ink:light-dark(#233D37,#E6ECE8);--ink2:light-dark(#536A62,#A9BDB6);--line:light-dark(#D9D7D0,#2A4A44);--edge:light-dark(#6F8A82,#89A49C);--act:light-dark(#2F5D56,#A9CFC3);--on:light-dark(#FFFFFF,#0F1F1C);--clay:light-dark(#875E3F,#D9B596);--clayfill:#C19875;--focus:light-dark(#875E3F,#D9B596);--top:light-dark(#244A42,#0B1816)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
@@ -54,7 +54,8 @@ input[type=checkbox]{width:22px;min-height:22px;height:22px;accent-color:var(--a
 button{font:inherit;font-weight:500;min-height:46px;padding:8px 18px;border-radius:999px;border:1.5px solid var(--act);background:transparent;color:var(--act);cursor:pointer}
 button.main{background:var(--act);color:var(--on)}
 .seg{display:flex;flex-wrap:wrap;gap:8px}.seg button[aria-pressed=true]{background:var(--act);color:var(--on)}
-:is(a,button,input,select,summary,.drag):focus-visible{outline:3px solid var(--clayfill);outline-offset:2px}
+header{--focus:#D9B596}
+:is(a,button,input,select,summary,.drag):focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .err{color:var(--clay);font-weight:700;min-height:0}.err:empty{display:none}
 svg{display:block;width:100%;overflow:visible}svg text{font-family:inherit;font-size:14px;fill:var(--ink)}
 .drag{touch-action:pan-y;cursor:ew-resize}

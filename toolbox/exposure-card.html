@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>暴露練習卡｜臨床工具箱｜臨床心語 ClinicMind</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="description" content="給治療師和實習生的免費工具：和當事人一起把最怕發生的事寫成預測，做一次練習，再看有沒有發生，可下載練習卡。須由受過訓練的人員使用，內容只留在您的裝置上。">
+<meta property="og:title" content="暴露練習卡｜臨床工具箱｜臨床心語 ClinicMind">
+<meta property="og:description" content="給治療師和實習生的免費工具：和當事人一起把最怕發生的事寫成預測，做一次練習，再看有沒有發生，可下載練習卡。須由受過訓練的人員使用，內容只留在您的裝置上。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://clinicmind.github.io/toolbox/exposure-card.html">
+<meta property="og:site_name" content="臨床心語 ClinicMind">
+<meta property="og:image" content="https://clinicmind.github.io/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#244A42">
+<link rel="canonical" href="https://clinicmind.github.io/toolbox/exposure-card.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/brand/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet">
+<style>
+/* 顏色和字體沿用主站 assets/brand/tokens.css */
+:root{color-scheme:light dark;--bg:light-dark(#F7F5F0,#0F1F1C);--card:light-dark(#FFFFFF,#162B27);--soft:light-dark(#EDF0EB,#1D3833);--ink:light-dark(#233D37,#E6ECE8);--ink2:light-dark(#536A62,#A9BDB6);--line:light-dark(#D9D7D0,#2A4A44);--edge:light-dark(#6F8A82,#89A49C);--act:light-dark(#2F5D56,#A9CFC3);--on:light-dark(#FFFFFF,#0F1F1C);--clay:light-dark(#875E3F,#D9B596);--clayfill:#C19875;--focus:light-dark(#875E3F,#D9B596);--top:light-dark(#244A42,#0B1816)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif;font-weight:600;line-height:1.2;margin:0}
+h1{font-size:clamp(34px,6vw,50px)}h2{font-size:26px}h3{font-size:17px;margin:0 0 4px}
+p{margin:0;max-width:42rem}a{color:var(--act);text-underline-offset:3px}
+.band{padding-inline:max(5vw,16px)}.in{max-width:1080px;margin:auto}
+header{background:var(--top);color:#F7F5F0;padding-block:clamp(24px,4vw,44px) 0}
+header{--focus:#D9B596}
+header p{margin-top:10px;color:#D5E0DA}
+nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:26px}
+nav a{display:grid;place-items:center;min-height:52px;padding:6px 4px;border-radius:10px 10px 0 0;color:#F7F5F0;text-decoration:none;font-weight:500;text-align:center;background:rgba(255,255,255,.09)}
+nav a:hover{background:rgba(255,255,255,.18)}
+nav a[aria-current]{background:var(--bg);color:var(--ink);font-weight:700}
+main{padding-block:26px 48px}
+section>p{color:var(--ink2);margin-top:8px}
+.tool,.say,.verdict,details>div{grid-template-columns:minmax(0,1fr)}h1,h2{text-wrap:balance}
+.halo{paint-order:stroke;stroke:var(--bg);stroke-width:6px;stroke-linejoin:round}
+.tool{display:grid;gap:22px;margin-top:20px}
+.row{display:flex;flex-wrap:wrap;gap:14px;align-items:end}
+label,fieldset{display:grid;gap:5px;font-size:15px;font-weight:500;color:var(--ink2);border:0;margin:0;padding:0}
+legend{padding:0;margin-bottom:5px}
+input,select{font:inherit;font-size:17px;color:var(--ink);background:var(--card);border:1.5px solid var(--edge);border-radius:6px;min-height:46px;padding:6px 10px;width:100%}
+input[type=number]{width:7.2rem}.big input{width:9rem;font-size:26px;font-weight:700;min-height:58px}
+input[type=date]{width:11.5rem}select{width:auto;max-width:100%}
+input[type=checkbox]{width:22px;min-height:22px;height:22px;accent-color:var(--act);flex:none}
+.check{display:flex;align-items:center;gap:10px;min-height:44px}
+button{font:inherit;font-weight:500;min-height:46px;padding:8px 18px;border-radius:999px;border:1.5px solid var(--act);background:transparent;color:var(--act);cursor:pointer}
+button.main{background:var(--act);color:var(--on)}
+.seg{display:flex;flex-wrap:wrap;gap:8px}.seg button[aria-pressed=true]{background:var(--act);color:var(--on)}
+:is(a,button,input,select,summary,.drag):focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.err{color:var(--clay);font-weight:700;min-height:0}.err:empty{display:none}
+svg{display:block;width:100%;overflow:visible}svg:not(#fig) text{font-family:inherit;font-size:14px;fill:var(--ink)}
+.drag{touch-action:pan-y;cursor:ew-resize}
+.reads{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0}
+.reads div{background:var(--card);padding:12px 14px}.reads dt{font-size:14px;color:var(--ink2)}.reads dd{margin:0;font-size:24px;font-weight:700;line-height:1.3}
+.verdict{background:var(--soft);border-radius:10px;padding:18px 20px;display:grid;gap:6px}
+.verdict strong{font-size:22px;line-height:1.35}
+.say{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:grid;gap:12px}
+.say output{font-size:17px;max-width:44rem}.say .row{justify-content:space-between;align-items:center}
+.note{font-size:15px;color:var(--ink2)}.warn{border:1.5px solid var(--clayfill);border-radius:10px;padding:14px 18px}
+.warn b{color:var(--clay)}
+.scores{display:flex;flex-wrap:wrap;gap:10px}.scores input{width:5.4rem}
+details{border-top:1px solid var(--line)}summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:500;color:var(--act)}summary::after{content:"＋";margin-left:auto}details[open]>summary::after{content:"－"}
+details>div{display:grid;gap:14px;padding-bottom:18px}
+.low{background:var(--soft);padding-block:36px 48px}.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px 28px;margin:20px 0 30px;padding:0;list-style:none}
+.links p{font-size:15px;color:var(--ink2)}ul{margin:0;padding-left:1.2em}li+li{margin-top:6px}.links li+li{margin-top:0}
+.proof{display:grid;gap:10px;margin:0;padding:0;list-style:none}.proof li{display:grid;grid-template-columns:1.6em 1fr;margin:0}.proof b{color:var(--act)}
+@media(max-width:560px){nav a{font-size:15px}.big input{width:7.6rem}h2{font-size:23px}.reads dd{font-size:21px}}
+textarea{font:inherit;font-size:17px;color:var(--ink);background:var(--card);border:1.5px solid var(--edge);border-radius:6px;padding:9px 11px;width:100%;resize:vertical;field-sizing:content;min-height:72px}
+textarea:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;align-items:start}
+.side{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}.side h2{font-size:24px}
+label span{font-weight:400;color:var(--ink2)}
+.range{display:grid;gap:4px}.range div{display:flex;align-items:baseline;gap:10px}.range output{font-size:30px;font-weight:700;color:var(--ink);min-width:4.2rem}
+input[type=range]{accent-color:var(--act);padding:0;border:0;background:transparent;min-height:44px}
+.hint{color:var(--clay);font-size:15px;margin:0;padding:0;list-style:none}.hint li+li{margin-top:4px}
+.gate label{align-items:flex-start;padding:7px 0;min-height:44px;color:var(--ink);font-weight:400;font-size:16px}
+.sheet{background:#FFFFFF;border:1px solid var(--line);border-radius:10px;overflow:hidden;max-width:560px}
+.trials{margin:0;padding:0;list-style:none;display:grid;gap:8px}.trials li{margin:0;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;border-top:1px solid var(--line);padding-top:8px}
+.trials p{flex-basis:100%;margin:0;overflow-wrap:anywhere}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px;color:var(--ink2);max-width:none}.key span{display:inline-flex;align-items:center;gap:7px}.key svg{width:18px;height:18px;flex:none}
+.demo{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}.demo b{font-weight:700}
+.next{display:flex;flex-wrap:wrap;gap:8px}
+button:disabled{opacity:.4;cursor:default}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.home{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 20px;margin-bottom:14px;font-size:15px}.home a{color:#F7F5F0;min-height:44px;display:inline-flex;align-items:center;text-decoration:none}.home a:hover{text-decoration:underline}
+.foot{margin-top:24px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:var(--ink2);display:flex;flex-wrap:wrap;gap:0 20px}.foot a,.foot span{min-height:44px;display:inline-flex;align-items:center}
+</style>
+</head>
+<body>
+<header class="band"><div class="in" style="padding-bottom:26px">
+  <div class="home"><a href="./">← 臨床工具箱</a><a href="../">臨床心語 ClinicMind</a></div>
+  <h1>暴露練習卡</h1>
+  <p>給治療師和實習生，在會談中和當事人一起填：把最怕發生的事寫成一個預測，做一次，看看有沒有發生。內容只留在這一頁，不上傳、不儲存，下載的圖片除外。</p>
+</div></header>
+<main class="band"><div class="in"><div class="tool" style="margin-top:0">
+  <div class="demo" id="demo" hidden><b>以下是虛構例子，可以直接改，或開一張新卡。</b><button id="fresh">開一張新卡</button></div>
+  <div class="verdict gate"><h2 id="h-safe" tabindex="-1" style="font-size:22px">開始前，逐項看過</h2><div id="safe"></div><p class="note">未滿 18 歲：先取得監護人同意，按年齡調整做法。容易嚴重解離的人：先和督導商量。</p><p id="safemsg" role="status" style="font-weight:700"></p></div>
+  <div class="two">
+    <div class="side"><h2>出發前</h2>
+      <fieldset><legend>形式</legend><div class="seg" id="kind"><button data-v="real">真實情境</button><button data-v="image">想像</button><button data-v="body">身體感覺</button></div></fieldset>
+      <label for="what">做甚麼<textarea id="what" maxlength="120"></textarea></label>
+      <label for="fear">最擔心會發生甚麼<textarea id="fear" maxlength="120"></textarea></label>
+      <label for="sign">怎樣才算發生 <span>旁人也看得出的</span><textarea id="sign" maxlength="120"></textarea></label>
+      <ul class="hint" id="hints" aria-live="polite"></ul>
+      <div class="range"><label for="before">估計會發生的機會</label><div><output id="o-before" for="before" aria-live="off"></output></div><input id="before" type="range" min="0" max="100" step="5"></div>
+      <label for="until">做到甚麼為止 <span>由看清結果決定，不由焦慮高低決定</span><textarea id="until" maxlength="120"></textarea></label>
+      <label for="drop">今次放低哪一樣安全行為 <span>例如低頭看手機、帶水樽、找人陪</span><textarea id="drop" maxlength="80"></textarea></label>
+    </div>
+    <div class="side"><h2>做完後</h2>
+      <fieldset><legend>有沒有發生</legend><div class="seg" id="happen"><button data-v="no">沒有</button><button data-v="part">部分</button><button data-v="yes">有</button></div></fieldset>
+      <label for="saw">看到、聽到甚麼<textarea id="saw" maxlength="160"></textarea></label>
+      <label for="learnt">學到甚麼 <span>用當事人自己的話</span><textarea id="learnt" maxlength="160"></textarea></label>
+      <div class="range"><label for="next">再做一次，會發生的機會</label><div><output id="o-next" for="next" aria-live="off"></output></div><input id="next" type="range" min="0" max="100" step="5"></div>
+      <div class="verdict" id="read" aria-live="polite"></div>
+      <div><h3>下一次，換一樣</h3><div class="next" id="vary"></div><p class="note" id="varymsg" role="status" style="margin-top:8px">按一項，會把今次記入紀錄，再開一張新卡。</p></div>
+    </div>
+  </div>
+  <section id="log" aria-labelledby="h-log" hidden><h2 id="h-log">做過的練習</h2><svg id="track" role="img" aria-label="每次練習前後的估計，數字列在下面" style="margin-top:14px"></svg><p class="key"><span><svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="7" style="fill:none;stroke:var(--clay);stroke-width:2.5"/></svg>空心圓：出發前的估計</span><span><svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="5" style="fill:var(--act)"/></svg>實心圓：再做一次的估計</span><span>橫向是第幾次，直向是百分比</span></p><p class="note" id="older" hidden>只留最近 20 次，較早的已經移走。次數按原本的編號。</p><ul class="trials" id="trials" style="margin-top:12px"></ul></section>
+  <section aria-labelledby="h-card"><h2 id="h-card">帶走的卡</h2>
+    <div class="seg" id="mode" style="margin-top:14px"><button data-v="blank">帶回家填的卡</button><button data-v="done">完成的紀錄</button></div>
+    <div class="sheet" style="margin-top:14px"><svg id="fig" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="練習卡預覽"></svg></div>
+    <p class="note" style="margin-top:14px">下載前刪去姓名、地點、學校和公司。圖片會留在這部手機，也可能備份到雲端。</p><p id="left" style="font-weight:700;margin-top:4px"></p>
+    <div class="row" style="margin-top:14px"><button class="main" id="png">下載圖片</button><button id="copy">複製文字</button><button id="clear">清空，開新卡</button></div>
+    <p class="note" id="msg" role="status" style="min-height:1.6em;margin-top:8px"></p>
+  </section>
+</div></div></main>
+<div class="band low"><div class="in">
+  <h2>用卡時留意</h2>
+  <ul style="margin-top:14px">
+    <li>不要寫姓名、地址或其他可認出人的資料。卡交給當事人後，會留在他的手機或家裡。</li>
+    <li>不要安排真正危險的事，也不要叫人回到仍有暴力的環境。</li>
+    <li>創傷記憶的想像暴露要按完整的治療方案做，不能單靠這張卡。</li>
+    <li>有自殺念頭或自傷時，先做安全評估，按所屬機構的程序處理。這張卡不評估風險。</li>
+    <li>去到現場做練習，先談好同行方式、遇到熟人怎樣介紹、費用和回程。</li>
+  </ul>
+  <h2 style="margin-top:34px">接下去可以用</h2>
+  <ul class="links">
+    <li><h3><a href="../toolbox/score-ruler.html#change">分數尺：前後改變</a></h3><p>看問卷分數的改變有沒有超出誤差。</p></li>
+    <li><h3><a href="../trauma.html#evidence">有研究支持的創傷治療</a></h3><p>主站上給一般人看的說明。</p></li>
+    <li><h3><a href="../resources.html#help">求助專線</a></h3><p>澳門、香港和台灣的求助電話。</p></li>
+  </ul>
+  <details><summary>依據和限制</summary><div><ul>
+    <li>先寫預測、做到看清結果為止、事後問學到甚麼、放低安全行為、變換情境：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/">Craske 等人（2014）</a>。欄位參考該文的練習表，字句自行撰寫。該文也指出，練習中焦慮下降多少，不能預測日後的害怕程度。</li>
+    <li>這些做法比一般暴露治療好多少，仍未確定。<a href="https://doi.org/10.1037/bul0000539">2026 年一項統合分析</a>（40 項研究，約 2,200 人）主要看恐懼有沒有回返。合計所有指標時未見顯著差別；只在主觀害怕和接近行為上有很小的優勢（g 約 0.14 和 0.15）。研究多為小型、非臨床樣本，追蹤期短。</li>
+    <li>「開始前」的自殺、傷人、嚴重自傷和精神病一項，取自創傷後壓力症延長暴露治療的禁忌症：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3406222/">van Minnen 等人（2012）</a>。三個月這條界線，是該文引述治療手冊的準則。該文認為憂鬱、物質使用、解離和較輕的邊緣型人格障礙，本身不是禁忌。該文也指出，嚴重的邊緣型人格障礙、急性自殺風險或精神病的人，在有監察並同時處理這些問題的方案裡也可以做；這張卡不提供這種監察，所以列為先不要開始。把這些條件用於其他焦慮問題，以及嚴重解離先問督導，是本站較保守的做法。</li>
+    <li>有身體疾病先問醫生，也是較保守的做法。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12238293">2025 年一項研究</a>未見慢性病患者的即時反應較差，但作者說明不能由此確定安全。</li>
+    <li>提示由本站自行撰寫，沒有轉載現成工作紙的字句。例子是虛構的。</li>
+  </ul></div></details>
+  <p class="note" style="margin-top:20px">供受過訓練的人員輔助使用，不作診斷，不取代臨床判斷和督導。當事人不宜單獨用它替自己安排練習。</p>
+  <div class="foot"><span>&copy; 2026 臨床心語 ClinicMind</span><a href="../copyright.html">版權與使用</a><a href="../faq.html#privacy">私隱說明</a><a href="mailto:clinicmind.inquire@gmail.com">回報錯誤</a></div>
+</div></div>
+<script>
+{
+const KIND = { real: "真實情境", image: "想像", body: "身體感覺" };
+const HAPPEN = { no: "沒有發生", part: "部分發生", yes: "發生了" };
+/* 出發前要成立的條件；最後一項只在做想像練習時出現 */
+const SAFE = [
+  ["ok", "這次要做的事，大多數人也可以安全地做，沒有真正的危險"],
+  ["agree", "當事人明白目的，自己願意做，也知道隨時可以停"],
+  ["risk", "三個月內沒有嚴重自傷。現在沒有迫切的自殺或傷人危險，也不在精神病發作期"],
+  ["home", "現在的生活環境安全，沒有持續的暴力或威脅"],
+  ["skill", "帶練習的人受過訓練；實習生這一步已和督導談過"],
+  ["body", "有心臟、呼吸、腦癇等身體疾病，曾經暈倒，或懷孕的人，已先問過醫生。沒有以上情況也剔選"],
+  ["image", "內容不是創傷記憶。若是，按完整的創傷治療方案做，不單靠這張卡"]];
+const needSafe = k => SAFE.filter(([id]) => id !== "image" || k === "image");
+const pct = v => { if (v === null || v === undefined || String(v).trim() === "") return null; const n = Number(v); return Number.isFinite(n) && n >= 0 && n <= 100 ? Math.round(n) : null; };
+/* 預測寫得好不好：只提醒，不攔住。
+   做法：句中有感覺詞或籠統詞時，除去這些詞和虛詞，看看還剩下多少具體內容。 */
+const FEEL = /焦慮|緊張|害怕|恐懼|恐慌|驚慌|不安|不舒服|唔舒服|難受|辛苦|尷尬|心跳|手震|冒汗|難過|驚(?![訝動喜])|怕/g;
+const VAGUE = /崩潰|失控|失去控制|大鑊|大件事|丟臉|丟架|出醜|難堪|出事|糟糕|很糟|好糟|很差|好差|很慘|好慘|唔好|不好的事|壞事|可怕的事|搞砸|頂唔順|受不了|撐不住|發瘋|瘋掉|沒面子|冇面子|(?:控制|忍)不住自己/g;
+const IDIOM = /到(?:死|爆|癲|瘋|傻|不行|不得了|極|受不了|頂唔順)(?:了|咗|啦)?(?=$|[，。、！])/g;
+const FILL = /停不下來|越來越|愈來愈|不會停|不停|不會|整個人|一直|情緒|心情|感覺|感到|覺得|可能|也許|或者|總之|一定|非常|十分|極度|真的|到時|當場|突然|變得|開始|有點|有些|而且|然後|發作|下降|加劇|加快|加速|強烈|嚴重|厲害|發生|事情|甚麼|什麼|擔心|(?:快|強|高|大)(?=$|[，。、])|[我會很好太最更有得的地了啦就都也些\s，。、！？!?「」…]/g;
+const CRUX = /[哭吐嘔暈死叫罵笑跑逃打停]/;
+function vague(p) { // 回傳 "" 即已夠具體
+  const s = p.replace(IDIOM, ""), v = s.search(VAGUE) >= 0, f = s.search(FEEL) >= 0;
+  if (!v && !f) return ""; const rest = s.replace(VAGUE, "").replace(FEEL, "").replace(FILL, "");
+  return [...rest].length >= 2 || CRUX.test(rest) ? "" : v ? "vague" : "feel";
+}
+/* 「做到甚麼為止」有沒有寫成等焦慮下降；逐個分句看，先排除「無論、不用等」 */
+const ANYWAY = /無論|不管|不論|不理|唔理|不用|不必|不需|無需|毋須|唔使|即使|就算|有沒有|有冇|仍然/;
+const FW = "(?:焦慮|緊張|害怕|恐懼|恐慌|不安|不舒服|難受|驚(?![訝動喜])|怕|心跳)", END = "(?=為止|了|下來|落嚟|些|一點|一些|再|才|就|時|之後|$)";
+const WAIT = [new RegExp("(?:到|等|覺得|感覺|感到|變得)(?:.{0,5}[^不唔])?(?:舒服|定下來?|好(?=一點|一些|些))" + END), new RegExp("(?:到|等|至|覺得|感到|變得|回復|恢復).{0,6}(?:平靜|放鬆|習慣|冷靜|安心|平復|鎮定|自在)" + END), new RegExp("(?:不|沒|冇|無|唔|零).{0,3}" + FW),
+  new RegExp(FW + ".{0,8}(?:跌|降|減|回落|落到|消退|退去|退了|消失|平復|慢下|變低|低於|低過|少於|少了|以下|只剩)"), new RegExp(FW + ".{0,4}過去" + END), new RegExp(FW + "[^升]{0,4}到.{0,2}[0-9一二兩三四五六七八九十]+ ?(?:分|%|成)")];
+const waits = u => String(u || "").split(/[，。；！,;\n]/).some(s => !ANYWAY.test(s) && WAIT.some(r => r.test(s.trim())));
+function hints(c) {
+  const h = [], p = (c.fear || "").trim(), v = vague(p);
+  if (!p) h.push("最擔心會發生的一件事是甚麼？");
+  else {
+    if (v === "feel") h.push("這句寫的是感覺。感覺來了之後，最怕會發生甚麼具體的事？");
+    if (v === "vague") h.push("可以寫得具體一點嗎？例如會做出甚麼，別人會有甚麼反應？");
+    if (p.length > 60) h.push("這裡是不是有兩個預測？一次只測試一個，結果會較清楚。");
+  }
+  if (p && !(c.sign || "").trim()) h.push("怎樣才算發生？先寫下來，事後就不用靠感覺判斷。");
+  if (waits(c.until)) h.push("是不是在等焦慮下降？不用等。做到看得出預測有沒有發生，就可以停。");
+  return h;
+}
+/* 做完後的讀法 */
+function read(c) {
+  const a = pct(c.before), b = pct(c.next);
+  if (!c.happen) return null;
+  const move = a === null || b === null ? null : b - a;
+  if (c.happen === "no") return { head: "預測沒有發生", move, text: move === null ? "補上前後兩個估計，就看得到差別。"
+    : move >= 10 ? `事情沒有發生，估計反而升了，由 ${a}% 到 ${b}%。可以問：當中看到甚麼，令你覺得更可能發生？`
+    : a < 15 ? `一開始已覺得機會很低（${a}%），所以看不出多大差別。下次可以選一件較擔心的事。`
+    : move <= -10 ? `估計由 ${a}% 變為 ${b}%。把差別說出來，再換一樣東西做。`
+    : "事情沒有發生，估計卻差不多。可以問：是甚麼令你仍然覺得會發生？有沒有靠安全行為？" };
+  if (c.happen === "part") return { head: "預測只發生了一部分", move, text: "分開看：哪一部分發生了，哪一部分沒有？實際的代價和原先想的一樣大嗎？" };
+  return { head: "預測真的發生了", move, safe: "如有人受傷或有真正危險，先停下，處理安全，再和督導談。", text: "這不是失敗。看兩件事：代價有多大，自己怎樣應付過去。然後和治療師決定，下次照做、改小一步，還是改情境。" };
+}
+/* 代號、按鈕、紀錄裡的說法 */
+const NEXT = [["地點", "換一個地方做", "換了一個地方"], ["時間", "換一個時段或日子", "換了時段或日子"], ["人", "換一些在場的人", "換了在場的人"], ["安全行為", "再放低一樣安全行為", "再放低了一樣安全行為"], ["合在一起", "把兩樣已經分開練過的情境一起做", "把兩樣分開練過的情境合起來做"], ["長短", "做長一點或短一點", "改了練習的長短"]];
+const changed = v => (NEXT.find(n => n[0] === v) || [])[2] || "";
+/* 一次紀錄的估計，未填的照寫未填 */
+const guess = c => { const a = pct(c.before), b = pct(c.next), f = v => v === null ? "未填" : v + "%"; return a === null && b === null ? "估計未填" : `估計：出發前 ${f(a)}，再做 ${f(b)}`; };
+function lines(c, blank) { // 卡上的文字，也用於複製
+  const z = (v, u = "") => (v === null || v === undefined || String(v).trim() === "" ? "＿＿＿＿" : String(v).trim() + u);
+  const L = [["做甚麼", z(c.what)], ["形式", KIND[c.kind]], ["我最擔心會發生", z(c.fear)], ["怎樣才算發生", z(c.sign)], ["我估計會發生的機會", z(pct(c.before), "%")], ["做到甚麼為止", z(c.until)], ["今次放低", z(c.drop)]];
+  const R = blank ? [["有沒有發生", "沒有／部分／有"], ["我看到、聽到甚麼", "＿＿＿＿"], ["我學到甚麼", "＿＿＿＿"], ["再做一次，會發生的機會", "＿＿＿＿"]]
+    : [["有沒有發生", c.happen ? HAPPEN[c.happen] : "＿＿＿＿"], ["我看到、聽到甚麼", z(c.saw)], ["我學到甚麼", z(c.learnt)], ["再做一次，會發生的機會", z(c.happen ? pct(c.next) : null, "%")]];
+  return { before: L, after: R };
+}
+const FOOT = ["只做和治療師談好的一步。隨時可以停。", "有危險、受傷或想傷害自己，先停下，找人幫忙。"];
+function toText(c, blank, demo) { const l = lines(c, blank), f = a => a.map(([k, v]) => `${k}：${v}`).join("\n"); return `練習卡${demo ? "（例子）" : ""}\n\n出發前\n${f(l.before)}\n\n做完後\n${f(l.after)}\n\n${FOOT.join("\n")}`; }
+/* 為圖片換行：中文逐字，英文和數字整個詞。measure 用畫布量度，沒有就估算。
+   每行一定不超過 w；句末標點不放行首，連同前一個字移到下一行。 */
+const roughly = size => s => [...s].reduce((n, ch) => n + (/[ -~]/.test(ch) ? size * .56 : size), 0);
+function wrap(t, w, size, measure) {
+  const wd = measure || roughly(size), out = [], close = /^[，。、；：！？）」』”…]$/, open = /^[（「『“]$/;
+  const parts = (String(t).replace(/\s+/g, " ").trim().match(/[A-Za-z0-9%.'-]+| |[^ A-Za-z0-9]/gu) || []).flatMap(k => wd(k) > w ? [...k] : [k]);
+  let line = [];
+  for (const k of parts) {
+    if (!line.length || wd(line.concat(k).join("")) <= w) { if (line.length || k !== " ") line.push(k); continue; }
+    let down = k === " " ? [] : [k], keep = line.slice();
+    while (down.length && keep.length > 1 && (close.test(down[0]) || open.test(keep[keep.length - 1]))) down.unshift(keep.pop());
+    if (down.length && (close.test(down[0]) || wd(down.join("")) > w)) { down = [k]; keep = line; }
+    out.push(keep.join("").trimEnd()); line = down[0] === " " ? down.slice(1) : down;
+  }
+  if (line.length) out.push(line.join("").trimEnd()); return out.length ? out : [""];
+}
+/* 紀錄圖：太多次時只標部分次數，頭尾一定標 */
+const ticks = (n, max = 7) => { const a = [...Array(n).keys()]; if (n <= max) return a; const k = Math.ceil((n - 1) / (max - 1)); return a.filter(i => i === n - 1 || (i % k === 0 && n - 1 - i >= k)); };
+const $ = i => document.getElementById(i), esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const TEXT = ["what", "fear", "sign", "until", "drop", "saw", "learnt"];
+const empty = () => ({ kind: "real", what: "", fear: "", sign: "", before: null, until: "", drop: "", happen: "", saw: "", learnt: "", next: null, vary: "" });
+const demo = () => ({ kind: "real", what: "在茶餐廳叫了餐，再請店員換一杯飲品", fear: "店員會大聲罵我，其他客人會轉過頭來看", sign: "店員提高聲線，或三個以上的客人望過來", before: 80, until: "店員回應了，再坐十分鐘才走", drop: "低頭看手機", happen: "no", saw: "店員說「好」，很快換了。有一個人望了一眼，又低頭吃飯", learnt: "我以為是大事，原來對店員來說很平常", next: 35, vary: "" });
+let S = { c: demo(), log: [], mode: "blank", safe: {}, demo: true, count: 0 };
+/* 只在內容有變時才改寫，免得讀屏軟件重讀 */
+const put = (el, h) => { if (el.now !== h) { el.now = h; el.innerHTML = h; } };
+function form() { TEXT.forEach(i => { $(i).value = S.c[i]; }); for (const i of ["before", "next"]) $(i).value = S.c[i] ?? 50; }
+function draw() {
+  const c = S.c, need = needSafe(c.kind), miss = need.filter(([i]) => !S.safe[i]);
+  for (const [g, v] of [["kind", c.kind], ["happen", c.happen], ["mode", S.mode]]) $(g).querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === v));
+  const ids = need.map(n => n[0]).join(); if ($("safe").dataset.ids !== ids) { $("safe").dataset.ids = ids; $("safe").innerHTML = need.map(([i, t]) => `<label class="check" for="s-${i}"><input id="s-${i}" data-safe="${i}" type="checkbox" ${S.safe[i] ? "checked" : ""}>${t}</label>`).join(""); }
+  put($("safemsg"), miss.length ? `還有 ${miss.length} 項未確認。未能確認的，先帶去督導，不要開始練習。` : "已逐項看過。"); put($("left"), miss.length ? `「開始前」還有 ${miss.length} 項未確認。` : ""); $("left").hidden = !miss.length;
+  put($("hints"), hints(c).map(h => `<li>${h}</li>`).join("")); $("next").disabled = !c.happen;
+  for (const [i, v] of [["before", c.before], ["next", c.happen ? c.next : null]]) { const s = v === null ? "未填" : v + "%"; put($("o-" + i), s); $(i).setAttribute("aria-valuetext", s); }
+  const r = read(c.happen ? c : {}); $("read").hidden = !r; if (r) put($("read"), `<strong>${r.head}</strong>${r.move === null ? "" : gap(c, ($("read").clientWidth || 351) - 40)}${r.safe ? `<b>${r.safe}</b>` : ""}<span>${r.text}</span>`);
+  $("vary").querySelectorAll("button").forEach(b => { b.disabled = !c.happen; });
+  banner(); sheet(); log();
+}
+/* 例子說明收起時，正在輸入的位置不要跳動 */
+function banner() { const d = $("demo"), root = document.documentElement; if (d.hidden === !S.demo) return; const at = document.activeElement, y = at?.getBoundingClientRect().top; root.style.overflowAnchor = "none"; d.hidden = !S.demo; const dy = at && at !== document.body ? at.getBoundingClientRect().top - y : 0; if (dy) scrollBy(0, dy); setTimeout(() => { root.style.overflowAnchor = ""; }, 60); }
+/* 空心圓是出發前，實心圓是再做；標籤一上一下，不會重疊，也不超出兩邊 */
+function gap(c, W) {
+  const a = c.before, b = c.next, X = v => 12 + v / 100 * (W - 24), wd = roughly(16), lab = (v, y, s) => { const h = wd(s) / 2; return `<text x="${Math.min(W - h, Math.max(h, X(v))).toFixed(1)}" y="${y}" text-anchor="middle" style="font-size:15px">${s}</text>`; };
+  return `<svg viewBox="0 0 ${W} 78" role="img" aria-label="估計由 ${a}% 到 ${b}%"><line x1="12" x2="${W - 12}" y1="38" y2="38" style="stroke:var(--edge);stroke-width:1.5"/><line x1="${X(a)}" x2="${X(b)}" y1="38" y2="38" style="stroke:var(--act);stroke-width:4"/><circle cx="${X(a)}" cy="38" r="9" style="fill:var(--soft);stroke:var(--clay);stroke-width:3"/><circle cx="${X(b)}" cy="38" r="5.5" style="fill:var(--act)"/>${lab(a, 18, `出發前 ${a}%`)}${lab(b, 68, `再做 ${b}%`)}</svg>`;
+}
+/* 帶走的卡：固定淺色，圖片和畫面用同一段 SVG */
+const BREAK = { "我最擔心會發生": ["我最擔心", "會發生"], "我估計會發生的機會": ["我估計會", "發生的機會"], "我看到、聽到甚麼": ["我看到、", "聽到甚麼"], "再做一次，會發生的機會": ["再做一次，", "會發生的機會"] };
+/* 畫面用網頁字體，圖片只能用裝置字體，所以兩種都量，取較闊的 */
+const pen = document.createElement("canvas").getContext?.("2d") || null, FACE = '"PingFang TC","Microsoft JhengHei",sans-serif';
+const ruler = (size, weight) => pen && (s => Math.max(...['"Noto Sans TC",' + FACE, FACE].map(f => { pen.font = `${weight} ${size}px ${f}`; return pen.measureText(s).width; })));
+function cardSvg() {
+  const c = S.c, l = lines(c, S.mode === "blank"), W = 420, P = 20, K = 116, F = 19, L = 17, T = W - P * 2 - K, wide = ruler(F, 500); let y = 0, h = "";
+  const text = (x, yy, s, a) => `<text x="${x}" y="${yy}" ${a}>${esc(s)}</text>`, col = { ink: "#233D37", mute: "#536A62", line: "#D9D7D0" };
+  h += `<rect width="${W}" height="66" fill="#244A42"/>` + text(P, 42, "練習卡", 'font-size="26" font-weight="700" fill="#F7F5F0"') + (S.demo ? text(P + 90, 41, "例子", 'font-size="19" font-weight="700" fill="#F0D3B8"') : "") + text(W - P, 41, S.mode === "blank" ? "做完再填下半張" : "完成的紀錄", `font-size="${L}" fill="#D5E0DA" text-anchor="end"`); y = 66;
+  for (const [t, rows, bg] of [["出發前", l.before, "#FFFFFF"], ["做完後", l.after, "#F4F1EA"]]) {
+    let b = "", y0 = y; y += 36; b += text(P, y, t, `font-size="21" font-weight="700" fill="#875E3F"`); y += 8;
+    for (const [k, v] of rows) { const empty = v === "＿＿＿＿", kl = BREAK[k] || [k], vl = empty ? [""] : wrap(v, T, F, wide), big = empty && /甚麼/.test(k) && t === "做完後", n = Math.max(kl.length * 24, empty ? (big ? 76 : 32) : vl.length * 28), rule = q => `<path d="M${P + K},${q}H${W - P}" stroke="#6F8A82" stroke-width="1.2"/>`; y += 12;
+      b += kl.map((s, i) => text(P, y + 19 + i * 24, s, `font-size="${L}" fill="${col.mute}"`)).join("") + (empty ? rule(y + n - 6) + (big ? rule(y + n - 42) : "") : vl.map((s, i) => text(P + K, y + 20 + i * 28, s, `font-size="${F}" font-weight="500" fill="${col.ink}"`)).join(""));
+      y += n; }
+    y += 22; h += `<rect y="${y0}" width="${W}" height="${y - y0}" fill="${bg}"/>` + b;
+  }
+  const foot = FOOT.flatMap(s => wrap(s, W - P * 2, L, ruler(L, 400))), H = foot.length * 26 + 28;
+  h += `<rect y="${y}" width="${W}" height="${H}" fill="#FFFFFF"/><path d="M0,${y}H${W}" stroke="${col.line}"/>` + foot.map((s, i) => text(P, y + 32 + i * 26, s, `font-size="${L}" fill="${col.mute}"`)).join(""); y += H;
+  return { W, H: y, body: h };
+}
+const FONT = 'font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif"';
+function sheet() { const b = cardSvg(), s = $("fig"); s.setAttribute("viewBox", `0 0 ${b.W} ${b.H}`); s.innerHTML = b.body; }
+function log() {
+  $("log").hidden = !S.log.length; $("older").hidden = !(S.count > 20); if (!S.log.length) return; const all = S.log, n = all.length, s = $("track"), W = s.clientWidth || 351, H = 210, step = n > 1 ? (W - 92) / (n - 1) : 0, X = i => n > 1 ? 46 + i * step : W / 2, Y = v => 16 + (100 - v) / 100 * (H - 56), no = (c, i) => c.no || i + 1, mark = ticks(n), R = n > 12 ? 5.5 : 8;
+  s.setAttribute("viewBox", `0 0 ${W} ${H}`); s.setAttribute("height", H);
+  s.innerHTML = [0, 50, 100].map(v => `<line x1="34" x2="${W - 8}" y1="${Y(v)}" y2="${Y(v)}" style="stroke:var(--line)"/><text x="28" y="${Y(v) + 5}" text-anchor="end" style="fill:var(--ink2)">${v}</text>`).join("") + all.map((c, i) => { const x = X(i).toFixed(1), a = pct(c.before), b = pct(c.next);
+    return (a !== null && b !== null ? `<line x1="${x}" x2="${x}" y1="${Y(a)}" y2="${Y(b)}" style="stroke:var(--act);stroke-width:3"/>` : "") + (a === null ? "" : `<circle cx="${x}" cy="${Y(a)}" r="${R}" style="fill:var(--bg);stroke:var(--clay);stroke-width:2.5"/>`) + (b === null ? "" : `<circle cx="${x}" cy="${Y(b)}" r="${R * .6}" style="fill:var(--act)"/>`) + (mark.includes(i) ? `<text x="${x}" y="${H - 14}" text-anchor="middle" style="fill:var(--ink2)">${n > 1 && step < 60 ? no(c, i) : `第 ${no(c, i)} 次`}</text>` : ""); }).join("");
+  put($("trials"), all.map((c, i) => `<li><b>第 ${no(c, i)} 次${c.demo ? "（例子）" : ""}</b><span>${esc(c.what || "未寫情境")}</span><p class="note">${c.vary ? changed(c.vary) + "。" : ""}${HAPPEN[c.happen]}。${guess(c)}。</p><p>看到甚麼：${esc(c.saw || "未寫")}</p><p>學到甚麼：${esc(c.learnt || "未寫")}</p></li>`).join(""));
+}
+$("safe").addEventListener("change", e => { S.safe[e.target.dataset.safe] = e.target.checked; draw(); });
+for (const g of ["kind", "happen"]) $(g).onclick = e => { const v = e.target.dataset.v; if (!v) return; S.c[g] = g === "happen" && S.c.happen === v ? "" : v; if (g === "happen" && v) S.mode = "done"; draw(); };
+$("mode").onclick = e => { if (e.target.dataset.v) { S.mode = e.target.dataset.v; draw(); } };
+document.addEventListener("input", e => { const i = e.target.id; if (TEXT.includes(i)) { S.c[i] = e.target.value; S.demo = false; } else if (i === "before" || i === "next") S.c[i] = +e.target.value; else return; draw(); });
+/* 滑桿停在 50 又未填：按一下就當作填 50 */
+for (const i of ["before", "next"]) $(i).addEventListener("pointerup", e => { if (S.c[i] === null && !e.target.disabled) { S.c[i] = +e.target.value; draw(); } });
+$("vary").innerHTML = NEXT.map(([k, t]) => `<button data-v="${k}" title="${t}">${t}</button>`).join("");
+$("vary").onclick = e => { const v = e.target.dataset.v; if (!v || !S.c.happen) return; S.count = (S.count || S.log.length) + 1; S.log.push({ ...S.c, no: S.count, demo: S.demo }); if (S.log.length > 20) S.log.shift(); const o = S.c; S.c = { ...empty(), kind: o.kind, what: o.what, fear: o.fear, sign: o.sign, before: o.next, next: null, until: o.until, drop: o.drop, vary: v }; S.safe = {}; $("safe").dataset.ids = ""; S.mode = "blank"; form(); draw(); put($("varymsg"), `已記入紀錄。新卡要做的：${NEXT.find(n => n[0] === v)[1]}。請改好「出發前」一欄，並重新看一次開始前的項目。`); $("what").focus(); };
+const say = t => put($("msg"), esc(t));
+function wipe() { S = { c: empty(), log: [], mode: "blank", safe: {}, demo: false, count: 0 }; $("safe").dataset.ids = ""; form(); draw(); put($("varymsg"), VARY); }
+const VARY = $("varymsg").textContent, CLEAR = $("clear").textContent; let armed = 0;
+const calm = () => { clearTimeout(armed); armed = 0; $("clear").textContent = CLEAR; };
+$("clear").onclick = () => { if (armed) { calm(); wipe(); say("已清空，連同做過的練習。"); return; } $("clear").textContent = "再按一次清空"; say("會清空這張卡和做過的練習，不能還原。"); armed = setTimeout(() => { calm(); say(""); }, 5000); };
+$("fresh").onclick = () => { calm(); wipe(); say(""); $("h-safe").focus(); };
+$("copy").onclick = async () => { try { await navigator.clipboard.writeText(toText(S.c, S.mode === "blank", S.demo)); say("已複製文字。"); } catch (_) { say("未能自動複製，請用下載圖片。"); } };
+async function save(name, blob) {
+  try { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); say("已送出下載：" + name); }
+  catch (_) { say("這裡未能下載。你可以截圖，或複製文字。"); }
+}
+$("png").onclick = () => { const f = cardSvg(), im = new Image(), k = 3; say("正在製作圖片。");
+  im.onload = () => { const c = document.createElement("canvas"); c.width = f.W * k; c.height = f.H * k; const x = c.getContext("2d"); x.scale(k, k); x.drawImage(im, 0, 0, f.W, f.H); c.toBlob(b => b ? save("練習卡.png", b) : say("未能製作圖片，請改用複製文字。"), "image/png"); };
+  im.onerror = () => say("未能製作圖片，請改用複製文字。"); im.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${f.W}" height="${f.H}" viewBox="0 0 ${f.W} ${f.H}" ${FONT}>${f.body}</svg>`); };
+let lastW = 0; const ro = new ResizeObserver(() => { const w = document.querySelector("main .in").clientWidth; if (w !== lastW) { lastW = w; draw(); } }); ro.observe(document.querySelector("main .in")); document.fonts?.ready.then(draw);
+form(); draw();
+}
+</script>
+</body>
+</html>

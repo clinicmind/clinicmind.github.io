@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>督導提問卡｜臨床工具箱｜臨床心語 ClinicMind</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="description" content="給實習生、治療師和督導的免費工具：抽問題，想清楚今次督導要談甚麼，再整理成約一分鐘的開場白，也可在小組抽卡。內容只留在您的裝置上，請只用代號。">
+<meta property="og:title" content="督導提問卡｜臨床工具箱｜臨床心語 ClinicMind">
+<meta property="og:description" content="給實習生、治療師和督導的免費工具：抽問題，想清楚今次督導要談甚麼，再整理成約一分鐘的開場白，也可在小組抽卡。內容只留在您的裝置上，請只用代號。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://clinicmind.github.io/toolbox/supervision-cards.html">
+<meta property="og:site_name" content="臨床心語 ClinicMind">
+<meta property="og:image" content="https://clinicmind.github.io/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#244A42">
+<link rel="canonical" href="https://clinicmind.github.io/toolbox/supervision-cards.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/brand/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet">
+<style>
+/* 顏色和字體沿用主站 assets/brand/tokens.css */
+:root{color-scheme:light dark;--bg:light-dark(#F7F5F0,#0F1F1C);--card:light-dark(#FFFFFF,#162B27);--soft:light-dark(#EDF0EB,#1D3833);--ink:light-dark(#233D37,#E6ECE8);--ink2:light-dark(#536A62,#A9BDB6);--line:light-dark(#D9D7D0,#2A4A44);--edge:light-dark(#6F8A82,#89A49C);--act:light-dark(#2F5D56,#A9CFC3);--on:light-dark(#FFFFFF,#0F1F1C);--clay:light-dark(#875E3F,#D9B596);--clayfill:#C19875;--focus:light-dark(#875E3F,#D9B596);--top:light-dark(#244A42,#0B1816)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif;font-weight:600;line-height:1.2;margin:0}
+h1{font-size:clamp(34px,6vw,50px)}h2{font-size:26px}h3{font-size:17px;margin:0 0 4px}
+p{margin:0;max-width:42rem}a{color:var(--act);text-underline-offset:3px}
+.band{padding-inline:max(5vw,16px)}.in{max-width:1080px;margin:auto}
+header{background:var(--top);color:#F7F5F0;padding-block:clamp(24px,4vw,44px) 0}
+header{--focus:#D9B596}
+header p{margin-top:10px;color:#D5E0DA}
+nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:26px}
+nav a{display:grid;place-items:center;min-height:52px;padding:6px 4px;border-radius:10px 10px 0 0;color:#F7F5F0;text-decoration:none;font-weight:500;text-align:center;background:rgba(255,255,255,.09)}
+nav a:hover{background:rgba(255,255,255,.18)}
+nav a[aria-current]{background:var(--bg);color:var(--ink);font-weight:700}
+main{padding-block:26px 48px}
+section>p{color:var(--ink2);margin-top:8px}
+.tool,.say,.verdict,details>div{grid-template-columns:minmax(0,1fr)}h1,h2{text-wrap:balance}
+.halo{paint-order:stroke;stroke:var(--bg);stroke-width:6px;stroke-linejoin:round}
+.tool{display:grid;gap:22px;margin-top:20px}
+.row{display:flex;flex-wrap:wrap;gap:14px;align-items:end}
+label,fieldset{display:grid;gap:5px;font-size:15px;font-weight:500;color:var(--ink2);border:0;margin:0;padding:0}
+legend{padding:0;margin-bottom:5px}
+input,select{font:inherit;font-size:17px;color:var(--ink);background:var(--card);border:1.5px solid var(--edge);border-radius:6px;min-height:46px;padding:6px 10px;width:100%}
+input[type=number]{width:7.2rem}.big input{width:9rem;font-size:26px;font-weight:700;min-height:58px}
+input[type=date]{width:11.5rem}select{width:auto;max-width:100%}
+input[type=checkbox]{width:22px;min-height:22px;height:22px;accent-color:var(--act);flex:none}
+.check{display:flex;align-items:center;gap:10px;min-height:44px}
+button{font:inherit;font-weight:500;min-height:46px;padding:8px 18px;border-radius:999px;border:1.5px solid var(--act);background:transparent;color:var(--act);cursor:pointer}
+button.main{background:var(--act);color:var(--on)}
+.seg{display:flex;flex-wrap:wrap;gap:8px}.seg button[aria-pressed=true]{background:var(--act);color:var(--on)}
+:is(a,button,input,select,summary,.drag):focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.err{color:var(--clay);font-weight:700;min-height:0}.err:empty{display:none}
+svg{display:block;width:100%;overflow:visible}svg:not(#fig) text{font-family:inherit;font-size:14px;fill:var(--ink)}
+.drag{touch-action:pan-y;cursor:ew-resize}
+.reads{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0}
+.reads div{background:var(--card);padding:12px 14px}.reads dt{font-size:14px;color:var(--ink2)}.reads dd{margin:0;font-size:24px;font-weight:700;line-height:1.3}
+.verdict{background:var(--soft);border-radius:10px;padding:18px 20px;display:grid;gap:6px}
+.verdict strong{font-size:22px;line-height:1.35}
+.say{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:grid;gap:12px}
+.say output{font-size:17px;max-width:44rem}.say .row{justify-content:space-between;align-items:center}
+.note{font-size:15px;color:var(--ink2)}.warn{border:1.5px solid var(--clayfill);border-radius:10px;padding:14px 18px}
+.warn b{color:var(--clay)}
+.scores{display:flex;flex-wrap:wrap;gap:10px}.scores input{width:5.4rem}
+details{border-top:1px solid var(--line)}summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:500;color:var(--act)}summary::after{content:"＋";margin-left:auto}details[open]>summary::after{content:"－"}
+details>div{display:grid;gap:14px;padding-bottom:18px}
+.low{background:var(--soft);padding-block:36px 48px}.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px 28px;margin:20px 0 30px;padding:0;list-style:none}
+.links p{font-size:15px;color:var(--ink2)}ul{margin:0;padding-left:1.2em}li+li{margin-top:6px}.links li+li{margin-top:0}
+.proof{display:grid;gap:10px;margin:0;padding:0;list-style:none}.proof li{display:grid;grid-template-columns:1.6em 1fr;margin:0}.proof b{color:var(--act)}
+@media(max-width:560px){nav a{font-size:15px}.big input{width:7.6rem}h2{font-size:23px}.reads dd{font-size:21px}}
+nav.modes{grid-template-columns:repeat(2,minmax(0,1fr));max-width:460px}
+textarea{font:inherit;font-size:17px;color:var(--ink);background:var(--card);border:1.5px solid var(--edge);border-radius:6px;padding:9px 11px;width:100%;resize:vertical;field-sizing:content;min-height:52px}
+:is(textarea,[tabindex]):focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.deck{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.deck button{border-radius:10px;padding:12px 14px;text-align:left;line-height:1.4;height:auto;width:100%}.deck small{display:block;margin-top:2px;font-size:14px;font-weight:400;opacity:.85}.deck button[aria-pressed=true]{background:var(--act);color:var(--on)}.deck button[aria-pressed=true] small{opacity:1}.deck button[aria-pressed=true] small::before{content:"已選・";content:"已選・" / ""}
+#want{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{--focus:#875E3F;background:#FFFDF8;color:#233D37;border:1px solid var(--line);border-top:8px solid #C19875;border-radius:10px;padding:26px 26px 22px;min-height:210px;display:grid;align-content:space-between;gap:18px}
+.card #q{font-family:"Noto Serif TC","Songti TC",serif;font-weight:600;font-size:clamp(25px,4.6vw,38px);line-height:1.45;text-wrap:balance;max-width:none}.card span{font-size:15px;color:#875E3F;font-weight:500}.card .today{border-top:1px solid #D9D7D0;padding-top:12px;font-size:17px}.card a{color:#2F5D56}
+.kept{list-style:none;margin:0;padding:0;display:grid;gap:18px}.kept li{margin:0;display:grid;gap:8px;border-top:1px solid var(--line);padding-top:14px}.kept b{font-size:18px;line-height:1.5}.kept .row{justify-content:flex-end}
+.out{white-space:pre-wrap;font-size:17px;line-height:1.8;overflow-wrap:anywhere}
+label span{font-weight:400}
+button:disabled{opacity:.4;cursor:default}button[aria-disabled=true]{border-style:dashed;border-color:var(--edge);color:var(--ink2);cursor:default}
+.rules{margin:8px 0 0;padding-left:1.3em}#h-how~h3{margin-top:16px}
+body.group .card{min-height:46vh}body.group .card #q{font-size:clamp(30px,6.4vw,64px)}
+@media(max-width:640px){.deck{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:22px 20px 18px}}
+.home{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 20px;margin-bottom:14px;font-size:15px}.home a{color:#F7F5F0;min-height:44px;display:inline-flex;align-items:center;text-decoration:none}.home a:hover{text-decoration:underline}
+.foot{margin-top:24px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:var(--ink2);display:flex;flex-wrap:wrap;gap:0 20px}.foot a,.foot span{min-height:44px;display:inline-flex;align-items:center}
+</style>
+</head>
+<body>
+<header class="band"><div class="in">
+  <div class="home"><a href="./">← 臨床工具箱</a><a href="../">臨床心語 ClinicMind</a></div>
+  <h1>督導提問卡</h1>
+  <p>給實習生和治療師：抽幾條問題，想清楚今次督導要談甚麼，再整理成約一分鐘的開場白。內容只留在這一頁，不上傳、不儲存。</p>
+  <nav class="modes" aria-label="用法"><a href="#self">自己準備</a><a href="#group">小組抽卡</a></nav>
+</div></header>
+<main class="band"><div class="in"><div class="tool" style="margin-top:0">
+  <p class="warn"><b>先看安全。</b>如果有人可能即時有危險（自殺、傷人、虐待或疏忽），不要等到督導。先確保安全，馬上按機構程序聯絡督導或當值負責人。找不到人或情況危急，立即求助。<a href="../resources.html#help">看求助專線</a></p>
+  <section data-group aria-labelledby="h-how" hidden><h2 id="h-how">小組開始前，先說好</h2>
+    <ul class="rules"><li>可以不答，或換一條，不用解釋。</li><li>個案只用代號。</li><li>不用交代自己的私事。</li><li>組內說的留在組內。但涉及安全或嚴重倫理的事，督導要處理。</li><li>答案不作評核。</li></ul>
+    <h3>步驟</h3>
+    <ol class="rules"><li>督導先抽一條，做示範。</li><li>然後一人抽一條，先靜靜想一分鐘。</li><li>願意的人說兩分鐘，其他人只聽，不給建議。</li><li>最後各人說一件下次會談會做的事。</li></ol></section>
+  <div><h2 id="h-deck">哪裡卡住了</h2><p class="note" data-group style="margin-top:8px" hidden>較私人的題目不會在這裡出現，只在「自己準備」有。</p><div class="deck" id="deck" role="group" aria-labelledby="h-deck" style="margin-top:14px"></div></div>
+  <div class="card" id="card" aria-live="polite" aria-atomic="true"><p id="q"></p><p class="today" id="today" hidden><b>先做，不要等。</b>馬上按機構程序聯絡督導或當值負責人。找不到人或情況危急，立即求助。<a href="../resources.html#help">看求助專線</a></p><span id="from"></span></div>
+  <div class="row"><button class="main" id="draw">換一條</button><button id="keep" data-self>留下這條</button><span class="note" id="cmsg" role="status"></span></div>
+  <section data-self aria-labelledby="h-kept"><h2 id="h-kept" tabindex="-1">留下的問題</h2><p id="none">最多三條。留得少，督導時才談得深。</p><p class="note" id="kmsg" role="status"></p><ul class="kept" id="kept" style="margin-top:14px"></ul></section>
+  <section data-self aria-labelledby="h-say"><h2 id="h-say">督導時說的話</h2><div class="tool">
+    <label for="ask">今天最想問的一題<textarea id="ask" maxlength="120"></textarea></label>
+    <label for="hard">較難開口的一件事 <span>可以不填；填了也可以決定不說</span><textarea id="hard" maxlength="160"></textarea></label>
+    <label for="bg">兩句背景 <span>只用代號，不寫名字、學校、公司或日期</span><textarea id="bg" maxlength="200"></textarea></label>
+    <fieldset><legend>今天希望督導</legend><div class="deck" id="want"></div></fieldset>
+    <div class="say"><h3 id="h-out">一分鐘開場白</h3><div class="out" id="out"></div><div class="row"><span class="note" id="time"></span><button class="main" id="copy">複製</button></div></div>
+    <div class="row"><button id="clear">清空</button><span class="note" id="msg" role="status"></span></div>
+  </div></section>
+</div></div></main>
+<div class="band low"><div class="in">
+  <h2>接下去可以用</h2>
+  <ul class="links">
+    <li><h3><a href="../toolbox/score-ruler.html">分數尺</a></h3><p>帶問卷分數去督導前，先看改變有沒有超出誤差。</p></li>
+    <li><h3><a href="../toolbox/genogram.html">家庭圖</a></h3><p>用一張圖說明家庭背景，只用代號。</p></li>
+    <li><h3><a href="../psypick/">知心選 PsyPick</a></h3><p>每則研究都附督導思考問題。</p></li>
+    <li><h3><a href="../resources.html#help">求助專線</a></h3><p>澳門、香港和台灣的求助電話。</p></li>
+  </ul>
+  <details><summary>依據和限制</summary><div><ul>
+    <li>頭三疊卡對應督導的三個焦點（介入、概念化、個人化），「今天希望督導」借用三種角色：「教我」和「給我回饋」對應老師，「陪我想」對應輔導者，「一起商量」對應顧問。<a href="https://tpcjournal.nbcc.org/the-common-factors-discrimination-model-an-integrated-approach-to-counselor-supervision/">Bernard 的區辨模式，見 Crunk 與 Barden（2017）</a>。</li>
+    <li>督導前由雙方先討論怎樣準備，回饋要具體：<a href="https://www.wcu.edu/WebFiles/PDFs/AcesBestPractices.pdf">美國輔導教育及督導協會的最佳做法</a>。同一份文件也提到，督導要協助小組訂下規則、說明小組的保密範圍，並且不把受督導者的個人披露寫進書面評核。</li>
+    <li>不用在組內交代私事：<a href="https://www.apa.org/ethics/code">美國心理學會倫理守則 7.04</a> 訂明，除了少數例外，不可要求學生或受督導者披露個人資料，例如性經歷、受虐經歷、接受治療的經歷和親密關係。其餘小組約定是本站的建議，請按機構規定調整。</li>
+    <li>有事沒有說出來很常見。<a href="https://tpcjournal.nbcc.org/?p=9367">一項 107 人的研究（2020）</a>問的是美國仍在考取獨立執照的輔導員，由他們自己填答。95.3% 至少有一項沒有全部告訴督導，包括只說了一部分；完全沒說至少一項的是 53.3%。沒說的，最多是和督導有關的事。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11947521">2025 年一項質性研究回顧</a>指出，信任、安全感和合作的態度有助開口。</li>
+    <li>48 條問題由本站自行撰寫，未做過效果研究，也不是評核表。答案不應用來打分。</li>
+  </ul></div></details>
+  <p class="note" style="margin-top:20px">供受訓和執業人員準備督導之用，不取代督導，也不評估風險。請不要輸入可識別個案的資料。</p>
+  <div class="foot"><span>&copy; 2026 臨床心語 ClinicMind</span><a href="../copyright.html">版權與使用</a><a href="../faq.html#privacy">私隱說明</a><a href="mailto:clinicmind.inquire@gmail.com">回報錯誤</a></div>
+</div></div>
+<script>
+{
+/* 六疊卡：前三疊對應督導的三個焦點（技巧、個案理解、自己），後三疊是關係、倫理風險和督導本身
+   每題：[問題, 開場白用的第一人稱短題, 可否在小組公開抽（1 可以，0 只供自己準備）] */
+const DECKS = {
+  skill: ["我做了甚麼", "技巧和介入", [
+    ["哪一句說出口之後，你想收回？", "我想收回的一句話", 1],
+    ["在最卡住的一刻，還有哪些做法？是甚麼令你選了現在這個？", "我在最卡住時的選擇", 1],
+    ["哪一刻你開始趕？你想趕到哪裡去？", "我開始趕的一刻", 1],
+    ["如果重播三分鐘給督導看，你會選哪三分鐘？", "我想重播的三分鐘", 1],
+    ["你做的介入，對方是怎樣接的？你從哪裡看出來？", "對方怎樣接我的介入", 1],
+    ["下次會談的頭五分鐘，你打算怎樣開始？", "我下次會談的頭五分鐘", 1],
+    ["哪一種技巧你一直避開不用？", "我一直避開的技巧", 1],
+    ["沉默出現時，你做了甚麼？當時你在想甚麼？", "沉默出現時我的反應", 1]]],
+  think: ["我怎樣理解個案", "個案概念化", [
+    ["用一句話說：這個人被甚麼困住？", "我看他被甚麼困住", 1],
+    ["你的理解裡，哪一點證據最弱？", "我的理解中證據最弱的一點", 1],
+    ["有甚麼資料，出現了就會令你改變想法？", "會令我改變想法的資料", 1],
+    ["是甚麼令問題在這個時候變大？", "我怎樣理解問題在這時變大", 1],
+    ["這個人有甚麼強項，你還未寫進去？", "我還未寫進去的強項", 1],
+    ["他的家庭、文化、工作或經濟處境，怎樣影響這個問題？", "我怎樣理解他的處境", 1],
+    ["你和個案對問題的說法，差別在哪裡？", "我和個案說法不同的地方", 1],
+    ["如果目前的方向是錯的，最早會在哪裡看出來？", "我會怎樣發現方向錯了", 1]]],
+  self: ["我自己的反應", "治療師自己", [
+    ["見他之前，你身體有甚麼感覺？", "見他之前我身體的感覺", 1],
+    ["你最想令他變成怎樣？這個期望從哪裡來？", "我對他的期望", 0],
+    ["他令你想起誰？只說和這個案有關的部分。", "他令我想起的人", 0],
+    ["哪一刻你覺得自己很厲害，或很無力？", "我覺得自己很厲害或很無力的一刻", 0],
+    ["你有沒有為他破例？", "我為他破例的一次", 0],
+    ["你和他在背景上有甚麼相同或不同，你們都沒有說出來？", "我和他沒有說出來的背景異同", 0],
+    ["會談後，你把甚麼帶了回家？", "會談後我放不下的事", 1],
+    ["你希望督導不要問哪一題？", "我希望你不要問的一題", 0]]],
+  bond: ["我們之間", "治療關係", [
+    ["最近一次關係變得緊張，是在哪一句話之後？", "我和他關係變得緊張的一刻", 1],
+    ["他有不同意你嗎？他怎樣表示？", "他怎樣表示不同意我", 1],
+    ["他遲到、取消或沒做練習，實際原因是甚麼？除此之外，還可能在說甚麼？", "我怎樣看他遲到、取消或沒做練習", 1],
+    ["如果由他替這段治療打分，他會說甚麼？", "我猜他會怎樣評這段治療", 1],
+    ["你們對目標有沒有真正談妥？", "我和他對目標的共識", 1],
+    ["有甚麼事，你們兩個都知道，卻沒有人提？", "我和他都知道卻沒有提的事", 1],
+    ["你想怎樣開口問他對治療的感受？", "我想怎樣問他對治療的感受", 1],
+    ["結束治療這件事，你們談過了嗎？", "我和他怎樣談結束治療", 1]]],
+  ethics: ["倫理和風險", "界線、保密、安全", [
+    ["有哪件事，你擔心寫進紀錄？", "我擔心寫進紀錄的一件事", 0],
+    ["有沒有第三者向你要資料？對方有甚麼依據？", "有第三者向我要資料", 1],
+    ["你對安全的判斷，根據哪些你親自問過的事？", "我判斷安全的根據", 1],
+    ["這件事超出你受過的訓練嗎？", "可能超出我受訓範圍的事", 1],
+    ["你和個案之間，有沒有治療以外的關係或接觸？", "我和個案在治療以外的接觸", 0],
+    ["個案知道保密有甚麼例外嗎？", "我怎樣向個案說明保密的例外", 1],
+    ["你有沒有把個案資料放進任何網上工具？", "我放進網上工具的個案資料", 0],
+    ["有沒有一件關乎安全的事，今天就要做，不能等到督導？", "我今天就要做的一件安全的事", 1]]],
+  sup: ["督導本身", "講不出口的", [
+    ["上次督導有哪句話，你不同意但沒有說？", "上次督導我不同意但沒有說的話", 0],
+    ["有沒有一個錯誤，你想說得更完整？", "我想說得更完整的一個錯誤", 0],
+    ["有沒有一件事，你擔心督導知道後的反應？", "有一件事，我擔心你的反應", 0],
+    ["你需要多一點示範、空間，還是直接的回饋？", "我想你多給我的一種幫助", 0],
+    ["督導給過的建議，有哪一個你還沒有做？卡在哪裡？", "我還沒有做的一個建議", 0],
+    ["有甚麼令你在督導中較難開口？", "令我較難開口的原因", 0],
+    ["你做得好的一件事，有沒有告訴過督導？", "我做得好的一件事", 0],
+    ["如果只可以問一題，你最不敢問哪一題？", "我最不敢問的一題", 0]]]
+};
+const TODAY = "ethics:7"; // 關乎安全、不能等到督導的一題
+/* [名稱, 解釋, 開場白的一句] */
+const WANT = {
+  teach: ["教我", "示範或直接告訴我怎樣做", "我希望你示範，或直接告訴我怎樣做。"],
+  think: ["陪我想", "先問我問題，幫我看清自己的反應", "我希望你先問我問題，陪我想清楚自己的反應。"],
+  consult: ["一起商量", "我有想法，想聽你的看法", "我有一些想法，想和你一起商量，聽聽你的看法。"],
+  feedback: ["給我回饋", "告訴我哪裡做得好、哪裡要改", "我希望你告訴我哪裡做得好、哪裡要改。"]
+};
+const q = id => { const [k, i] = id.split(":"), x = DECKS[k][2][+i]; return { deck: DECKS[k][0], text: x[0], short: x[1], group: !!x[2] }; };
+const ids = (deck, group) => (deck === "all" ? Object.keys(DECKS) : [deck]).flatMap(k => DECKS[k][2].map((_, i) => k + ":" + i)).filter(id => !group || q(id).group);
+/* 洗牌：同一疊未抽完不會重複。m 是一個模式的狀態 {pile, now}，兩個模式各有一份 */
+function shuffle(a, rnd = Math.random) { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; }
+function deal(m, deck, { kept = [], group = false, rnd } = {}) {
+  const left = ids(deck, group).filter(x => !kept.some(k => k.id === x)); if (!left.length) return null;
+  let pile = (m.pile[deck] || []).filter(x => left.includes(x));
+  if (!pile.length) pile = shuffle(left, rnd);
+  if (pile.length > 1 && pile[0] === m.now) pile.push(pile.shift());
+  const id = pile.shift(); m.pile[deck] = pile; m.now = id; return id;
+}
+/* 收尾：所有欄位共用。先去掉末尾的停頓號，已有 ？！… 就不加句號；只有標點當作未填 */
+function end(v) {
+  const t = String(v || "").trim().replace(/[。；;，,、：:\s]+$/, "").replace(/\.{3,}$/, "…").replace(/[。．.；;，,、：:\s]+$/, "");
+  if (!/[^\p{P}\s]/u.test(t)) return "";
+  return /[？?！!…⋯][」』）)”"’']*$|。[」』）)”"’']+$/.test(t) ? t : t + "。";
+}
+/* 一分鐘開場白 */
+function brief(s) {
+  const L = [], add = (a, v) => { if (end(v)) L.push(a + end(v)); };
+  add("今天我最想問的是：", s.ask);
+  add("有一件事較難開口：", s.hard);
+  add("背景：", s.bg);
+  (s.kept || []).forEach((k, i) => { const n = end(k.note), today = k.id === TODAY; L.push(`${i + 1}. ${q(k.id).short}${n ? "：" + n : "。"}${today ? "這件事不能等到督導，我會馬上聯絡你或當值負責人。" : n ? "" : "這一條我想在督導時談。"}`); });
+  if (s.want) L.push(WANT[s.want][2]);
+  return L.join("\n\n");
+}
+const secs = t => Math.ceil([...t.replace(/\s/g, "")].length / 4); // 慢慢說，每秒約 4 個字
+const $ = i => document.getElementById(i), esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const fresh = () => ({ self: { deck: "skill", pile: {}, now: null }, group: { deck: "all", pile: {}, now: null }, kept: [], ask: "", bg: "", want: "", hard: "" });
+let S = fresh(), armed = 0, timer; const F = ["ask", "bg", "hard"], MAX = 3;
+const btn = (k, a, b) => `<button data-v="${k}">${a}<small>${b}</small></button>`;
+$("deck").innerHTML = btn("all", "全部混合", "適合在小組說的題") + Object.entries(DECKS).map(([k, d]) => btn(k, d[0], d[1])).join("");
+$("want").innerHTML = Object.entries(WANT).map(([k, d]) => btn(k, d[0], d[1])).join("");
+const group = () => location.hash === "#group", M = () => group() ? S.group : S.self;
+function next() { const g = group(), m = M(), id = deal(m, m.deck, { group: g, kept: g ? [] : S.kept }); $("cmsg").textContent = id ? "" : "這一疊已全部留下。"; draw(); }
+function draw() {
+  const g = group(), m = M(); document.body.classList.toggle("group", g); document.querySelectorAll("[data-self]").forEach(e => { e.hidden = g; }); document.querySelectorAll("[data-group]").forEach(e => { e.hidden = !g; });
+  document.querySelectorAll("nav a").forEach(a => (a.hash === "#group") === g ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  $("deck").querySelectorAll("button").forEach(b => { b.setAttribute("aria-pressed", b.dataset.v === m.deck); b.hidden = g ? b.dataset.v === "sup" : b.dataset.v === "all"; }); $("want").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === S.want));
+  if (m.now) { const x = q(m.now); $("q").textContent = x.text; $("from").textContent = x.deck; $("today").hidden = m.now !== TODAY; }
+  const full = S.kept.length >= MAX; $("keep").setAttribute("aria-disabled", full); $("keep").textContent = full ? "已有三條" : "留下這條"; $("none").hidden = S.kept.length > 0; say();
+}
+function list() { $("kept").innerHTML = S.kept.map((k, i) => `<li tabindex="-1" aria-labelledby="k${i}"><label for="n${i}" style="color:var(--ink)"><b id="k${i}">${q(k.id).text}</b></label>${k.id === TODAY ? `<p class="note">這件事不要等到督導，現在就聯絡督導或當值負責人。<a href="../resources.html#help">看求助專線</a></p>` : ""}<textarea id="n${i}" data-n="${i}" maxlength="300" placeholder="先寫一兩句，只用代號">${esc(k.note)}</textarea><div class="row"><button data-del="${i}" aria-label="移走第 ${i + 1} 條">移走</button></div></li>`).join(""); }
+function say() { const t = brief(S), n = secs(t), long = n > 60; $("out").textContent = t || "留下問題、寫下最想問的一題，這裡就會出現開場白。"; $("copy").disabled = !t; $("h-out").textContent = long ? "開場白（超過一分鐘）" : "一分鐘開場白"; $("time").textContent = !t ? "" : `慢慢說約 ${Math.max(10, Math.ceil(n / 5) * 5)} 秒。${long ? "建議刪短筆記，或移走一條。" : ""}`; }
+$("deck").onclick = e => { const b = e.target.closest("[data-v]"); if (b) { M().deck = b.dataset.v; next(); } };
+$("draw").onclick = next;
+$("keep").onclick = () => {
+  if (S.kept.length >= MAX) { $("cmsg").textContent = ""; setTimeout(() => { $("cmsg").textContent = "最多留三條。想留這條，先在下面移走一條。"; }, 50); return; }
+  const id = S.self.now; if (!id || S.kept.some(k => k.id === id)) return;
+  S.kept.push({ id, note: "" }); $("kmsg").textContent = ""; list(); next(); $("cmsg").textContent = `已留下 ${S.kept.length} 條。${S.kept.length >= MAX ? "最多三條，想換就先移走一條。" : ""}`;
+};
+$("kept").addEventListener("input", e => { if (e.target.dataset.n) { S.kept[+e.target.dataset.n].note = e.target.value; say(); } });
+$("kept").addEventListener("click", e => {
+  if (!e.target.dataset.del) return; const i = +e.target.dataset.del; S.kept.splice(i, 1); list(); draw(); $("cmsg").textContent = "";
+  ($("kept").children[i] || $("h-kept")).focus(); $("kmsg").textContent = `已移走第 ${i + 1} 條，餘下 ${S.kept.length} 條。`;
+});
+F.forEach(i => $(i).addEventListener("input", () => { S[i] = $(i).value; say(); }));
+$("want").onclick = e => { const b = e.target.closest("[data-v]"); if (b) { const v = b.dataset.v; S.want = S.want === v ? "" : v; draw(); } };
+/* 清空要按兩次；半秒內連按只算一次，六秒後復原 */
+function disarm() { clearTimeout(timer); armed = 0; $("clear").textContent = "清空"; }
+$("clear").onclick = () => {
+  if (!armed) { armed = Date.now(); $("clear").textContent = "再按一次清空"; $("msg").textContent = "再按一次，留下的問題和文字就會全部刪去。"; timer = setTimeout(() => { disarm(); $("msg").textContent = ""; }, 6000); return; }
+  if (Date.now() - armed < 500) return;
+  disarm(); S = fresh(); F.forEach(i => { $(i).value = ""; }); list(); $("kmsg").textContent = ""; next(); $("msg").textContent = "已清空。";
+};
+$("copy").onclick = async () => { try { await navigator.clipboard.writeText(brief(S)); $("msg").textContent = "已複製。貼出前再看一次，有沒有可認出個案的資料。"; } catch (_) { const r = document.createRange(); r.selectNodeContents($("out")); const g = getSelection(); g.removeAllRanges(); g.addRange(r); $("msg").textContent = "已選取，請自行複製。"; } };
+addEventListener("hashchange", () => { $("cmsg").textContent = ""; if (M().now) draw(); else next(); });
+next();
+}
+</script>
+</body>
+</html>
