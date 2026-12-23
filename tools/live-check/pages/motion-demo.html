@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>安靜動效預覽</title>
+<meta name="claude:search" content="A private preview page in Traditional Chinese. Tap buttons, cards and folding answers for five projects and compare how they move now with how they would move, then read a verdict on seven web component libraries. Deep green, white and clay, serif headings.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1f1c);--ink:light-dark(#1d3530,#e6ece8);--soft:light-dark(#4a6058,#a9bdb6);--line:light-dark(#d5dbd6,#2a4a44);--deep:#244a42;--clay:light-dark(#875e3f,#d9b596);--panel:light-dark(#edf0eb,#162b27);--e:cubic-bezier(.2,.6,.2,1);--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;--serif:"Noto Serif TC","Songti TC",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--sans);overflow-x:clip}
+h1,h2,h3,p,dl,dd{margin:0}h1,h2{font-family:var(--serif);font-weight:600;line-height:1.3;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+.top{background:var(--deep);color:#f7f5f0;padding:44px 0 48px}
+.top h1{font-size:clamp(30px,6.4vw,46px)}.top p{max-width:36em;margin-top:12px;color:#dbe5df}
+.sw{display:inline-flex;margin-top:26px;border:1px solid #89a49c;border-radius:999px;padding:4px;position:relative}
+.sw button{border:0;background:none;min-height:44px;width:112px;border-radius:999px;font-weight:700;position:relative;z-index:1;color:#f7f5f0;transition:color .2s}
+.sw button[aria-pressed=true]{color:#1d3530}.sw i{position:absolute;inset:4px auto 4px 4px;width:112px;border-radius:999px;background:#e9d9c6;transition:transform .24s var(--e)}
+[data-v=old] .sw i{transform:none}[data-v=new] .sw i{transform:translateX(112px)}
+.how{font-size:15px}#still{background:#f3e8dd;color:#1e3833;border-radius:8px;padding:10px 14px;margin-top:18px}
+section{padding:44px 0}h2{font-size:clamp(23px,4vw,30px);margin-bottom:8px}.sub{color:var(--soft);max-width:42em}
+.demos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:36px 32px;margin-top:26px}
+.demo h3{font-size:18px}.demo>p{font-size:15px;color:var(--soft);margin:2px 0 12px}
+.stage{border-radius:12px;padding:22px 18px;min-height:250px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+/* 主站 */
+.m{background:#f2f0eb;color:#233d37}
+.m .c{background:#fff;border-radius:10px;padding:16px 18px;border:0;border-top:4px solid #2f5d56;text-align:left;width:100%;display:block}
+.m .c b{display:block;color:#2f5d56;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}.m .c span{font-size:15px}
+.m .b{align-self:flex-start;border:0;border-radius:5px;background:#2f5d56;color:#fff;font-weight:700;padding:12px 26px;min-height:48px}
+.m details{background:#fff;border-radius:8px;padding:6px 16px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}
+.m details p{padding-bottom:12px;font-size:15px}
+/* PsyPick */
+.p{background:#f7f5f0;color:#233d37}
+.p .c{background:#fff;border:1px solid #d9d7d0;border-radius:12px;padding:14px 16px}
+.p .hd{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#2f5d56;font-weight:700}
+.p .star{border:0;background:none;font-size:24px;line-height:1;width:44px;height:44px;color:#5f746c}.p .star[aria-pressed=true]{color:#875e3f}
+.p .t{font-family:var(--serif);font-weight:600;font-size:17px;line-height:1.5}.p .d{font-size:14px;color:#536a62}
+.tabs{display:flex;border-bottom:1px solid #d9d7d0;gap:4px}.tabs button{border:0;background:none;color:#536a62;min-height:44px;padding:8px 12px;margin-bottom:-1px;border-bottom:2px solid transparent}
+.tabs button.on{color:#233d37;font-weight:700;border-bottom-color:#2f5d56}
+/* Practice */
+.q{background:#f3f5f2;color:#1b2a2f}.q label{display:flex;gap:11px;align-items:flex-start;padding:12px 15px;border:1px solid #d3dad5;border-radius:12px;background:#fff;cursor:pointer}
+.q label:has(:checked){border-color:#1f5a52;background:#e6efec;box-shadow:inset 0 0 0 1px #1f5a52}.q input{accent-color:#1f5a52;width:18px;height:18px;margin:5px 0 0;flex:none}
+.q .b{align-self:flex-start;border:1px solid #1f5a52;border-radius:10px;background:#1f5a52;color:#fff;font-weight:500;min-height:46px;padding:9px 20px}
+/* 燈火 */
+.l{background:#100e29;color:#f8f3ea}.l .door{border:0;text-align:left;border-radius:20px;padding:18px 20px;background:#4a2f55;display:block;width:100%}.l .door b{display:block;font-size:22px;line-height:1.4}.l .door span{font-size:14px;color:#ffdf9e;font-weight:700}
+.l .o{border:1.5px solid #453f7a;background:#28245a;border-radius:16px;min-height:54px;padding:11px 18px;text-align:left;font-weight:700}
+/* 建議 */
+@media (prefers-reduced-motion:no-preference){
+[data-v=new] :is(.m .c,.l .door){transition:transform .24s var(--e),box-shadow .24s var(--e)}
+[data-v=new] :is(.b,.o,.q label,.p .c,.star){transition:transform .15s var(--e),background-color .15s,border-color .15s,box-shadow .24s var(--e),color .15s}
+[data-v=new] :is(.b,.o):active{transform:scale(.98)}
+[data-v=new] .star{transition-timing-function:cubic-bezier(.3,1.6,.6,1)}[data-v=new] .star:active{transform:scale(.82)}
+[data-v=new] .tabs button:not(.on){background:linear-gradient(#89a49c,#89a49c) 0 100%/0 2px no-repeat;transition:background-size .24s var(--e)}
+[data-v=new] .tabs button:not(.on).go{background-size:100% 2px}
+[data-v=new] details{interpolate-size:allow-keywords}
+[data-v=new] details::details-content{block-size:0;overflow:clip;transition:block-size .24s var(--e),content-visibility .24s allow-discrete}
+[data-v=new] details[open]::details-content{block-size:auto}
+[data-v=new] .m .c.go{transform:translateY(-2px)}[data-v=new] .l .door.go{transform:translateY(-2px)}}
+[data-v=old] .m .c.go{border-top-color:#c19875}
+[data-v=new] .m .c.go,[data-v=new] .p .c.go{box-shadow:0 1px 2px rgba(35,61,55,.06),0 10px 26px rgba(35,61,55,.16)}[data-v=new] .p .c.go{border-color:#89a49c}
+[data-v=new] .l .door.go{box-shadow:0 0 0 1.5px #ffc46b,0 14px 44px rgba(255,196,107,.24)}
+.sim{margin-top:10px;border:1px solid var(--line);background:none;border-radius:8px;min-height:44px;padding:6px 16px;font-size:15px}
+/* 工具 */
+.tools{background:var(--panel)}.g{margin-top:26px}.g h3{font-size:19px;color:var(--clay);padding-bottom:8px;border-bottom:2px solid currentColor}
+.g dl>div{display:grid;grid-template-columns:200px 1fr;gap:4px 24px;padding:16px 0;border-bottom:1px solid var(--line)}.g dt{font-weight:700;font-size:18px}.g dt small{display:block;font-weight:400;font-size:14px;color:var(--soft)}.g dd{max-width:46em}
+@media(max-width:640px){.g dl>div{grid-template-columns:1fr}}
+ul.k{margin:18px 0 0;padding-left:1.2em;max-width:44em}ul.k li{margin:8px 0}
+.end{color:var(--soft);font-size:14px;margin-top:26px;max-width:48em}
+</style></head>
+<body data-v="new">
+<header class="top"><div class="w"><h1>安靜動效預覽</h1>
+<p>七個工具，四個值得借鏡，三個不用。我沒有安裝任何一個，只參考做法，用自己的樣式寫出同類效果。</p>
+<div class="sw" role="group" aria-label="比較版本"><i></i><button id="bo" aria-pressed="false">現在</button><button id="bn" aria-pressed="true">建議</button></div>
+<p class="how">切換後，按下面的按鈕、選項、星星和摺疊試試。這是示範，按了不會改動任何網站。</p>
+<p id="still" hidden>您的裝置開了「減少動態」，所以這裏不會動。網站也會照樣尊重這個設定。</p></div></header>
+<main>
+<section><div class="w"><h2>逐個專案試</h2><p class="sub">手機沒有滑鼠，所以卡片升起的效果用「播放一次」看。靜止時，各網站的樣子大致不變。</p>
+<div class="demos">
+<div class="demo"><h3>臨床心語主站</h3><p>可以按的卡片輕輕升起，常見問題順着打開。</p><div class="stage m"><button class="c h" type="button"><b>我想先穩定一下</b><span>一至三分鐘的小練習，隨時可以停下來。</span></button><details><summary>需要先想好要說什麼嗎？</summary><p>示範文字：不需要。可以從現在的感受開始，慢慢來。</p></details><button class="b" type="button">了解諮商方式</button></div><button class="sim" type="button">播放一次</button></div>
+<div class="demo"><h3>知心選 PsyPick</h3><p>收藏星按下會縮一縮再彈回，分頁有底線劃出。</p><div class="stage p"><div class="tabs"><button type="button" class="on">全部</button><button type="button" class="h">活動</button><button type="button">求助</button></div><div class="c h"><div class="hd"><span>研究與證據</span><button class="star" type="button" aria-pressed="false" aria-label="收藏">☆</button></div><p class="t">示範條目：睡眠與情緒調節</p><p class="d">示範文字，不是真實研究。</p></div></div><button class="sim" type="button">播放一次</button></div>
+<div class="demo"><h3>Practice</h3><p>選項變色有過渡，按鈕有按下的感覺。流程和內容不改。</p><div class="stage q"><label><input type="radio" name="q" id="q1"> 先回應對方的感受</label><label><input type="radio" name="q" id="q2"> 先問清楚事情經過</label><button class="b" type="button">儲存我的回應</button></div></div>
+<div class="demo"><h3>人間燈火</h3><p>入口亮起一圈暖光。這項只是建議，未改網站。</p><div class="stage l"><button class="door h" type="button"><span>給每一個人</span><b>燈火小鎮</b></button><button class="o" type="button">傳給一個朋友</button></div><button class="sim" type="button">播放一次</button></div>
+</div>
+<ul class="k"><li><b>Oakland 紀念網站</b>不加動效。它是紀念老師的地方，安靜最合適，而且已經暫停。</li><li><b>求助資訊、自我評量和安定練習</b>完全不加。Practice 的倫理模組沒有入場動畫，只有和全站一樣的按鈕回應。</li></ul></div></section>
+<section class="tools"><div class="w"><h2>七個工具，逐個看</h2><p class="sub">12 月 24 日凌晨看過官方網站、授權和 GitHub 紀錄。沒有發現惡意程式的跡象，但我沒有逐行審查程式碼。</p>
+<div class="g"><h3>借做法，不安裝</h3><dl>
+<div><dt>Animate UI<small>animate-ui.com</small></dt><dd>品味最合適：開關、分頁、摺疊都做得細緻，也有照顧「減少動態」。可以免費用在網站，但不可以轉售元件。Practice 將來要做複雜互動時，先考慮它。</dd></div>
+<div><dt>Motion Primitives<small>motion-primitives.com</small></dt><dd>動作克制，授權最寬鬆（MIT）。缺點是 9 月後沒有更新，程式庫搜不到「減少動態」的處理。它擋了我的瀏覽器，所以我只讀了文字，沒有親眼看到動畫。</dd></div>
+<div><dt>Cult UI<small>cult-ui.com</small></dt><dd>陰影和卡片有質感，MIT 授權。不少元件是地球、手錶一類的擺設，對我們沒有用。</dd></div>
+<div><dt>React Bits<small>reactbits.dev</small></dt><dd>最多人用，今天仍有更新。只借「捲到時淡入」。流動背景和文字特效太搶眼，會拖慢手機，也不適合心理健康網站。可以用在網站，不可以轉售元件。</dd></div></dl></div>
+<div class="g"><h3>不用</h3><dl>
+<div><dt>Skillry<small>skillry.dev</small></dt><dd>它是賣 AI Skill 的市集，不是元件庫。安裝等於讓別人的指令控制 AI，它建議的指令又會自動下載最新版本，事前看不到改了什麼。部分要付費，和您「不額外花錢」的規則不合。</dd></div>
+<div><dt>Aceternity UI<small>ui.aceternity.com</small></dt><dd>賣相好，但偏向科技公司的宣傳頁。授權不准轉發原始檔，而主站的程式庫是公開的，放進去可能違反授權。整套範本要付費。</dd></div>
+<div><dt>Libraries.dev<small>libraries.dev</small></dt><dd>液態金屬、果凍和光球是為 AI 產品而做，放在求助網站會分散注意。元件本身免費（MIT），製作也認真。</dd></div></dl></div>
+<p class="end">貼文沒有給 Animate UI 和 Libraries.dev 的網址。兩個都是按名字和描述搜尋對上的。Libraries.dev 有液態金屬和果凍效果，但我在首頁沒有看到貼文說的粒子特效。</p></div></section>
+</main>
+<script>{
+const $=s=>document.querySelector(s),B=document.body,set=v=>{B.dataset.v=v;$('#bo').setAttribute('aria-pressed',v==='old');$('#bn').setAttribute('aria-pressed',v==='new')};
+$('#bo').onclick=()=>set('old');$('#bn').onclick=()=>set('new');
+const mq=matchMedia('(prefers-reduced-motion:reduce)'),show=()=>$('#still').hidden=!mq.matches;show();mq.addEventListener('change',show);
+document.querySelectorAll('.star').forEach(s=>s.onclick=()=>{const on=s.getAttribute('aria-pressed')!=='true';s.setAttribute('aria-pressed',on);s.textContent=on?'★':'☆'});
+document.querySelectorAll('.tabs').forEach(t=>t.onclick=e=>{if(e.target.tagName==='BUTTON')t.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===e.target))});
+document.querySelectorAll('.sim').forEach(b=>b.onclick=()=>{const els=[...b.parentElement.querySelectorAll('.h')],d=b.parentElement.querySelector('details');els.forEach(x=>x.classList.add('go'));if(d)d.open=true;setTimeout(()=>{els.forEach(x=>x.classList.remove('go'));if(d)d.open=false},1300)});
+document.querySelectorAll('.stage .h').forEach(x=>{x.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')x.classList.add('go')});x.addEventListener('pointerleave',()=>x.classList.remove('go'))});
+}</script></body></html>
