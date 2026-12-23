@@ -7,6 +7,7 @@
   "kind": "research",
   "evidence_level": 4,
   "evidence_note": "同儕審查系統性回顧與統合分析（JAMA Network Open，DOI: 10.1001/jamanetworkopen.2026.39448），經 PubMed 摘要頁核對",
+  "evidence_quote": "increased all-cause mortality (HR, 1.71",
   "ethics_flags": [],
   "psych_concepts": [],
   "caution": "全部納入研究皆為觀察性研究，不能證明 ADHD 導致死亡或用藥直接預防死亡；研究間異質性大；用藥比較僅基於其中少數研究，作者提醒謹慎解讀；數字為相對風險比，不是個人死亡機率。",

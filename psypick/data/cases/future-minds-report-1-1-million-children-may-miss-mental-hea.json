@@ -7,6 +7,7 @@
   "kind": "research",
   "evidence_level": 0,
   "evidence_note": "倡議聯盟根據 NHS 數據推算的政策報告，非同儕審查研究。",
+  "evidence_quote": "more than 1.1 million of them",
   "ethics_flags": [
     {
       "flag": "偏誤與公平",

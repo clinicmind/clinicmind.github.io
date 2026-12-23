@@ -7,6 +7,7 @@
   "kind": "research",
   "evidence_level": 2,
   "evidence_note": "橫斷面迴歸分析（Autism, 2026），全國代表性樣本但非介入研究，無法推論因果。",
+  "evidence_quote": "approximately 27% of autistic pupils",
   "ethics_flags": [
     {
       "flag": "偏誤與公平",
