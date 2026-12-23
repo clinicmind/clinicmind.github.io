@@ -109,7 +109,7 @@ module.exports = async ({ browser, shot }) => {
     };
     const n = await run(false), r = await run(true);
     const off = r.opt === 'none' && r.d.t === 'none' && r.d.s === 'none' && r.box === 'none';
-    const on = !n.has || (/0\\.98/.test(n.opt) && n.dy === -2 && n.d.s !== 'none');
+    const on = !n.has || (/0[.]98/.test(n.opt) && n.dy === -2 && n.d.s !== 'none');
     return [off && on && n.box === 'none' && !n.errs.length && !r.errs.length, `${n.has ? '' : '這版還沒有動效；'}按鈕 ${n.opt}、門升 ${n.dy}px、光暈 ${n.d.s}、求助視窗 ${n.box}｜減少動態：按鈕 ${r.opt}、門 ${r.d.t}、光暈 ${r.d.s}、求助視窗 ${r.box}；錯誤 ${n.errs.concat(r.errs).join('；') || 0}`];
   });
   await step('研究區：先試一關', async () => {
