@@ -7,6 +7,7 @@
   "kind": "research",
   "evidence_level": 2,
   "evidence_note": "同儕審查期刊橫斷面調查（Nature 旗艦系列期刊），自評資料",
+  "evidence_quote": "662 (2.7%) reported using AI/LLM",
   "ethics_flags": [
     {
       "flag": "危機處理",

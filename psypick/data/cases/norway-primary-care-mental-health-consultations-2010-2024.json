@@ -7,6 +7,7 @@
   "kind": "research",
   "evidence_level": 2,
   "evidence_note": "同儕審查期刊原創研究（Journal of Epidemiology & Community Health 2026;80(10):777，DOI 10.1136/jech-2026-226059，Beck、Reme、Worn，挪威公共衛生研究所）；數字照 BMJ 摘要原文抄錄",
+  "evidence_quote": "increased by 62% (9.9% to 16.0%)",
   "ethics_flags": [],
   "psych_concepts": [],
   "caution": "重複橫斷面登記研究，非因果設計：症狀編碼升幅不能證明求助者病情沒有惡化，也不能證明診斷減少；行政數據不含症狀嚴重度，無法確定升幅機制。臨床上不應以此否定求助者的困擾，症狀層面的求助增加本身仍需認真對待。",
