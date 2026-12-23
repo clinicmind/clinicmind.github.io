@@ -94,6 +94,24 @@ module.exports = async ({ browser, shot }) => {
     await say(page, '好朋友阿欣'); await say(page, '有點煩'); await say(page, '我瞓唔著'); await page.waitForTimeout(500); const c = await cam(page); await ctx.close();
     return [c[0] > 700, `0.5 秒後鏡頭 x=${c[0]}`];
   });
+  await step('安靜動效：按鈕和門有回應，求助視窗沒有；減少動態時全部沒有', async () => {
+    const run = async (reduced) => {
+      const { ctx, page, errs } = await open(`${U}?lang=zh`, { w: 1280, h: 900, reduced });
+      const has = (await page.content()).includes('安靜動效');
+      const hold = async (sel) => { const l = page.locator(sel).first(); await l.scrollIntoViewIfNeeded(); await l.hover(); await page.mouse.down(); await page.waitForTimeout(350); const t = await l.evaluate((e) => getComputedStyle(e).transform); await page.mouse.move(2, 2); await page.mouse.up(); await page.waitForTimeout(350); return t; };
+      const opt = await hold('#panel .opt');
+      const door = page.locator('#dTown'); await door.scrollIntoViewIfNeeded(); await page.mouse.move(2, 2); await page.waitForTimeout(400);
+      const y0 = await door.evaluate((e) => e.getBoundingClientRect().top); await door.hover(); await page.waitForTimeout(450);
+      const d = await door.evaluate((e) => ({ t: getComputedStyle(e).transform, s: getComputedStyle(e).boxShadow.slice(0, 40), y: e.getBoundingClientRect().top })); await pic(page, reduced ? '14-door-reduced' : '14-door');
+      await page.evaluate(() => { const b = document.querySelector('#sheet'); b.classList.contains('open') || [...document.querySelectorAll('button')].find((e) => /求助|幫助|支援|需要/.test(e.textContent))?.click(); }); await page.waitForTimeout(300);
+      const open2 = await page.locator('#sheet.open').count(); const box = open2 ? await hold('#box button, #box .btn') : '求助視窗沒有開到'; await pic(page, reduced ? '15-sheet-reduced' : '15-sheet');
+      await ctx.close(); return { has, opt, d, dy: Math.round((d.y - y0) * 10) / 10, box, errs };
+    };
+    const n = await run(false), r = await run(true);
+    const off = r.opt === 'none' && r.d.t === 'none' && r.d.s === 'none' && r.box === 'none';
+    const on = !n.has || (/0\\.98/.test(n.opt) && n.dy === -2 && n.d.s !== 'none');
+    return [off && on && n.box === 'none' && !n.errs.length && !r.errs.length, `${n.has ? '' : '這版還沒有動效；'}按鈕 ${n.opt}、門升 ${n.dy}px、光暈 ${n.d.s}、求助視窗 ${n.box}｜減少動態：按鈕 ${r.opt}、門 ${r.d.t}、光暈 ${r.d.s}、求助視窗 ${r.box}；錯誤 ${n.errs.concat(r.errs).join('；') || 0}`];
+  });
   await step('研究區：先試一關', async () => {
     const { ctx, page, errs } = await open(`${U}research.html?lang=zh`);
     await page.locator('button', { hasText: '只有五分鐘' }).click(); await page.waitForTimeout(500);
