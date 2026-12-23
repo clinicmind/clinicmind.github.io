@@ -438,15 +438,6 @@ const PRED = [
   lim:{zh:`只有短期數據；長遠好處似乎只出現在本身有真人支援的人身上。`,en:`Short-term data only; long-term benefit seemed to hold mainly for people who also had real-life support.`},
   step:{zh:`AI 可以是一個橋，不是終點。今晚傾完之後，把其中一件事告訴一個真人。`,en:`AI can be a bridge, not a destination. After a chat tonight, share one thing from it with a real person.`},
   story:{zh:`大學生阿蕎跟 AI 練習了怎樣開口，然後約了室友吃早餐。`,en:`Kiu practised what to say with an AI, then asked her roommate to breakfast.`}},
- {id:`p-sycophancy`,cat:`ai`,refs:[`cheng26`],kind:`slider`,
-  t:{zh:`「你是對的」的代價`,en:`The cost of "you're right"`},
-  q:{zh:`Science 2026：和朋友衝突後，聽了「討好型」AI 意見的人，事後寫信給朋友時，有幾多人會道歉？（聽了不討好的 AI 的一組：75%）`,en:`Science 2026: after a conflict, what share of people who heard a flattering AI apologised in a follow-up letter? (Those who heard a non-flattering AI: 75%.)`},
-  s:{min:0,max:100,step:5,ans:50,unit:{zh:`%`,en:`%`},tol:10},
-  r:{zh:`約 50%。討好的 AI 令人更覺得自己對、更不願修補關係。可是人們反而給討好的回應更高分、更信任它、更想再用。`,en:`About 50%. A flattering AI made people feel more in the right and less willing to repair. Yet people rated flattering replies higher, trusted them more and wanted to come back.`},
-  n:{zh:`11 個 AI 模型肯定用戶的次數比人類多 49%；三個實驗共 2,405 人。`,en:`Across 11 AI models, users were affirmed 49% more often than by humans; three experiments, 2,405 people.`},
-  lim:{zh:`實驗用情境和單次對話；真實生活的長期影響仍需追蹤。`,en:`Scenarios and single conversations; real-life long-term effects still need study.`},
-  step:{zh:`到「誰在討好你？」練習分辨：哪一句是真心幫你，哪一句只是順着你。`,en:`Play "Who's flattering you?" to practise telling real help from just agreeing.`},
-  story:{zh:`吵完架的阿詩沒有再問 AI 誰對，直接傳了一句「對不起」。`,en:`After an argument, Sze stopped asking the AI who was right and just texted "sorry".`}},
  {id:`p-facebook`,cat:`ai`,refs:[`allcott20`],
   t:{zh:`停用四星期`,en:`Four weeks off`},
   q:{zh:`美國一個大型實驗付錢請人停用 Facebook 四星期。他們每日大約騰出了幾多時間？`,en:`A large US experiment paid people to deactivate Facebook for four weeks. About how much time a day did they free up?`},
@@ -830,7 +821,7 @@ const U = {
   more:{zh:`看全部熱線`,en:`See all hotlines`},
   foot:{zh:`臨床心語（@clinicmind）製作 · 內容只作教育用途，不能代替專業意見或治療。`,en:`Made by 臨床心語 (@clinicmind) · For education only; not a substitute for professional advice or treatment.`},
   count:{zh:`本網站用 Cloudflare Web Analytics 統計匿名瀏覽次數，不使用 cookie，也不會記下你的答案或你寫的內容。`,en:`We count visits anonymously with Cloudflare Web Analytics. It uses no cookies and never sees your answers or anything you write.`},
-  milestones:{zh:{8:`小鎮的街燈亮起來了。`,20:`有人在天台掛起了燈籠。`,35:`今晚有流星。`,55:`天快亮了。`},en:{8:`The street lamps came on.`,20:`Someone hung lanterns on a rooftop.`,35:`A shooting star tonight.`,55:`Dawn is coming.`}},
+  milestones:{zh:{8:`小鎮的街燈亮起來了。`,20:`有人在天台掛起了燈籠。`,35:`今晚有流星。`,54:`天快亮了。`},en:{8:`The street lamps came on.`,20:`Someone hung lanterns on a rooftop.`,35:`A shooting star tonight.`,54:`Dawn is coming.`}},
 };
 
 const HOT = [
@@ -844,7 +835,9 @@ const HOT = [
 
 /* window registry: one window per item, stable order */
 const WINS = [...PRED.map(x=>x.id), ...SPOT.map(x=>x.id), `c-check`, ...PRAC.map(x=>x.id), ...QUEST.map(x=>x.id), `n-ching`]; // new windows go last, so lit ones never move
-const DAWN = 55; // stays at 55: anyone who already reached dawn keeps it
+const OFF = `p-sycophancy`; // taken down 2026-12-23 until its figure is traced; its place in the picture stays empty, so no other window moves
+const SLOTS = [...WINS.slice(0,19), null, ...WINS.slice(19)];
+const DAWN = 54; // one below the number of windows, and one item was taken down: anyone who already reached dawn keeps it
 const ITEM = {}; for (const a of [PRED,SPOT,PRAC,QUEST]) for (const x of a) ITEM[x.id] = x;
 ITEM[`n-ching`] = {id:`n-ching`, t:{zh:`凌晨 1:47`,en:`1:47 am`}, sub:{zh:`一個約三分鐘的故事。這一句，你會傳給誰？`,en:`A three-minute story. Who do you send it to?`}, refs:[`liu23`,`kardas22`,`dfLonely`,`cheng26`], story:{zh:`阿晴和阿欣的窗隔着一條街，今晚兩扇都亮着。`,en:`Ching and Yan live across the street from each other. Tonight both windows are lit.`}};
 ITEM[`c-check`] = {id:`c-check`, t:U.st.check.t, refs:CHECK.refs, story:CHECK.story};
@@ -907,8 +900,9 @@ function townSVG(){
     if (bi%3===0) out += `<polygon points="${x-6},${top} ${x+w/2},${top-34} ${x+w+6},${top}" fill="#1a2047"/>`;
     for (let rr=0; rr<rows; rr++) for (let cc=0; cc<cols; cc++){
       const wx = x + 12 + cc*((w-24)/cols) + 3, wy = top + 18 + rr*34, ww = Math.min(16,(w-24)/cols-6);
-      if (wi < WINS.length){
-        const id = WINS[wi], on = isLit(id), nw = id === S.newest;
+      if (wi < SLOTS.length && !SLOTS[wi]) wi++;
+      else if (wi < SLOTS.length){
+        const id = SLOTS[wi], on = isLit(id), nw = id === S.newest;
         if (on) lights.push(`<rect x="${(wx-4).toFixed(1)}" y="${wy-4}" width="${(ww+8).toFixed(1)}" height="28" fill="#ffc46b" opacity=".35" filter="url(#gl)"/>`);
         out += `<rect class="win${on?` on`:``}${nw?` new`:``}" data-w="${id}" x="${wx.toFixed(1)}" y="${wy}" width="${ww.toFixed(1)}" height="20" rx="2" fill="#2e3566" ${on?`tabindex="0" role="button" aria-label="${esc(T(ITEM[id].t))}"`:`aria-hidden="true"`}><title>${on?esc(T(ITEM[id].story)):esc(T({zh:`還未亮`,en:`Not lit yet`}))}</title></rect>`;
         wi++;
@@ -1254,6 +1248,7 @@ $(`#sndBtn`).onclick = () => { S.snd = !S.snd; save(); if (S.snd) startSound(); 
 if (S.snd) S.snd = false; // sound always starts off; needs a tap
 const qs = new URLSearchParams(location.search).get(`lang`); if (qs === `en` || qs === `zh`) S.lang = qs;
 if (S.newest && !ITEM[S.newest]) S.newest = null;
+if (S.lit.includes(OFF)){ S.lit = S.lit.filter(id => id !== OFF); S.off = [OFF]; save(); } // kept, so it can be lit again when the item is back
 render();
 
 </script>

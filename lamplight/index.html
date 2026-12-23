@@ -425,7 +425,7 @@ const save = () => store.set(NKEY, JSON.stringify(S));
 let lang = new URLSearchParams(location.search).get(`lang`); if (lang !== `en` && lang !== `zh`) lang = store.get(`lamplight.lang`) === `en` ? `en` : `zh`;
 const T = o => o == null ? `` : (o[lang] ?? o.zh);
 const still = () => matchMedia(`(prefers-reduced-motion: reduce)`).matches;
-function townLit(){ try { const t = JSON.parse(store.get(TKEY)||`null`); return t && Array.isArray(t.lit) ? t.lit : []; } catch(e){ return []; } }
+function townLit(){ try { const t = JSON.parse(store.get(TKEY)||`null`); return t && Array.isArray(t.lit) ? t.lit.filter(id => id !== `p-sycophancy`) : []; } catch(e){ return []; } } // that window is taken down for now
 function lightTown(ids){ // adds windows, never removes any
   let t = null; try { t = JSON.parse(store.get(TKEY)||`null`); } catch(e){}
   if (!t || typeof t !== `object`) t = {lang, lit:[], seen:{}, snd:false, newest:null};
