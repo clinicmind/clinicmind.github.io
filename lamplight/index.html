@@ -118,6 +118,14 @@ textarea{width:100%;min-height:92px;resize:vertical;background:#12102e;border:1.
  #more{grid-column:1/-1;position:relative}
  #clock{font-size:52px;bottom:24px;padding:13px 18px}
 }
+/* 安靜動效：只回應訪客自己的動作；求助視窗不加；選了減少動態就完全沒有 */
+@media screen and (prefers-reduced-motion:no-preference){
+.panel .opt,.panel .btn,.panel .tpl button{transition:border-color .2s,background .2s,transform .18s cubic-bezier(.2,.6,.2,1)}
+.panel :is(.opt,.btn,.tpl button):active{transform:scale(.98)}
+.door{transition:transform .28s cubic-bezier(.2,.6,.2,1),box-shadow .28s cubic-bezier(.2,.6,.2,1)}
+@media (hover:hover){.door:hover{transform:translateY(-2px);box-shadow:0 0 0 1.5px var(--lamp),0 14px 44px rgba(255,196,107,.18)}.door.res:hover{box-shadow:0 0 0 1.5px var(--teal),0 14px 44px rgba(127,224,207,.16)}}
+.door:active{transform:scale(.99)}
+}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
