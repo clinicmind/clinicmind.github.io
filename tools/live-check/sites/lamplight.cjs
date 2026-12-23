@@ -122,6 +122,15 @@ module.exports = async ({ browser, shot }) => {
     for (const [q, n] of [['Heinz', 1], ['McBain', 3], ['relational lens', 1], ['Koegel', 1], ['Gadhachanda', 1]]) { await page.locator('#libSearch').fill(q); await page.waitForTimeout(250); const d = await page.locator('#sheetBox li, #sheet li, dialog li').allInnerTexts(); const doi = [...new Set(d.join(' ').match(/10\.\d{4,}\/\S+/g) ?? [])]; if (doi.length !== n) ok = false; out.push(`${q} ${doi.length} 項（${doi.join('、')}）`); }
     await ctx.close(); return [ok && !errs.length, `${out.join('；')}；錯誤 ${errs.join('；') || 0}`];
   });
+  await step('拿下的題目「50% 對 75% 道歉」不再出現，點亮過的人不受影響', async () => {
+    const seed = { 'lamplight.town.v1': JSON.stringify({ lang: 'zh', lit: ['p-train', 'p-sycophancy', 'q-meet'], seen: {}, snd: false, newest: 'p-sycophancy' }) };
+    const { ctx, page, errs } = await open(`${U}town.html?lang=zh`, { seed });
+    const t = await page.evaluate(() => ({ lamps: document.getElementById('lamps').innerText.replace(/\\s+/g, ' '), wins: document.querySelectorAll('.win').length, on: document.querySelectorAll('.win.on').length, src: document.documentElement.innerHTML }));
+    await pic(page, '13-town-removed');
+    await page.goto(`${U}research.html?lang=zh`, { waitUntil: 'load' }); const r = await page.content(); await ctx.close();
+    const bad = /事後寫信|follow-up letter/;
+    return [t.wins === 55 && t.on === 2 && !bad.test(t.src) && !bad.test(r) && r.includes('10.1126/science.aec8352') && !errs.length, `${t.lamps}；窗 ${t.wins}、亮 ${t.on}；小鎮還有這題 ${bad.test(t.src)}、研究區 ${bad.test(r)}；原研究仍在 ${r.includes('10.1126/science.aec8352')}；錯誤 ${errs.join('；') || 0}`];
+  });
   for (const p of ['index.html', 'town.html', 'research.html']) await step(`${p} 四個寬度：橫向捲動、按鈕高度、錯誤`, async () => {
     const out = []; let ok = true;
     for (const [w, h] of SIZES) { const { ctx, page, errs } = await open(`${U}${p}?lang=zh`, { w, h }); const o = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth); const s = await small(page); if (o > 0 || s.length || errs.length) ok = false; out.push(`${w}：多出 ${o}px、矮按鈕 ${s.join('、') || 0}、錯誤 ${errs.join('；') || 0}`); if (w === 1440 || w === 390) await pic(page, `12-${p.replace('.html', '')}-${w}`); await ctx.close(); }
