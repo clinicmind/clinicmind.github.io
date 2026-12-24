@@ -189,18 +189,18 @@
         (tr.price_tier === "免費" ? '<span class="fee">' + t("free") + "</span>" : (tr.price ? '<span class="fee">' + esc(tr.price) + "</span>" : "")) +
         (tr.ce_credits && !/^(無|否|no|none)$/i.test(tr.ce_credits) ? '<span class="badge">' + t("ce") + "</span>" : "") +
         '<span class="prov">' + esc(tr.provider || "") + "</span>" +
-        (withIcs && /^\d{4}-\d{2}-\d{2}/.test(tr.event_date || "") ? '<button type="button" class="ics-btn" data-ics="' + esc(c.slug) + '">' + t("addCal") + "</button>" : "") +
+        (withIcs && /^\d{4}-\d{2}-\d{2}/.test(tr.event_date || "") ? '<button type="button" class="ics-btn" data-ics="' + esc(c.slug) + '" aria-label="' + esc(t("addCal") + "：" + title) + '">' + t("addCal") + "</button>" : "") +
         statusBadge(c) + "</div>";
     } else {
       foot = '<div class="cardfoot">' + evMeter(c.evidence_level) +
         (c.mention_count > 1 ? '<span class="evnum">' + t("collection", { n: c.mention_count }) + "</span>" : "") +
         '<span class="dom mono">' + esc(c.source_domain || "") + "</span>" +
-        (c.has_ethics_flags ? '<span class="ethics-flag" title="' + t("ethics") + '">⚑</span>' : "") + statusBadge(c) + "</div>";
+        (c.has_ethics_flags ? '<span class="ethics-flag" role="img" aria-label="' + t("ethics") + '" title="' + t("ethics") + '">⚑</span>' : "") + statusBadge(c) + "</div>";
     }
     return '<article class="card sig' + read + '" style="--shade:' + esc(cat.color) + '">' +
       '<div class="cardtop"><span class="catchip"><b aria-hidden="true">' + esc(catMark(c.category)) + "</b>" + esc(catLabel(c.category)) + "</span>" +
       '<span class="mono cdate">' + esc(day(when(c))) + "</span>" +
-      '<button class="fav-star" data-fav="' + esc(c.slug) + '" aria-pressed="' + isFav(c.slug) + '" aria-label="' + t("save") + '">' + (isFav(c.slug) ? "★" : "☆") + "</button></div>" +
+      '<button class="fav-star" data-fav="' + esc(c.slug) + '" aria-pressed="' + isFav(c.slug) + '" aria-label="' + esc(t("save") + "：" + title) + '">' + (isFav(c.slug) ? "★" : "☆") + "</button></div>" +
       '<h3 class="card-title"><a ' + caseHref(c.slug) + '>' + esc(title) + "</a></h3>" +
       '<p class="card-summary">' + esc(pick(c, "summary")) + "</p>" + foot + "</article>";
   }
@@ -686,7 +686,7 @@
     return q.toLowerCase().split(/\s+/).filter(Boolean).every(function (w) { return hay.indexOf(w) >= 0; });
   }
   function renderFamilyRead() {
-    famShell("read", '<div class="toolbar"><input class="search" id="fam-search" type="search" placeholder="' + t("famSearch") + '" value="' + esc(famState.q) + '">' +
+    famShell("read", '<div class="toolbar"><input class="search" id="fam-search" type="search" aria-label="' + t("famSearch") + '" placeholder="' + t("famSearch") + '" value="' + esc(famState.q) + '">' +
       famChips("age", FAM.ages, famState.age, t("famAllAges")) +
       famChips("topic", FAM.topics.filter(function (x) { return x !== "親子活動"; }), famState.topic, t("famAllTopics")) +
       famChips("region", FAM.regions, famState.region, t("famAllRegions")) + '</div><div id="fam-results"></div>');
