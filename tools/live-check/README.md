@@ -5,7 +5,7 @@
 
 ## 怎樣用
 
-1. 改 `request.json`：`sites` 填 `practice`、`practice-more`（督導頁有沒有外洩、作答儲存、書目連結）、`public`（主站、人間燈火和求助卡、PsyPick、Oakland）、`lamplight`（人間燈火故事、小鎮、研究區逐步玩一次；填了 `previewRef` 就查那個分支，否則查正式網站），`toolbox`（臨床工具箱：計算例子、家庭圖、入口連結），`psypick`（會議、親子、賞金獵人有沒有把過期的當作未舉行，每頁載不載入得到；填了 `previewRef` 就查那個分支），`note` 寫這次為甚麼查。
+1. 改 `request.json`：`sites` 填 `practice`、`practice-more`（督導頁有沒有外洩、作答儲存、書目連結）、`public`（主站、人間燈火和求助卡、PsyPick、Oakland）、`lamplight`（人間燈火故事、小鎮、研究區逐步玩一次；填了 `previewRef` 就查那個分支，否則查正式網站），`toolbox`（臨床工具箱：計算例子、家庭圖、入口連結），`psypick`（會議、親子、賞金獵人有沒有把過期的當作未舉行，每頁載不載入得到；填了 `previewRef` 就查那個分支），`library`（書庫：收起的九冊打不開，其餘四本正常），`note` 寫這次為甚麼查。
 2. 新的功能要查，就在 `sites/` 對應的檔加一項；每項附一個 `broken`（故意弄壞的樣子），檢查要捉得到。
 3. 要看未上線的分支，`sites` 加 `preview`，`previewRef` 填分支名。
 4. 提交、推送到 `claude/live-check`。
