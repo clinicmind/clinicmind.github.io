@@ -112,6 +112,11 @@ module.exports = async ({ browser, shot }) => {
     const on = !n.has || (/0[.]98/.test(n.opt) && n.dy === -2 && n.d.s !== 'none');
     return [off && on && n.box === 'none' && !n.errs.length && !r.errs.length, `${n.has ? '' : '這版還沒有動效；'}按鈕 ${n.opt}、門升 ${n.dy}px、光暈 ${n.d.s}、求助視窗 ${n.box}｜減少動態：按鈕 ${r.opt}、門 ${r.d.t}、光暈 ${r.d.s}、求助視窗 ${r.box}；錯誤 ${n.errs.concat(r.errs).join('；') || 0}`];
   });
+  await step('研究圖書館：兩條補回的論文作者', async () => {
+    const { ctx, page, errs } = await open(`${U}research.html?lang=zh`); const t = await page.content(); await ctx.close();
+    const a = t.includes('Jaroszewski AC, Jonathan GK, Jones GM, Patel A, Jacoby RJ, Wilhelm S. Randomized'), b = t.includes('Liu L, Lin Y. Personality traits');
+    return [a && b && !errs.length, `Jaroszewski 等六人 ${a}；Liu、Lin ${b}；錯誤 ${errs.join('；') || 0}`];
+  });
   await step('研究區：先試一關', async () => {
     const { ctx, page, errs } = await open(`${U}research.html?lang=zh`);
     await page.locator('button', { hasText: '只有五分鐘' }).click(); await page.waitForTimeout(500);
