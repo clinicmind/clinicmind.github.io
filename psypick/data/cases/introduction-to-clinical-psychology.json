@@ -11,7 +11,7 @@
   "psych_concepts": [],
   "caution": "免費僅指旁聽或免費註冊；證書、學分是否另收費請以課程頁為準。",
   "verify_needed": true,
-  "verify_reason": "edx.org 頁面本次無法讀取，免費旁聽狀態依 Muse 經 proxy 鏡像核實，未獨立確認",
+  "verify_reason": "免費旁聽（Audit course）和 US$249 證書軌已於 2026-12-24 在 edX 課程頁核實",
   "brief_zh": [
     "7 週自定進度，每週 1–2 小時",
     "免費旁聽上完整課程；證書軌 $249 USD（頁面原文 Optional upgrade available）",
@@ -36,7 +36,7 @@
   "training": {
     "audience_level": "初學者至臨床工作者進修皆宜",
     "ce_credits": "無（頁面未提及）",
-    "deadline": "免費軌 Expires on Dec 26（據頁面）",
+    "deadline": "本期 2027-05-15 結束",
     "event_date": "隨選",
     "format": "線上自學",
     "language": "英文",

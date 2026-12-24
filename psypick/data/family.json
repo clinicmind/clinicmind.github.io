@@ -1898,18 +1898,18 @@
   },
   {
    "kind": "activity",
-   "title_zh": "地球科學工作坊：龍捲風、海洋危機、雲朵探險（香港科學館 10–12 月）",
-   "title_en": "Earth Science Workshops at Hong Kong Science Museum (Oct–Dec 2026)",
-   "summary_zh": "香港科學館地球科學廳 10 至 12 月的週末半小時工作坊，題目有「多角度看防災」「龍捲風」「海洋危機」「雲朵探險」「你好，石頭先生！」等。常設展覽參觀人士免費參加，每節 24 人，粵語進行。",
-   "summary_en": "Weekend half-hour workshops on disaster preparedness, tornadoes, ocean crisis, clouds, rocks and air, free for permanent-exhibition visitors; 24 per session, in Cantonese.",
+   "title_zh": "地球科學工作坊：防災、空氣、海洋、岩石（香港科學館，至 2027 年 3 月）",
+   "title_en": "Earth Science Workshops at Hong Kong Science Museum (to March 2027)",
+   "summary_zh": "香港科學館地球科學廳的半小時工作坊，已延續至 2027 年 3 月，題目有「備災多面睇」「奇妙空氣科學」「海洋危機」「幸會啊~岩石先生！」等。常設展覽參觀人士免費參加，每節 24 人，粵語進行。",
+   "summary_en": "Half-hour workshops on disaster preparedness, air, oceans, clouds and rocks, now running to March 2027; free for permanent-exhibition visitors, 24 per session, in Cantonese.",
    "ages": [
     "6-12歲"
    ],
    "topic": "親子活動",
    "region": "香港",
    "tips": [
-    "10–11 月場次：10/10、10/17、10/25、10/31、11/7、11/8、11/15、11/18、11/21、11/22，每天兩節。",
-    "大部分日子是下午 2:30 和 3:30 開始；11 月 18 日改為 3:30 和 4:30。"
+    "餘下場次：12/27、1/3、1/10、1/16、1/20、1/23、1/30、2/14、2/21、2/28、3/7、3/13、3/14、3/17、3/20、3/27，每天兩節。",
+    "大部分日子是下午 2:30 和 3:30 開始；1 月 20 日和 3 月 17 日改為 3:30 和 4:30。"
    ],
    "when_to_seek_help": "",
    "source_type": "政府",
@@ -1924,8 +1924,8 @@
    "verify_reason": "",
    "activity": {
     "date_start": "2026-10-10",
-    "date_end": "2026-12-27",
-    "time": "多數為下午 2:30–3:00、3:30–4:00（11/18 為 3:30–4:00、4:30–5:00）",
+    "date_end": "2027-03-27",
+    "time": "多數為下午 2:30–3:00、3:30–4:00（1/20、3/17 為 3:30–4:00、4:30–5:00）",
     "venue": "香港科學館 一樓 地球科學廳 地球探知角（Discovery Corner, Earth Science Gallery, 1/F）",
     "price": "Free for museum visitors of Permanent Exhibitions",
     "free": false,
@@ -1933,7 +1933,7 @@
     "signup": "原頁未寫明；每節24人",
     "deadline": "",
     "organizer": "香港科學館（康文署）",
-    "last_checked": "2026-10-05"
+    "last_checked": "2026-12-24"
    },
    "deal": null,
    "bounty": null,
@@ -6082,9 +6082,9 @@
   },
   {
    "kind": "activity",
-   "title_zh": "生物多樣性工作坊（香港科學館，10–12月）",
-   "title_en": "Biodiversity Workshops at Hong Kong Science Museum",
-   "summary_zh": "每次 30 分鐘，主題輪替：蜜蜂、種子、蝴蝶、雀鳥、海龜、蝙蝠等。10至12月多個週末和星期三舉行，參觀常設展覽人士即場免費參加。",
+   "title_zh": "生物多樣性工作坊（香港科學館，至 2027 年 3 月）",
+   "title_en": "Biodiversity Workshops at Hong Kong Science Museum (to March 2027)",
+   "summary_zh": "每次 30 分鐘，主題輪替：蜜蜂、種子、蝴蝶、雀鳥、海龜、蝙蝠等。已延續至 2027 年 3 月，多個週末和星期三舉行，參觀常設展覽人士即場免費參加。",
    "summary_en": "30-minute rotating workshops (bees, seeds, butterflies, birds, turtles, bats, etc.) on weekends and some Wednesdays, free for permanent-exhibition visitors.",
    "ages": [
     "6-12歲"
@@ -6108,7 +6108,7 @@
    "verify_reason": "",
    "activity": {
     "date_start": "2026-10-03",
-    "date_end": "2026-12-27",
+    "date_end": "2027-03-31",
     "time": "下午2:00–2:30 及 3:00–3:30（以粵語進行；日期及主題見網頁）",
     "venue": "香港科學館地下 生物多樣性展廳 自然實驗室",
     "price": "常設展覽參觀人士即場免費參加",
@@ -6117,7 +6117,7 @@
     "signup": "即場參加，先到先得",
     "deadline": "",
     "organizer": "香港科學館",
-    "last_checked": "2026-10-01"
+    "last_checked": "2026-12-24"
    },
    "url": "https://hk.science.museum/tc/web/scm/event/bg_workshop.html",
    "source_title": "生物多樣性工作坊",
@@ -6376,7 +6376,8 @@
    "region": "澳門",
    "tips": [
     "無需預先報名，歡迎到場；每場 15 對親子",
-    "部分圖書館個別週末因維修暫停，出發前宜查看網頁"
+    "部分圖書館個別週末因維修暫停，出發前宜查看網頁",
+    "12 月 26 日（六）黑沙環公園黃營均兒童圖書館和青洲坊圖書館暫停一次。"
    ],
    "when_to_seek_help": "",
    "source_type": "政府",
@@ -6400,7 +6401,7 @@
     "signup": "無需預先報名",
     "deadline": "",
     "organizer": "澳門公共圖書館（文化局）",
-    "last_checked": "2026-10-01"
+    "last_checked": "2026-12-24"
    },
    "url": "https://www.library.gov.mo/zh-hant/promotion-events/events/detail/storytelling2026",
    "source_title": "2026年故事天地 (7-12月)",
@@ -6411,10 +6412,10 @@
   },
   {
    "kind": "activity",
-   "title_zh": "「嬰幼繪本氹氹轉」嬰幼兒親子閱讀（11–12月場次）",
+   "title_zh": "【報名已結束】「嬰幼繪本氹氹轉」嬰幼兒親子閱讀（11–12月場次）",
    "title_en": "Baby Picture Book Fun (Nov–Dec sessions)",
-   "summary_zh": "為 6 至 48 個月寶寶和家長而設的繪本活動，每場 10 對親子，在四間圖書館舉行，免費。10月場次已截止，11–12月場次報名至 11月4日，抽籤錄取。",
-   "summary_en": "Free picture-book sessions for babies 6–48 months and a parent at four libraries; Nov–Dec sessions open for One Account registration until 4 Nov (lottery).",
+   "summary_zh": "為 6 至 48 個月寶寶和家長而設的繪本活動，每場 10 對親子，免費，抽籤錄取。全部場次的報名已經結束；最後一場是 12 月 27 日 10:00 氹仔圖書館。",
+   "summary_en": "Free picture-book sessions for babies 6–48 months and a parent, by lottery. Registration for all sessions has closed; the last session is 27 December, 10:00, Taipa Library.",
    "ages": [
     "0-1歲",
     "1-3歲"
@@ -6446,9 +6447,9 @@
     "free": true,
     "age_range": "6–48個月嬰幼兒及其家長",
     "signup": "一戶通網上報名，抽籤錄取",
-    "deadline": "2026-11-04",
+    "deadline": "2026-11-25",
     "organizer": "澳門公共圖書館（文化局）",
-    "last_checked": "2026-10-01"
+    "last_checked": "2026-12-24"
    },
    "url": "https://www.library.gov.mo/zh-hant/promotion-events/events/detail/202610-12-Baby",
    "source_title": "2026年嬰幼兒親子閱讀推廣活動-嬰幼繪本氹氹轉（10-12月）",
@@ -7053,19 +7054,18 @@
   },
   {
    "kind": "activity",
-   "title_zh": "蠟的變身魔法（澳門科學館親子工作坊）",
+   "title_zh": "【報名已截止】蠟的變身魔法（澳門科學館親子工作坊）",
    "title_en": "The Magic of Wax - Parent-Child Workshop at Macao Science Center",
-   "summary_zh": "澳門科學館在聖誕日（12 月 25 日）於創客空間舉辦親子工作坊「蠟的變身魔法」，對象為 5 至 10 歲親子。收費方面兩個來源說法不一（MOP 100／免費），報名前宜向科學館查詢確認。",
-   "summary_en": "On Christmas Day (25 December), the Macao Science Center runs a parent-child workshop, \"The Magic of Wax\", at its makerspace for children aged 5-10 with a parent. Sources disagree on the fee (MOP 100 vs free), so please confirm with the center before registering.",
+   "summary_zh": "澳門科學館 12 月 25 日 11:00–12:00 在創客空間舉辦親子工作坊「蠟的變身魔法」，對象為 5 至 10 歲親子，15 組，每組 MOP 100。經一戶通報名，報名期 12 月 7 日至 16 日，已經截止。",
+   "summary_en": "On 25 December, 11:00–12:00, the Macao Science Center runs \"The Magic of Wax\" at its makerspace for children aged 5–10 with a parent (15 pairs, MOP 100). Registration through One Account ran from 7 to 16 December and has closed.",
    "ages": [
     "6-12歲"
    ],
    "topic": "親子活動",
    "region": "澳門",
    "tips": [
-    "聖誕日舉行，宜提早查詢報名方式與名額。",
-    "對象為 5 至 10 歲親子，參加前確認年齡要求。",
-    "收費未核實，出發前先向科學館查詢。"
+    "報名已於 12 月 16 日截止，沒有報名請不要專程前往。",
+    "科學館其他活動見官網「活動推介」。"
    ],
    "when_to_seek_help": "",
    "source_type": "政府",
@@ -7077,22 +7077,22 @@
     "聖誕",
     "創客空間"
    ],
-   "verify_needed": true,
-   "verify_reason": "收費兩個來源說法不一（MOP 100／免費）；工作坊具體時間未見官方頁面列明。",
+   "verify_needed": false,
+   "verify_reason": "",
    "activity": {
     "date_start": "2026-12-25",
     "date_end": "2026-12-25",
-    "time": "",
+    "time": "11:00–12:00",
     "venue": "澳門科學館創客空間",
-    "price": "",
-    "free": null,
+    "price": "MOP 100",
+    "free": false,
     "age_range": "5-10 歲親子",
-    "signup": "",
-    "deadline": "",
+    "signup": "一戶通報名（12 月 7 日至 16 日），已截止；15 組親子",
+    "deadline": "2026-12-16",
     "organizer": "澳門科學館",
-    "last_checked": "2026-12-04"
+    "last_checked": "2026-12-24"
    },
-   "url": "https://www.msc.org.mo/zh",
+   "url": "https://www.msc.org.mo/zh/activity-detail/41/3470e8e68ce198fccda37a1f7ff094fa",
    "source_title": "澳門科學館",
    "org": "澳門科學館",
    "slug": "magic-of-wax-parent-child-workshop-macao-science-center",

@@ -21,7 +21,7 @@
   "verify_needed": true,
   "verify_reason": "edx.org 頁面本次無法讀取，免費旁聽狀態依 Muse 經 proxy 鏡像核實，未獨立確認",
   "brief_zh": [
-    "6 週自定進度，每週 2–3 小時；免費（Free），證書可選升級",
+    "6 週自定進度，每週 2–3 小時；免費旁聽，證書軌 US$149",
     "涵蓋心理健康惡化因子辨識、危機溝通、自傷與自殺預防策略",
     "對象：家長、教師、社工、諮商師、GP、心理健康專業人員等守門人"
   ],
@@ -49,11 +49,11 @@
     "event_date": "隨選",
     "format": "線上自學",
     "language": "英文（另有德文版）",
-    "price": "Free（免費）；頁面原文 Optional upgrade available",
+    "price": "免費旁聽（Audit course）；證書軌 US$149",
     "price_tier": "免費",
     "provider": "edX / Curtin University",
     "signup_url": "https://www.edX.org/learn/mental-health/curtin-university-talk-to-me-improving-mental-health-and-suicide-prevention-in-young-adults",
-    "event_time_note": "頁面顯示 There is one session available: Starts Nov 7",
+    "event_time_note": "本期 2026-12-23 開始，2027-12-13 結束（自定進度）",
     "format_note": "線上自定進度（6 週）"
   },
   "posts": [

@@ -2637,7 +2637,7 @@
    "format": "線上",
    "language": "英語",
    "organizer": "British Association for Counselling & Psychotherapy (BACP)",
-   "fee_text": "",
+   "fee_text": "BACP 職場分會會員 £35；BACP 會員 £40；非會員 £75",
    "url": "https://www.bacp.co.uk/events/www130127-working-with-working-with-workplace-counselling-in-the-real-world-navigating-complexity-boundaries-and-sustainable-working-lives/",
    "register_url": "https://www.bacp.co.uk/events/www130127-working-with-working-with-workplace-counselling-in-the-real-world-navigating-complexity-boundaries-and-sustainable-working-lives/",
    "venue": "線上",
@@ -2651,11 +2651,11 @@
    "domains": [
     "臨床心理"
    ],
-   "verify_needed": true,
-   "verify_notes": "票價未在官方頁文字顯示。",
+   "verify_needed": false,
+   "verify_notes": "",
    "speakers": [],
    "deadline": "",
-   "last_checked": "2026-12-18"
+   "last_checked": "2026-12-24"
   },
   {
    "slug": "bacp-working-with-self-harm-2027",
@@ -2669,7 +2669,7 @@
    "format": "線上",
    "language": "英語",
    "organizer": "British Association for Counselling & Psychotherapy (BACP)",
-   "fee_text": "",
+   "fee_text": "BACP 會員 £40；非會員 £75",
    "url": "https://www.bacp.co.uk/events/wwsh260127-working-with-self-harm-from-understanding-to-intervention/",
    "register_url": "https://www.bacp.co.uk/events/wwsh260127-working-with-self-harm-from-understanding-to-intervention/",
    "venue": "線上",
@@ -2683,11 +2683,11 @@
    "domains": [
     "臨床心理"
    ],
-   "verify_needed": true,
-   "verify_notes": "票價未在官方頁文字顯示。",
+   "verify_needed": false,
+   "verify_notes": "",
    "speakers": [],
    "deadline": "",
-   "last_checked": "2026-12-18"
+   "last_checked": "2026-12-24"
   },
   {
    "slug": "ukcp-trainee-symposium-2027",
