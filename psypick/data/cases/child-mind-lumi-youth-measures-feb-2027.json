@@ -1,0 +1,69 @@
+{
+  "title_zh": "免費講座：LUMI 青少年心理健康量表庫首次介紹",
+  "title_en": "First Look at LUMI: A Global Tool for Measuring Youth Mental Health",
+  "summary_zh": "Child Mind Institute 介紹 LUMI，一個開放取用的青少年心理健康量表庫，講者包括 Harold Koplewicz、Pim Cuijpers 和 Luis Augusto Rohde。美東時間 2027 年 2 月 17 日 12:00–13:00，即港澳 2 月 18 日 01:00–02:00。",
+  "summary_en": "The Child Mind Institute introduces LUMI, an open access library of youth mental health instruments, with Harold Koplewicz, Pim Cuijpers, Luis Augusto Rohde and others. 17 February 2027, 12-1pm ET (01:00-02:00 on 18 February, Hong Kong/Macau time). Free.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓活動介紹，非研究證據。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "港澳時間為凌晨。LUMI 由主辦方開發，量表是否有中文版和本地常模，要另行查證。",
+  "verify_needed": false,
+  "verify_reason": "2026-12-25 已在主辦方網頁核實日期、時間、費用和學分",
+  "brief_zh": [
+    "港澳 2 月 18 日 01:00–02:00，免費",
+    "兩場系列的第一場，談量表怎樣跨語言和文化使用"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "心理測量",
+    "兒童青少年",
+    "免費培訓"
+  ],
+  "population": [
+    "臨床心理學家",
+    "研究人員"
+  ],
+  "supervision_questions": [
+    "我常用的量表，有沒有在華人青少年之中驗證過？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Child Mind Institute",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "",
+    "language": "英文",
+    "event_date": "2027-02-17",
+    "deadline": "",
+    "audience_level": "頁面沒有寫明",
+    "topic": "青少年心理健康測量",
+    "signup_url": "https://childmind.org/event/first-look-at-lumi-a-global-tool-for-measuring-youth-mental-health/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://childmind.org/event/first-look-at-lumi-a-global-tool-for-measuring-youth-mental-health/",
+      "author_handle": "",
+      "author_name": "Child Mind Institute",
+      "title": "First Look at LUMI: A Global Tool for Measuring Youth Mental Health",
+      "content": "Child Mind Institute 介紹 LUMI，一個開放取用的青少年心理健康量表庫，講者包括 Harold Koplewicz、Pim Cuijpers 和 Luis Augusto Rohde。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-25T00:00:00+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "child-mind-lumi-youth-measures-feb-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "youth mental health instruments"
+}

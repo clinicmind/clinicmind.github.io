@@ -1,0 +1,70 @@
+{
+  "title_zh": "APA 網上講座：心理學家怎樣回應親密伴侶暴力",
+  "title_en": "From Assessment to Advocacy: Rethinking How Psychologists Respond to Intimate Partner Violence",
+  "summary_zh": "美國心理學會的收費網上講座，由 Rachel Latta 主講親密伴侶暴力的創傷知情照顧、評估、介入、安全計劃、通報和紀錄。美東時間 2027 年 3 月 19 日 13:00，即港澳 3 月 20 日 01:00。95 美元，3 CE。",
+  "summary_en": "A paid APA webinar by Rachel Latta, PhD, on trauma-informed care, assessment, interventions, safety planning, reporting and documentation in intimate partner violence. 19 March 2027, 1pm Eastern (01:00 on 20 March, Hong Kong/Macau time). US$95, 3 CE.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓活動介紹，非研究證據。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "港澳時間為凌晨。通報責任按美國法律講解，本地要跟本地法例。學分在本地是否認可，請自行向所屬機構查詢。",
+  "verify_needed": false,
+  "verify_reason": "2026-12-25 已在主辦方網頁核實日期、時間、費用和學分",
+  "brief_zh": [
+    "港澳 3 月 20 日 01:00，95 美元，3 CE"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "親密伴侶暴力",
+    "創傷知情",
+    "安全計劃",
+    "CPD"
+  ],
+  "population": [
+    "臨床心理學家",
+    "輔導員",
+    "社工"
+  ],
+  "supervision_questions": [
+    "伴侶同來會談時，我怎樣確保可以單獨問安全問題？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "American Psychological Association",
+    "format": "線上直播",
+    "price": "US$95（會員價須登入查看）",
+    "price_tier": "低價",
+    "ce_credits": "3 CE",
+    "language": "英文",
+    "event_date": "2027-03-19",
+    "deadline": "",
+    "audience_level": "心理學家、專業輔導員",
+    "topic": "親密伴侶暴力",
+    "signup_url": "https://www.apa.org/education-career/ce/intimate-partner-violence-assessment-advocacy"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.apa.org/education-career/ce/intimate-partner-violence-assessment-advocacy",
+      "author_handle": "",
+      "author_name": "American Psychological Association",
+      "title": "From Assessment to Advocacy: Rethinking How Psychologists Respond to Intimate Partner Violence",
+      "content": "美國心理學會的收費網上講座，由 Rachel Latta 主講親密伴侶暴力的創傷知情照顧、評估、介入、安全計劃、通報和紀錄。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-25T00:00:00+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "apa-intimate-partner-violence-mar-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "covers trauma-informed care, assessment"
+}

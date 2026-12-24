@@ -1,0 +1,71 @@
+{
+  "title_zh": "網上培訓：用情緒聚焦治療處理依附創傷和關係困擾",
+  "title_en": "Connection is the Cure: Using Emotionally Focused Therapy (EFT) to Heal Attachment Injuries and Relationship Distress",
+  "summary_zh": "Mindshift Center 的中階培訓，由 Mark Vander Ley 主講 EFT 的核心原則、負向互動循環、降溫和評估，並談到涉及安全和暴力的情況。美中時間 2027 年 3 月 12 日 12:00–14:00，即港澳 3 月 13 日（星期六）02:00–04:00。67 美元，2 CE。",
+  "summary_en": "An intermediate course from Mindshift Center by Mark Vander Ley, PhD, on EFT principles, negative interaction cycles, assessment and de-escalation, including cases involving safety or violence. 12 March 2027, 12-2pm Central (02:00-04:00 on 13 March, Hong Kong/Macau time). US$67, 2 CE.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓活動介紹，非研究證據。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "港澳時間為凌晨。頁面沒有提及 ICEEFT，不能當作 EFT 認證培訓。學分在本地是否認可，請自行向所屬機構查詢。",
+  "verify_needed": false,
+  "verify_reason": "2026-12-25 已在主辦方網頁核實日期、時間、費用和學分",
+  "brief_zh": [
+    "港澳 3 月 13 日 02:00–04:00，67 美元，2 CE",
+    "中階程度，沒有先修要求"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "EFT",
+    "伴侶治療",
+    "依附",
+    "CPD"
+  ],
+  "population": [
+    "伴侶治療師",
+    "臨床心理學家",
+    "輔導員"
+  ],
+  "supervision_questions": [
+    "這對伴侶的循環裏，誰先感到不安全？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Mindshift Center",
+    "format": "線上直播",
+    "price": "US$67",
+    "price_tier": "低價",
+    "ce_credits": "2 CE（ASWB、NBCC）",
+    "language": "英文",
+    "event_date": "2027-03-12",
+    "deadline": "",
+    "audience_level": "輔導員、婚姻及家庭治療師、社工、心理學家；中階",
+    "topic": "情緒聚焦治療（伴侶）",
+    "signup_url": "https://mindshiftcenter.org/emotionally-focused-therapy-training/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://mindshiftcenter.org/emotionally-focused-therapy-training/",
+      "author_handle": "",
+      "author_name": "Mindshift Center",
+      "title": "Connection is the Cure: Using Emotionally Focused Therapy (EFT) to Heal Attachment Injuries and Relationship Distress",
+      "content": "Mindshift Center 的中階培訓，由 Mark Vander Ley 主講 EFT 的核心原則、負向互動循環、降溫和評估，並談到涉及安全和暴力的情況。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-25T00:00:00+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "mindshift-eft-attachment-injuries-mar-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "attachment-oriented approach"
+}

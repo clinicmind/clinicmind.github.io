@@ -1,0 +1,71 @@
+{
+  "title_zh": "免費午間培訓：特殊學習障礙的評估和支援",
+  "title_en": "Assessing and Supporting Specific Learning Disorders",
+  "summary_zh": "澳洲 Spencer Health 的免費每月午間培訓，由心理學家 Claire Mitchelmore 主講特殊學習障礙的評估和支援，附答問。悉尼時間 2027 年 3 月 16 日 12:00，即港澳 09:00。登記後可看錄影 14 日。",
+  "summary_en": "A free monthly Lunch & Learn from Spencer Health (Australia): psychologist Claire Mitchelmore on assessing and supporting specific learning disorders, with Q&A. 16 March 2027, 12pm Sydney time (09:00 Hong Kong/Macau). Registrants can watch the recording for 14 days.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓活動介紹，非研究證據。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "評估準則以澳洲做法為主，本地使用要調整。頁面沒有寫學分。",
+  "verify_needed": false,
+  "verify_reason": "2026-12-25 已在主辦方網頁核實日期、時間、費用和學分",
+  "brief_zh": [
+    "港澳 3 月 16 日（星期二）09:00，免費",
+    "不能出席直播，登記後可看錄影 14 日"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "特殊學習障礙",
+    "心理評估",
+    "兒童青少年",
+    "免費培訓"
+  ],
+  "population": [
+    "臨床心理學家",
+    "教育心理學家",
+    "學校輔導人員"
+  ],
+  "supervision_questions": [
+    "評估結果怎樣變成老師下星期就做得到的一件事？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Spencer Health Institute",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "",
+    "language": "英文",
+    "event_date": "2027-03-16",
+    "deadline": "",
+    "audience_level": "兒童、青少年和家庭工作的心理健康從業員",
+    "topic": "特殊學習障礙評估和支援",
+    "signup_url": "https://spencerhealth.institute/product/spencer-health-lunch-learn-2027-free-child-adolescent-skills-pd-multiple-dates/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://spencerhealth.institute/product/spencer-health-lunch-learn-2027-free-child-adolescent-skills-pd-multiple-dates/",
+      "author_handle": "",
+      "author_name": "Spencer Health Institute",
+      "title": "Assessing and Supporting Specific Learning Disorders",
+      "content": "澳洲 Spencer Health 的免費每月午間培訓，由心理學家 Claire Mitchelmore 主講特殊學習障礙的評估和支援，附答問。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-25T00:00:00+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "spencer-health-specific-learning-disorders-mar-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "FREE – simply register"
+}

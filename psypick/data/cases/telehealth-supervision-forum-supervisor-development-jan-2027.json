@@ -1,0 +1,69 @@
+{
+  "title_zh": "免費督導論壇：督導者怎樣成長",
+  "title_en": "Clinical Supervision Forum: Understanding Supervisor Development",
+  "summary_zh": "Telehealth Certification Institute 的免費臨床督導論壇，由 Amie Bryant 主講督導者的發展階段。美東時間 2027 年 1 月 15 日 13:00–14:30，即港澳 1 月 16 日（星期六）02:00–03:30。直播附 1.5 小時 CE。",
+  "summary_en": "A free forum for clinical supervisors on supervisor development, presented by Amie Bryant, LCSW. 15 January 2027, 1:00-2:30pm Eastern (02:00-03:30 on 16 January, Hong Kong/Macau time). 1.5 CE hours for the live webinar.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓活動介紹，非研究證據。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "港澳時間為凌晨。學分在本地是否認可，請自行向所屬機構查詢。",
+  "verify_needed": false,
+  "verify_reason": "2026-12-25 已在主辦方網頁核實日期、時間、費用和學分",
+  "brief_zh": [
+    "港澳 1 月 16 日 02:00–03:30，免費",
+    "1.5 小時 CE，須出席直播"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "臨床督導",
+    "督導者發展",
+    "免費培訓"
+  ],
+  "population": [
+    "臨床督導",
+    "資深臨床工作者"
+  ],
+  "supervision_questions": [
+    "我做督導的方式，和三年前有甚麼不同？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Telehealth Certification Institute",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1.5 小時 CE（直播出席）",
+    "language": "英文",
+    "event_date": "2027-01-15",
+    "deadline": "",
+    "audience_level": "臨床督導",
+    "topic": "督導者發展",
+    "signup_url": "https://www.telementalhealthtraining.com/product/clinical-supervision-forum-live-online-webinar-series"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.telementalhealthtraining.com/product/clinical-supervision-forum-live-online-webinar-series",
+      "author_handle": "",
+      "author_name": "Telehealth Certification Institute",
+      "title": "Clinical Supervision Forum: Understanding Supervisor Development",
+      "content": "Telehealth Certification Institute 的免費臨床督導論壇，由 Amie Bryant 主講督導者的發展階段。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-25T00:00:00+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "telehealth-supervision-forum-supervisor-development-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "a free forum for clinical supervisors"
+}

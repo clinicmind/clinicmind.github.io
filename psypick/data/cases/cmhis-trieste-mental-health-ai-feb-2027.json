@@ -1,0 +1,69 @@
+{
+  "title_zh": "免費講座：意大利 Trieste 精神健康系統給 AI 時代的啟示",
+  "title_en": "Lessons from the Trieste Mental Health System in the Age of Artificial Intelligence",
+  "summary_zh": "美國 CMHIS 的免費講座，由 Nev Jones 主講意大利 Trieste 的社區精神健康系統，對 AI 時代的服務有甚麼啟示。美東時間 2027 年 2 月 10 日 12:00–13:00，即港澳 2 月 11 日 01:00–02:00。",
+  "summary_en": "A free session from the Center for Mental Health Implementation Support: Nev Jones, PhD, on what the Trieste community mental health system offers in the age of AI. 10 February 2027, noon-1pm ET (01:00-02:00 on 11 February, Hong Kong/Macau time).",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓活動介紹，非研究證據。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "港澳時間為凌晨。頁面沒有寫學分。",
+  "verify_needed": false,
+  "verify_reason": "2026-12-25 已在主辦方網頁核實日期、時間、費用和學分",
+  "brief_zh": [
+    "港澳 2 月 11 日 01:00–02:00，免費",
+    "六場獨立講座之一，可單獨報名"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "社區精神健康",
+    "AI 與臨床",
+    "免費培訓"
+  ],
+  "population": [
+    "臨床工作者",
+    "服務管理者"
+  ],
+  "supervision_questions": [
+    "我們的服務裏，哪些事只有人在場才做得到？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Center for Mental Health Implementation Support (CMHIS)",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "",
+    "language": "英文",
+    "event_date": "2027-02-10",
+    "deadline": "",
+    "audience_level": "頁面沒有寫明",
+    "topic": "社區精神健康、AI 與服務系統",
+    "signup_url": "https://www.cmhisupport.org/news/navigating-the-now-national-learning-events-from-january-june-2027/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.cmhisupport.org/news/navigating-the-now-national-learning-events-from-january-june-2027/",
+      "author_handle": "",
+      "author_name": "Center for Mental Health Implementation Support (CMHIS)",
+      "title": "Lessons from the Trieste Mental Health System in the Age of Artificial Intelligence",
+      "content": "美國 CMHIS 的免費講座，由 Nev Jones 主講意大利 Trieste 的社區精神健康系統，對 AI 時代的服務有甚麼啟示。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-25T00:00:00+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "cmhis-trieste-mental-health-ai-feb-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "six free, stand-alone sessions"
+}

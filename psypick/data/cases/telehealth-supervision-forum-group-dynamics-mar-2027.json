@@ -1,0 +1,68 @@
+{
+  "title_zh": "免費督導論壇：用小組動力帶好小組督導",
+  "title_en": "Clinical Supervision Forum: Leveraging Group Dynamics to Promote Effective Supervision Groups",
+  "summary_zh": "Telehealth Certification Institute 的免費臨床督導論壇，由 Nathaniel Wade 主講怎樣用小組動力帶好小組督導。美東時間 2027 年 3 月 19 日 13:00–14:30，即港澳 3 月 20 日（星期六）01:00–02:30。直播附 1.5 小時 CE。",
+  "summary_en": "A free forum for clinical supervisors: Nathaniel Wade, PhD, on using group dynamics in supervision groups. 19 March 2027, 1:00-2:30pm Eastern (01:00-02:30 on 20 March, Hong Kong/Macau time). 1.5 CE hours for the live webinar.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓活動介紹，非研究證據。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "港澳時間為凌晨。學分在本地是否認可，請自行向所屬機構查詢。",
+  "verify_needed": false,
+  "verify_reason": "2026-12-25 已在主辦方網頁核實日期、時間、費用和學分",
+  "brief_zh": [
+    "港澳 3 月 20 日 01:00–02:30，免費",
+    "1.5 小時 CE，須出席直播"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "臨床督導",
+    "小組督導",
+    "免費培訓"
+  ],
+  "population": [
+    "臨床督導"
+  ],
+  "supervision_questions": [
+    "我的督導小組裏，誰最少說話？原因可能是甚麼？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Telehealth Certification Institute",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1.5 小時 CE（直播出席）",
+    "language": "英文",
+    "event_date": "2027-03-19",
+    "deadline": "",
+    "audience_level": "臨床督導",
+    "topic": "小組督導",
+    "signup_url": "https://www.telementalhealthtraining.com/product/clinical-supervision-forum-live-online-webinar-series"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.telementalhealthtraining.com/product/clinical-supervision-forum-live-online-webinar-series",
+      "author_handle": "",
+      "author_name": "Telehealth Certification Institute",
+      "title": "Clinical Supervision Forum: Leveraging Group Dynamics to Promote Effective Supervision Groups",
+      "content": "Telehealth Certification Institute 的免費臨床督導論壇，由 Nathaniel Wade 主講怎樣用小組動力帶好小組督導。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-25T00:00:00+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "telehealth-supervision-forum-group-dynamics-mar-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Promote Effective Supervision Groups"
+}

@@ -1,8 +1,8 @@
 {
   "title_zh": "多食一份水果，青少年抑鬱風險低 13%：澳洲 6,537 人四年追蹤",
   "title_en": "Longitudinal associations between dietary intake and common mental disorders among adolescents in Australia",
-  "summary_zh": "悉尼大學 Matilda 中心團隊在 Child and Adolescent Mental Health 刊出縱貫研究，以 Health4Life 研究數據追蹤澳洲新南威爾士、昆士蘭與西澳 71 間中學的 6,537 名青少年，由七年級至十年級、每年問卷一次，平均起始年齡 12.5 歲。每天多食一份任何種類的水果，與三年追蹤期內抑鬱症狀風險低 13%、焦慮症狀風險低 7% 相關；平均水果攝取量為每天 2 至 2.5 份。含糖飲品攝取量較高則與抑鬱與焦慮風險較高相關，對焦慮的關聯在男性較強。研究排除了基線時已達抑鬱或焦慮閾值的青少年，並調整了體能活動、年齡、性別與社經地位。",
-  "summary_en": "A University of Sydney Matilda Centre team published in Child and Adolescent Mental Health a longitudinal study using Health4Life data, following 6,537 adolescents from 71 secondary schools in New South Wales, Queensland and Western Australia from Year 7 to Year 10 with annual surveys (mean age 12.5 years at baseline). Each additional daily serving of any type of fruit was associated with a 13% lower risk of depression symptoms and a 7% lower risk of anxiety symptoms over the three-year follow-up; average fruit intake was 2 to 2.5 servings a day. Higher consumption of sugar-sweetened drinks was associated with higher risk of depression and anxiety, with the anxiety association stronger in males. The study excluded adolescents who already met thresholds for depression or anxiety at baseline and adjusted for physical activity, age, sex and socioeconomic status.",
+  "summary_zh": "悉尼大學 Matilda 中心團隊在 Child and Adolescent Mental Health 刊出縱貫研究，以 Health4Life 研究數據追蹤澳洲新南威爾士、昆士蘭與西澳 71 間中學的 6,537 名青少年，由七年級至十年級、每年問卷一次，平均起始年齡 12.65 歲。每天多食一份任何種類的水果，與三年追蹤期內抑鬱症狀風險低 13%、焦慮症狀風險低 7% 相關；平均水果攝取量為每天 2 至 2.5 份。含糖飲品攝取量較高則與抑鬱與焦慮風險較高相關，對焦慮的關聯在男性較強。研究排除了基線時已達抑鬱或焦慮閾值的青少年，並調整了體能活動、年齡、性別與社經地位。",
+  "summary_en": "A University of Sydney Matilda Centre team published in Child and Adolescent Mental Health a longitudinal study using Health4Life data, following 6,537 adolescents from 71 secondary schools in New South Wales, Queensland and Western Australia from Year 7 to Year 10 with annual surveys (mean age 12.65 years at baseline). Each additional daily serving of any type of fruit was associated with a 13% lower risk of depression symptoms and a 7% lower risk of anxiety symptoms over the three-year follow-up; average fruit intake was 2 to 2.5 servings a day. Higher consumption of sugar-sweetened drinks was associated with higher risk of depression and anxiety, with the anxiety association stronger in males. The study excluded adolescents who already met thresholds for depression or anxiety at baseline and adjusted for physical activity, age, sex and socioeconomic status.",
   "category": "研究與證據",
   "kind": "research",
   "evidence_level": 2,
@@ -13,7 +13,7 @@
   "verify_needed": false,
   "verify_reason": "",
   "brief_zh": [
-    "樣本：澳洲 Health4Life 研究，6,537 名青少年，71 間中學（新南威爾士、昆士蘭、西澳），七年級至十年級每年問卷，平均起始年齡 12.5 歲",
+    "樣本：澳洲 Health4Life 研究，6,537 名青少年，71 間中學（新南威爾士、昆士蘭、西澳），七年級至十年級每年問卷，平均起始年齡 12.65 歲",
     "方法：縱貫追蹤三年，排除基線時已達抑鬱或焦慮閾值的青少年；調整體能活動、年齡、性別與社經地位",
     "主要結果：每天多食一份水果，抑鬱症狀風險低 13%，焦慮症狀風險低 7%；平均水果攝取量每天 2 至 2.5 份，隨年級上升由約 2.4 份跌至約 2 份",
     "含糖飲品：攝取量較高與抑鬱與焦慮風險較高相關，對焦慮的關聯在男性較強",
@@ -60,5 +60,6 @@
   "tier": "live",
   "deadline_soon": false,
   "related": [],
-  "date": "2026-10-19T00:00:00+00:00"
+  "date": "2026-10-19T00:00:00+00:00",
+  "evidence_quote": "lower risk of depression"
 }

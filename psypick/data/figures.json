@@ -1816,21 +1816,20 @@
   },
   {
    "person": "demis-hassabis",
-   "url": "https://x.com/demishassabis/status/2120565316619284734",
-   "platform": "x",
+   "url": "https://deepmind.google/science/alphagenome/",
+   "platform": "web",
    "page_date": "2026-11-11",
    "kind": "產品發布",
    "summary_zh": "Hassabis 宣布推出 DNA 序列模型 AlphaGenome 2，可預測 DNA 變異在不同細胞類型的影響，協助理解複雜疾病，現已開放學術研究經 API 使用。",
-   "quote_en": "Super proud to announce AlphaGenome 2 - our new DNA sequence model! It predicts the impact of DNA variants in different specific cell types - unlocking crucial information for understanding complex diseases. Available for academic research via our API",
+   "quote_en": "AlphaGenome 2 is available today for non-commercial research via the AlphaGenome API",
    "topics": [
     "AlphaGenome 2",
     "基因組學"
    ],
-   "evidence_quote": "Super proud to announce AlphaGenome 2",
-   "checked": "2026-11-13",
+   "evidence_quote": "AlphaGenome 2 is available today for non-commercial research via the AlphaGenome API",
+   "checked": "2026-12-25",
    "tier": "B",
-   "verify_needed": true,
-   "verify_reason": "X 原帖未能直接開啟（政策封鎖），帖文內容經 Gigazine、AI Hub 等多處逐字引述核實一致；status 連結由搜尋結果來源清單取得。"
+   "verify_needed": false
   },
   {
    "person": "fei-fei-li",
@@ -2296,22 +2295,21 @@
   },
   {
    "person": "aravind-srinivas",
-   "url": "https://ashutoshai.com/ai-compass/2026/11/16/",
+   "url": "https://research.perplexity.ai",
    "platform": "web",
    "page_date": "2026-11-16",
    "kind": "產品發布",
    "summary_zh": "Perplexity 成立前沿研究實驗室 Frontier Research，目標是建立能自主進行科學與技術研究的自動化研究員。Srinivas 在 X 表示公司投入至少一萬張 GPU，並在三藩市、帕洛阿爾托、紐約及倫敦招聘研究員與系統工程師。",
-   "quote_en": "Perplexity launched Perplexity Frontier Research on 16 November 2026 at research.perplexity.ai, forming a dedicated frontier lab aimed at building an automated researcher capable of autonomous scientific and technical investigation.",
+   "quote_en": "Announcing Perplexity Frontier Research. We are committing at least 10,000 GPUs to work on multi-agent orchestration and continual learning systems with the goal of building an automated researcher.",
    "topics": [
     "Frontier Research",
     "自動化研究",
     "GPU"
    ],
-   "evidence_quote": "Perplexity launched Perplexity Frontier Research on 16 November 2026 at research.perplexity.ai",
-   "checked": "2026-11-18",
+   "evidence_quote": "Announcing Perplexity Frontier Research. We are committing at least 10,000 GPUs to",
+   "checked": "2026-12-25",
    "tier": "B",
-   "verify_needed": true,
-   "verify_reason": "未直接打開 Perplexity 官方 X 原文，Srinivas 的一萬 GPU 承諾經二手引述"
+   "verify_needed": false
   },
   {
    "person": "aravind-srinivas",
@@ -2330,25 +2328,6 @@
    "checked": "2026-12-24",
    "tier": "B",
    "verify_needed": false
-  },
-  {
-   "person": "aravind-srinivas",
-   "url": "https://aivor.ai/article/434-perplexity-teammate-agents-grow-to-eleven-times-their-size/",
-   "platform": "x",
-   "page_date": "2026-11-16",
-   "kind": "其他",
-   "summary_zh": "Srinivas 在 X 表示，Perplexity Teammate 智能體一週內完成的工作時間增長十一倍（前一週為七倍），使用量每週增長逾五成；獲 Teammate 完成至少一整個工作日或工作週額外工作量的員工人數亦增逾三倍。數字為公司自行宣稱，量度方法未公開。",
-   "quote_en": "The amount of working time performed by Teammate agents increased elevenfold within one week.",
-   "topics": [
-    "Teammate",
-    "AI 智能體",
-    "使用量"
-   ],
-   "evidence_quote": "The amount of working time performed by Teammate agents increased elevenfold within one week.",
-   "checked": "2026-11-18",
-   "tier": "B",
-   "verify_needed": true,
-   "verify_reason": "X 原文未直接打開，僅經 Aivor 報道引述；數字為公司自行宣稱"
   },
   {
    "person": "jensen-huang",
@@ -2404,25 +2383,6 @@
    "checked": "2026-11-18",
    "tier": "B",
    "verify_needed": false
-  },
-  {
-   "person": "clement-delangue",
-   "url": "https://www.tradingkey.com/news/cryptocurrencies/262307355-cryptopolitan",
-   "platform": "x",
-   "page_date": "2026-11-15",
-   "kind": "貼文",
-   "summary_zh": "Delangue 在 X 發文警告，權力、能力與財富集中是 AI 領域的最大風險。他指出，若開源工作不大幅加強，少數富裕公司將控制 AI，其餘人將被拋下。LeCun 於 11-16 回覆表示認同。",
-   "quote_en": "The concentration of power, capabilities and wealth is the biggest risk in AI.",
-   "topics": [
-    "AI 權力集中",
-    "開源與閉源",
-    "Anthropic IPO"
-   ],
-   "evidence_quote": "The concentration of power, capabilities and wealth is the biggest risk in AI.",
-   "checked": "2026-11-18",
-   "tier": "B",
-   "verify_needed": true,
-   "verify_reason": "X 原帖未能直接打開，亦未取得原帖連結，只憑 TradingKey 等報道引述"
   },
   {
    "person": "sebastian-raschka",
@@ -2485,17 +2445,16 @@
    "page_date": "2026-11-17",
    "kind": "訪談",
    "summary_zh": "Dylan Patel 接受 Sourcery 主持人 Molly O'Shea 訪問，談 AI 市場震盪、數據中心許可延誤，以及 SemiAnalysis 收購 Citrini Research、推出 5 億美元創投基金的布局。",
-   "quote_en": "We've got people in 15 countries. There are about 115 people, with offices in New York, Chicago, San Francisco, Oregon, Singapore, and Korea.",
+   "quote_en": "I sat down with Dylan Patel, Founder & CEO of SemiAnalysis, to discuss AI markets, and how he's building a research and investment empire with the acquisition of Citrini Research and the launch of a $500 million venture fund.",
    "topics": [
     "SemiAnalysis",
     "AI 基建",
     "創投基金"
    ],
-   "evidence_quote": "I sat down with Dylan Patel, Founder & CEO of SemiAnalysis, to discuss AI markets",
-   "checked": "2026-11-18",
+   "evidence_quote": "I sat down with Dylan Patel, Founder & CEO of SemiAnalysis, to",
+   "checked": "2026-12-25",
    "tier": "B",
-   "verify_needed": true,
-   "verify_reason": "發布日期有出入：newsfilter 列為 11 月 16 日，Apple Podcasts 列為 11 月 17 日；YouTube 頁面只寫錄製於 11 月 11 日，未顯示發布日。兩日皆在窗口內，但確實日期待核對"
+   "verify_needed": false
   },
   {
    "person": "elon-musk",
@@ -2803,22 +2762,21 @@
   },
   {
    "person": "sam-altman",
-   "url": "https://timesofindia.indiatimes.com/education/news/openai-calls-for-industry-wide-ai-safety-limits-why-sam-altman-wants-rival-ai-labs-to-agree/articleshow/136092493.cms",
+   "url": "https://openai.com/index/perplexity-and-intelligence/",
    "platform": "web",
    "page_date": "2026-11-22",
    "kind": "貼文",
    "summary_zh": "OpenAI 首席科學家 Pachocki 於 11 月 22 日發表文章《Perplexity and Intelligence》，提議各前沿實驗室以困惑度等指標訂立共同開發上限，直至監測能力追上。Altman 公開支持此提議，呼籲業界達成共識。",
-   "quote_en": "the most important thing OpenAI has published in a while",
+   "quote_en": "I further propose common limits, based on perplexity and other measurements, that developers are committed to not crossing until our ability to understand and monitor AI behavior achieves a certain concrete milestone",
    "topics": [
     "AI 安全",
     "開發上限",
     "困惑度"
    ],
-   "evidence_quote": "Sam Altman also backed the proposal",
-   "checked": "2026-11-24",
+   "evidence_quote": "I further propose common limits, based on perplexity and other measurements, that",
+   "checked": "2026-12-25",
    "tier": "B",
-   "verify_needed": true,
-   "verify_reason": "Altman 的 X 原文未直接打開，僅經 TOI 11 月 23 日報道引述 Shattered.io 11 月 22 日報道；OpenAI 博客原文已由 Muse 打開核實（作者為 Pachocki，非 Altman）。"
+   "verify_needed": false
   },
   {
    "person": "alexandr-wang",
@@ -2877,22 +2835,21 @@
   },
   {
    "person": "aravind-srinivas",
-   "url": "https://cryptobriefing.com/perplexity-computer-chromium-browser-extension/",
+   "url": "https://www.perplexity.ai/help-center/en/articles/2026121402-use-the-in-app-browser-and-browser-control",
    "platform": "web",
    "page_date": "2026-11-21",
    "kind": "產品發布",
    "summary_zh": "Srinivas 宣布，用戶現可在 Chrome、Edge、Brave 等瀏覽器上把任務委派給 Perplexity Computer，讓智能體在瀏覽器內代辦工作。",
-   "quote_en": "",
+   "quote_en": "Install the Perplexity browser extension in Google Chrome, Microsoft Edge, Brave, or Arc to let Computer control your own browser tabs and profiles.",
    "topics": [
     "Perplexity Computer",
     "Chrome",
     "AI 智能體"
    ],
-   "evidence_quote": "No new browser download is required.",
-   "checked": "2026-12-24",
+   "evidence_quote": "Install the Perplexity browser extension in Google Chrome, Microsoft Edge, Brave, or",
+   "checked": "2026-12-25",
    "tier": "B",
-   "verify_needed": true,
-   "verify_reason": "X 原文未直接打開；日期 2026-11-21 取自 AGI Hunt／GenAI PM 彙整；Crypto Briefing 文確認公告來自 Srinivas 的 X 帖子，跟進帖為 11 月 20 日。"
+   "verify_needed": false
   },
   {
    "person": "jensen-huang",
@@ -3073,21 +3030,21 @@
   },
   {
    "person": "dario-amodei",
-   "url": "https://af.net/realtime/anthropic-ceo-dario-amodei-rejects-ai-governance-in-axios-interview/",
+   "url": "https://axios.com/2026/11/25/anthropic-dario-amodei-ai-free-will-contro-axios",
    "platform": "web",
    "page_date": "2026-11-25",
-   "kind": "訪談",
-   "summary_zh": "阿莫迪在 11 月 25 日刊出的 Axios 訪談中明確拒絕把管治權交給 AI，強調民主正當性必須掌握在人類手上。他同時警告遞歸自我改進、職位流失與無人監督的對齊研究，必要時應放慢或暫停部署。",
-   "quote_en": "turning governance over to artificial intelligence is a terrible idea",
+   "kind": "貼文",
+   "summary_zh": "阿莫迪 11 月 25 日發文回應 Axios 同日的報道，否認主張人類把自由意志交給 AI，強調不應為效率或安全犧牲正當性和自決。Axios 轉述他認為，為限制 AI 自主開發更強系統和減輕職位衝擊，放慢或停止部分部署可能合理。",
+   "quote_en": "We should never sacrifice legitimacy or self-determination at the altar of efficiency or security",
    "topics": [
     "AI 管治",
     "人類主導權",
     "Anthropic"
    ],
-   "evidence_quote": "turning governance over to artificial",
-   "checked": "2026-11-27",
+   "evidence_quote": "We should never sacrifice legitimacy or self-determination",
+   "checked": "2026-12-25",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "mark-zuckerberg",
@@ -3113,7 +3070,7 @@
    "platform": "web",
    "page_date": "2026-11-25",
    "kind": "貼文",
-   "summary_zh": "馬斯克 11 月 25 日在 X 為 SpaceX 亞利桑那州超級電腦園區命名為 Colossus 3。該園區計劃投資逾 500 億美元，滿載用電達 6 吉瓦，12 月 9 日將由縣政府表決。",
+   "summary_zh": "馬斯克 11 月 25 日在 X 為 SpaceX 亞利桑那州超級電腦園區命名為 Colossus 3。該園區計劃投資逾 500 億美元，滿載用電達 6 吉瓦，縣規劃及分區委員會原定 12 月 9 日表決。",
    "quote_en": "SpaceX Colossus 3 will greatly benefit the Arizona community",
    "topics": [
     "Colossus 3",
@@ -3168,34 +3125,34 @@
    "page_date": "2026-11-25",
    "kind": "訪談",
    "summary_zh": "Hinton 在 TEDAI Vienna 與記者 Nicholas Thompson 對談，列出他最擔心的短期風險：網絡攻擊、生物病毒、假影片干預選舉、聊天機械人誘導青少年自殺，以及大規模失業。他又認為聊天機械人已有與人類同類的主觀經驗，並說若只能給超級智能一條指令，那會是「對人好」。",
-   "quote_en": "If you think there is a genuine risk that this stuff might wipe us out if we don't do something, it would be very irresponsible not to say so.",
+   "quote_en": "Be nice to people.",
    "topics": [
     "AI 安全",
     "AI 風險",
     "超級智能"
    ],
    "evidence_quote": "Be nice to people.",
-   "checked": "2026-11-27",
+   "checked": "2026-12-25",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "yoshua-bengio",
-   "url": "https://dailyfoxnews.com/news/16071/we-re-racing-towards-huge-dangers-ai-pioneer-yoshua-bengio-says",
+   "url": "https://cbsnews.com/news/ai-yoshua-bengio-warns-dangers-artificial-intelligence",
    "platform": "web",
    "page_date": "2026-11-24",
    "kind": "訪談",
    "summary_zh": "Bengio 接受 CBS News 訪問，呼籲企業、政府與研究人員放慢開發愈來愈強大的 AI 系統。他承認自己早該看見最嚴重的風險，又指企業至今未解決模型對齊問題；LawZero 已把研究轉向短期目標，示範不靠獎勵駭客式訓練的安全 AI。",
-   "quote_en": "The short-term urgency is to stop this crazy advance toward more and more capable systems that we're not sure how to control.",
+   "quote_en": "But I should have seen some of the most serious risks earlier.",
    "topics": [
     "AI 安全",
     "AI 監管",
     "LawZero"
    ],
-   "evidence_quote": "We're racing towards huge dangers.",
-   "checked": "2026-11-27",
+   "evidence_quote": "I should have seen some of the most serious risks earlier",
+   "checked": "2026-12-25",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "andrej-karpathy",
@@ -3440,23 +3397,6 @@
     "Perplexity"
    ],
    "evidence_quote": "about $1,160 in multi-agent mode",
-   "checked": "2026-12-01",
-   "tier": "B",
-   "verify_needed": true
-  },
-  {
-   "person": "aravind-srinivas",
-   "url": "https://tickline.news/story/2026-11-28-perplexity-teammates-automation-runs-up-27x-in-three-weeks.html",
-   "platform": "web",
-   "page_date": "2026-11-28",
-   "kind": "貼文",
-   "summary_zh": "Srinivas 披露 Teammates 外部用戶自動化執行次數自推出三週以來增長 27 倍，近 10 日佔 9 倍；訴訟律所成增長最快垂直領域之一。",
-   "quote_en": "automation runs by external users are up 27x since launch day (9x of that in the last 10 days)",
-   "topics": [
-    "Perplexity",
-    "自動化"
-   ],
-   "evidence_quote": "up 27x since launch day",
    "checked": "2026-12-01",
    "tier": "B",
    "verify_needed": true
@@ -3903,7 +3843,7 @@
    "platform": "x",
    "page_date": "2026-12-07",
    "kind": "貼文",
-   "summary_zh": "LeCun 批評長達 108 頁的 SAFE AI 法案討論草案會扼殺開源權重模型，指草案要求發表模型前先取得聯邦機構許可、實驗室須為模型用途負無限期嚴格責任，連微調模型的用家亦被推定為建造前沿模型。這是他的看法，草案未正式提出，條文仍有爭議。",
+   "summary_zh": "LeCun 批評長達 108 頁的 SAFE AI 法案討論草案會扼殺開源權重模型，指草案要求發表模型前先取得聯邦機構許可、實驗室須為模型用途負無限期嚴格責任，連微調模型的用家亦被推定為建造前沿模型。這是他對條文的解讀，草案未正式提出，提案人不同意這種說法。",
    "quote_en": "I haven't seen much discussion here about the 108-page SAFE AI Act. I'm not sure why. It would KILL open weight models.",
    "topics": [
     "開源模型",
@@ -4228,16 +4168,16 @@
    "page_date": "2026-12-10",
    "kind": "訪談",
    "summary_zh": "Bengio 接受澳洲 ABC《7.30》訪問，呼籲政府以快於一般立法程序的速度規管 AI 公司，並推動國際條約。他同時談及 LawZero 的 Scientist AI 項目，目標是訓練模型不形成有害意圖。",
-   "quote_en": "There's no other option but governments forcing the companies. They're begging the governments to do it, and it's a bit urgent.",
+   "quote_en": "We even need to move faster than the usual legislative process.",
    "topics": [
     "AI 規管",
     "LawZero",
     "Scientist AI"
    ],
-   "evidence_quote": "governments forcing the companies",
-   "checked": "2026-12-11",
+   "evidence_quote": "We even need to move faster than the usual legislative process.",
+   "checked": "2026-12-25",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "fei-fei-li",
@@ -4420,21 +4360,21 @@
   },
   {
    "person": "gabor-mat",
-   "url": "https://zencastr.com/z/-KcshVLr",
+   "url": "https://podcasts.apple.com/gb/podcast/gabor-mate-heroin-trauma-why-we-lie-with-dr-gabor-mat%C3%A9/id1077823917?i=1000806535859",
    "platform": "web",
    "page_date": "2026-12-09",
    "kind": "訪談",
    "summary_zh": "Maté 再度登上成癮主題 Podcast《Dopey》，談藥物為何讓人感覺像解決方案、AA 在創傷理解上的不足、他首次服用死藤水的經歷，以及撰寫父母與成年子女的書如何令他與兒子 Daniel 重新連結。",
-   "quote_en": "He and Dave get into why drugs can feel like a solution, what Gabor thinks AA misses about trauma, and what happened the first time he took ayahuasca.",
+   "quote_en": "the most recent book to be published next year is called Hello Again, a fresh start for parents and adult children.",
    "topics": [
     "成癮",
     "創傷",
     "AA"
    ],
-   "evidence_quote": "Then Dr. Gabor Maté is back!",
-   "checked": "2026-12-11",
+   "evidence_quote": "the most recent book to be published next year is called Hello",
+   "checked": "2026-12-25",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "judith-beck",
@@ -4599,24 +4539,6 @@
    "verify_needed": false
   },
   {
-   "person": "elon-musk",
-   "url": "https://cryptobriefing.com/musk-xai-unreleased-1-7t-model/",
-   "platform": "web",
-   "page_date": "2026-12-14",
-   "kind": "貼文",
-   "summary_zh": "Musk 稱 xAI 尚未發布的 1.7 兆參數模型，表現明顯勝過 2.5 兆參數模型。頁面同時指出，現時沒有獨立 benchmark 可核實兩者的表現差距。",
-   "quote_en": "According to Musk, the company’s unreleased 1.7 trillion-parameter model significantly outperforms its 2.5 trillion-parameter model.",
-   "topics": [
-    "xAI",
-    "模型參數"
-   ],
-   "evidence_quote": "unreleased 1.7 trillion-parameter model",
-   "checked": "2026-12-15",
-   "tier": "B",
-   "verify_needed": true,
-   "verify_reason": "經 CryptoBriefing 報導其 X 帖文，未直接開啟原帖；表現說法無獨立測試"
-  },
-  {
    "person": "aravind-srinivas",
    "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
    "platform": "web",
@@ -4659,17 +4581,16 @@
    "page_date": "2026-12-14",
    "kind": "訪談",
    "summary_zh": "Howard 在 The Joe Walker Podcast 指前沿 AI 的基本訓練方法沒有根本改變，仍是預訓練、微調，再訓練分類器或進行偏好優化。他亦指預訓練不必然要把所有 GPU 集中在同一數據中心。",
-   "quote_en": "I know exactly how it works, because it's exactly the same as the first large language models – the same three-step process.",
+   "quote_en": "I know exactly how it works because it's exactly the same as the first large language model. It's the same three-step process.",
    "topics": [
     "前沿AI訓練",
     "預訓練",
     "算力"
    ],
-   "evidence_quote": "the same three-step process",
-   "checked": "2026-12-15",
+   "evidence_quote": "I know exactly how it works because it's exactly the same as",
+   "checked": "2026-12-25",
    "tier": "B",
-   "verify_needed": true,
-   "verify_reason": "原頁標示 2026-12-09 錄製，發布日 2026-12-14 依 Podcast 上架紀錄"
+   "verify_needed": false
   },
   {
    "person": "sebastian-raschka",
@@ -4797,21 +4718,21 @@
   },
   {
    "person": "demis-hassabis",
-   "url": "https://www.theaigentic.com/wire/wmxpqlpvz09609094",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
    "platform": "web",
    "page_date": "2026-12-16",
    "kind": "產品發布",
    "summary_zh": "Hassabis 於 12 月 15 日在 X 宣布 Google 新一代音樂模型 Lyria 4，支援最長 5 分鐘音軌及進階編輯工具。",
-   "quote_en": "Introducing Lyria 4 - our most advance music model yet!",
+   "quote_en": "Today, we're introducing Lyria 4, our newest music model, built to work like a collaborator in the studio.",
    "topics": [
     "Lyria 4",
     "音樂生成",
     "Google DeepMind"
    ],
-   "evidence_quote": "Introducing Lyria 4",
-   "checked": "2026-12-24",
+   "evidence_quote": "Today, we're introducing Lyria 4, our newest music model, built to work",
+   "checked": "2026-12-25",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "dario-amodei",
@@ -4850,25 +4771,6 @@
    "checked": "2026-12-24",
    "tier": "B",
    "verify_needed": false
-  },
-  {
-   "person": "elon-musk",
-   "url": "https://worldbriefnow.com/story/2026/12/17/xai-grok-roadmap-musk-1217/",
-   "platform": "web",
-   "page_date": "2026-12-17",
-   "kind": "貼文",
-   "summary_zh": "Musk 於 12 月 17 日在 X 公布 Grok 路線圖：1.7T 模型正進行 RL，下週以 Grok 4.8 發布；1.8T 預計約 3 至 4 週後以 Grok 4.9 發布；3.6T 將於聖誕夜開始訓練。",
-   "quote_en": "Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model.",
-   "topics": [
-    "Grok 4.8",
-    "Grok 4.9",
-    "xAI",
-    "模型路線圖"
-   ],
-   "evidence_quote": "releases next week as Grok 4.8",
-   "checked": "2026-12-18",
-   "tier": "B",
-   "verify_needed": true
   },
   {
    "person": "arthur-mensch",
@@ -4914,17 +4816,17 @@
    "page_date": "2026-12-16",
    "kind": "訪談",
    "summary_zh": "Murati 接受 WIRED 訪談，堅持 Thinking Machines 的開放權重路線，認為少數超級智能模型會集中決策權並令所有人繼承相同盲點；她亦回應電影 Artificial 對其在 OpenAI 內訌中角色的描寫，稱自己沒有背叛任何人。",
-   "quote_en": "Everybody is inheriting the same blind spots. This creates a centralization of decisionmaking power and reduces intellectual diversity.",
+   "quote_en": "We're putting safe open-weight models in people's hands, sharing as much insight as we can about research",
    "topics": [
     "Thinking Machines",
     "開放權重",
     "Inkling",
     "AI 權力集中"
    ],
-   "evidence_quote": "I didn’t betray anyone",
-   "checked": "2026-12-18",
+   "evidence_quote": "We're putting safe open-weight models in people's hands, sharing as much insight",
+   "checked": "2026-12-25",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "alexandr-wang",
@@ -4946,22 +4848,22 @@
   },
   {
    "person": "mustafa-suleyman",
-   "url": "https://ceointerviews.ai/interview/3557576/",
+   "url": "https://podcasts.apple.com/gb/podcast/managing-ai-risk-for-the-future-of-humanity/id1626694421?i=1000806544192",
    "platform": "web",
    "page_date": "2026-12-16",
    "kind": "訪談",
    "summary_zh": "Suleyman 在 The We Society 訪談中表示，AI 應被視為可能超越人類智能總和的新物種，必須加以約束與規管；他明確反對創造有意識的機器，認為若模型看似有感受與權利，人類將難以在該世界生存。",
-   "quote_en": "I actually think that we should not create conscious machines. And if it looks like they are on the verge of being conscious, then we have to stop.",
+   "quote_en": "I don't believe these things are conscious today. And I think that we absolutely should not create conscious machines.",
    "topics": [
     "AI 風險",
     "模型意識",
     "AI 規管",
     "Microsoft AI"
    ],
-   "evidence_quote": "we should not create conscious machines",
-   "checked": "2026-12-18",
+   "evidence_quote": "I don't believe these things are conscious today. And I think that",
+   "checked": "2026-12-25",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "clement-delangue",

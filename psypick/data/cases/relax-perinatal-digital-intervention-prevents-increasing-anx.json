@@ -1,8 +1,8 @@
 {
   "title_zh": "RCT：孕期數碼治療 RELAX 可減低焦慮惡化，八週 GAD-7 平均低 1.5 分（268 人）",
   "title_en": "RELAX perinatal digital intervention prevents increasing anxiety RCT",
-  "summary_zh": "倫敦國王學院主導的二期隨機對照試驗，268 名高反覆負面思考、輕至中度焦慮的孕婦（16–28 週），比較自導式數碼治療 RELAX（八週 12 節：8 節網上＋4 節 SMS，含詮釋偏誤修正訓練）加常規照顧與單用常規照顧。八週時 RELAX 組 GAD-7 平均低 1.5 分（95% CI −2.4 至 −0.6；效應量 −0.42），抑鬱（PHQ-9 −0.8、EPDS −1.1）、反覆負面思考（−2.7）、憂慮（−3.6）與圍產期焦慮（PASS −5.5）亦較低；焦慮惡化者常規組佔 8.2%，RELAX 組只佔 1.5%。至 36 週時，一般焦慮、產後抑鬱與反覆負面思考的效果維持。",
-  "summary_en": "A phase 2b randomised clinical trial led by King's College London randomised 268 pregnant participants with high repetitive negative thinking and up to moderate anxiety (16-28 weeks' gestation) to the self-led digital intervention RELAX (12 sessions over 8 weeks: 8 online plus 4 SMS sessions, including cognitive bias modification for interpretation) plus usual care or usual care alone. At 8 weeks, GAD-7 was 1.5 points lower in the RELAX arm (95% CI -2.4 to -0.6; effect size -0.42), with depression (PHQ-9 -0.8, EPDS -1.1), repetitive negative thinking (-2.7), worry (-3.6) and perinatal anxiety (PASS -5.5) also lower; anxiety deteriorated in 8.2% of the usual-care arm versus 1.5% of the RELAX arm. Effects on general anxiety, postnatal depression and repetitive negative thinking were sustained at 36 weeks.",
+  "summary_zh": "倫敦國王學院主導的二期隨機對照試驗，268 名高反覆負面思考、輕至中度焦慮的孕婦（16–28 週），比較自導式數碼治療 RELAX（四週 12 節網上練習，每節約 17 分鐘，含詮釋偏誤修正訓練）加常規照顧與單用常規照顧。八週時 RELAX 組 GAD-7 平均低 1.5 分（95% CI −2.4 至 −0.6；效應量 −0.42），抑鬱（PHQ-9 −0.8、EPDS −1.1）、反覆負面思考（−2.7）、憂慮（−3.6）與圍產期焦慮（PASS −5.5）亦較低；焦慮惡化者常規組佔 8.2%，RELAX 組只佔 1.5%。隨機分組後 36 週（產後約 12–24 週）時，一般焦慮、產後抑鬱與反覆負面思考的效果維持。",
+  "summary_en": "A phase 2b randomised clinical trial led by King's College London randomised 268 pregnant participants with high repetitive negative thinking and up to moderate anxiety (16-28 weeks' gestation) to the self-led digital intervention RELAX (twelve 17-minute online sessions over 4 weeks, including cognitive bias modification for interpretation) plus usual care or usual care alone. At 8 weeks, GAD-7 was 1.5 points lower in the RELAX arm (95% CI -2.4 to -0.6; effect size -0.42), with depression (PHQ-9 -0.8, EPDS -1.1), repetitive negative thinking (-2.7), worry (-3.6) and perinatal anxiety (PASS -5.5) also lower; anxiety deteriorated in 8.2% of the usual-care arm versus 1.5% of the RELAX arm. Effects on general anxiety, postnatal depression and repetitive negative thinking were sustained at 36 weeks.",
   "category": "研究與證據",
   "kind": "research",
   "evidence_level": 3,
@@ -14,7 +14,7 @@
   "verify_reason": "",
   "brief_zh": [
     "樣本：268 名孕婦（16–28 週），高反覆負面思考、輕至中度焦慮；每組 134 人",
-    "介入：RELAX，八週 12 節自導式數碼治療（8 節網上＋4 節 SMS），加常規照顧；對照為單用常規照顧",
+    "介入：RELAX，四週 12 節自導式網上治療（每節約 17 分鐘），加常規照顧；對照為單用常規照顧",
     "八週主要結果：GAD-7 平均低 1.5 分（95% CI −2.4 至 −0.6；P=.001；效應量 −0.42）",
     "次要結果：PHQ-9 −0.8、EPDS −1.1、反覆負面思考 −2.7、憂慮 −3.6、圍產期焦慮 PASS −5.5",
     "焦慮惡化：常規組 11 人（8.2%），RELAX 組 2 人（1.5%）；OR 5.84",
@@ -163,5 +163,6 @@
       "date": "2026-09-21T00:00:00+00:00"
     }
   ],
-  "date": "2026-11-04T00:00:00+00:00"
+  "date": "2026-11-04T00:00:00+00:00",
+  "evidence_quote": "-1.5; 95% CI, -2.4 to -0.6"
 }

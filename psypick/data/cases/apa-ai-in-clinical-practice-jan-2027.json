@@ -1,0 +1,69 @@
+{
+  "title_zh": "APA 網上講座：臨床工作怎樣用 AI，個案用 AI 時怎樣處理",
+  "title_en": "AI in Clinical Practice: Practical Tools, Client Use, and Ethical Decision-Making",
+  "summary_zh": "美國心理學會的收費網上講座，由 Shiri Sadeh-Sharvit 主講 AI 在臨床工作的用途、個案使用生成式 AI 的風險，以及怎樣判斷工具是否合適。美東時間 2027 年 1 月 27 日 13:00，即港澳 1 月 28 日 02:00。60 美元，1.5 CE。",
+  "summary_en": "A paid APA webinar by Shiri Sadeh-Sharvit, PhD, on current uses of AI in practice, the clinical risks of client use of generative AI, and a framework for judging AI tools. 27 January 2027, 1pm Eastern (02:00 on 28 January, Hong Kong/Macau time). US$60, 1.5 CE.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "培訓活動介紹，非研究證據。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "港澳時間為凌晨。學分在本地是否認可，請自行向所屬機構查詢。",
+  "verify_needed": false,
+  "verify_reason": "2026-12-25 已在主辦方網頁核實日期、時間、費用和學分",
+  "brief_zh": [
+    "港澳 1 月 28 日 02:00，60 美元，1.5 CE",
+    "頁面列明有直播和隨選兩種形式"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "AI 與臨床",
+    "倫理",
+    "CPD"
+  ],
+  "population": [
+    "臨床心理學家",
+    "輔導員"
+  ],
+  "supervision_questions": [
+    "個案說他每晚問聊天機器人意見，我第一句會問甚麼？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "American Psychological Association",
+    "format": "線上直播",
+    "price": "US$60（會員價須登入查看）",
+    "price_tier": "低價",
+    "ce_credits": "1.5 CE",
+    "language": "英文",
+    "event_date": "2027-01-27",
+    "deadline": "",
+    "audience_level": "心理學家、專業輔導員",
+    "topic": "AI 與臨床倫理",
+    "signup_url": "https://www.apa.org/education-career/ce/ai-clinical-practice.html"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.apa.org/education-career/ce/ai-clinical-practice.html",
+      "author_handle": "",
+      "author_name": "American Psychological Association",
+      "title": "AI in Clinical Practice: Practical Tools, Client Use, and Ethical Decision-Making",
+      "content": "美國心理學會的收費網上講座，由 Shiri Sadeh-Sharvit 主講 AI 在臨床工作的用途、個案使用生成式 AI 的風險，以及怎樣判斷工具是否合適。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-25T00:00:00+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "apa-ai-in-clinical-practice-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "current applications of AI in practice"
+}
