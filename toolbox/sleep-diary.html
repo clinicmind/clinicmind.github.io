@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>睡眠日誌換算｜臨床工具箱｜臨床心語 ClinicMind</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="description" content="給臨床心理工作者和實習生的免費工具：輸入一至兩星期的睡眠日誌，算出每晚和平均的臥床時間、睡眠時間和睡眠效率，可複製報告句子。只在您的裝置上計算。">
+<meta property="og:title" content="睡眠日誌換算｜臨床工具箱｜臨床心語 ClinicMind">
+<meta property="og:description" content="給臨床心理工作者和實習生的免費工具：輸入一至兩星期的睡眠日誌，算出每晚和平均的臥床時間、睡眠時間和睡眠效率，可複製報告句子。只在您的裝置上計算。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://clinicmind.github.io/toolbox/sleep-diary.html">
+<meta property="og:site_name" content="臨床心語 ClinicMind">
+<meta property="og:image" content="https://clinicmind.github.io/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#244A42">
+<link rel="canonical" href="https://clinicmind.github.io/toolbox/sleep-diary.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/brand/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet">
+<style>
+/* 顏色和字體沿用主站 assets/brand/tokens.css */
+:root{color-scheme:light dark;--bg:light-dark(#F7F5F0,#0F1F1C);--card:light-dark(#FFFFFF,#162B27);--soft:light-dark(#EDF0EB,#1D3833);--ink:light-dark(#233D37,#E6ECE8);--ink2:light-dark(#536A62,#A9BDB6);--line:light-dark(#D9D7D0,#2A4A44);--edge:light-dark(#6F8A82,#89A49C);--act:light-dark(#2F5D56,#A9CFC3);--on:light-dark(#FFFFFF,#0F1F1C);--clay:light-dark(#875E3F,#D9B596);--clayfill:#C19875;--focus:light-dark(#875E3F,#D9B596);--top:light-dark(#244A42,#0B1816)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif;font-weight:600;line-height:1.2;margin:0}
+h1{font-size:clamp(34px,6vw,50px)}h2{font-size:26px}h3{font-size:17px;margin:0 0 4px}
+p{margin:0;max-width:42rem}a{color:var(--act);text-underline-offset:3px}
+.band{padding-inline:max(5vw,16px)}.in{max-width:1080px;margin:auto}
+header{--focus:#D9B596;background:var(--top);color:#F7F5F0;padding-block:clamp(24px,4vw,44px) 0}
+header p{margin-top:10px;color:#D5E0DA}
+nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:26px}
+nav a{display:grid;place-items:center;min-height:52px;padding:6px 4px;border-radius:10px 10px 0 0;color:#F7F5F0;text-decoration:none;font-weight:500;text-align:center;background:rgba(255,255,255,.09)}
+nav a:hover{background:rgba(255,255,255,.18)}
+nav a[aria-current]{background:var(--bg);color:var(--ink);font-weight:700}
+main{padding-block:26px 48px}
+section>p{color:var(--ink2);margin-top:8px}
+.tool,.say,.verdict,details>div{grid-template-columns:minmax(0,1fr)}h1,h2{text-wrap:balance}
+.halo{paint-order:stroke;stroke:var(--bg);stroke-width:6px;stroke-linejoin:round}
+.tool{display:grid;gap:22px;margin-top:20px}
+.row{display:flex;flex-wrap:wrap;gap:14px;align-items:end}
+label,fieldset{display:grid;gap:5px;font-size:15px;font-weight:500;color:var(--ink2);border:0;margin:0;padding:0}
+legend{padding:0;margin-bottom:5px}
+input,select{font:inherit;font-size:17px;color:var(--ink);background:var(--card);border:1.5px solid var(--edge);border-radius:6px;min-height:46px;padding:6px 10px;width:100%}
+input[type=number]{width:7.2rem}.big input{width:9rem;font-size:26px;font-weight:700;min-height:58px}
+input[type=date]{width:11.5rem}select{width:auto;max-width:100%}
+input[type=checkbox]{width:22px;min-height:22px;height:22px;accent-color:var(--act);flex:none}
+.check{display:flex;align-items:center;gap:10px;min-height:44px}
+button{font:inherit;font-weight:500;min-height:46px;padding:8px 18px;border-radius:999px;border:1.5px solid var(--act);background:transparent;color:var(--act);cursor:pointer}
+button.main{background:var(--act);color:var(--on)}
+.seg{display:flex;flex-wrap:wrap;gap:8px}.seg button[aria-pressed=true]{background:var(--act);color:var(--on)}
+:is(a,button,input,select,summary,.drag):focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.err{color:var(--clay);font-weight:700;min-height:0}.err:empty{display:none}
+svg{display:block;width:100%;overflow:visible}svg:not(#fig) text{font-family:inherit;font-size:14px;fill:var(--ink)}
+.drag{touch-action:pan-y;cursor:ew-resize}
+.reads{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0}
+.reads div{background:var(--card);padding:12px 14px}.reads dt{font-size:14px;color:var(--ink2)}.reads dd{margin:0;font-size:24px;font-weight:700;line-height:1.3}
+.verdict{background:var(--soft);border-radius:10px;padding:18px 20px;display:grid;gap:6px}
+.verdict strong{font-size:22px;line-height:1.35}
+.say{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:grid;gap:12px}
+.say output{font-size:17px;max-width:44rem}.say .row{justify-content:space-between;align-items:center}
+.note{font-size:15px;color:var(--ink2)}.warn{border:1.5px solid var(--clayfill);border-radius:10px;padding:14px 18px}
+.warn b{color:var(--clay)}
+.scores{display:flex;flex-wrap:wrap;gap:10px}.scores input{width:5.4rem}
+details{border-top:1px solid var(--line)}summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:500;color:var(--act)}summary::after{content:"＋";margin-left:auto}details[open]>summary::after{content:"－"}
+details>div{display:grid;gap:14px;padding-bottom:18px}
+.low{background:var(--soft);padding-block:36px 48px}.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px 28px;margin:20px 0 30px;padding:0;list-style:none}
+.links p{font-size:15px;color:var(--ink2)}ul{margin:0;padding-left:1.2em}li+li{margin-top:6px}.links li+li{margin-top:0}
+.proof{display:grid;gap:10px;margin:0;padding:0;list-style:none}.proof li{display:grid;grid-template-columns:1.6em 1fr;margin:0}.proof b{color:var(--act)}
+@media(max-width:560px){nav a{font-size:15px}.big input{width:7.6rem}h2{font-size:23px}.reads dd{font-size:21px}}
+header{padding-bottom:clamp(24px,4vw,40px)}
+section+section{margin-top:44px}
+.pills{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;max-width:560px}
+.pills button{border-radius:10px;width:100%;padding:5px 0;min-height:56px;line-height:1.25;border-color:var(--edge);color:var(--ink);background:var(--card)}
+.pills b,.pills span{display:block}.pills span{font-size:14px;font-weight:400}
+.pills button.odd{border:2px dashed var(--clay)}
+.pills button[aria-pressed=true]{background:var(--act);color:var(--on);border-color:var(--act)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:14px;grid-template-columns:minmax(0,1fr);max-width:560px}
+.head{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between}.head h3{font-size:20px;margin:0}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fields input{font-size:24px;font-weight:700;min-height:56px;width:100%;font-variant-numeric:tabular-nums;background:var(--bg)}
+.fields input::placeholder{font-size:16px;font-weight:400;color:var(--ink2);opacity:1}
+.fields small{font-size:14px;font-weight:400}
+input[aria-invalid=true]{border-color:var(--clay);border-width:3px}
+.line{font-weight:500;color:var(--ink);min-height:1.65em}
+#n-msg{min-height:3.4em}#sure{margin-top:8px}#done{min-height:1.65em}.ex{background:var(--soft);border:1.5px dashed var(--clay);border-radius:10px;padding:12px 16px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;font-weight:700;color:var(--ink)}
+caption{text-align:left;font-weight:700;padding-bottom:6px}.t1>*{border-bottom:0;padding-bottom:0}.t1 th{vertical-align:top;border-bottom:1px solid var(--line)}td.when{padding-top:2px}.reads small{display:block;font-size:14px;font-weight:400;line-height:1.45;color:var(--ink2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.two button{width:100%;padding-inline:8px}
+button:disabled{opacity:.45;cursor:default}
+.reads{grid-template-columns:repeat(4,minmax(0,1fr))}.reads .key{background:var(--soft)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0;padding:0;list-style:none;font-size:15px;color:var(--ink2)}.legend li{margin:0;display:flex;align-items:center;gap:8px}
+.legend i{flex:none;width:26px;height:10px;border-radius:3px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 3px;text-align:right;border-bottom:1px solid var(--line)}th{font-weight:500;color:var(--ink2)}th:first-child{text-align:left}td[colspan]{text-align:left;padding-left:10px;color:var(--ink2)}
+.warn h3+*{margin-top:4px}.warn ul{margin-top:8px}
+@media(max-width:560px){.reads{grid-template-columns:1fr 1fr}.card{padding:14px 12px}}
+.home{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 20px;margin-bottom:14px;font-size:15px}.home a{color:#F7F5F0;min-height:44px;display:inline-flex;align-items:center;text-decoration:none}.home a:hover{text-decoration:underline}
+.foot{margin-top:24px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:var(--ink2);display:flex;flex-wrap:wrap;gap:0 20px}.foot a,.foot span{min-height:44px;display:inline-flex;align-items:center}
+</style>
+</head>
+<body>
+<header class="band"><div class="in" style="padding-bottom:26px">
+  <div class="home"><a href="./">← 臨床工具箱</a><a href="../">臨床心語 ClinicMind</a></div>
+  <h1>睡眠日誌換算</h1>
+  <p>給臨床心理工作者和實習生：把當事人一至兩星期的睡眠日誌，換算成每晚和平均的睡眠時間、睡眠效率。數字只在這部裝置上計算，不上傳、不儲存。</p>
+</div></header>
+<main class="band"><div class="in">
+
+<section aria-labelledby="h-in">
+  <h2 id="h-in">逐晚輸入</h2>
+  <p>用 24 小時制，請打四個數字，例如 0130、0730。</p>
+  <div class="tool">
+    <div class="row" id="demo-box"><button id="demo">看例子</button></div>
+    <div class="ex" id="demo-note" hidden><span>這是虛構例子，不是真實個案。改任何一格，例子就會清走。</span><button id="demo-off">清除例子，開始輸入</button></div>
+    <label class="check" for="jump"><input id="jump" type="checkbox" checked>打滿四個數字後自動跳下一格</label>
+    <div class="pills" id="pills" role="group" aria-label="選擇第幾晚"></div>
+    <div class="card" role="group" aria-labelledby="n-name">
+      <div class="head"><h3 id="n-name"></h3><button id="same">複製上一晚的時間</button></div>
+      <div class="fields" id="fields">
+        <label for="f-bed"><span>上床 <small>躺上床的時間</small></span><input id="f-bed" type="text" inputmode="numeric" autocomplete="off" maxlength="5" enterkeyhint="next" placeholder="例 2300"></label>
+        <label for="f-lights"><span>熄燈 <small>嘗試入睡</small></span><input id="f-lights" type="text" inputmode="numeric" autocomplete="off" maxlength="5" enterkeyhint="next" placeholder="例 2330"></label>
+        <label for="f-wake" data-slept><span>最後醒來 <small>之後沒再睡</small></span><input id="f-wake" type="text" inputmode="numeric" autocomplete="off" maxlength="5" enterkeyhint="next" placeholder="例 0630"></label>
+        <label for="f-out"><span>離床 <small>起身開始一天</small></span><input id="f-out" type="text" inputmode="numeric" autocomplete="off" maxlength="5" enterkeyhint="next" placeholder="例 0700"></label>
+        <label for="f-sol" data-slept><span>入睡需時 <small>分鐘</small></span><input id="f-sol" type="text" inputmode="numeric" autocomplete="off" maxlength="4" enterkeyhint="next" placeholder="例 30"></label>
+        <label for="f-waso" data-slept><span>中途醒來 <small>合共分鐘</small></span><input id="f-waso" type="text" inputmode="numeric" autocomplete="off" maxlength="4" enterkeyhint="next" placeholder="例 20"></label>
+      </div>
+      <div id="n-msg"><p class="line" id="n-line"></p><p class="err" id="n-err" role="alert"></p><button id="sure" hidden>確認無誤</button></div>
+      <div class="two"><button id="prev">上一晚</button><button id="next" class="main">下一晚</button></div>
+      <p class="note" id="done" role="status"></p>
+      <label class="check" for="f-none"><input id="f-none" type="checkbox">整晚沒睡着</label>
+      <details data-slept id="tas-box"><summary>選填：最後醒來後，仍嘗試再睡多久</summary><div>
+        <label for="f-tas">仍嘗試再睡（分鐘）<input id="f-tas" type="text" inputmode="numeric" autocomplete="off" maxlength="4" style="width:9rem"></label>
+        <p class="note">只影響「只計嘗試入睡時段」的效率。不填就當作 0。</p></div></details>
+    </div>
+    <div class="row">
+      <button id="add">加一晚</button><button id="del">減一晚</button><button id="clear">全部清空</button>
+      <label for="wd">第 1 晚是（可不選）<select id="wd"><option value="">不標星期</option><option value="1">星期一</option><option value="2">星期二</option><option value="3">星期三</option><option value="4">星期四</option><option value="5">星期五</option><option value="6">星期六</option><option value="0">星期日</option></select></label>
+    </div>
+    <details><summary>每一格怎樣填</summary><div><ul>
+      <li>上床：躺上床的時間，之後可能還在看手機或看書。</li>
+      <li>熄燈：放下其他事，開始嘗試入睡的時間。上床就睡，兩格填同一時間。</li>
+      <li>入睡需時：由熄燈到睡着，大約多少分鐘。</li>
+      <li>中途醒來：第一次睡着後，到最後醒來前，每次醒着的時間加起來。沒有醒就填 0。</li>
+      <li>最後醒來：醒了之後沒有再睡着的那一次。</li>
+      <li>離床：起身開始一天的時間。中途上洗手間不算離床。</li>
+      <li>日間睡或輪班：照樣填。一格代表一次主要睡眠，不用理會有沒有過午夜。午睡不計入。</li>
+      <li>大約時間可以，完全記不起才留空。那晚會標出，不計入平均。0 和留空的意思不同。</li>
+    </ul></div></details>
+    <p class="note">重新整理或關閉頁面，資料就會消失。請先複製結果。</p>
+  </div>
+</section>
+
+<section aria-labelledby="h-out" id="result">
+  <h2 id="h-out" tabindex="-1">每晚和平均</h2>
+  <p class="ex" id="ex" style="margin-top:12px" hidden>例子：以下全是虛構數字，不是真報告。</p>
+  <p id="count"></p>
+  <div class="tool" id="has" hidden>
+    <dl class="reads" id="reads"></dl>
+    <div>
+      <svg id="fig" role="img" aria-labelledby="fig-t"></svg>
+      <p class="note" id="fig-t"></p>
+    </div>
+    <ul class="legend">
+      <li><i style="background:var(--edge)"></i>在床上，未嘗試入睡，或最後醒來之後</li>
+      <li><i style="background:var(--clayfill);border:1px solid var(--clay)"></i>嘗試入睡，未睡着</li>
+      <li><i style="background:var(--act);height:20px"></i>由睡着到最後醒來</li>
+      <li><i style="background:var(--clayfill);box-shadow:0 0 0 2px var(--bg),0 0 0 6px var(--act);width:18px;height:7px;margin:0 6px"></i>中途醒來合共（只表示長度，不代表時間位置）</li>
+    </ul>
+    <details open><summary>每晚數字</summary><div><div class="scroll"><table id="table"></table></div><p class="note">時間寫成「小時:分」。效率是百分比。平均效率是各晚睡眠總和除以臥床總和，不是把每晚的效率直接平均。這是本頁的選擇。</p><div class="row"><button data-copy="table">複製表格</button></div></div></details>
+    <div class="say"><h3>報告句子</h3><output id="s-sum" aria-live="off"></output><div class="row"><div class="seg" id="lang" role="group" aria-label="報告語言"><button data-v="zh">中文</button><button data-v="en">English</button></div><button class="main" data-copy="s-sum">複製</button></div></div>
+    <p class="note">這裡只做換算，不說明睡眠好或差，也不建議上床或起床時間。</p>
+  </div>
+</section>
+
+<section aria-labelledby="h-safe">
+  <h2 id="h-safe">用這些數字之前</h2>
+  <div class="tool">
+    <div class="warn"><h3><b>不要用平均睡眠時間直接定出睡眠時段</b></h3>
+      <p>睡眠限制或睡眠壓縮，要由受過訓練的人員評估後才做，並在過程中留意日間有多睏。文獻和指引提到，以下情況不宜、要延後，或要調整做法：</p>
+      <ul>
+        <li>目前有自殺念頭：先處理安全，延後失眠治療。見<a href="../resources.html#help">求助專線</a>。出處是 <a href="https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/insomnia/I-OSA-CPG_2025-Guideline_final_20250915.pdf">美國 VA/DoD 指引（2025）</a>。</li>
+        <li>癲癇：睡眠不足可能誘發發作（VA/DoD 指引）。<a href="https://pure.knaw.nl/ws/files/1187620035/Riemann2023.pdf">歐洲失眠指引（2023）</a>列為禁忌。</li>
+        <li>雙相情緒障礙：可能引發躁狂或輕躁狂。VA/DoD 指引要求調整做法。</li>
+        <li>夢遊、夜驚：可能加重。見 <a href="https://www.med.upenn.edu/cbti/assets/user-content/documents/SmithandPerlisHealthPsych2.pdf">Smith 與 Perlis（2006）</a>。</li>
+        <li>要駕駛、操作機器，或工作出錯會危及安全：可能睏到不安全。見同一篇，歐洲指引也要求持續檢視對駕駛的影響。</li>
+        <li>懷疑睡眠窒息，或日間已經很睏：先評估和處理。見 <a href="https://deploymentpsych.org/content/faqs-cognitive-behavioral-therapy-insomnia-cbt-i">美國 Center for Deployment Psychology 的失眠認知行為治療問答</a>和 VA/DoD 指引。</li>
+        <li>懷孕和產後：VA/DoD 指引列為要調整或延後。</li>
+        <li>夜間容易跌倒或上落床有困難：VA/DoD 指引列為要調整。</li>
+        <li>身體病情不穩、急性精神症狀、酒精或藥物使用障礙，或正在做暴露式創傷治療：VA/DoD 指引建議延後。</li>
+      </ul>
+      <p style="margin-top:8px">這張清單並不齊全，不能代替評估和督導。</p></div>
+    <div class="warn"><h3><b>有以下情況，請轉介醫生</b></h3>
+      <ul>
+        <li>有人見到當事人睡眠中呼吸停頓、喘氣或嗆醒，或大聲打鼾而日間很疲倦。見 <a href="https://www.nhs.uk/conditions/sleep-apnoea">英國 NHS 睡眠窒息</a>。</li>
+        <li>日間難以保持清醒，或突然睡着。評估前先不要駕駛或操作機器。見 <a href="https://www.nhs.uk/conditions/Narcolepsy/">英國 NHS 發作性睡病</a>。</li>
+        <li>睡眠中拳打腳踢、喊叫、把夢境做出來，或夢遊而可能受傷。見 <a href="https://bjgp.org/content/73/726/40">英國全科醫學期刊（2023）</a>和 <a href="https://www.nhs.uk/conditions/sleepwalking/">英國 NHS 夢遊</a>。</li>
+      </ul></div>
+    <p class="note">日誌是當事人的主觀記錄，可以和儀器量度的結果不同。它不能用來診斷或排除任何睡眠疾病。</p>
+  </div>
+</section>
+</div></main>
+
+<div class="band low"><div class="in">
+  <h2>接下去可以用</h2>
+  <ul class="links">
+    <li><h3><a href="../toolbox/score-ruler.html">分數尺</a></h3><p>換算測驗分數，判斷前後改變是否超出誤差。</p></li>
+    <li><h3><a href="../resources.html#practice">照顧睡眠的節奏</a></h3><p>主站自助資源，可以給當事人看。</p></li>
+    <li><h3><a href="../resources.html#help">求助專線</a></h3><p>澳門、香港和台灣的求助電話。</p></li>
+  </ul>
+  <details><summary>怎樣計算，用哪個分母</summary><div><ul>
+    <li>臥床時間（TIB）：由上床到離床，按美國睡眠醫學會指引（2008）。</li>
+    <li>入睡需時（SOL）：用當事人填的分鐘數，由熄燈計起。該指引則由上床時間（bedtime）計起。</li>
+    <li>中途醒來（WASO）：睡着後到最後醒來之間，醒着的時間合計，按該指引。</li>
+    <li>最後醒來到離床（TWAK）：不算入中途醒來。</li>
+    <li>總睡眠時間（TST）：由熄燈到最後醒來，減入睡需時，減中途醒來。該指引寫 TST = TIB − SL − WASO；本頁另外扣去上床到熄燈，以及最後醒來後的時間。所以「上床到熄燈」加上 SOL、WASO、TST、TWAK，一定等於 TIB。</li>
+    <li>睡眠效率（SE）：TST ÷ TIB × 100。分母用由上床到離床的整段時間，因為共識睡眠日誌的文章和美國睡眠醫學會指引都這樣定義，較易和其他報告比較。</li>
+    <li>這個分母也有弱點。Reed 與 Sacco（2016）指出，上床看書或看手機的時間會令效率偏低，建議只計嘗試入睡的時段：SOL + TST + WASO + 最後醒來後仍嘗試再睡的時間。所以頁面同時列出「只計嘗試入睡時段」。前後比較時，要用同一個分母。</li>
+    <li>平均效率：各晚 TST 的總和 ÷ 各晚 TIB 的總和。這是本頁的選擇，上述指引沒有指定平均方法。<span id="alt"></span></li>
+    <li>整晚沒睡着：TST 和效率是 0，計入這兩項和臥床的平均，不計入 SOL、WASO、TWAK 的平均。「只計嘗試入睡時段」會把由熄燈到離床全部當作嘗試入睡。</li>
+    <li>缺項或有矛盾的一晚，整晚不計入。</li>
+    <li>疑似把 12 小時制誤填的一晚，會標「請核對」，按「確認無誤」前不計入。條件是上床到熄燈或最後醒來到離床多過 6 小時，或臥床多過 16 小時。這些界線是本頁的選擇。之後再改時間，要重新確認。</li>
+  </ul></div></details>
+  <details><summary>常聽到的 85% 是甚麼</summary><div><ul>
+    <li>85% 主要是調整睡眠時段時的參考點。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2576317">美國睡眠醫學會指引（2008）</a>用高於 85% 至 90% 決定可否加長臥床時間，治療目標則寫 80% 至 85% 以上。歐洲指引（2023）寫 85% 或 90%。</li>
+    <li><a href="https://escholarship.org/content/qt9xc5x5h2/qt9xc5x5h2.pdf">美國國家睡眠基金會專家小組（2017）</a>認為 85% 或以上可以反映睡眠質素良好，但對象是健康的人，依據是儀器量度的研究，不是日誌。</li>
+    <li>各研究的分母不同，數字會差很遠。下面的例子，同一晚可以是 55% 或 64%。它不是診斷分界，所以本頁不畫 85% 的線，也不分好壞。</li>
+  </ul></div></details>
+  <details><summary>用已發表的例子核對計算</summary><div><ul class="proof" id="proof"></ul></div></details>
+  <details><summary>依據和來源</summary><div><ul>
+    <li>共識睡眠日誌和各項名稱：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3250369">Carney 等（2012）</a>。文中說明上床和開始嘗試入睡是兩個時間，也指出各研究計算 SE 和 WASO 的方法不一。</li>
+    <li>TIB、WASO、SE 的公式：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2576317">美國睡眠醫學會指引，Schutte-Rodin 等（2008）</a>。SOL 的起點和 TST 的扣減，本頁和它不同，見「怎樣計算」。</li>
+    <li>把最後醒來後的時間也由臥床時間扣除：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8808745">Muench 等（2022）</a>。該文稱為 EMA，本頁稱為 TWAK。</li>
+    <li>分母的討論：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4751425">Reed 與 Sacco（2016）</a>。</li>
+    <li>日誌建議至少記 7 至 14 日：<a href="https://pure.knaw.nl/ws/files/1187620035/Riemann2023.pdf">歐洲失眠指引（2023）</a>。</li>
+    <li>共識睡眠日誌可作非牟利用途，但<a href="https://www.sleep.pitt.edu/instruments">不可改動</a>。本頁不是該日誌，沒有轉載或翻譯它的題目，欄位和說明都是自己寫的。</li>
+  </ul></div></details>
+  <p class="note" style="margin-top:20px">供受過訓練的人員輔助使用，不作診斷，不取代臨床判斷和督導。請不要輸入姓名、日期或其他可識別個案的資料。</p>
+  <div class="foot"><span>&copy; 2026 臨床心語 ClinicMind</span><a href="../copyright.html">版權與使用</a><a href="../faq.html#privacy">私隱說明</a><a href="mailto:clinicmind.inquire@gmail.com">回報錯誤</a></div>
+</div></div>
+<script>
+{
+/* 睡眠日誌換算。純函數，不碰畫面，方便測試。時間一律用分鐘。 */
+const DAY = 1440, MAX = 14;
+const NAME = { bed: "上床", lights: "熄燈", wake: "最後醒來", out: "離床", sol: "入睡需時", waso: "中途醒來", tas: "仍嘗試再睡" };
+const TIMES = ["bed", "lights", "wake", "out"], MINS = ["sol", "waso"];
+const norm = s => String(s ?? "").normalize("NFKC").trim();
+// 空白回傳 null，讀不到回傳 NaN。2330、0730、23:30、23.30、7 都可以；24:00 當作 00:00
+// 三位數只有一個讀法才接受：730 是 07:30；130 可以是 01:30，也可以是未打完的 13:0?，所以不接受
+const vague = s => /^\d{3}$/.test(s) && +s.slice(0, 2) <= (s[2] === "0" ? 24 : 23) && +s[2] <= 5;
+function parseTime(s) {
+  s = norm(s); if (!s) return null; if (vague(s)) return NaN;
+  const m = /^(\d{1,2})[:.](\d{2})$/.exec(s) || /^(\d{1,2})(\d{2})$/.exec(s) || /^(\d{1,2})()$/.exec(s);
+  if (!m) return NaN;
+  const h = +m[1], n = +m[2];
+  return n > 59 || h > 24 || (h === 24 && n) ? NaN : h % 24 * 60 + n;
+}
+function parseMin(s) { s = norm(s); return !s ? null : /^\d{1,4}$/.test(s) && +s <= DAY ? +s : NaN; }
+// 打滿四個數字才跳下一格，三位數一律不跳
+const timeDone = s => { s = norm(s); return /^(\d{4}|\d{1,2}[:.]\d{2})$/.test(s) && !isNaN(parseTime(s)); };
+const clock = t => { t = ((Math.round(t) % DAY) + DAY) % DAY; return String(Math.floor(t / 60)).padStart(2, "0") + ":" + String(t % 60).padStart(2, "0"); };
+const gap = (a, b) => (b - a + DAY) % DAY; // 由 a 到下一次 b，自動跨午夜
+const blankNight = () => ({ bed: "", lights: "", wake: "", out: "", sol: "", waso: "", tas: "", none: false, sure: "" });
+const isEmpty = r => !r.none && [...TIMES, ...MINS, "tas"].every(k => !norm(r[k]));
+// 按「確認無誤」時記下當時的時間；之後改過任何一個時間，就要再確認
+const sign = r => (r.none ? "none," : "") + TIMES.map(k => r.none && k === "wake" ? "" : parseTime(r[k])).join();
+/* 一晚。state：empty 沒有記錄、missing 缺項、error 有矛盾、check 疑似打錯而未確認、ok 可計算。只有 ok 計入平均。
+   pre 上床到熄燈；sol 熄燈到睡着；waso 睡着後到最後醒來之間醒着的合計；twak 最後醒來到離床；tst 睡眠；tib 臥床
+   pre + sol + waso + tst + twak = tib */
+function evalNight(r) {
+  if (isEmpty(r)) return { state: "empty" };
+  const need = r.none ? ["bed", "lights", "out"] : [...TIMES, ...MINS], p = {}, err = (msg, ...bad) => ({ state: "error", msg, bad });
+  for (const k of TIMES) p[k] = parseTime(r[k]);
+  for (const k of [...MINS, "tas"]) p[k] = parseMin(r[k]);
+  const wrong = [...need, ...(r.none ? [] : ["tas"])].filter(k => Number.isNaN(p[k]));
+  if (wrong.length) return err(wrong.map(k => `「${NAME[k]}」${!TIMES.includes(k) ? "要是 0 至 1440 的整數分鐘" : vague(norm(r[k])) ? "只有三個數字，請打足四個，例如 0130" : "要是 00:00 至 23:59 的時間，請打四個數字"}`).join("，") + "。", ...wrong);
+  const missing = need.filter(k => p[k] === null);
+  if (missing.length) return { state: "missing", missing, msg: "還欠" + missing.map(k => `「${NAME[k]}」`).join("") + "。" };
+  const seq = r.none ? ["bed", "lights", "out"] : TIMES, gaps = seq.slice(1).map((k, i) => gap(p[seq[i]], p[k])), tib = gaps.reduce((a, b) => a + b, 0);
+  if (tib >= DAY) { // 次序不對時，總和一定多出整整一日；最長的一段就是出錯的地方
+    const i = gaps.indexOf(Math.max(...gaps)), a = seq[i], b = seq[i + 1];
+    return err(`「${NAME[b]}」${clock(p[b])} 早過「${NAME[a]}」${clock(p[a])}，請核對。`, a, b);
+  }
+  if (!tib) return err("上床和離床是同一時間，請核對。", "bed", "out");
+  const warn = [], odd = [], ask = (msg, ...bad) => { warn.push(msg); odd.push(...bad); }, v = { start: p.bed, tib, pre: gaps[0], none: !!r.none };
+  if (r.none) Object.assign(v, { sol: null, waso: null, twak: null, tas: 0, tst: 0, up: gaps[1], dse: gaps[1] });
+  else {
+    const span = gaps[1], tas = p.tas ?? 0;
+    if (p.sol + p.waso > span) return err(`入睡需時和中途醒來合共 ${p.sol + p.waso} 分鐘，多過由熄燈到最後醒來的 ${span} 分鐘，請核對。`, "sol", "waso");
+    if (tas > gaps[2]) return err(`「仍嘗試再睡」${tas} 分鐘，多過由最後醒來到離床的 ${gaps[2]} 分鐘，請核對。`, "tas");
+    Object.assign(v, { sol: p.sol, waso: p.waso, twak: gaps[2], tas, noTas: p.tas === null, tst: span - p.sol - p.waso });
+    v.dse = v.sol + v.tst + v.waso + tas;
+    if (!v.tst) warn.push("算出來的睡眠時間是 0。如果整晚沒睡着，請剔「整晚沒睡着」。");
+    if (v.twak > 360) ask(`最後醒來到離床相隔 ${dur(v.twak)}，請核對有沒有打錯。`, "wake", "out");
+  }
+  if (v.pre > 360) ask(`上床到熄燈相隔 ${dur(v.pre)}，請核對有沒有打錯，例如 23:30 打成 11:30。`, "bed", "lights");
+  else if (tib > 960) ask(`由上床到離床共 ${dur(tib)}，請核對有沒有打錯，例如 23:30 打成 11:30。`, "bed", "out");
+  v.se = v.tst / tib * 100;
+  return odd.length && r.sure !== sign(r) ? { state: "check", v, warn, bad: odd } : { state: "ok", v, warn: odd.length ? [] : warn };
+}
+const r0 = x => Math.floor(x + 0.5 + 1e-9), f1 = x => String(+(r0(x * 10) / 10).toFixed(1));
+function dur(m, en) {
+  m = r0(m); const h = Math.floor(m / 60), n = m % 60;
+  return en ? (h ? `${h} h` + (n ? ` ${n} min` : "") : `${n} min`) : h ? `${h} 小時` + (n ? ` ${n} 分` : "") : `${n} 分鐘`;
+}
+const short = m => { m = r0(m); return Math.floor(m / 60) + ":" + String(m % 60).padStart(2, "0"); };
+const mean = a => a.length ? a.reduce((x, y) => x + y, 0) / a.length : null;
+/* 多晚。只有資料齊全的一晚才計入。平均效率 = 睡眠總和 ÷ 臥床總和 */
+function summarise(raws) {
+  let total = raws.length; while (total && isEmpty(raws[total - 1])) total--;
+  const all = raws.slice(0, total).map(evalNight), used = all.filter(n => n.state === "ok").map(n => n.v), slept = used.filter(v => !v.none), sum = (k, a = used) => a.reduce((x, v) => x + v[k], 0);
+  const out = { total, all, used: used.length, slept: slept.length, noTas: slept.filter(v => v.noTas).length, left: all.map((n, i) => [i + 1, n]).filter(([, n]) => n.state !== "ok") };
+  if (!used.length) return out;
+  for (const k of ["tib", "pre", "tst"]) out[k] = mean(used.map(v => v[k]));
+  for (const k of ["sol", "waso", "twak"]) out[k] = mean(slept.map(v => v[k]));
+  out.se = sum("tst") / sum("tib") * 100; out.seNight = mean(used.map(v => v.se));
+  out.seD = sum("dse") ? sum("tst") / sum("dse") * 100 : 0;
+  return out;
+}
+/* 圖的橫軸：試不同的起點，選一個令所有晚上放得最緊湊的，日間睡或輪班也不會被切開 */
+function axis(vs) {
+  let best = null;
+  for (const c of vs) {
+    const at = vs.map(v => c.start + gap(c.start, v.start)), lo = Math.min(...at), hi = Math.max(...at.map((a, i) => a + vs[i].tib));
+    if (!best || hi - lo < best.hi - best.lo) best = { at, lo, hi };
+  }
+  if (!best) return null;
+  const ends = best.at.map((a, i) => a + vs[i].tib);
+  return { ...best, bed: [Math.min(...best.at), Math.max(...best.at)], out: [Math.min(...ends), Math.max(...ends)] };
+}
+function sentence(s, en, demo) {
+  if (!s.used) return "";
+  if (demo) return (en ? "[Example, fictional data] " : "【例子，虛構數字】") + sentence(s, en);
+  const left = s.left.map(x => x[0]), no = s.used - s.slept, d = m => dur(m, en), many = s.used > 1;
+  if (en) return `The sleep diary covered ${s.total} night${s.total > 1 ? "s" : ""}, of which ${s.used} had complete entries` + (left.length ? ` (night${left.length > 1 ? "s" : ""} ${left.join(", ")} excluded as incomplete, inconsistent, unconfirmed or blank)` : "") + `. ` +
+    (many ? `Averages across the ${s.used} nights: ` : "On that night: ") + `time in bed ${d(s.tib)}, total sleep time ${d(s.tst)}, sleep efficiency ${f1(s.se)}% (${many ? "sum of total sleep time across nights divided by sum of time in bed" : "total sleep time divided by time in bed"}; time in bed runs from getting into bed to getting out of bed)` +
+    (s.slept ? `; sleep onset latency ${d(s.sol)}, wake after sleep onset ${d(s.waso)}, final awakening to getting out of bed ${d(s.twak)}` : "") + (no && s.slept ? ` (these three exclude ${no} night${no > 1 ? "s" : ""} with no sleep)` : no ? "; no sleep was reported" : "") + `. Values are based on the client's own record.`;
+  return `睡眠日誌記錄 ${s.total} 晚，資料齊全並用作計算的有 ${s.used} 晚` + (left.length ? `（第 ${left.join("、")} 晚缺項、有矛盾、待核對或沒有記錄，未計入）` : "") + `。` +
+    (many ? `${s.used} 晚平均：` : "該晚：") + `臥床時間 ${d(s.tib)}，總睡眠時間 ${d(s.tst)}，睡眠效率 ${f1(s.se)}%（${many ? "各晚睡眠總和除以臥床總和" : "總睡眠時間除以臥床時間"}，臥床由上床計到離床）` +
+    (s.slept ? `；入睡需時 ${d(s.sol)}，中途醒來合共 ${d(s.waso)}，最後醒來到離床 ${d(s.twak)}` : "") + (no && s.slept ? `（這三項不包括整晚沒睡着的 ${no} 晚）` : no ? "；當事人記錄為整晚沒睡着" : "") + `。資料由當事人自行記錄，屬主觀估計。`;
+}
+/* 例子：第一晚是 Reed 與 Sacco（2016）的已發表例子，其餘為虛構；第 5 晚故意缺項 */
+const DEMO = [["22:15", "23:30", "06:35", "07:20", "55", "70", "45"], ["23:10", "23:40", "06:50", "07:15", "40", "35", ""], ["23:45", "00:10", "06:30", "07:00", "25", "50", ""], ["22:50", "23:30", "05:40", "07:10", "60", "30", ""],
+  ["23:20", "23:50", "06:45", "", "35", "20", ""], ["00:30", "00:45", "08:10", "09:00", "15", "25", ""], ["00:15", "00:40", "07:50", "08:45", "30", "40", ""]]
+  .map(a => ({ bed: a[0], lights: a[1], wake: a[2], out: a[3], sol: a[4], waso: a[5], tas: a[6], none: false }));
+const $ = i => document.getElementById(i), KEYS = [...TIMES, ...MINS, "tas"];
+const S = { nights: Array.from({ length: 7 }, blankNight), cur: 0, lang: "zh", wd: "", demo: false };
+const WD = "日一二三四五六", day = i => S.wd === "" ? "" : WD[(+S.wd + i) % 7], title = i => `第 ${i + 1} 晚` + (day(i) ? `（星期${day(i)}）` : "");
+const STATE = { empty: "空", missing: "缺項", error: "有矛盾", check: "請核對", ok: "完成" };
+const order = () => S.nights[S.cur].none ? ["bed", "lights", "out"] : [...TIMES, ...MINS];
+const night = () => S.nights[S.cur];
+
+/* 目前這一晚 */
+function fill() { // 換晚或整批改動時才重寫格內文字
+  const r = night(); for (const k of KEYS) $("f-" + k).value = r[k]; $("f-none").checked = r.none;
+  document.querySelectorAll("[data-slept]").forEach(e => { e.hidden = r.none; });
+}
+function card() {
+  const r = night(), e = evalNight(r), last = S.cur === S.nights.length - 1;
+  $("n-name").textContent = title(S.cur) + (S.demo ? "，例子" : "");
+  $("same").disabled = S.demo || !S.cur || !TIMES.some(k => norm(S.nights[S.cur - 1][k])); $("prev").disabled = !S.cur; $("next").textContent = last ? "看結果" : "下一晚";
+  for (const k of KEYS) { // 只有出錯的格才連到錯誤說明
+    const f = $("f-" + k), bad = !!e.bad?.includes(k); f.setAttribute("aria-invalid", bad && e.state === "error");
+    if (bad) f.setAttribute("aria-describedby", "n-err"); else f.removeAttribute("aria-describedby");
+  }
+  if (e.state === "error" && e.bad.includes("tas")) $("tas-box").open = true;
+  $("sure").hidden = e.state !== "check";
+  put("n-line", e.v ? (e.state === "check" ? "請核對，未計入平均。照現在的輸入：" : "") + `臥床 ${dur(e.v.tib)}，睡眠 ${dur(e.v.tst)}，效率 ${f1(e.v.se)}%` : e.state === "missing" ? e.msg : "");
+  put("n-err", e.state === "error" ? e.msg : (e.warn || []).join("") + (e.state === "check" ? "沒有打錯，就按「確認無誤」。" : ""));
+}
+const put = (i, t) => { if ($(i).textContent !== t) $(i).textContent = t; }; // 不變就不寫，免得讀屏重複讀
+function pills() {
+  const box = $("pills"); // 逐個更新，不整批重建，否則按下時格子失焦，按鈕會在手指下被換掉
+  while (box.children.length > S.nights.length) box.lastChild.remove();
+  while (box.children.length < S.nights.length) { const b = document.createElement("button"); b.dataset.i = box.children.length; b.innerHTML = "<b></b><span></span>"; box.append(b); }
+  S.nights.forEach((r, i) => { const b = box.children[i], s = STATE[evalNight(r).state]; b.setAttribute("aria-pressed", i === S.cur); b.setAttribute("aria-label", title(i) + "，" + s); b.firstChild.textContent = label(i); b.lastChild.textContent = s; b.classList.toggle("odd", s === STATE.check || s === STATE.error); });
+  $("add").disabled = S.demo || S.nights.length >= MAX; $("del").disabled = S.demo || S.nights.length <= 1; $("demo-note").hidden = !S.demo; $("demo-box").hidden = !S.nights.every(isEmpty); $("wd").value = S.wd;
+}
+
+/* 結果 */
+function results() {
+  const s = summarise(S.nights); $("has").hidden = !s.used; $("ex").hidden = !S.demo; last = s;
+  const why = s.left.map(([i, n]) => `第 ${i} 晚` + (n.state === "missing" ? `缺${n.missing.map(k => `「${NAME[k]}」`).join("")}` : n.state === "error" ? "的資料有矛盾" : n.state === "check" ? "請核對" : "沒有記錄")).join("；");
+  $("count").textContent = !s.total ? "填好第一晚，這裡就會有結果。" : `共記 ${s.total} 晚，用了 ${s.used} 晚計算。` + (why ? why + "，未計入。" : "") + (s.used && s.used < 7 ? "歐洲失眠指引建議日誌至少記 7 至 14 日。" : "");
+  if (!s.used) return;
+  const x = m => m === null ? "沒有資料" : dur(m);
+  $("reads").innerHTML = [["總睡眠時間", x(s.tst), 1], ["睡眠效率", f1(s.se) + "%", 1], ["臥床時間", x(s.tib)], ["效率，只計嘗試入睡時段", f1(s.seD) + "%", 0, s.noTas ? `有 ${s.noTas} 晚未填「仍嘗試再睡」，當作 0` : ""], ["上床到熄燈", x(s.pre)], ["入睡需時", x(s.sol)], ["中途醒來", x(s.waso)], ["最後醒來到離床", x(s.twak)]]
+    .map(([a, b, k, m]) => `<div${k ? ' class="key"' : ""}><dt>${a}</dt><dd>${b}${m ? `<small>${m}</small>` : ""}</dd></div>`).join("");
+  $("alt").textContent = `如果改為把每晚的效率直接平均，現在會是 ${f1(s.seNight)}%。`;
+  table(s); figure(s); put("s-sum", sentence(s, S.lang === "en", S.demo));
+  document.querySelectorAll("#lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === S.lang)); $("s-sum").lang = S.lang === "en" ? "en" : "zh-Hant";
+}
+const COLS = ["晚", "臥床", "睡眠", "效率", "熄燈前", "入睡", "中途", "醒後躺着"];
+function cells(v) { const z = m => m === null ? "無" : short(m); return [short(v.tib), short(v.tst), f1(v.se), short(v.pre), z(v.sol), z(v.waso), z(v.twak)]; }
+const label = i => (i + 1) + (day(i) && " " + day(i));
+const skip = n => n.state === "missing" ? "缺" + n.missing.map(k => NAME[k]).join("、") + "，未計入" : n.state === "error" ? "有矛盾，未計入" : n.state === "check" ? "請核對，未計入" : "沒有記錄";
+const EX = "例子，虛構數字", when = v => [clock(v.start), clock(v.start + v.tib)];
+function table(s) {
+  $("table").innerHTML = (S.demo ? `<caption>${EX}</caption>` : "") + `<thead><tr>${COLS.map(c => `<th scope="col">${c}</th>`).join("")}</tr></thead><tbody>` + s.all.map((n, i) => `<tr${n.v ? ' class="t1"' : ""}><th scope="row"${n.v ? ' rowspan="2"' : ""}>${label(i)}</th>` + (n.state === "ok" ? cells(n.v).map(c => `<td>${c}</td>`).join("") : `<td colspan="7">${skip(n)}</td>`) + "</tr>" + (n.v ? `<tr><td colspan="7" class="when">上床 ${when(n.v)[0]}，離床 ${when(n.v)[1]}</td></tr>` : "")).join("") +
+    `<tr><th scope="row"><b>平均</b></th>${cells(s).map(c => `<td><b>${c}</b></td>`).join("")}</tr></tbody>`;
+}
+let last = null; // 複製用：一晚一行，上床和離床各佔一欄
+const tsv = () => [...(S.demo ? [[EX]] : []), [COLS[0], "上床", "離床", ...COLS.slice(1)], ...last.all.map((n, i) => n.v ? [label(i), ...when(n.v), ...(n.state === "ok" ? cells(n.v) : [skip(n)])] : [label(i), skip(n)]), ["平均", "", "", ...cells(last)]].map(r => r.join("\t")).join("\n");
+function figure(s) {
+  const ok = s.all.filter(n => n.state === "ok").map(n => n.v), a = axis(ok), svg = $("fig"), W = svg.clientWidth || 700, L = S.wd === "" ? 30 : 46, R = 50, P = W - L - R, RH = 36, T = 26, H = T + RH * s.all.length + 30;
+  const lo = Math.floor(a.lo / 60) * 60, hi = Math.ceil(a.hi / 60) * 60, X = m => L + (m - lo) / (hi - lo) * P, step = [60, 120, 180, 240, 360, 480, 720].find(t => t / (hi - lo) * P >= 50) || 720;
+  let g = "", j = 0; const bot = T + RH * s.all.length;
+  for (let m = Math.ceil(lo / step) * step; m <= hi; m += step) g += `<line x1="${X(m).toFixed(1)}" x2="${X(m).toFixed(1)}" y1="${T}" y2="${bot}" style="stroke:var(--line)"/><text x="${X(m).toFixed(1)}" y="${bot + 20}" text-anchor="middle" style="fill:var(--ink2);font-size:14px">${clock(m)}</text>`;
+  const box = (x0, x1, y, h, c) => x1 - x0 < .5 ? "" : `<rect x="${(x0 + (x1 - x0 > 4 ? 1 : 0)).toFixed(1)}" y="${y}" width="${(x1 - x0 - (x1 - x0 > 4 ? 2 : 0)).toFixed(1)}" height="${h}" rx="3" style="fill:var(--${c})${c === "clayfill" ? ";stroke:var(--clay)" : ""}"/>`;
+  const txt = (x, y, t, end, c = "ink") => `<text x="${x}" y="${y}" text-anchor="${end ? "end" : "start"}" style="fill:var(--${c});font-size:14px">${t}</text>`;
+  g += txt(0, 14, "晚", 0, "ink2") + txt(W, 14, "效率", 1, "ink2") + (S.demo ? txt(L + 4, 14, EX) : "");
+  s.all.forEach((n, i) => {
+    const y = T + RH * i + 7, mid = y + 16; g += txt(0, mid, label(i));
+    if (n.state !== "ok") { g += txt(L + 4, mid, n.state === "empty" ? "沒有記錄" : n.state === "missing" ? "缺項，未計入" : n.state === "check" ? "請核對，未計入" : "有矛盾，未計入", 0, "ink2"); return; }
+    const v = n.v, t0 = a.at[j++], t1 = t0 + v.pre, t2 = v.none ? t0 + v.tib : t1 + v.sol, t3 = v.none ? t2 : t2 + v.tst + v.waso, t4 = t0 + v.tib;
+    let b = box(X(t0), X(t1), y + 6, 10, "edge") + box(X(t1), X(t2), y + 6, 10, "clayfill") + box(X(t2), X(t3), y, 22, "act") + box(X(t3), X(t4), y + 6, 10, "edge");
+    if (v.waso) { const w = v.waso / (hi - lo) * P, c = (X(t2) + X(t3)) / 2; b += `<rect x="${(c - w / 2 - 2).toFixed(1)}" y="${y + 11}" width="${(w + 4).toFixed(1)}" height="11" style="fill:var(--bg)"/><rect x="${(c - w / 2).toFixed(1)}" y="${y + 13}" width="${w.toFixed(1)}" height="7" rx="2" style="fill:var(--clayfill);stroke:var(--clay)"/>`; }
+    g += `<g><title>${title(i)}：${clock(t0)} 上床，${clock(t1)} 熄燈，${v.none ? "整晚沒睡着" : `約 ${clock(t2)} 睡着，${clock(t3)} 最後醒來`}，${clock(t4)} 離床</title>${b}</g>` + txt(W, mid, f1(v.se) + "%", 1);
+  });
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("height", H); svg.innerHTML = g;
+  const span = r => clock(r[0]) + (r[0] === r[1] ? "" : " 至 " + clock(r[1]));
+  $("fig-t").textContent = (S.demo ? "例子。" : "") + `每條橫帶是一晚，左端是上床，深色開始是睡着，深色結束是最後醒來，右端是離床。上床時間 ${span(a.bed)}，離床時間 ${span(a.out)}。`;
+}
+function draw() { pills(); card(); results(); }
+
+/* 例子。使用者一改，就整份清走，只留他剛打的那一格，免得虛構數字混入真報告 */
+const fresh = () => Array.from({ length: 7 }, blankNight);
+function leave(k) {
+  const typed = k === "none" ? "" : $("f-" + k).value; S.demo = false; S.nights = fresh(); if (k !== "none") night()[k] = typed;
+  for (const o of KEYS) if (o !== k) $("f-" + o).value = "";
+  draw(); put("done", "例子已清除，只留你剛輸入的內容。");
+}
+
+/* 輸入 */
+function tidy(k) { const e = $("f-" + k), t = TIMES.includes(k) ? parseTime(e.value) : null; if (t !== null && !isNaN(t)) e.value = clock(t); night()[k] = e.value; }
+function hop(k) { const o = order(), n = o[o.indexOf(k) + 1]; if (n) { $("f-" + n).focus(); return true; } }
+for (const k of KEYS) {
+  const e = $("f-" + k), time = TIMES.includes(k);
+  e.addEventListener("focus", () => e.select());
+  e.addEventListener("input", ev => { if (S.demo) leave(k); else if (!$("done").textContent.startsWith("例子已")) put("done", ""); // 開始打新的一晚，上一晚的狀態句就過時
+     night()[k] = e.value; if (!time) return draw(); if ($("jump").checked && !/^delete/.test(ev.inputType || "") && timeDone(e.value)) hop(k); });
+  e.addEventListener("blur", () => { if (time) tidy(k); draw(); });
+  e.addEventListener("keydown", ev => { if (ev.key === "Enter") { ev.preventDefault(); if (!hop(k)) $("next").click(); } });
+}
+const offs = []; // 換晚次時，取消所有「再按一次確定」
+function go(i, focus, say = "") { offs.forEach(f => f()); S.cur = i; fill(); draw(); put("done", say); if (focus) $("f-bed").focus(); }
+/* 會刪去或蓋過資料的按鈕，要按兩次。用文字說明，不彈出視窗 */
+function twice(b, need, act) {
+  const text = b.textContent; let on = false, t; const off = () => { on = false; clearTimeout(t); b.textContent = text; }; offs.push(off);
+  b.onclick = () => { if (need() && !on) { on = true; b.textContent = "再按一次確定"; t = setTimeout(off, 4000); return; } off(); act(); };
+  b.addEventListener("blur", off);
+}
+$("pills").onclick = e => { const b = e.target.closest("button"); if (!b) return; go(+b.dataset.i); $("pills").children[S.cur].focus(); };
+// 完成一晚才在小狀態句報一次，不逐字報
+function finished() {
+  const s = summarise(S.nights), e = evalNight(night()), n = (S.demo ? "例子，" : "") + `第 ${S.cur + 1} 晚`;
+  return e.state === "ok" ? `${n}已完成，效率 ${f1(e.v.se)}%。用了 ${s.used} 晚計算，平均效率 ${f1(s.se)}%。` : n + (e.state === "empty" ? "" : "：") + skip(e) + "。";
+}
+$("next").onclick = () => { const say = finished(); if (S.cur < S.nights.length - 1) return go(S.cur + 1, true, say); offs.forEach(f => f()); draw(); put("done", say); $("h-out").focus({ preventScroll: true }); $("result").scrollIntoView?.({ block: "start" }); };
+$("prev").onclick = () => go(S.cur - 1);
+twice($("same"), () => order().some(k => TIMES.includes(k) && norm(night()[k])), () => { const p = S.nights[S.cur - 1]; for (const k of TIMES) night()[k] = p.none && k === "wake" ? "" : p[k]; fill(); draw(); });
+$("sure").onclick = () => { night().sure = sign(night()); draw(); put("done", `第 ${S.cur + 1} 晚已確認，計入平均。`); $("next").focus(); };
+$("add").onclick = () => { if (S.nights.length < MAX) S.nights.push(blankNight()); go(S.nights.length - 1, true); };
+twice($("del"), () => !isEmpty(S.nights[S.nights.length - 1]), () => { if (S.nights.length > 1) S.nights.pop(); go(Math.min(S.cur, S.nights.length - 1)); });
+twice($("clear"), () => !S.demo && !S.nights.every(isEmpty), () => { S.demo = false; S.nights = fresh(); S.wd = ""; go(0); });
+$("demo-off").onclick = () => { S.demo = false; S.nights = fresh(); go(0, true); };
+$("demo").onclick = () => { S.demo = true; S.nights = DEMO.map(n => ({ ...n })); go(0); };
+$("f-none").onchange = () => { if (S.demo) leave("none"); night().none = $("f-none").checked; fill(); draw(); };
+$("wd").onchange = () => { S.wd = $("wd").value; draw(); };
+$("lang").onclick = e => { if (e.target.dataset.v) { S.lang = e.target.dataset.v; draw(); } };
+document.querySelectorAll("[data-copy]").forEach(b => { const text = b.textContent; b.onclick = async () => { const el = $(b.dataset.copy), t = el.id === "table" ? tsv() : el.textContent; if (!t) return;
+  try { await navigator.clipboard.writeText(t); b.textContent = "已複製"; } catch (_) { const r = document.createRange(); r.selectNodeContents(el); const g = getSelection(); g.removeAllRanges(); g.addRange(r); b.textContent = "已選取，請自行複製"; } setTimeout(() => { b.textContent = text; }, 2000); }; });
+
+/* 用同一套函數重算已發表的例子 */
+{ const v = evalNight(DEMO[0]).v, seD = v.tst / v.dse * 100;
+  $("proof").innerHTML = [
+    [v.tst === 300 && v.tib === 545 && r0(v.se) === 55, `Reed 與 Sacco（2016）：22:15 上床，23:30 嘗試入睡，55 分鐘後睡着，中途醒 70 分鐘，06:35 最後醒來，07:20 離床。原文 TST 300 分鐘、TIB 545 分鐘、SE 55%；本頁 ${v.tst}、${v.tib}、${r0(v.se)}%。`],
+    [v.dse === 470 && r0(seD) === 64, `同一例子只計嘗試入睡時段：原文分母 470 分鐘、SE 64%；本頁 ${v.dse}、${r0(seD)}%。`],
+    [v.pre + v.sol + v.waso + v.tst + v.twak === v.tib, `五段相加：${v.pre} + ${v.sol} + ${v.waso} + ${v.tst} + ${v.twak} = ${v.tib} 分鐘，等於臥床時間。`]
+  ].map(([ok, t]) => `<li><b>${ok ? "✓" : "✗"}</b><span>${t}</span></li>`).join(""); }
+
+let lastW = 0; new ResizeObserver(() => { const w = document.querySelector("main .in").clientWidth; if (w !== lastW) { lastW = w; results(); } }).observe(document.querySelector("main .in"));
+fill(); draw();
+}
+</script>
+</body>
+</html>
