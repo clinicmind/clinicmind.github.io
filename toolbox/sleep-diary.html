@@ -104,7 +104,7 @@ th,td{padding:8px 3px;text-align:right;border-bottom:1px solid var(--line)}th{fo
 </style>
 </head>
 <body>
-<header class="band"><div class="in" style="padding-bottom:26px">
+<header class="band"><div class="in">
   <div class="home"><a href="./">← 臨床工具箱</a><a href="../">臨床心語 ClinicMind</a></div>
   <h1>睡眠日誌換算</h1>
   <p>給臨床心理工作者和實習生：把當事人一至兩星期的睡眠日誌，換算成每晚和平均的睡眠時間、睡眠效率。數字只在這部裝置上計算，不上傳、不儲存。</p>
@@ -377,7 +377,7 @@ function pills() {
   const box = $("pills"); // 逐個更新，不整批重建，否則按下時格子失焦，按鈕會在手指下被換掉
   while (box.children.length > S.nights.length) box.lastChild.remove();
   while (box.children.length < S.nights.length) { const b = document.createElement("button"); b.dataset.i = box.children.length; b.innerHTML = "<b></b><span></span>"; box.append(b); }
-  S.nights.forEach((r, i) => { const b = box.children[i], s = STATE[evalNight(r).state]; b.setAttribute("aria-pressed", i === S.cur); b.setAttribute("aria-label", title(i) + "，" + s); b.firstChild.textContent = label(i); b.lastChild.textContent = s; b.classList.toggle("odd", s === STATE.check || s === STATE.error); });
+  S.nights.forEach((r, i) => { const b = box.children[i], s = STATE[evalNight(r).state]; b.setAttribute("aria-pressed", i === S.cur); b.setAttribute("aria-label", title(i) + "，" + s); b.firstChild.textContent = label(i); b.lastChild.textContent = s.replace(/^[請有]/, ""); b.classList.toggle("odd", s === STATE.check || s === STATE.error); });
   $("add").disabled = S.demo || S.nights.length >= MAX; $("del").disabled = S.demo || S.nights.length <= 1; $("demo-note").hidden = !S.demo; $("demo-box").hidden = !S.nights.every(isEmpty); $("wd").value = S.wd;
 }
 
