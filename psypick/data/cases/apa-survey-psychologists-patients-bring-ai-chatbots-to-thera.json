@@ -1,8 +1,8 @@
 {
   "title_zh": "APA 調查：超過四分之三心理師的個案在治療中談到 AI",
   "title_en": "APA survey psychologists patients bring AI chatbots to therapy",
-  "summary_zh": "APA 於 2026 年 4 月對隨機抽樣的美國持照心理師進行線上調查，1,242 人回覆；超過 75% 表示個案曾在晤談中談到 AI，35% 表示有個案把聊天機器人當作輔助的心理健康專業者。68% 觀察到個案覺得被聊天機器人支持，但 36% 觀察到依賴，97% 擔心聊天機器人會強化負面行為或妄想。",
-  "summary_en": "In an April 2026 online survey of randomly sampled US licensed psychologists (1,242 responses), over 75% said patients discuss AI in sessions and 35% said patients use chatbots as a supplementary mental health professional. 68% observed patients feeling supported, 36% observed dependence, and 97% worried chatbots could reinforce negative behaviours or delusions.",
+  "summary_zh": "APA 於 2026 年 4 月對隨機抽樣的美國持照心理師進行線上調查，1,242 人回覆；超過 75% 表示個案曾在晤談中談到 AI，35% 表示有個案把聊天機器人當作輔助的心理健康專業者。在個案曾與聊天機器人持續對話的心理師之中，68% 觀察到個案覺得被支持；36% 觀察到依賴，97% 擔心聊天機器人會強化負面行為或妄想。",
+  "summary_en": "In an April 2026 online survey of randomly sampled US licensed psychologists (1,242 responses), over 75% said patients discuss AI in sessions and 35% said patients use chatbots as a supplementary mental health professional. Among psychologists whose patients had ongoing chatbot conversations, 68% observed patients feeling supported; 36% observed dependence, and 97% worried chatbots could reinforce negative behaviours or delusions.",
   "category": "AI 與倫理",
   "kind": "research",
   "evidence_level": 2,
@@ -187,5 +187,6 @@
       "date": "2026-09-23T00:00:00+00:00"
     }
   ],
-  "date": "2026-06-16T00:00:00+00:00"
+  "date": "2026-06-16T00:00:00+00:00",
+  "evidence_quote": "developing a level of dependency"
 }

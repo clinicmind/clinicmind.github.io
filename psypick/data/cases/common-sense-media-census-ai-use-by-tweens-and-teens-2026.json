@@ -1,8 +1,8 @@
 {
   "title_zh": "Common Sense Media 普查：逾三分之一兒少用 AI 談感受與個人問題",
   "title_en": "Common Sense Media census AI use by tweens and teens 2026",
-  "summary_zh": "Common Sense Media 於 2026 年 6 月發布首份年度兒少 AI 使用普查，調查 1,204 名 9–17 歲兒少，86% 使用 AI、近四分之一每天使用。超過三分之一曾用 AI 談感受或個人問題，四分之一認為 AI 比大多數人更懂自己，兩成表示一個月不用 AI 會很困難；超過四成從未和家長討論過 AI 安全。",
-  "summary_en": "Common Sense Media's first annual census (June 2026) surveyed 1,204 children aged 9-17: 86% use AI and nearly a quarter daily. Over a third have used AI to talk about feelings or personal problems, a quarter believe AI understands them better than most people, and a fifth say going a month without AI would be hard; over 40% never discussed AI safety with a parent.",
+  "summary_zh": "Common Sense Media 於 2026 年 6 月發布首份年度兒少 AI 使用普查，調查 1,204 名 9–17 歲兒少，86% 使用 AI、近四分之一每天使用。使用 AI 的兒少之中，超過三分之一曾用它談感受或個人問題，兩成表示一個月不用會很困難；談過感受的人之中，四分之一有時覺得 AI 比大多數人更懂自己；超過四成從未和家長討論過 AI 安全。",
+  "summary_en": "Common Sense Media's first annual census (June 2026) surveyed 1,204 children aged 9-17: 86% use AI and nearly a quarter daily. Among AI users, over a third have used it to talk about feelings or personal problems and a fifth say a month without it would be hard; of those who talked about feelings, a quarter sometimes feel AI understands them better than most people; over 40% never discussed AI safety with a parent.",
   "category": "AI 與倫理",
   "kind": "research",
   "evidence_level": 2,
@@ -40,8 +40,8 @@
   "verify_reason": "",
   "brief_zh": [
     "樣本 1,204 名 9–17 歲兒少，86% 使用 AI",
-    "超過三分之一用 AI 談感受或個人問題",
-    "25% 認為 AI 比多數人更懂自己",
+    "AI 使用者之中，超過三分之一用它談感受或個人問題",
+    "談過感受的人之中，四分之一有時覺得 AI 比多數人更懂自己",
     "16% 聊天機器人使用者遇過不當內容，僅三分之一告訴大人"
   ],
   "brief_en": [
@@ -187,5 +187,6 @@
       "date": "2026-08-05T00:00:00+00:00"
     }
   ],
-  "date": "2026-06-08T00:00:00+00:00"
+  "date": "2026-06-08T00:00:00+00:00",
+  "evidence_quote": "86 percent of children use AI"
 }

@@ -1,8 +1,8 @@
 {
   "title_zh": "每週一段手機語音日記，AI 能估計憂鬱嚴重度到什麼程度？",
   "title_en": "Smartphone voice diaries for depression monitoring",
-  "summary_zh": "npj Digital Medicine 的研究讓 284 名德語成人（128 名重鬱症、156 名健康對照）錄製每週語音日記，共 3,151 則，比較文字嵌入、聲學嵌入與傳統聲學特徵估計 BDI 分數。最佳多模態模型平均絕對誤差 4.37、R² 0.41，區分病人與對照 AUC 0.77；但追蹤同一人的變化接近隨機水準，且樣本只有德語使用者。",
-  "summary_en": "In npj Digital Medicine, 284 German-speaking adults (128 MDD, 156 controls) recorded 3,151 weekly smartphone voice diaries. The best multimodal model estimated BDI scores with MAE 4.37 and R² 0.41, and separated patients from controls with AUC 0.77; tracking within-person change was near chance, and the cohort was German-speaking only.",
+  "summary_zh": "npj Digital Medicine 的研究讓 284 名德語成人（128 名重鬱症、156 名健康對照）錄製每週語音日記，共 3,151 則，比較文字嵌入、聲學嵌入與傳統聲學特徵估計 BDI 分數。最佳的組合模型平均絕對誤差 4.37、R² 0.41，聲學特徵幫助不大；區分病人與對照的 AUC 為 0.77；但追蹤同一人的變化接近隨機水準，且樣本只有德語使用者。",
+  "summary_en": "In npj Digital Medicine, 284 German-speaking adults (128 MDD, 156 controls) recorded 3,151 weekly smartphone voice diaries. The best stacked model estimated BDI scores with MAE 4.37 and R² 0.41, with little added by audio features; the best AUC for separating patients from controls was 0.77; tracking within-person change was near chance, and the cohort was German-speaking only.",
   "category": "臨床實務",
   "kind": "research",
   "evidence_level": 2,
@@ -38,7 +38,7 @@
   "brief_zh": [
     "284 人、3,151 則每週 1–3 分鐘語音日記",
     "文字模型（Qwen3-8B 等）表現優於純聲學特徵",
-    "多模態 MAE 4.37、R² 0.41；分類 AUC 0.77",
+    "最佳組合模型 MAE 4.37、R² 0.41；分類 AUC 0.77",
     "個人內變化追蹤接近隨機；重度者易被低估"
   ],
   "brief_en": [
@@ -189,5 +189,6 @@
       "date": "2026-08-04T00:00:00+00:00"
     }
   ],
-  "date": "2026-02-28T00:00:00+00:00"
+  "date": "2026-02-28T00:00:00+00:00",
+  "evidence_quote": "3151 weekly voice diaries"
 }

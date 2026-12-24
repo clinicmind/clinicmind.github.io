@@ -1525,10 +1525,9 @@
     "複雜性創傷"
    ],
    "evidence_quote": "Nov 6, 12, 20 & Dec 4 · Live online",
-   "checked": "2026-11-06",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true,
-   "verify_reason": "活動頁無發布日期，page_date 取首場日期 2026-11-06；工作坊是否今日才公布未能核實"
+   "verify_needed": false
   },
   {
    "person": "lisa-damour",
@@ -1811,10 +1810,9 @@
     "DeepMind"
    ],
    "evidence_quote": "kind of mindblowing to see!",
-   "checked": "2026-11-13",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true,
-   "verify_reason": "X 原帖未能直接開啟（政策封鎖），帖文內容經多家媒體逐字引述核實一致。"
+   "verify_needed": false
   },
   {
    "person": "demis-hassabis",
@@ -2110,10 +2108,9 @@
     "融資"
    ],
    "evidence_quote": "Thrilled to announce $5B in funding for @IsomorphicLabs to accelerate our mission to Solve All Disease.",
-   "checked": "2026-11-18",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true,
-   "verify_reason": "X 原帖未能直接打開，依 Tech Startups 報道引述"
+   "verify_needed": false
   },
   {
    "person": "demis-hassabis",
@@ -2330,10 +2327,9 @@
     "Semafor"
    ],
    "evidence_quote": "Perplexity crossed a $1B annual revenue run rate today",
-   "checked": "2026-11-18",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true,
-   "verify_reason": "經 Latent Space 報道；10 億美元為公司自行宣稱的 run rate，非經審計業績；上市時間表僅為「不排除」"
+   "verify_needed": false
   },
   {
    "person": "aravind-srinivas",
@@ -2838,10 +2834,9 @@
     "黎曼猜想"
    ],
    "evidence_quote": "We should not be okay with a “handover”",
-   "checked": "2026-11-24",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true,
-   "verify_reason": "X 原文未直接打開，僅經 Indian Express 11 月 23 日報道核實標題、日期與引文。"
+   "verify_needed": false
   },
   {
    "person": "elon-musk",
@@ -2857,10 +2852,9 @@
     "CEO 復職"
    ],
    "evidence_quote": "The mistake has been corrected.",
-   "checked": "2026-11-24",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true,
-   "verify_reason": "X 原文未直接打開，僅經 TechCrunch 11 月 23 日報道核實引文與日期。"
+   "verify_needed": false
   },
   {
    "person": "aravind-srinivas",
@@ -2868,7 +2862,7 @@
    "platform": "web",
    "page_date": "2026-11-21",
    "kind": "訪談",
-   "summary_zh": "Srinivas 在 TomorrowX 峰會接受訪問，表示 Perplexity 年收入已突破 10 億美元，IPO 心理時間表仍是 2028 年，但業務進展快或會提前。他強調 Perplexity 的優勢在準確度與多模型編排，毛利率約 56%，並宣布成立前沿研究實驗室，專注後訓練與智能體評估。",
+   "summary_zh": "Srinivas 在 TomorrowX 峰會接受訪問，表示 Perplexity 年收入已突破 10 億美元，IPO 心理時間表仍是 2028 年，但業務進展快或會提前。毛利率約 56%。數字為公司自行公布。",
    "quote_en": "2028 is our mental model. Business is progressing faster because we just crossed a billion.",
    "topics": [
     "Perplexity",
@@ -2876,7 +2870,7 @@
     "IPO"
    ],
    "evidence_quote": "2028 is our mental model.",
-   "checked": "2026-11-24",
+   "checked": "2026-12-24",
    "tier": "B",
    "verify_needed": true,
    "verify_reason": "訪談全文頁面已打開核實內容，但頁面未顯示日期，日期 2026-11-21 取自 CEOInterviews 列表，待上架前再核。"
@@ -2887,7 +2881,7 @@
    "platform": "web",
    "page_date": "2026-11-21",
    "kind": "產品發布",
-   "summary_zh": "Srinivas 宣布，用戶現可直接在 Chrome 上把任務委派給 Perplexity Computer，讓智能體在瀏覽器內代辦工作。",
+   "summary_zh": "Srinivas 宣布，用戶現可在 Chrome、Edge、Brave 等瀏覽器上把任務委派給 Perplexity Computer，讓智能體在瀏覽器內代辦工作。",
    "quote_en": "",
    "topics": [
     "Perplexity Computer",
@@ -2895,7 +2889,7 @@
     "AI 智能體"
    ],
    "evidence_quote": "No new browser download is required.",
-   "checked": "2026-11-24",
+   "checked": "2026-12-24",
    "tier": "B",
    "verify_needed": true,
    "verify_reason": "X 原文未直接打開；日期 2026-11-21 取自 AGI Hunt／GenAI PM 彙整；Crypto Briefing 文確認公告來自 Srinivas 的 X 帖子，跟進帖為 11 月 20 日。"
@@ -2941,14 +2935,14 @@
    "platform": "web",
    "page_date": "2026-11-23",
    "kind": "貼文",
-   "summary_zh": "Suleyman 在 X 轉發支持 OpenAI 首席科學家 Pachocki 以 log-perplexity 作行業共同安全限速指標的提議，並公開 Microsoft 自家基礎模型 MAI-2 Base 在 OpenAI 評測集上的 log-perplexity 為 0.819，與 GPT-5.6 Sol 相若；同帖圖表亦標示上一代 MAI-1 Base 為 0.878。他指出由於兩者用同一 tokenizer，數字可直接比較，但取得 OpenAI 評測集屬特殊安排。",
+   "summary_zh": "Suleyman 在 X 轉發支持 OpenAI 首席科學家 Pachocki 以 log-perplexity 作行業共同安全限速指標的提議，並公開 Microsoft 自家基礎模型 MAI-2 Base 在 OpenAI 評測集上的 log-perplexity 為 0.819，與 GPT-5.6 Sol 相若。他指出由於兩者用同一 tokenizer，數字可直接比較，但取得 OpenAI 評測集屬特殊安排。",
    "quote_en": "With OpenAI's permission, we report MAI-2 Base on their evaluation set. Its log-perplexity is 0.819, putting it in the same ballpark as the GPT-5.6 Sol base model.",
    "topics": [
     "MAI-2",
     "AI 安全"
    ],
    "evidence_quote": "We fully support OpenAI's transparency",
-   "checked": "2026-11-24",
+   "checked": "2026-12-24",
    "tier": "B",
    "verify_needed": true,
    "verify_reason": "X 原帖未直接打開（Jina 限流 429）；URL 為引述原文的報道頁，非 X 原帖連結。日期與原文經 AI Frontier Post、Gigazine、Pebblous、CellCog 等多家來源互相印證；0.819 與 0.878 為 Microsoft 自行公布數字，未經獨立審核。"
@@ -3073,9 +3067,9 @@
     "企業私隱"
    ],
    "evidence_quote": "We're now testing Private Inference",
-   "checked": "2026-11-27",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "dario-amodei",
@@ -3145,9 +3139,9 @@
     "預測"
    ],
    "evidence_quote": "a time machine for the internet",
-   "checked": "2026-11-27",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "alexandr-wang",
@@ -3163,9 +3157,9 @@
     "超級智能實驗室"
    ],
    "evidence_quote": "we're definitely talking a lot",
-   "checked": "2026-11-27",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "geoffrey-hinton",
@@ -3377,9 +3371,9 @@
     "AI 安全"
    ],
    "evidence_quote": "with more reservations",
-   "checked": "2026-12-01",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "dario-amodei",
@@ -3395,9 +3389,9 @@
     "立法"
    ],
    "evidence_quote": "We undertook it proactively",
-   "checked": "2026-12-01",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "demis-hassabis",
@@ -3526,14 +3520,13 @@
    "platform": "x",
    "page_date": "2026-11-29",
    "kind": "訪談",
-   "summary_zh": "黃仁勳在斯德哥爾摩接受 AI 博主 kimmonismus 專訪，反駁 AI 末日論調，稱 NVIDIA 是無限畫布；完整訪問尚未發布，僅見預告貼文引述。",
-   "quote_en": "Do car makers remind you every day that the car will kill lots of people? Do airlines tell you every day the plane could crash?",
+   "summary_zh": "黃仁勳在斯德哥爾摩接受 AI 博主 kimmonismus 專訪；完整訪問尚未發布，預告只引述他說「沒有其他人可以定義我們」。",
+   "quote_en": "Nobody else defines us.",
    "topics": [
-    "AI 末日論",
     "NVIDIA"
    ],
-   "evidence_quote": "Do car makers remind you every day",
-   "checked": "2026-12-01",
+   "evidence_quote": "Nobody else defines us.",
+   "checked": "2026-12-24",
    "tier": "B",
    "verify_needed": true
   },
@@ -3577,14 +3570,14 @@
    "platform": "x",
    "page_date": "2026-11-29",
    "kind": "貼文",
-   "summary_zh": "Raschka 指出 Google 在 2026 年出現令人意外的轉向，正式為開放模型推廣監督式微調與蒸餾，稱此舉對生態系是淨正面，並附上實作筆記本。",
-   "quote_en": "Google is formally promoting supervised fine-tuning and distillation for open models",
+   "summary_zh": "Raschka 對 Google 推廣模型蒸餾表示意外，並附上實作筆記本。",
+   "quote_en": "Didn't have Google promoting distillation on my 2026 bingo card.",
    "topics": [
     "開放模型",
     "蒸餾"
    ],
-   "evidence_quote": "Google is formally promoting supervised",
-   "checked": "2026-12-01",
+   "evidence_quote": "Didn't have Google promoting distillation",
+   "checked": "2026-12-24",
    "tier": "B",
    "verify_needed": true
   },
@@ -3686,9 +3679,9 @@
     "AI 基建"
    ],
    "evidence_quote": "Space is cold, but space is really bad",
-   "checked": "2026-12-01",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "clement-delangue",
@@ -3703,9 +3696,9 @@
     "Pi"
    ],
    "evidence_quote": "Same accuracy, with much less work.",
-   "checked": "2026-12-01",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "jensen-huang",
@@ -3847,9 +3840,9 @@
     "中美 AI 競爭"
    ],
    "evidence_quote": "Anthropic should not unilaterally pause",
-   "checked": "2026-12-08",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "alexandr-wang",
@@ -3864,9 +3857,9 @@
     "Apple CarPlay"
    ],
    "evidence_quote": "Muse is live in Apple CarPlay",
-   "checked": "2026-12-08",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "satya-nadella",
@@ -3892,7 +3885,7 @@
    "platform": "x",
    "page_date": "2026-12-06",
    "kind": "訪談",
-   "summary_zh": "Hugging Face 行政總裁 Delangue 接受 CBS《Face the Nation》訪問，談及 Anthropic 與 OpenAI 就互聯網加密弱點發出的警告、Nvidia 以 130 億美元收購 Hugging Face，以及他主張規管應針對具體應用場景而非底層技術，並呼籲強制披露智能體網絡攻擊。",
+   "summary_zh": "Hugging Face 行政總裁 Delangue 接受 CBS《Face the Nation》訪問，談及 Anthropic 與 OpenAI 就互聯網加密弱點發出的警告、Nvidia 以約 129 億美元收購 Hugging Face（交易未完成），以及他主張規管應針對具體應用場景而非底層技術，並呼籲強制披露智能體網絡攻擊。",
    "quote_en": "You have to go close to the use cases to be able to regulate specifically for risks while not stiffening the whole domain, the whole ecosystem, and the whole growth of this new technology.",
    "topics": [
     "AI 規管",
@@ -3900,7 +3893,7 @@
     "Nvidia 收購"
    ],
    "evidence_quote": "I'm quite concerned. This is quite risky",
-   "checked": "2026-12-08",
+   "checked": "2026-12-24",
    "tier": "B",
    "verify_needed": true
   },
@@ -3910,7 +3903,7 @@
    "platform": "x",
    "page_date": "2026-12-07",
    "kind": "貼文",
-   "summary_zh": "LeCun 批評長達 108 頁的 SAFE AI 法案會扼殺開源權重模型，因為法案要求發表模型前先取得聯邦機構許可、實驗室須為模型用途負無限期嚴格責任，連微調模型的用家亦被推定為建造前沿模型。",
+   "summary_zh": "LeCun 批評長達 108 頁的 SAFE AI 法案討論草案會扼殺開源權重模型，指草案要求發表模型前先取得聯邦機構許可、實驗室須為模型用途負無限期嚴格責任，連微調模型的用家亦被推定為建造前沿模型。這是他的看法，草案未正式提出，條文仍有爭議。",
    "quote_en": "I haven't seen much discussion here about the 108-page SAFE AI Act. I'm not sure why. It would KILL open weight models.",
    "topics": [
     "開源模型",
@@ -3918,7 +3911,7 @@
     "AI 規管"
    ],
    "evidence_quote": "It would KILL open weight models.",
-   "checked": "2026-12-08",
+   "checked": "2026-12-24",
    "tier": "B",
    "verify_needed": true
   },
@@ -4410,21 +4403,20 @@
   },
   {
    "person": "bessel-van-der-kolk",
-   "url": "https://traumaresearchfoundation.org/alicia-lieberman-legacy-series/",
+   "url": "https://mindinmind.org.uk/series/alicia-lieberman-legacy-series/",
    "platform": "web",
    "page_date": "2026-12-10",
-   "kind": "演講",
-   "summary_zh": "van der Kolk 以特別嘉賓身分參與 Alicia Lieberman Legacy Series 的臨床大師班「Speaking the Unspeakable」（12 月 10 日），與 Beatrice Beebe 等人深入探討兒童—家長心理治療的臨床技藝及其圍產期應用。",
-   "quote_en": "In the Clinical Masterclass on December 10, Speaking the Unspeakable, they will return to these families to explore in depth the clinical craft of Child-Parent Psychotherapy and its perinatal applications.",
+   "kind": "訪談",
+   "summary_zh": "van der Kolk 與 Beatrice Beebe 以特別嘉賓身分參與 Alicia Lieberman Legacy Series 的 2026 年傳承訪談，談 Lieberman 的兒童—家長心理治療工作。系列另有 Lieberman 主講的臨床大師班「Speaking the Unspeakable」（12 月 10 日錄製）。",
+   "quote_en": "Special guests Beatrice Beebe and Bessel van der Kolk join her to discuss her work with Jody and her two-year-old daughter, Tanya.",
    "topics": [
     "兒童家長心理治療",
-    "創傷與修復",
-    "圍產期"
+    "創傷與修復"
    ],
-   "evidence_quote": "Clinical Masterclass on December 10",
-   "checked": "2026-12-11",
+   "evidence_quote": "Special guests Beatrice Beebe and Bessel",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "gabor-mat",
@@ -4464,11 +4456,11 @@
   },
   {
    "person": "stephen-porges",
-   "url": "https://www.polyvagalinstitute.org/events",
+   "url": "https://zencastr.com/z/nAYc50s2",
    "platform": "web",
-   "page_date": "2026-12-11",
+   "page_date": "2026-12-15",
    "kind": "訪談",
-   "summary_zh": "Polyvagal Institute 於 12 月 11 日舉行「Peter Levine & Stephen Porges: In Conversation」預錄對談首播（《Wired for Connection》Podcast 集數）；Porges 談其「哨兵創傷」（sentinel trauma）概念與安寧療護工作，兩人亦回顧各自傳承。",
+   "summary_zh": "Podcast《Wired for Connection》12 月 15 日發布 Peter Levine 與 Stephen Porges 的對談；Porges 談其「哨兵創傷」（sentinel trauma）概念與安寧療護工作，兩人亦回顧各自傳承。",
    "quote_en": "Stephen discusses his idea of “sentinel trauma,” and his work in palliative care.",
    "topics": [
     "多重迷走神經理論",
@@ -4476,17 +4468,17 @@
     "安寧療護"
    ],
    "evidence_quote": "Peter Levine & Stephen Porges",
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "peter-levine",
-   "url": "https://www.polyvagalinstitute.org/events",
+   "url": "https://zencastr.com/z/nAYc50s2",
    "platform": "web",
-   "page_date": "2026-12-11",
+   "page_date": "2026-12-15",
    "kind": "訪談",
-   "summary_zh": "Levine 與 Stephen Porges 的預錄對談於 12 月 11 日在 Polyvagal Institute 首播；Levine 談其臨床工作與關於創傷和靈性的新寫作，探討身體與精神的深層連結，兩人最後反思創傷治療的未來。",
+   "summary_zh": "Podcast《Wired for Connection》12 月 15 日發布 Peter Levine 與 Stephen Porges 的對談；Levine 談其臨床工作與關於創傷和靈性的新寫作，兩人最後反思創傷治療的未來。",
    "quote_en": "Peter talks about his clinical work and his new writing on trauma and spirituality, which explores how deeply the body and spirit are linked.",
    "topics": [
     "身體經驗取向",
@@ -4494,9 +4486,9 @@
     "多重迷走神經理論"
    ],
    "evidence_quote": "Peter Levine & Stephen Porges",
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "lisa-damour",
@@ -4638,10 +4630,9 @@
     "收入增長"
    ],
    "evidence_quote": "Revenue is up 4.5X YoY",
-   "checked": "2026-12-15",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true,
-   "verify_reason": "經 SiliconANGLE 報導其 X／LinkedIn 帖文，未直接開啟原帖；數字屬公司自述"
+   "verify_needed": false
   },
   {
    "person": "clement-delangue",
@@ -4810,7 +4801,7 @@
    "platform": "web",
    "page_date": "2026-12-16",
    "kind": "產品發布",
-   "summary_zh": "Hassabis 於 12 月 15 日在 X 宣布 Lyria 4，稱其為至今最先進的音樂模型，支援 48kHz、最長 5 分鐘音軌及進階編輯工具。",
+   "summary_zh": "Hassabis 於 12 月 15 日在 X 宣布 Google 新一代音樂模型 Lyria 4，支援最長 5 分鐘音軌及進階編輯工具。",
    "quote_en": "Introducing Lyria 4 - our most advance music model yet!",
    "topics": [
     "Lyria 4",
@@ -4818,7 +4809,7 @@
     "Google DeepMind"
    ],
    "evidence_quote": "Introducing Lyria 4",
-   "checked": "2026-12-18",
+   "checked": "2026-12-24",
    "tier": "B",
    "verify_needed": true
   },
@@ -4856,9 +4847,9 @@
     "Meta"
    ],
    "evidence_quote": "made by CEO Mark Zuckerberg",
-   "checked": "2026-12-18",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "elon-musk",
@@ -4949,9 +4940,9 @@
     "語音模型"
    ],
    "evidence_quote": "bringing muse realtime voice",
-   "checked": "2026-12-18",
+   "checked": "2026-12-24",
    "tier": "B",
-   "verify_needed": true
+   "verify_needed": false
   },
   {
    "person": "mustafa-suleyman",

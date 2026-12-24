@@ -1,8 +1,8 @@
 {
   "title_zh": "ACA 支持《Doctors Not AI Act》：保險 AI 不得取代臨床判斷",
   "title_en": "ACA backs Doctors Not AI Act to curb AI-driven insurance coverage denials",
-  "summary_zh": "美國諮商學會（ACA）宣布與另外 44 個心理健康與醫療組織共同支持兩黨法案《Doctors Not AI Act》（H.R. 10210）。該法案針對保險公司以 AI、演算法自動審查理賠、決定醫療必要性的做法設下防線：凡需臨床判斷的拒保決定，必須由具適當專長的持牌醫療人員做出，且須提高透明度並考量個人情況。",
-  "summary_en": "On 2 Oct 2026 the American Counseling Association joined 44 other mental-health and medical organizations backing the bipartisan Doctors Not AI Act (H.R. 10210): insurers could not use AI alone to deny coverage, medical-necessity denials would need a licensed professional with appropriate expertise, with more transparency and individual circumstances considered.",
+  "summary_zh": "美國諮商學會（ACA）宣布加入 Inseparable 和 44 個心理健康與醫療組織，共同支持兩黨法案《Doctors Not AI Act》（H.R. 10210）。該法案針對保險公司以 AI、演算法自動審查理賠、決定醫療必要性的做法設下防線：凡需臨床判斷的拒保決定，必須由具適當專長的持牌醫療人員做出，且須提高透明度並考量個人情況。",
+  "summary_en": "On 2 Oct 2026 the American Counseling Association joined Inseparable and 44 mental-health and medical organizations backing the bipartisan Doctors Not AI Act (H.R. 10210): insurers could not use AI alone to deny coverage, medical-necessity denials would need a licensed professional with appropriate expertise, with more transparency and individual circumstances considered.",
   "category": "AI 與倫理",
   "kind": "incident",
   "evidence_level": 0,
@@ -167,5 +167,6 @@
       "date": "2026-08-24T00:00:00+00:00"
     }
   ],
-  "date": "2026-10-02T00:00:00+00:00"
+  "date": "2026-10-02T00:00:00+00:00",
+  "evidence_quote": "greater transparency when AI is used"
 }

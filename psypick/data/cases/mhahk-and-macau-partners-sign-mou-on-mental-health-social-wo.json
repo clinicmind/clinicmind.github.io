@@ -1,7 +1,7 @@
 {
   "title_zh": "港澳合作：澳門聖若瑟大學精神健康社工碩士引入香港服務實務課",
   "title_en": "MHAHK and Macau partners sign MOU on mental health social work training",
-  "summary_zh": "香港心理衞生會在 2026 年 9 月 21 日與港澳心理衞生會及澳門聖若瑟大學健康及環境科學學院簽署五年教育及服務合作備忘錄。香港心理衞生會將派專業人員到聖若瑟大學社會工作（精神健康）碩士課程任教 12 節「綜合醫護：模式與實踐」，涵蓋個案評估、危機介入與團隊協作，並安排學生到香港參觀社區精神健康、青年精神健康、就業支援與住宿服務。",
+  "summary_zh": "香港心理衞生會在 2026 年 9 月 21 日與港澳心理衞生會及澳門聖若瑟大學健康及環境科學學院簽署五年教育及服務合作備忘錄。香港心理衞生會將派專業人員到聖若瑟大學社會工作（精神健康）碩士課程任教 12 節「綜合健康照護：模型與實踐」，涵蓋個案評估、危機介入與團隊協作，並安排學生到香港參觀社區精神健康、青年精神健康、就業支援與住宿服務。",
   "summary_en": "On 21 September 2026 the Mental Health Association of Hong Kong signed a five-year MOU with the Macau Psychology and Mental Health Association and Saint Joseph University. MHAHK staff will teach a 12-session course on integrated healthcare in USJ's MSW (Mental Health), and students will visit Hong Kong services.",
   "category": "臨床實務",
   "kind": "practice",
@@ -14,7 +14,7 @@
   "verify_reason": "",
   "brief_zh": [
     "簽署日期 2026-09-21，為期五年",
-    "聖若瑟大學社工（精神健康）碩士課：12 節「綜合醫護：模式與實踐」",
+    "聖若瑟大學社工（精神健康）碩士課：12 節「綜合健康照護：模型與實踐」",
     "內容：個案評估、危機介入、團隊協作",
     "學生赴港參觀社區、青年、就業及住宿精神健康服務"
   ],
@@ -48,7 +48,7 @@
       "author_handle": "",
       "author_name": "香港心理衞生會",
       "title": "本會與港澳心理衞生會及澳門聖若瑟大學簽署教育及服務合作備忘錄",
-      "content": "香港心理衞生會與澳門的港澳心理衞生會、聖若瑟大學健康及環境科學學院簽署五年合作備忘錄，派員到社會工作（精神健康）碩士課程任教 12 節「綜合醫護：模式與實踐」，並安排學生赴港參觀精神健康服務。",
+      "content": "香港心理衞生會與澳門的港澳心理衞生會、聖若瑟大學健康及環境科學學院簽署五年合作備忘錄，派員到社會工作（精神健康）碩士課程任教 12 節「綜合健康照護：模型與實踐」，並安排學生赴港參觀精神健康服務。",
       "posted_at": "2026-09-21T00:00:00+00:00"
     }
   ],
@@ -155,5 +155,6 @@
       "date": "2026-08-27T00:00:00+00:00"
     }
   ],
-  "date": "2026-09-21T00:00:00+00:00"
+  "date": "2026-09-21T00:00:00+00:00",
+  "evidence_quote": "在12節課堂中講解個案評估"
 }
