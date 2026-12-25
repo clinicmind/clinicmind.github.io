@@ -70,5 +70,11 @@
   "tier": "live",
   "deadline_soon": false,
   "related": [],
-  "evidence_quote": "Registration is free"
+  "evidence_quote": "Registration is free",
+  "poster": {
+    "src": "posters/ecare-regret-guilt-shame-dec-2026.svg",
+    "alt": "免費線上培訓海報：後悔、內疚與羞恥——喪親治療點分辨，Christina Zampitella 主講，12月29日香港時間 23:00 起",
+    "style": "journal-cover（D 期刊特輯封面風）",
+    "made": "2026-12-25"
+  }
 }

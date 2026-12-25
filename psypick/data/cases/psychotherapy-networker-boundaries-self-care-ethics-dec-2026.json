@@ -68,5 +68,11 @@
   "tier": "live",
   "deadline_soon": false,
   "related": [],
-  "evidence_quote": "Register Today — No Cost!"
+  "evidence_quote": "Register Today — No Cost!",
+  "poster": {
+    "src": "posters/psychotherapy-networker-boundaries-self-care-ethics-dec-2026.svg",
+    "alt": "免費線上培訓海報：界限、自我照顧與專業倫理，Adrianne Sturtevant 主講，12月29日香港時間 00:00–08:00",
+    "style": "journal-cover（D 期刊特輯封面風）",
+    "made": "2026-12-25"
+  }
 }

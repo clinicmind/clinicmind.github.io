@@ -69,5 +69,11 @@
   "tier": "live",
   "deadline_soon": false,
   "related": [],
-  "evidence_quote": "Free to attend LIVE on Zoom, 3 hours"
+  "evidence_quote": "Free to attend LIVE on Zoom, 3 hours",
+  "poster": {
+    "src": "posters/ecare-when-therapy-isnt-working-jan-2027.svg",
+    "alt": "免費線上工作坊海報：治療無進展時點樣重新啟動，Diane Bigler 主講，1月6日香港時間 23:00 起",
+    "style": "journal-cover（D 期刊特輯封面風）",
+    "made": "2026-12-25"
+  }
 }
