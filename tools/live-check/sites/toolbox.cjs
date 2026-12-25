@@ -42,7 +42,7 @@ module.exports = async ({ browser, visit, overflow, shot }) => {
   });
   await step('家庭圖：不上傳的限制有效（故意嘗試送出）', async () => { const v = await open(visit, browser, '/toolbox/genogram.html'); const r = await v.page.evaluate(() => fetch('https://clinicmind.github.io/robots.txt').then(() => '送出了', () => '擋住')); await v.ctx.close(); return [r === '擋住', r]; });
   await step('入口連結', async () => {
-    const seen = []; for (const [p, sel] of [['/', '#psypick-picks a[href="toolbox/"]'], ['/', '.footer-links a[href="toolbox/"]'], ['/resources.html', '#pro a[href="toolbox/score-ruler.html"]'], ['/articles.html', '.q-list a[href="toolbox/"]'], ['/psypick/', 'footer a[href="../toolbox/"]'], ['/psypick/about.html', 'a[href="../toolbox/"]']]) {
+    const seen = []; for (const [p, sel] of [['/professionals.html', '.p-list a[href="toolbox/score-ruler.html"]'], ['/', '.footer-links a[href="toolbox/"]'], ['/resources.html', '#pro a[href="toolbox/score-ruler.html"]'], ['/articles.html', '.q-list a[href="toolbox/"]'], ['/psypick/', 'footer a[href="../toolbox/"]'], ['/psypick/about.html', 'a[href="../toolbox/"]']]) {
       const v = await visit(browser, { width: 'phone' }); await v.page.goto(B + p, { waitUntil: 'domcontentloaded' }); await v.page.waitForTimeout(1500); const l = v.page.locator(sel); const n = await l.count(), vis = n && await l.first().isVisible(); if (vis) await l.first().click({ noWaitAfter: false }); await v.page.waitForLoadState('load'); seen.push([p, vis && /\/toolbox\//.test(v.page.url())]); await v.ctx.close(); }
     return [seen.every((s) => s[1]), seen.map((s) => `${s[0]} ${s[1] ? '到' : '不到'}`).join('；')];
   });
