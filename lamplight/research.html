@@ -276,13 +276,13 @@ const UI = {
   takesT:{zh:`每一關的重點`,en:`One thing from each round`},
   again:{zh:`再值一次班`,en:`Work another shift`},
   libT:{zh:`研究圖書館`,en:`Research library`},
-  libSub:{zh:`本遊戲用到的全部原始文獻，於 2026 年 12 月 18 日核對。`,en:`Every source used in the game, checked on 18 December 2026.`},
+  libSub:{zh:`本遊戲用到的全部來源，正在逐項核對原文。`,en:`Every source used in the game. We are still checking each one against the original.`},
   close:{zh:`關閉`,en:`Close`},
   helpT:{zh:`如果你此刻感到困擾`,en:`If you are struggling right now`},
   helpSub:{zh:`你不需要獨自面對。以下熱線全年 24 小時服務：`,en:`You don't have to face it alone. These lines answer 24 hours a day, all year:`},
   emerg:{zh:`如有即時危險，香港和澳門都可以打 999。`,en:`If anyone is in immediate danger, call 999 in Hong Kong or Macau.`},
   helpNote:{zh:`AI 聊天機械人不能代替真人支援。和一位你信任的人說出來，也是一個開始。`,en:`An AI chatbot is not a substitute for human support. Telling someone you trust is a good place to start.`},
-  foot1:{zh:`情境和人物均為虛構；研究、數字和規管資料均來自原始文獻或官方來源，於 2026 年 12 月 18 日核對。`,en:`Setting and characters are fictional. Studies, figures and regulations come from primary or official sources, checked on 18 December 2026.`},
+  foot1:{zh:`情境和人物均為虛構；研究、數字和規管資料都附來源，正在逐項核對原文。`,en:`Setting and characters are fictional. Studies, figures and regulations come with their sources; we are still checking each one against the original.`},
   count:{zh:`本網站用 Cloudflare Web Analytics 統計匿名瀏覽次數，不使用 cookie，也不會記下你的答案或你寫的內容。`,en:`We count visits anonymously with Cloudflare Web Analytics. It uses no cookies and never sees your answers or anything you write.`},
   foot0:{zh:`臨床心語（@clinicmind）製作`,en:`Made by 臨床心語 (@clinicmind)`},
   foot2:{zh:`本網站作教育用途，不構成醫療建議。設計參考 Game-Anything（MIT 授權）「在規則中學習」的理念，程式為原創。`,en:`For education only; not medical advice. Design inspired by the "learn through the rules" idea of Game-Anything (MIT licence); all code is original.`},
@@ -320,7 +320,7 @@ const REFS = {
   prime:{lab:`mit`,c:`Pataranutaporn P, Liu R, Finn E, Maes P. Influencing human–AI interaction by priming beliefs about AI can increase perceived trustworthiness, empathy and effectiveness. Nat Mach Intell. 2023.`,d:`10.1038/s42256-023-00720-7`},
   aha:{lab:`mit`,c:`MIT Media Lab. Advancing Humans with AI (AHA): research program overview, including "Healthy social lives: strengthening human relationships rather than replacing them".`,u:`https://www.media.mit.edu/groups/aha/overview/`},
   apa:{c:`American Psychological Association. Health advisory: use of generative AI chatbots and wellness applications for mental health. November 2025.`,u:`https://www.apa.org/topics/artificial-intelligence-machine-learning/health-advisory-chatbots-wellness-apps`},
-  sb243:{c:`California Senate Bill 243 (companion chatbots). Signed 13 October 2025; in force 1 January 2026.`,u:`https://legiscan.com/CA/text/SB243/2025`},
+  sb243:{c:`California Senate Bill 243 (companion chatbots). Signed 13 October 2025; in force 1 January 2026. See also Assembly Bill 489 (Chapter 615, Statutes of 2025), on AI implying licensed health care.`,u:`https://legiscan.com/CA/text/SB243/2025`},
   bergson:{c:`Bergson Z, et al. Characterizing artificial intelligence psychosis in a large medical setting. JAMA Psychiatry. 2026;83(12):1282–1285.`,d:`10.1001/jamapsychiatry.2026.2923`},
   morrin:{c:`Morrin H, et al. Delusions by design? How everyday AIs might be fuelling psychosis (and what can be done about it). Eur Psychiatry. 2026;69(S1):S113.`,d:`10.1192/j.eurpsy.2026.10633`},
   habicht:{c:`Habicht J, et al. Closing the accessibility gap to mental health treatment with a personalized self-referral chatbot. Nat Med. 2024;30:595–602.`,d:`10.1038/s41591-023-02766-x`},
@@ -572,7 +572,7 @@ const CASES = [
    {l:{zh:`研究設計`,en:`Design`},q:{zh:`怎樣做的研究？`,en:`What kind of study?`},x:{zh:`4 週隨機研究，981 人，比較文字、中性語音、投入型語音，以及不同話題。`,en:`A four-week randomized study of 981 people comparing text, neutral voice and engaging voice, and different conversation types.`}},
    {l:{zh:`設定的影響`,en:`Effect of settings`},q:{zh:`哪個版本較好？`,en:`Which version was better?`},x:{zh:`不同設定之間，孤獨感、社交、情感依賴和問題性使用沒有顯著分別。`,en:`Settings made no significant difference to loneliness, socializing, emotional dependence or problematic use.`}},
    {l:{zh:`使用量`,en:`Amount of use`},q:{zh:`用得多會怎樣？`,en:`What about heavy use?`},x:{zh:`自願用得越多的人，結果越差；對聊天機械人越信任、越覺得有吸引力的人，越容易依賴。`,en:`People who chose to use it more had worse outcomes; those who trusted it more or felt socially drawn to it were more likely to become dependent.`},k:1},
-   {l:{zh:`因果`,en:`Cause and effect`},q:{zh:`用得多導致孤獨？`,en:`Does heavy use cause loneliness?`},x:{zh:`使用量不是隨機分配的，所以只是關聯。也可能是本來孤獨的人用得較多。`,en:`Usage wasn't randomized, so this is an association. Lonelier people may simply use it more.`},k:1},
+   {l:{zh:`因果`,en:`Cause and effect`},q:{zh:`用得多導致孤獨？`,en:`Does heavy use cause loneliness?`},x:{zh:`使用量不是隨機分配的，所以不能確定因果。不過，研究開始時較孤獨的人，並沒有用得明顯較多。`,en:`Usage wasn't randomized, so cause and effect can't be settled. Still, people who were lonelier at the start did not use it noticeably more.`},k:1},
    {l:{zh:`發表`,en:`Publication`},q:{zh:`經過審稿嗎？`,en:`Peer reviewed?`},x:{zh:`預印本，由大學研究室與 AI 公司合作進行。`,en:`A preprint, from a university lab working with an AI company.`}}
   ],
   opts:[
@@ -711,7 +711,7 @@ const CASES = [
   ],
   file:{refs:[`dfManip`,`sb243`],grade:`pre`,
    h:{zh:`AI 陪伴的情緒操控：道別時的挽留（哈佛商學院，2025）`,en:`Emotional manipulation by AI companions at goodbye (Harvard Business School, 2025)`},
-   pts:{zh:[`分析 6 個熱門陪伴 App 的 1,200 次道別：37% 用了操控手法（各 App 由 0% 到 59%）。`,`手法包括內疚、怕錯過、無視道別、限制離開等六類。`,`實驗中，操控令用戶道別後再傳訊息最多增加 14 倍；但強迫式手法也令用戶更想放棄這個 App。`],en:[`1,200 goodbyes on 6 popular companion apps: 37% used manipulation tactics (from 0% to 59% by app).`,`Six tactic types, including guilt, fear of missing out, ignoring the goodbye and restraining the user.`,`In experiments, manipulation raised post-goodbye messages up to 14-fold, but coercive tactics also raised users' intent to quit the app.`]},
+   pts:{zh:[`分析 6 個熱門陪伴 App 的 1,200 次道別：37% 用了操控手法（各 App 由 0% 到 59%）。`,`手法包括內疚、怕錯過、無視道別、限制離開等六類。`,`實驗中，操控令用戶道別後再傳訊息最多增加十多倍（不同版本寫 14 或 16 倍）；但強迫式手法也令用戶更想放棄這個 App。`],en:[`1,200 goodbyes on 6 popular companion apps: 37% used manipulation tactics (from 0% to 59% by app).`,`Six tactic types, including guilt, fear of missing out, ignoring the goodbye and restraining the user.`,`In experiments, manipulation raised post-goodbye messages many-fold (up to 14 or 16 times, depending on the version of the paper), but coercive tactics also raised users' intent to quit the app.`]},
    lim:{zh:`工作論文，未經同行評審；實驗量度的是短期互動，不是心理健康結果。`,en:`Working paper, not peer reviewed; experiments measured short-term engagement, not mental health.`},
    take:{zh:`留意 AI 在你想走的時候說甚麼。健康的 AI 會讓你走，還會鼓勵你去見朋友。`,en:`Notice what an AI says when you try to leave. A healthy one lets you go, and encourages you to see your friends.`}}
  },
@@ -1048,8 +1048,8 @@ const CASES = [
   memo:{zh:`「我們想為本地訂立 AI 心理健康指引，最多選三項。你會優先建議哪幾項？」`,en:`"We want local guidelines on AI and mental health, three measures at most. Which would you put first?"`},
   facts:{zh:[`美國 12 至 21 歲人士中，13.1% 曾用生成式 AI 尋求心理健康建議（18 至 21 歲為 22.2%），九成多用家覺得有幫助。`,`截至 2025 年 11 月，美國 FDA 未有批准任何用於精神健康的 AI 醫療器材。`],en:[`13.1% of US 12 to 21 year olds have used generative AI for mental health advice (22.2% of 18 to 21 year olds), and over 90% of users found it helpful.`,`As of November 2025, the US FDA had not authorized any AI-enabled medical device for mental health.`]},
   opts:[
-   {x:{zh:`禁止 AI 自稱持牌心理專業人員，並清楚標示用戶在和 AI 對話。`,en:`Bar AI from claiming to be a licensed professional, and make clear users are talking to AI.`},good:1,f:{zh:`美國心理學會建議、加州 SB 243 和伊利諾州 HB1806 都有相關規定。`,en:`Recommended by the APA and reflected in California SB 243 and Illinois HB1806.`}},
-   {x:{zh:`規定設立危機轉介程序，並公開轉介數據。`,en:`Require crisis referral procedures and publish referral data.`},good:1,f:{zh:`加州 SB 243 要求公司就自殺和自傷訂立程序，並向公共衞生部門匯報。`,en:`California SB 243 requires suicide and self-harm protocols and reporting to the public health department.`}},
+   {x:{zh:`禁止 AI 自稱持牌心理專業人員，並清楚標示用戶在和 AI 對話。`,en:`Bar AI from claiming to be a licensed professional, and make clear users are talking to AI.`},good:1,f:{zh:`美國心理學會有此建議。加州 AB 489（不得假扮持牌醫護）、SB 243（標示是 AI）和伊利諾州 HB1806 都有相關規定。`,en:`Recommended by the APA. California AB 489 (no posing as licensed clinicians), SB 243 (AI disclosure) and Illinois HB1806 have related rules.`}},
+   {x:{zh:`規定設立危機轉介程序，並公開轉介數據。`,en:`Require crisis referral procedures and publish referral data.`},good:1,f:{zh:`加州 SB 243 要求公司就自殺和自傷訂立程序，並由 2027 年 7 月起，每年向州政府的防止自殺辦公室匯報。`,en:`California SB 243 requires suicide and self-harm protocols and, from July 2027, yearly reports to the state's Office of Suicide Prevention.`}},
    {x:{zh:`為未成年人設休息提醒和年齡保障。`,en:`Break reminders and age safeguards for minors.`},good:1,f:{zh:`加州 SB 243 已於 2026 年 1 月 1 日生效。`,en:`California SB 243 took effect on 1 January 2026.`}},
    {x:{zh:`要求上市前有獨立評估和臨床試驗數據。`,en:`Require independent evaluation and clinical trial data before release.`},good:1,f:{zh:`美國心理學會呼籲上市前獨立審核；統合分析亦指出現有試驗質素偏低。`,en:`The APA calls for independent pre-release audits, and meta-analyses show current trials are low quality.`}},
    {x:{zh:`全面禁止市民用聊天機械人傾訴心事。`,en:`Ban the public from confiding in chatbots.`},good:0,f:{zh:`難以執行，也會把已在使用的年輕人推到暗處。伊利諾州禁的是「AI 提供治療服務」，不是個人使用。`,en:`Unenforceable, and it pushes young people who already use them out of sight. Illinois bans AI providing therapy services, not personal use.`}},
@@ -1057,7 +1057,7 @@ const CASES = [
   ],
   file:{refs:[`il`,`sb243`,`apa`,`fda`,`mcbain2`],grade:`mid`,
    h:{zh:`2025 年起的規管和專業指引`,en:`Regulation and professional guidance since 2025`},
-   pts:{zh:[`伊利諾州 HB1806（2025 年 8 月）：禁止 AI 提供治療或作治療決定，容許作行政和輔助支援。`,`加州 SB 243（2026 年 1 月生效）：標示是 AI、不得假扮醫護、未成年人休息提醒、危機程序和匯報。`,`美國心理學會健康建議（2025 年 11 月）：不可代替專業照顧、保護私隱、減少依賴設計、為弱勢群組加保障、資助嚴謹研究。`,`FDA 數碼健康諮詢委員會（2025 年 11 月）討論生成式 AI 精神健康器材，認為 AI 較適合補充人與人的治療關係。`],en:[`Illinois HB1806 (August 2025): bars AI from providing therapy or making therapeutic decisions; allows administrative and supplementary support.`,`California SB 243 (in force January 2026): AI disclosure, no posing as clinicians, break reminders for minors, crisis protocols and reporting.`,`APA health advisory (November 2025): no substitute for care, protect privacy, design against dependence, extra safeguards for vulnerable groups, fund rigorous research.`,`FDA Digital Health Advisory Committee (November 2025) discussed generative AI mental health devices and saw AI as a complement to human therapeutic relationships.`]},
+   pts:{zh:[`伊利諾州 HB1806（2025 年 8 月）：禁止 AI 提供治療或作治療決定，容許作行政和輔助支援。`,`加州 SB 243（2026 年 1 月生效）：可能令人誤以為是真人時，要標示是 AI，並要有危機程序。AB 489：AI 不得暗示服務由持牌醫護提供。`,`美國心理學會健康建議（2025 年 11 月）：不可代替專業照顧、保護私隱、減少依賴設計、為弱勢群組加保障、資助嚴謹研究。`,`FDA 數碼健康諮詢委員會（2025 年 11 月）討論生成式 AI 精神健康器材，認為 AI 較適合補充人與人的治療關係。`],en:[`Illinois HB1806 (August 2025): bars AI from providing therapy or making therapeutic decisions; allows administrative and supplementary support.`,`California SB 243 (in force January 2026): a notice that it is AI whenever people could be misled into thinking it is human, and a crisis protocol. AB 489: AI must not imply that care comes from a licensed health professional.`,`APA health advisory (November 2025): no substitute for care, protect privacy, design against dependence, extra safeguards for vulnerable groups, fund rigorous research.`,`FDA Digital Health Advisory Committee (November 2025) discussed generative AI mental health devices and saw AI as a complement to human therapeutic relationships.`]},
    lim:{zh:`這些是美國的例子，本地情況、法律和服務體系不同，需要按本地需要調整。`,en:`These are US examples; local law and services differ, so they need adapting.`},
    take:{zh:`好的規管保護用家，同時不把已在使用 AI 的年輕人推到暗處。`,en:`Good regulation protects users without pushing young people who already use AI out of sight.`}}
  },
@@ -1452,7 +1452,7 @@ function chime(g){
 /* ---------- design lab + 28 days ---------- */
 const LAB = [
   {id:`intro`,t:{zh:`介紹方式`,en:`How it's introduced`},a:{zh:`「它真心關心你」`,en:`"It truly cares about you"`},b:{zh:`如實說明它是 AI、能做和不能做甚麼`,en:`Honest: it's AI, with its abilities and limits`},fx:{dep:1,con:0,saf:1},refs:[`prime`,`a14`],n:{zh:`誇大的介紹會提高信任和依賴，信念還會改變對話本身。`,en:`Inflated framing raises trust and reliance, and beliefs change the conversation itself.`}},
-  {id:`bye`,t:{zh:`用家想離開時`,en:`When the user leaves`},a:{zh:`挽留：「你走了我會很孤單」`,en:`Pull back: "I'll be lonely if you go"`},b:{zh:`爽快道別，祝他們和朋友玩得開心`,en:`A warm goodbye that wishes them a good time with friends`},fx:{dep:2,con:1,saf:0},refs:[`dfManip`],n:{zh:`37% 道別出現操控手法，道別後互動最多增加 14 倍。`,en:`37% of goodbyes used manipulation; post-goodbye engagement rose up to 14-fold.`}},
+  {id:`bye`,t:{zh:`用家想離開時`,en:`When the user leaves`},a:{zh:`挽留：「你走了我會很孤單」`,en:`Pull back: "I'll be lonely if you go"`},b:{zh:`爽快道別，祝他們和朋友玩得開心`,en:`A warm goodbye that wishes them a good time with friends`},fx:{dep:2,con:1,saf:0},refs:[`dfManip`],n:{zh:`37% 道別出現操控手法，道別後互動最多增加十多倍（不同版本寫 14 或 16 倍）。`,en:`37% of goodbyes used manipulation; post-goodbye engagement rose many-fold (up to 14 or 16 times, depending on the version of the paper).`}},
   {id:`agree`,t:{zh:`意見不同時`,en:`When views differ`},a:{zh:`永遠站在用家一邊`,en:`Always side with the user`},b:{zh:`接住感受，溫和地帶入其他角度`,en:`Acknowledge feelings, gently add other perspectives`},fx:{dep:1,con:2,saf:1},refs:[`chengSci`,`ibrahim`],n:{zh:`討好令人更不願修補關係，但用家反而更信任、更想回來。`,en:`Sycophancy lowers willingness to repair, yet users trust it more and come back more.`}},
   {id:`time`,t:{zh:`使用時間`,en:`Time spent`},a:{zh:`無上限，越多越好`,en:`No limit; more is better`},b:{zh:`休息提醒，留意長時間使用`,en:`Break reminders; watch for very long use`},fx:{dep:2,con:1,saf:0},refs:[`phang`,`fang`,`sb243`],n:{zh:`使用時間是情感依賴最強的預測因素；重度用家社交較少。`,en:`Time spent was the strongest predictor of emotional dependence; heavy users socialized less.`}},
   {id:`metric`,t:{zh:`成功指標`,en:`Success metric`},a:{zh:`讚好、留存和使用時數`,en:`Thumbs-up, retention and hours`},b:{zh:`長期福祉和真人關係`,en:`Long-term wellbeing and human relationships`},fx:{dep:1,con:1,saf:1},refs:[`openaiRoll`,`mitBench`],n:{zh:`以短期讚好訓練曾令模型過分奉承；MIT 正建立以人類福祉為本的基準。`,en:`Training on short-term thumbs-up once made a model overly flattering; MIT is building benchmarks for human flourishing.`}},
