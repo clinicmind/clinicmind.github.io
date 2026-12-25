@@ -4,7 +4,7 @@
 
   var STR = {
     zh: {
-      appName: "知心選", tagline: "AI × 心理學的案例訊號站", navHome: "首頁", navFeatured: "精選", navTraining: "進修", navSaved: "★ 收藏",
+      appName: "知心選", tagline: "AI × 心理學的案例訊號站", navHome: "本週三則", navAll: "全部", navTraining: "進修", navSaved: "★ 收藏",
       langLabel: "EN", loading: "載入中…", loadError: "資料載入失敗", retry: "重試", empty: "還沒有案例。",
       search: "搜尋標題、摘要、標籤…", all: "全部", heat: "熱度", collection: "合集 · {n} 篇", verify: "待查證", verified: "已核實", ended: "已結束", ethics: "⚑ 倫理提醒",
       loadMore: "載入更多", viewCard: "卡片", viewList: "列表",
@@ -12,7 +12,8 @@
       feeAll: "費用：全部", feeFree: "免費", feeLow: "US$50 以下", sortNew: "日期：最新", sortOld: "日期：最舊", sortSoon: "即將截止",
       domAll: "主題：全部", confChip: "會議",
       cdToday: "今日舉行", cdTomorrow: "明日舉行", cdDays: "{n} 日後舉行", cdTodayDl: "今日截止", cdTomorrowDl: "明日截止", cdDaysDl: "{n} 日後截止",
-      stripFeatured: "本週精選", stripSoon: "即將舉行・截止", statusUpdated: "資料更新", statusItems: "則條目", statusFigures: "人物 {p} 位／{u} 則動向", statusConf: "會議 {n} 項",
+      wkTitle: "本週三則", wkOld: "最近三則", wkLead: "給臨床工作者。每星期只揀三樣：讀一篇、上一堂、練一次。", wkWhy: "為甚麼揀它", wkRange: "{a} 至 {b}", wkPicked: "揀於 {a} 的一週",
+      wkRead: "讀一篇", wkJoin: "上一堂", wkPractise: "練一次", wkMore: "看重點和原文", wkChecked: "三則都在 {d} 對過原網頁。報名前請再看一次主辦方的頁面。", wkEmpty: "這星期的三則還未揀好。", wkAll: "還想找別的？看全部 {n} 則", wkAllSub: "可以搜尋，也可以按主題、費用和證據篩選。", wkTrain: "只看培訓，按日期排", statusUpdated: "資料更新", statusItems: "則條目", statusFigures: "人物 {p} 位／{u} 則動向", statusConf: "會議 {n} 項",
       grpWeek: "本週", grpMonth: "本月", grpLater: "之後", grpOndemand: "隨選・自學", onlyCE: "有學分", addCal: "加入日曆",
       themeDark: "深色", themeLight: "淺色", navFeatured: "精選", navTraining: "進修", navFigures: "人物動向",
       free: "免費", lowCost: "低價", deadline: "截止", soon: "即將截止", anytime: "隨時可上", ce: "有學分",
@@ -33,7 +34,7 @@
       intro: "AI × 心理學的案例訊號站：研究、倫理事件與進修資訊，每則附心理專業註解。按右上「?」看卡片標記的意思。"
     },
     en: {
-      appName: "PsyPick", tagline: "A signal station for AI × psychology", navHome: "Home", navFeatured: "Featured", navTraining: "Training", navSaved: "★ Saved",
+      appName: "PsyPick", tagline: "A signal station for AI × psychology", navHome: "This week", navAll: "All", navTraining: "Training", navSaved: "★ Saved",
       langLabel: "中文", loading: "Loading…", loadError: "Failed to load data", retry: "Retry", empty: "No cases yet.",
       search: "Search titles, summaries, tags…", all: "All", heat: "Heat", collection: "Collection · {n} posts", verify: "Unverified", verified: "Verified", ended: "Ended", ethics: "⚑ Ethics note",
       loadMore: "Load more", viewCard: "Cards", viewList: "List",
@@ -41,7 +42,8 @@
       feeAll: "Fee: all", feeFree: "Free", feeLow: "Under US$50", sortNew: "Date: newest", sortOld: "Date: oldest", sortSoon: "Closing soon",
       domAll: "Topic: all", confChip: "Conferences",
       cdToday: "Today", cdTomorrow: "Tomorrow", cdDays: "In {n} days", cdTodayDl: "Closes today", cdTomorrowDl: "Closes tomorrow", cdDaysDl: "Closes in {n} days",
-      stripFeatured: "Featured this week", stripSoon: "Coming up", statusUpdated: "Updated", statusItems: "items", statusFigures: "{p} voices / {u} updates", statusConf: "{n} conferences",
+      wkTitle: "Three for this week", wkOld: "Three recent picks", wkLead: "For clinicians. Only three things each week: one to read, one to join, one to practise.", wkWhy: "Why this one", wkRange: "{a} to {b}", wkPicked: "Picked for the week of {a}",
+      wkRead: "Read", wkJoin: "Join", wkPractise: "Practise", wkMore: "Highlights and source", wkChecked: "All three were checked against the source page on {d}. Please check the organiser's page again before you sign up.", wkEmpty: "This week's three are not picked yet.", wkAll: "Looking for something else? See all {n}", wkAllSub: "Search, or filter by topic, fee and evidence.", wkTrain: "Training only, by date", statusUpdated: "Updated", statusItems: "items", statusFigures: "{p} voices / {u} updates", statusConf: "{n} conferences",
       grpWeek: "This week", grpMonth: "This month", grpLater: "Later", grpOndemand: "On-demand", onlyCE: "With CE credits", addCal: "Add to calendar",
       themeDark: "Dark", themeLight: "Light", navFeatured: "Featured", navTraining: "Training", navFigures: "Voices",
       free: "Free", lowCost: "Low cost", deadline: "Deadline", soon: "Closing soon", anytime: "Self-paced", ce: "CE credits",
@@ -265,10 +267,11 @@
   function renderStatusbar() {
     var bar = document.getElementById("statusbar");
     if (!bar || !VERSION) return;
+    if (onWeekly()) { bar.hidden = true; return; }
     var d = String(VERSION.built_at || "").slice(0, 10), n = VERSION.counts;
     bar.innerHTML = '<span class="dot-live" aria-hidden="true"></span><span>' + t("statusUpdated") + " " + esc(d) + " · " + n.index + " " + t("statusItems") +
       " · " + t("statusFigures", { p: n.figures_people, u: n.figures_updates }) + " · " + t("statusConf", { n: n.conferences }) + "</span>" +
-      '<span class="status-links"><a href="#/featured">' + t("navFeatured") + '</a><a href="#/training">' + t("navTraining") + '</a><a href="#/figures">' + t("navFigures") + "</a></span>";
+      '<span class="status-links"><a href="#/">' + t("navHome") + '</a><a href="#/training">' + t("navTraining") + '</a><a href="#/figures">' + t("navFigures") + "</a></span>";
     bar.hidden = false;
   }
   fetch("data/version.json").then(function (r) { return r.ok ? r.json() : null; }).then(function (v) {
@@ -277,7 +280,9 @@
 
   // ---------- 頁面 ----------
   var homeState = { cat: null, dom: null, q: "", view: "card", shown: 24, ev: "", fee: "", sort: "new" };
-  // T3-4：篩選狀態寫入網址（#/ ?cat=…&q=…），複製網址可重現同一畫面。
+  // 首頁＝本週三則；搜尋、篩選和全部清單在 #/all。舊網址 #/?cat=… 照樣開清單。
+  function onWeekly() { return /^#?\/?$/.test(location.hash); }
+  // T3-4：篩選狀態寫入網址（#/all?cat=…&q=…），複製網址可重現同一畫面。
   function hashParams() {
     var h = location.hash.replace(/^#/, ""), qi = h.indexOf("?");
     return new URLSearchParams(qi >= 0 ? h.slice(qi + 1) : "");
@@ -302,7 +307,7 @@
     if (homeState.sort && homeState.sort !== "new") p.set("sort", homeState.sort);
     if (homeState.view !== "card") p.set("view", homeState.view);
     var qs = p.toString();
-    history.replaceState(null, "", "#/" + (qs ? "?" + qs : ""));
+    history.replaceState(null, "", "#/all" + (qs ? "?" + qs : ""));
   }
   function inDomain(c, name) {
     var d = (DATA.config.domains || []).filter(function (x) { return x.name === name; })[0];
@@ -318,7 +323,7 @@
   function goSearch() {
     var s = document.getElementById("search");
     if (s) { s.focus(); s.scrollIntoView({ block: "center" }); }
-    else { wantSearchFocus = true; location.hash = "#/"; }
+    else { wantSearchFocus = true; location.hash = "#/all"; }
   }
   function selHTML(name, cur, opts) {
     return '<select data-fsel="' + name + '" aria-label="' + esc(opts[0][1]) + '">' + opts.map(function (o) {
@@ -347,26 +352,42 @@
       '<span class="viewtoggle" role="group" aria-label="' + t("viewCard") + "／" + t("viewList") + '">' +
       '<button type="button" data-view="card"' + (homeState.view === "card" ? ' class="on"' : "") + ">" + t("viewCard") + '</button>' +
       '<button type="button" data-view="list"' + (homeState.view === "list" ? ' class="on"' : "") + ">" + t("viewList") + "</button></span></div></div>" +
-      '<div id="strips">' + homeStrips() + '</div><div id="results"></div>';
+      '<div id="results"></div>';
     renderResults();
     fillConfCount();
     if (wantSearchFocus) { wantSearchFocus = false; var s0 = document.getElementById("search"); if (s0) s0.focus(); }
     document.getElementById("search").addEventListener("input", function (e) { homeState.q = e.target.value; homeState.shown = 24; syncHomeHash(); renderResults(); });
   }
-  // T3-5：首頁首屏條——本週精選 3 則（熱度最高）＋即將舉行／截止培訓 3 則（日期最近）。
-  // 有任何篩選時不顯示，還原成純列表。
-  function effDate(c) {
-    var tr = c.training || {}, ds = [tr.event_date, tr.deadline].filter(function (x) { return /^\d{4}-\d{2}-\d{2}/.test(x || "") && dayDiff(x) !== null && dayDiff(x) >= 0; });
-    return ds.length ? ds.sort()[0] : null;
+  // 本週三則：由編輯每週揀好，寫在 data/weekly.json（格式見 CLAUDE.md 第 3 節）。
+  // 過了那個星期，標題會自己改成「最近三則」；已舉行的活動會自己收起。這樣即使漏了更新，也不會說錯「本週」。
+  var WEEKLY = null;
+  function loadWeekly() {
+    if (WEEKLY) return Promise.resolve(WEEKLY);
+    return getJSON("data/weekly.json").catch(function () { return { items: [] }; }).then(function (d) { WEEKLY = d; return d; });
   }
-  function homeStrips() {
-    if (homeState.cat || homeState.dom || homeState.q || homeState.ev || homeState.fee || homeState.sort !== "new") return "";
-    var live = DATA.cases.filter(function (c) { return c.tier !== "archive"; });
-    var feat = live.slice().sort(function (a, b) { return (b.hot_score || 0) - (a.hot_score || 0); }).slice(0, 3);
-    var soon = live.filter(function (c) { return isTrainingCat(c) && effDate(c); })
-      .sort(function (a, b) { return effDate(a) < effDate(b) ? -1 : 1; }).slice(0, 3);
-    return (feat.length ? '<h2 class="strip-title">' + t("stripFeatured") + "</h2>" + grid(feat) : "") +
-      (soon.length ? '<h2 class="strip-title">' + t("stripSoon") + "</h2>" + grid(soon) : "");
+  function wkDay(iso, plus) {
+    var d = new Date(iso + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + (plus || 0));
+    return prefs.lang === "en" ? d.toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "UTC" }) : (d.getUTCMonth() + 1) + " 月 " + d.getUTCDate() + " 日";
+  }
+  function renderWeekly() {
+    var w = WEEKLY || {}, today = localToday();
+    var items = (w.items || []).filter(function (it) { return (!it.until || it.until >= today) && DATA.cases.some(function (c) { return c.slug === it.slug; }); }).slice(0, 3);
+    var age = w.week_of ? -dayDiff(w.week_of) : 99, stale = age > 6 || age < 0;
+    var slot = { read: "wkRead", join: "wkJoin", practise: "wkPractise" };
+    var head = '<h1 class="wk-title">' + t(stale ? "wkOld" : "wkTitle") + "</h1>" +
+      (w.week_of && items.length ? '<p class="wk-range">' + esc(stale ? t("wkPicked", { a: wkDay(w.week_of) }) : t("wkRange", { a: wkDay(w.week_of), b: wkDay(w.week_of, 6) })) + "</p>" : "") +
+      '<p class="wk-lead">' + t("wkLead") + "</p>";
+    var body = items.map(function (it) {
+      return '<article class="wk-item"><p class="wk-slot">' + t(slot[it.slot] || "wkRead") + "</p>" +
+        '<h2><a ' + caseHref(it.slug) + ">" + esc(pick(it, "title")).replace(/([^，？！]+[，？！])/g, "<i>$1</i>") + "</a></h2>" +
+        '<p class="wk-facts">' + (pick(it, "facts") || []).map(function (f) { return "<span>" + esc(f) + "</span>"; }).join("") + "</p>" +
+        "<p>" + esc(pick(it, "body")) + "</p>" +
+        '<div class="wk-why"><b>' + t("wkWhy") + "</b><p>" + esc(pick(it, "why")) + "</p></div>" +
+        '<a class="wk-more" ' + caseHref(it.slug) + ' aria-label="' + esc(t("wkMore") + "：" + pick(it, "title")) + '">' + t("wkMore") + "</a></article>";
+    }).join("") || '<p class="wk-lead">' + t("wkEmpty") + "</p>";
+    app.innerHTML = '<div class="wk">' + head + body +
+      (items.length && w.checked ? '<p class="wk-checked">' + t("wkChecked", { d: wkDay(w.checked) }) + "</p>" : "") +
+      '<div class="wk-all"><a class="wk-allbtn" href="#/all">' + t("wkAll", { n: DATA.cases.length }) + "</a><p>" + t("wkAllSub") + '</p><p><a href="#/training">' + t("wkTrain") + "</a></p></div></div>";
   }
   function evPass(c) {
     if (!homeState.ev) return true;
@@ -383,8 +404,6 @@
     return homeState.fee === "free" ? pt === "免費" : (pt === "免費" || pt === "低價");
   }
   function renderResults() {
-    var stripsEl = document.getElementById("strips");
-    if (stripsEl) stripsEl.innerHTML = homeStrips();
     if (!DATA.cases.length) { document.getElementById("results").innerHTML = '<div class="status-line">' + t("empty") + "</div>"; return; }
     var list = DATA.cases.filter(function (c) { return (!homeState.cat || c.category === homeState.cat) && (!homeState.dom || inDomain(c, homeState.dom)) && matches(c, homeState.q) && evPass(c) && feePass(c); });
     if (homeState.sort === "old") list.sort(function (a, b) { return String(when(a)) < String(when(b)) ? -1 : 1; });
@@ -1070,7 +1089,7 @@
     document.querySelectorAll("#app button.chip").forEach(function (b) { b.setAttribute("aria-pressed", b.classList.contains("on")); });
     document.querySelectorAll("#app .fam-tabs a").forEach(function (a) { if (a.classList.contains("on")) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     var h2 = document.querySelector("#app h2"), base = prefs.lang === "en" ? t("appName") : t("appName") + " PsyPick";
-    var name = h2 && (location.hash || "#/") !== "#/" ? h2.textContent.trim() : "";
+    var name = h2 && !onWeekly() ? h2.textContent.trim() : "";
     document.title = name ? name.slice(0, 60) + " · " + t("appName") : base;
   }
   var afterQueued = false;
@@ -1112,9 +1131,10 @@
       if (h === "/featured") return renderFeatured();
       if (h === "/training") { trainingFree = hashParams().get("free") === "1"; trainingCE = hashParams().get("ce") === "1"; return renderTraining(); }
       if (h === "/saved") return renderSaved();
-      applyHomeParams();
-      renderHome();
+      if (h === "/all" || location.hash.indexOf("?") > 0) { applyHomeParams(); return renderHome(); }
+      return loadWeekly().then(renderWeekly);
     }).then(function () {
+      renderStatusbar();
       requestAnimationFrame(function () { afterRender(); window.scrollTo(0, y); });
     }).catch(function () {
       app.innerHTML = '<div class="status-line">' + t("loadError") + ' <button class="lang-toggle" id="retry">' + t("retry") + "</button></div>";

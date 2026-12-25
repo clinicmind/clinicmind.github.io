@@ -272,7 +272,7 @@ def book_body(book, units, date):
            '<section class="lib-start" aria-labelledby="start-h"><h2 id="start-h">開始前</h2><ul>'
            f'<li>共 {len(units)} 章，預估閱讀約 {book["minutes"]} 分鐘（全書中文字數 ÷ 300）。</li>'
            '<li>建議每次讀 1 到 2 章，章末做回想練習，再按「我讀完了」。</li>'
-           '<li>讀完後可做 15 題測驗。答錯會有提醒，可以重答；全部答對才能取得閱讀完成證明。</li>'
+           + ('<li>讀完後可做 15 題測驗。答錯會有提醒，可以重答；全部答對才能取得閱讀完成證明。</li>' if book.get("quiz") else '') +
            '<li>進度只存在您的瀏覽器，網站不會收到。</li></ul>'
            f'<p><a class="btn" href="/library/{book["slug"]}/{units[0]["id"]}.html">開始第 1 章</a> '
            '<a href="/library/guide.html">閱讀指引</a></p></section>' if units else "",
@@ -284,23 +284,21 @@ def book_body(book, units, date):
            "".join(f'<li data-unit="{u["id"]}"><a href="/library/{book["slug"]}/{u["id"]}.html">{esc(u["title"])}</a>'
                    f'<span class="cite">（{pages_str(u.get("pages"))}）</span><br>{esc(first_sentence(u["summary"]))}</li>'
                    for u in units) + "</ol>",
-           '<section class="lib-quiz-entry" aria-labelledby="quiz-h"><h2 id="quiz-h">全書測驗</h2>' +
-           (f'<p>15 題，四選一。讀完全部章節後再做，全部答對即可取得閱讀完成證明。</p>'
+           (f'<section class="lib-quiz-entry" aria-labelledby="quiz-h"><h2 id="quiz-h">全書測驗</h2><p>15 題，四選一。讀完全部章節後再做，全部答對即可取得閱讀完成證明。</p>'
             f'<p id="book-quiz-tip" hidden>您已標記讀完全部章節，可以開始測驗。</p>'
-            f'<p><a class="btn" href="/library/{book["slug"]}/quiz.html">開始測驗</a></p>' if book.get("quiz") else
-            '<p>測驗準備中。</p>') + '</section>',
+            f'<p><a class="btn" href="/library/{book["slug"]}/quiz.html">開始測驗</a></p></section>' if book.get("quiz") else ""),
            f'<div class="lib-box"><h2>一個行動</h2><p>{esc(book["action"])}</p></div>',
            RIGHTS]
     return "\n".join(out)
 
 
 def library_body(cards, other_block):
-    out = ['<nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a> › 深度閱讀心理學</nav>',
+    out = ['<nav class="crumbs" aria-label="麵包屑"><a href="/professionals.html">給專業人員</a> › 深度閱讀心理學</nav>',
            '<h1>深度閱讀心理學</h1>',
            '<p class="lib-intro">把心理學專業書籍整理成中文學習筆記，每章含學習目標、摘要、洞見、原文重點（中譯）、精讀、實務推理框架與華人情境。主要給心理健康專業人員與學生；一般讀者可看<a href="/articles.html">其他心理知識</a>。</p>',
            NOTICE,
            '<div class="lib-box lib-guide-tip"><p><strong>閱讀前請先看</strong>：每章先看學習目標，再讀摘要與精讀，章末做回想練習。'
-           '每本書讀完後可做 15 題測驗，全部答對即可取得閱讀完成證明。<a href="/library/guide.html">閱讀指引</a></p></div>',
+           '有測驗的書，讀完後可做 15 題，全部答對即可取得閱讀完成證明。<a href="/library/guide.html">閱讀指引</a></p></div>',
            '<div class="finder lib-finder" data-finder data-items="main .lib-ch a" data-groups="main .lib-cat" hidden>'
            '<label for="lib-q">搜尋書名或章名</label><input id="lib-q" type="search" maxlength="40" autocomplete="off" placeholder="例如：創傷、分心、依附">'
            '<select data-topic class="sr-only" aria-hidden="true" tabindex="-1"></select>'

@@ -1,0 +1,73 @@
+{
+ "week_of": "2026-12-21",
+ "checked": "2026-12-25",
+ "items": [
+  {
+   "slot": "read",
+   "slug": "jama-psychiatry-enhance-tf-pdt-snt-ptsd-2026",
+   "until": "",
+   "title_zh": "童年受虐後的創傷，心理動力治療幫得上忙嗎？",
+   "title_en": "Can psychodynamic therapy help with trauma from childhood maltreatment?",
+   "facts_zh": [
+    "JAMA Psychiatry",
+    "2026 年 12 月 9 日",
+    "隨機對照試驗，分析 341 人"
+   ],
+   "facts_en": [
+    "JAMA Psychiatry",
+    "9 December 2026",
+    "Randomized trial, 341 analyzed"
+   ],
+   "body_zh": "德國五個城市的研究，比較創傷聚焦心理動力治療和 STAIR 敘事治療，各最多 24 節。兩組的創傷症狀都比等候名單改善得多，兩組之間幾乎沒有分別。",
+   "body_en": "A trial in five German cities compared trauma-focused psychodynamic therapy with STAIR Narrative Therapy, up to 24 sessions each. Both did much better than a waiting list, with almost no difference between them.",
+   "why_zh": "想知道動力取向處理創傷有沒有試驗支持，可以由這篇開始。它證明的是「不比對方差」，不是更好，很適合在督導裡一起讀。",
+   "why_en": "A good place to start if you wonder about trial support for psychodynamic trauma work. It shows \"no worse than\", not \"better than\", so it is worth reading together in supervision."
+  },
+  {
+   "slot": "join",
+   "slug": "pce-person-centered-psychotic-process-jan-2027",
+   "until": "2027-01-08",
+   "title_zh": "眼前的人和現實斷了線，先怎樣接觸到他？",
+   "title_en": "When someone has lost contact with shared reality, how do you reach them first?",
+   "facts_zh": [
+    "1 月 8 日（五）17:00–20:00，澳門時間",
+    "Zoom 直播",
+    "免費",
+    "英文"
+   ],
+   "facts_en": [
+    "Fri 8 January, 17:00–20:00 Macau time",
+    "Live on Zoom",
+    "Free",
+    "English"
+   ],
+   "body_zh": "三小時的體驗工作坊，由 Mathias Dekeyser 帶領，用個人中心治療的方式接觸正經歷精神病性狀態的人。給治療師、輔導員和實習生。",
+   "body_en": "A three-hour experiential workshop led by Mathias Dekeyser on person-centered contact with clients in psychotic process. For therapists, counselors and trainees.",
+   "why_zh": "一月的免費直播大多在我們的凌晨，這一場在傍晚。而且會兩人一組練習，不是只聽講。",
+   "why_en": "Most free live events in January fall in the small hours for us. This one is in the early evening, and you practise in pairs instead of only listening."
+  },
+  {
+   "slot": "practise",
+   "slug": "sentio-free-therapist-training-deliberate-practice",
+   "until": "",
+   "title_zh": "找兩三個同事，把一項技巧練熟",
+   "title_en": "Practise one skill until it sticks, with a few colleagues",
+   "facts_zh": [
+    "Sentio University",
+    "隨時可看",
+    "免費",
+    "英文"
+   ],
+   "facts_en": [
+    "Sentio University",
+    "Any time",
+    "Free",
+    "English"
+   ],
+   "body_zh": "涵蓋 12 個治療取向，有示範錄影和可以修改的表格範本，包括情緒取向、心理動力和動機式訪談，另有一套督導用的範本。",
+   "body_en": "Demonstration videos and editable templates covering 12 therapy models, including emotion-focused, psychodynamic and motivational interviewing, plus a supervision toolkit.",
+   "why_zh": "讀過、聽過，還要練過才會用。先看一段示範，再和同事輪流做治療師和個案，小組督導馬上可以試。",
+   "why_en": "Reading and listening are not enough; skills need rehearsal. Watch one demonstration, then take turns as therapist and client with colleagues."
+  }
+ ]
+}

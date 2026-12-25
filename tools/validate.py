@@ -302,6 +302,36 @@ def main():
             if not it.get("url") and not it.get("register_url"):
                 err("e", "conferences slug=%s 沒有 url" % it.get("slug"))
 
+    # ---------- (m) 本週三則 ----------
+    wk_path = os.path.join(data_dir, "weekly.json")
+    if os.path.exists(wk_path):
+        try:
+            wk = load_json(wk_path)
+        except Exception as e:
+            wk = None
+            err("a", "weekly.json 無法解析：%s" % e)
+        items = (wk or {}).get("items") or []
+        if wk is not None:
+            if not re.match(r"^\d{4}-\d{2}-\d{2}$", wk.get("week_of") or ""):
+                err("m", "weekly.json 的 week_of 要用 YYYY-MM-DD")
+            if not re.match(r"^\d{4}-\d{2}-\d{2}$", wk.get("checked") or ""):
+                err("m", "weekly.json 要寫 checked：哪一天對過三則的原網頁")
+            if not 1 <= len(items) <= 3:
+                err("m", "weekly.json 要有 1 至 3 則，現在 %d 則" % len(items))
+        for it in items:
+            slug = it.get("slug")
+            if slug not in index_slugs:
+                err("m", "weekly.json slug=%s 不在索引內" % slug)
+            for k in ("title_zh", "body_zh", "why_zh"):
+                if not str(it.get(k) or "").strip():
+                    err("m", "weekly.json slug=%s 缺 %s" % (slug, k))
+            for k in ("body_zh", "why_zh"):
+                if str(it.get(k) or "").strip()[-1:] not in "。？！」":
+                    err("m", "weekly.json slug=%s 的 %s 要寫完整句子，以句號結尾" % (slug, k))
+            ev = ((cases.get(slug) or {}).get("training") or {}).get("event_date") or ""
+            if re.match(r"^\d{4}-\d{2}-\d{2}$", ev) and not it.get("until"):
+                err("m", "weekly.json slug=%s 有舉行日期，要寫 until，過後才會自動收起" % slug)
+
     # figures 欄位漂移（警告）
     if figures is not None:
         miss = [u for u in figures.get("updates") or []

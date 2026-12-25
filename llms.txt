@@ -61,6 +61,7 @@
 
 ## 給專業人員的工具
 
+- [給專業人員](https://clinicmind.github.io/professionals.html)：每週三則研究與培訓、臨床工具箱、深度閱讀心理學和講座合作的總入口
 - [臨床工具箱](https://clinicmind.github.io/toolbox/)：給臨床心理工作者和實習生的免費網頁工具，內容只留在使用者的裝置上，不作診斷
 - [分數尺](https://clinicmind.github.io/toolbox/score-ruler.html)：標準分、T 分數和百分等級換算，信賴區間，可靠改變，實足年齡
 - [家庭圖](https://clinicmind.github.io/toolbox/genogram.html)：點選人物和關係，自動排好家庭圖，可下載圖片或文字版

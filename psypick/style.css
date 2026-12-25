@@ -335,3 +335,31 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   }
 }
 @keyframes pp-fade { from { opacity: 0; } }
+
+/* === 首頁：本週三則=== */
+.parent-note { float: right; }
+.grid > * { min-width: 0; }
+.card { overflow-wrap: anywhere; }
+.wk { max-width: 40rem; margin: 0 auto; padding: 26px 4px 40px; }
+.wk p { margin: 0; }
+.wk-title { font-size: clamp(30px, 8.4vw, 42px); line-height: 1.25; margin: 0; letter-spacing: .04em; color: var(--primary-deep); }
+.wk-range { color: var(--accent-text); font-weight: 700; padding-top: 4px; }
+.wk .wk-lead { color: var(--ink-2); font-size: 16px; padding-top: 10px; }
+.wk-item { padding: 30px 0 26px; border-bottom: 1px solid var(--line); }
+.wk-slot { font-family: var(--display-font); font-weight: 600; color: var(--accent-text); letter-spacing: .12em; }
+.wk-item h2 { font-size: 23px; line-height: 1.45; margin: 2px 0 6px; }
+.wk-item h2 i { font-style: normal; display: inline-block; }
+.wk-item h2 a { display: block; padding: 6px 0; text-decoration: none; }
+.wk-item h2 a:hover { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
+.wk .wk-facts { display: flex; flex-wrap: wrap; gap: 0 6px; font-size: 14.5px; color: var(--ink-2); margin-bottom: 10px; }
+.wk-facts span:not(:last-child)::after { content: ""; display: inline-block; vertical-align: middle; margin-left: 6px; width: 4px; height: 4px; border-radius: 50%; background: var(--sage); }
+.wk-why { margin-top: 14px; padding: 14px 16px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); }
+.wk-why b { color: var(--primary-deep); font-size: 14.5px; }
+.wk-more { display: inline-flex; align-items: center; min-height: 44px; margin-top: 8px; font-weight: 700; color: var(--primary); text-underline-offset: 5px; text-decoration-thickness: 1px; }
+.wk .wk-checked { font-size: 14px; color: var(--ink-2); padding: 16px 0 0; }
+.wk-all { margin-top: 30px; }
+.wk-all p { color: var(--ink-2); font-size: 14.5px; padding-top: 8px; }
+.wk-all p a { display: inline-flex; align-items: center; min-height: 44px; color: var(--primary); text-underline-offset: 5px; }
+.wk-allbtn { display: flex; align-items: center; justify-content: center; min-height: 54px; border-radius: 12px; background: var(--cm-forest); color: #fff; font-weight: 700; text-decoration: none; text-align: center; padding: 8px 18px; }
+.wk-allbtn:hover { background: var(--cm-forest-deep); color: #fff; }
+@media (max-width: 720px) { .parent-note { display: none; } }
