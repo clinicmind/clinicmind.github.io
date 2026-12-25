@@ -2726,6 +2726,64 @@
    ],
    "deadline": "",
    "last_checked": "2026-12-18"
+  },
+  {
+   "slug": "ukpts-annual-conference-2027",
+   "name_zh": "英國心理創傷學會 2027 年會：打破循環——憤怒、暴力與創傷",
+   "name_en": "UKPTS Annual Conference 2027: Breaking the Cycle: Anger, Violence and Trauma",
+   "start": "2027-01-25",
+   "end": "2027-01-25",
+   "city": "London",
+   "country": "英國",
+   "region": "歐洲",
+   "format": "實體",
+   "language": "英語",
+   "organizer": "UK Psychological Trauma Society (UKPTS)",
+   "fee_text": "",
+   "url": "https://ukpts.org/conference2027/",
+   "register_url": "https://ukpts.org/conference2027/",
+   "venue": "King's College London, Strand Campus",
+   "summary_zh": "英國心理創傷學會 2027 年會，2027 年 1 月 25 日於倫敦 King's College London Strand Campus 實體舉行。主題探討憤怒、暴力與創傷在不同人群中的呈現、研究理解及介入治療，設專家演講、分組環節與學術海報，並有驗屍官法庭專題工作坊。對象包括健康、心理健康、社會工作、刑事司法、心理學等研究與實務人員。",
+   "themes": [
+    "心理創傷",
+    "憤怒與暴力",
+    "創傷介入",
+    "驗屍官法庭"
+   ],
+   "interest_zh": "創傷專科年會，主題聚焦憤怒、暴力與創傷的交織關係，含兒童青少年家庭、人口販運、軍事性創傷等分組；實體於倫敦，費用待核。",
+   "domains": [
+    "臨床心理"
+   ],
+   "verify_needed": true,
+   "verify_notes": "官方頁擷取文字只有講者簡介，未顯示日期、地點、主題、費用及報名連結；日期、地點及主題由 VAMHN 2026 年 11 月簡報與會議主席 LinkedIn 帖互相 corroborate，報名前請回官方頁核實費用與報名連結。",
+   "speakers": [
+    {
+     "name": "Dr Rachel Paskell (Conference Chair)"
+    },
+    {
+     "name": "Professor Dominic Murphy"
+    },
+    {
+     "name": "Dr Julian Walker"
+    },
+    {
+     "name": "Professor Catherine Hamilton-Giachritsis"
+    },
+    {
+     "name": "Professor Siân Oram"
+    },
+    {
+     "name": "Dr Victoria Williamson"
+    },
+    {
+     "name": "Professor Derek Tracy"
+    },
+    {
+     "name": "Dr Georgia Richards"
+    }
+   ],
+   "deadline": "",
+   "last_checked": "2026-12-25"
   }
  ]
 }

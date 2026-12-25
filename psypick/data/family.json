@@ -7648,6 +7648,323 @@
    "slug": "connect-with-teen-who-shuts-you-out-2026",
    "created_at": "2026-12-18T01:00:00+00:00",
    "ended": false
+  },
+  {
+   "kind": "activity",
+   "title_zh": "親子工作坊：我要做個飛行員（荃灣公共圖書館，1 月 17 日）",
+   "title_en": "Parent-Child Workshop: I Want to Be a Pilot (Tsuen Wan Public Library, 17 Jan)",
+   "summary_zh": "香港公共圖書館主辦、香港航天學會講者，兩位導師帶領航空講座，穿飛行員服飾，體驗紙圈滑翔機與氣球直升機。2027 年 1 月 17 日下午 2 時 30 分至 4 時，荃灣公共圖書館推廣活動室，粵語，適合 4 至 12 歲小朋友及一位家長。2027 年 1 月 3 日起親臨四樓詢問處或致電 2490 3891 登記，先到先得。",
+   "summary_en": "Aviation talk with pilot costume, paper glider and balloon helicopter activities for ages 4-12 with one parent, 17 Jan 2027, Tsuen Wan Public Library. Registration from 3 Jan 2027 in person or by phone.",
+   "ages": [
+    "3-6歲",
+    "6-12歲"
+   ],
+   "topic": "親子活動",
+   "region": "香港",
+   "tips": [
+    "2027 年 1 月 3 日起才接受報名",
+    "名額有限，先到先得"
+   ],
+   "source_type": "政府",
+   "posted_at": "",
+   "tags": [
+    "親子工作坊",
+    "航空",
+    "荃灣公共圖書館",
+    "香港"
+   ],
+   "verify_needed": false,
+   "activity": {
+    "date_start": "2027-01-17",
+    "date_end": "2027-01-17",
+    "time": "下午2時30分至下午4時",
+    "venue": "荃灣公共圖書館 (推廣活動室)",
+    "price": "",
+    "free": false,
+    "age_range": "4至12歲小朋友及其一位家長",
+    "signup": "由 3.1.2027 起，親臨荃灣公共圖書館四樓詢問處或致電2490 3891登記",
+    "deadline": "",
+    "organizer": "香港公共圖書館主辦（講者：香港航天學會）",
+    "last_checked": "2026-12-25"
+   },
+   "url": "https://www.hkpl.gov.hk/tc/extension-activities/event-detail/309461/parent-child-workshops-i-want-to-be-a-pilot",
+   "source_title": "親子工作坊：我要做個飛行員",
+   "org": "香港公共圖書館",
+   "slug": "hkpl-parent-child-pilot-workshop-2027-01-17",
+   "when_to_seek_help": "",
+   "verify_reason": "",
+   "bounty": null,
+   "created_at": "2026-12-25T02:00:00+00:00",
+   "ended": false
+  },
+  {
+   "kind": "activity",
+   "title_zh": "「小白鷺飛鳴之旅」親子科學工作坊（大埔，1 月 9 日）",
+   "title_en": "Little Egrets Parent-Child Science Workshop (Tai Po, 9 Jan)",
+   "summary_zh": "香港公共圖書館主辦、海洋教育協會合辦，2027 年 1 月 9 日上午 11 時至下午 4 時於大埔富亨鄰里社區中心舉行，粵語講述，對象 4 至 12 歲小朋友及一位家長，名額有限、先到先得。查詢 2651 4334。",
+   "summary_en": "Parent-child science workshop co-organised with Marine Education Association, 9 Jan 2027 in Tai Po, for ages 4-12 with one parent.",
+   "ages": [
+    "3-6歲",
+    "6-12歲"
+   ],
+   "topic": "親子活動",
+   "region": "香港",
+   "tips": [
+    "地點不在圖書館本館，於大埔富亨鄰里社區中心舉行",
+    "名額有限，先到先得"
+   ],
+   "source_type": "政府",
+   "posted_at": "",
+   "tags": [
+    "親子科學",
+    "小白鷺",
+    "大埔公共圖書館",
+    "香港"
+   ],
+   "verify_needed": false,
+   "activity": {
+    "date_start": "2027-01-09",
+    "date_end": "2027-01-09",
+    "time": "上午11時至下午4時",
+    "venue": "大埔公共圖書館 (是次活動將於大埔富亨鄰里社區中心舉行)",
+    "price": "",
+    "free": false,
+    "age_range": "4-12歲小朋友及其一位家長",
+    "signup": "原頁未列報名方法，查詢電話2651 4334",
+    "deadline": "",
+    "organizer": "香港公共圖書館主辦，海洋教育協會合辦",
+    "last_checked": "2026-12-25"
+   },
+   "url": "https://www.hkpl.gov.hk/tc/extension-activities/event-detail/308169/little-egrets-whistle-and-flying-journey-parent-child-science-craft-workshop",
+   "source_title": "「小白鷺飛鳴之旅」親子科學工作坊",
+   "org": "香港公共圖書館、海洋教育協會",
+   "slug": "hkpl-little-egrets-parent-child-science-2027-01-09",
+   "when_to_seek_help": "",
+   "verify_reason": "",
+   "bounty": null,
+   "created_at": "2026-12-25T02:00:00+00:00",
+   "ended": false
+  },
+  {
+   "kind": "activity",
+   "title_zh": "親子故事工作坊：揭開「沙」幕（沙田公共圖書館，1 月 31 日）",
+   "title_en": "Parent-Child Storytelling Workshop: Unveiling Sha Tin (31 Jan)",
+   "summary_zh": "《我的沙田節日》故事時間及小手工「風車製作」，2027 年 1 月 31 日下午 2 時 15 分至 3 時 15 分，沙田大會堂舞蹈室，粵語，適合 6 至 12 歲小朋友，歡迎 1 位家長陪同。材料：手工紙、剪刀、膠水及基本文具。座位有限、先到先得，查詢 2694 3788。",
+   "summary_en": "Storytelling and pinwheel craft, 31 Jan 2027 at Sha Tin Town Hall dance studio, ages 6-12 with one parent.",
+   "ages": [
+    "6-12歲"
+   ],
+   "topic": "親子活動",
+   "region": "香港",
+   "tips": [
+    "自備手工紙、剪刀、膠水及基本文具",
+    "座位有限，先到先得"
+   ],
+   "source_type": "政府",
+   "posted_at": "",
+   "tags": [
+    "親子故事",
+    "沙田公共圖書館",
+    "手工",
+    "香港"
+   ],
+   "verify_needed": false,
+   "activity": {
+    "date_start": "2027-01-31",
+    "date_end": "2027-01-31",
+    "time": "下午2時15分至下午3時15分",
+    "venue": "沙田公共圖書館 (沙田大會堂舞蹈室)",
+    "price": "",
+    "free": false,
+    "age_range": "6-12歲小朋友，1位隨行家長",
+    "signup": "原頁未列報名方法，查詢電話2694 3788",
+    "deadline": "",
+    "organizer": "香港公共圖書館主辦",
+    "last_checked": "2026-12-25"
+   },
+   "url": "https://www.hkpl.gov.hk/tc/extension-activities/event-detail/309107/parent-child-storytelling-workshop-unveiling-sha-tin",
+   "source_title": "親子故事工作坊：揭開「沙」幕",
+   "org": "香港公共圖書館",
+   "slug": "hkpl-parent-child-storytelling-sha-tin-2027-01-31",
+   "when_to_seek_help": "",
+   "verify_reason": "",
+   "bounty": null,
+   "created_at": "2026-12-25T02:00:00+00:00",
+   "ended": false
+  },
+  {
+   "kind": "activity",
+   "title_zh": "親子手工 DIY 工作坊：童話中國．動物小哲理（大埔公共圖書館，1 月 3、10、17、24 日）",
+   "title_en": "Parent-Child DIY Workshop: Philosophical Animal Stories (Tai Po, Sundays in Jan)",
+   "summary_zh": "大埔公共圖書館推廣活動室，2027 年 1 月 3 日《守株待兔》、10 日《盲人摸象》、17 日《狐假虎威》、24 日《鷸蚌相爭》，每節下午 2 時 30 分至 3 時 30 分，熱身小遊戲、故事時間及小手工。材料：彩色顏色紙、膠水、雙面膠紙、剪刀和顏色筆。原頁未列年齡及報名方法。",
+   "summary_en": "Four Sunday story-and-craft sessions on Chinese animal fables at Tai Po Public Library in January 2027; age and signup not stated on page.",
+   "ages": [
+    "3-6歲",
+    "6-12歲"
+   ],
+   "topic": "親子活動",
+   "region": "香港",
+   "tips": [
+    "自備彩色顏色紙、膠水、雙面膠紙、剪刀和顏色筆",
+    "年齡與報名方法原頁未列，參加前先向圖書館查詢"
+   ],
+   "source_type": "政府",
+   "posted_at": "",
+   "tags": [
+    "親子手工",
+    "成語故事",
+    "大埔公共圖書館",
+    "香港"
+   ],
+   "verify_needed": true,
+   "verify_reason": "原頁未列適合年齡、報名方法及費用。",
+   "activity": {
+    "date_start": "2027-01-03",
+    "date_end": "2027-01-24",
+    "time": "下午2時30分至下午3時30分（1月3、10、17、24日）",
+    "venue": "大埔公共圖書館 (推廣活動室)",
+    "price": "",
+    "free": false,
+    "age_range": "",
+    "signup": "",
+    "deadline": "",
+    "organizer": "香港公共圖書館",
+    "last_checked": "2026-12-25"
+   },
+   "url": "https://www.hkpl.gov.hk/tc/extension-activities/event/308159/parent-child-diy-workshop-philosophical-stories-in-chinese-classic-fairy-tales",
+   "source_title": "親子手工DIY工作坊：童話中國．動物小哲理",
+   "org": "香港公共圖書館",
+   "slug": "hkpl-parent-child-diy-animal-stories-2027-01",
+   "when_to_seek_help": "",
+   "bounty": null,
+   "created_at": "2026-12-25T02:00:00+00:00",
+   "ended": false
+  },
+  {
+   "kind": "article",
+   "title_zh": "衞生署新建議：學前及小學兒童不宜用社交媒體，6 至 18 歲娛樂螢幕每日少於 2 小時",
+   "title_en": "HK Department of Health: No Social Media for Preschool and Primary Children; Under 2 Hours Recreational Screen Time for Ages 6-18",
+   "summary_zh": "China Daily HK 2026 年 12 月 16 日報道衞生署 12 月 15 日公布諮詢小組報告及更新建議：2 歲以下避免所有螢幕裝置；2 至 5 歲每日最多 1 小時，家長宜陪同觀看討論；6 至 18 歲娛樂螢幕每日少於 2 小時；學前及小學兒童一般不宜使用社交媒體，家長不宜為子女登記帳戶。建議另包括每日至少 2 小時戶外活動、留意警號並適時求助。",
+   "summary_en": "Hong Kong health authorities advise no social media for preschool and primary children, no screens under age 2, max 1 hour daily at ages 2-5, and under 2 hours recreational screen time at ages 6-18.",
+   "ages": [
+    "0-1歲",
+    "1-3歲",
+    "3-6歲",
+    "6-12歲",
+    "12-18歲"
+   ],
+   "topic": "螢幕與AI",
+   "region": "香港",
+   "tips": [
+    "與孩子共同訂立螢幕使用家庭協議",
+    "2 至 5 歲家長陪同觀看並討論內容",
+    "每日至少 2 小時戶外活動"
+   ],
+   "when_to_seek_help": "留意警號並適時求助（報道引述建議）。",
+   "source_type": "媒體",
+   "posted_at": "2026-12-16",
+   "tags": [
+    "螢幕時間",
+    "社交媒體",
+    "衞生署",
+    "香港"
+   ],
+   "verify_needed": false,
+   "verify_reason": "",
+   "activity": null,
+   "bounty": null,
+   "url": "https://www.chinadailyhk.com/hk/article/644340",
+   "source_title": "China Daily HK 報道衞生署螢幕時間建議",
+   "org": "China Daily HK（報道衞生署諮詢小組報告）",
+   "slug": "hk-department-of-health-screen-time-advice-2026-12",
+   "created_at": "2026-12-25T02:00:00+00:00",
+   "ended": false
+  },
+  {
+   "kind": "article",
+   "title_zh": "孩子不愛閱讀，父母一定要先愛看書嗎？英國閱讀權威的新答案",
+   "title_en": "Must Parents Love Reading First? A UK Reading Expert's Answer",
+   "summary_zh": "udn 女子漾 2026 年 12 月 22 日郭玉如文，引用愛丁堡大學 Sarah McGeown 教授觀點：大人不必假裝熱愛閱讀，重點是幫孩子找到適合自己的書；閱讀動機比測驗分數重要；電子書可保護閱讀能力較弱孩子的尊嚴。六原則：取得、選擇、時間、連結、社群、成就感。",
+   "summary_en": "Parents need not perform a love of reading; help children find books that fit, prioritise motivation over test scores, and consider e-books to protect dignity.",
+   "ages": [
+    "6-12歲",
+    "12-18歲"
+   ],
+   "topic": "升學與學習",
+   "region": "台灣",
+   "tips": [
+    "從孩子有興趣的漫畫、科普或推理開始",
+    "讓孩子參與選書",
+    "睡前閱讀 15 分鐘"
+   ],
+   "when_to_seek_help": "",
+   "source_type": "媒體",
+   "posted_at": "2026-12-22",
+   "tags": [
+    "閱讀動機",
+    "親子共讀",
+    "台灣"
+   ],
+   "verify_needed": false,
+   "verify_reason": "",
+   "activity": null,
+   "bounty": null,
+   "url": "https://woman.udn.com/woman/story/123164/9956451",
+   "source_title": "孩子不愛閱讀，父母一定要先愛看書嗎？",
+   "org": "udn 女子漾",
+   "slug": "parents-reading-motivation-mcgeown-2026-12",
+   "created_at": "2026-12-25T02:00:00+00:00",
+   "ended": false
+  },
+  {
+   "kind": "bounty",
+   "title_zh": "港大心理學研究招募：短睡青少年衝動冒險行為腦電實驗（港幣 $100）",
+   "title_en": "HKU EEG Study for Short-Sleeper Youth Aged 15-24 (HK$100)",
+   "summary_zh": "香港大學心理學系睡眠研究所招募 15 至 24 歲、平均每晚睡眠少於 7 小時、目前不受睡眠及情緒問題困擾的青少年，了解短睡眠與衝動冒險行為。內容包括臨床評估及問卷、2 小時腦電圖（EEG）實驗；英文版另列一週手腕裝置及一次實驗室到訪。完成所有評估與測試後獲港幣 $100。已通過港大研究操守委員會批准（EA240279）。",
+   "summary_en": "HKU Sleep Research Clinic recruiting healthy short-sleeper youth aged 15-24 for clinical assessment, questionnaires and a 2-hour EEG session; HK$100 on completion. Ethics approval EA240279.",
+   "ages": [
+    "12-18歲"
+   ],
+   "topic": "賞金獵人",
+   "region": "香港",
+   "tips": [
+    "須平均每晚睡眠少於 7 小時",
+    "目前不受睡眠及情緒問題困擾才合資格"
+   ],
+   "when_to_seek_help": "",
+   "source_type": "大學",
+   "posted_at": "",
+   "tags": [
+    "EEG",
+    "睡眠",
+    "青少年",
+    "港大心理學"
+   ],
+   "verify_needed": true,
+   "verify_reason": "原頁未列招募截止日期及實驗地點，登記前請電郵 sleeplab@hku.hk 確認仍在招募。",
+   "activity": null,
+   "bounty": {
+    "organizer": "香港大學心理學系睡眠研究所（首席研究員李馨博士）",
+    "funder": "",
+    "method": "實驗",
+    "eligibility": "15至24歲；目前不受睡眠及情緒問題困擾；平均每晚睡眠時間少於7小時；廣東話或普通話流利；流利閱讀繁體/简体中文",
+    "reward": "港幣$100元",
+    "reward_type": "現金",
+    "guaranteed": false,
+    "duration": "臨床評估及問卷調查＋2小時腦電圖實驗（英文版另列一週手腕裝置及一次實驗室到訪）",
+    "deadline": "",
+    "how_to_join": "網上登記 https://forms.gle/zyfcGXkZkoiah3k17 或電郵 sleeplab@hku.hk",
+    "contact": "sleeplab@hku.hk",
+    "location": "香港大學（原頁未列具體地點）",
+    "last_checked": "2026-12-25",
+    "caution": "涉及醫療程序（腦電圖 EEG 及臨床評估），參加前請細閱知情同意書，向研究團隊查詢篩選、風險及退出安排；未成年參加者宜先與家長商量。"
+   },
+   "url": "https://hkuesd.hku.hk/mailserv/servlet/services/ViewEmail?id=7f49c086514a469fa27a53669779bf9e",
+   "source_title": "港大睡眠研究所短睡青少年招募",
+   "org": "香港大學心理學系睡眠研究所",
+   "slug": "hku-short-sleeper-youth-eeg-study-2026-12",
+   "created_at": "2026-12-25T02:00:00+00:00",
+   "ended": false
   }
  ],
  "devhelp": {
