@@ -1,0 +1,76 @@
+{
+  "title_zh": "免費線上培訓：伴侶治療要不要「選邊站」——Terry Real 論治療中立的界線",
+  "title_en": "Free Online Training: The Case for Taking Sides in Couples Therapy (Terry Real)",
+  "summary_zh": "Relational Life Institute 免費 90 分鐘 Zoom 培訓，2027 年 1 月 13 日美東時間 12:00–13:30（港澳 1 月 14 日 01:00–02:30），由 Terry Real 主講：當一方造成較多傷害時，治療師維持完全中立可能令較弱勢一方得不到支持；介紹 Relational Life Therapy 的「joining through the truth」，以愛的對質挑戰傷害行為，同時與雙方保持連結。免費報名；全程直播出席可獲 1 個 NBCC CE 學分，錄影重溫不計學分。",
+  "summary_en": "Free 90-minute Zoom training from the Relational Life Institute on 13 January 2027, 12:00-1:30 p.m. ET (14 January 01:00-02:30 Hong Kong time), led by Terry Real: when one partner causes more harm, strict therapeutic neutrality can leave the less powerful partner unsupported. Introduces the Relational Life Therapy approach of joining through the truth. Free registration; 1 NBCC CE credit for full live attendance, replay does not qualify.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦方培訓頁，屬臨床經驗與模式介紹，非研究證據。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "CE 學分只限全程直播出席，錄影重溫不計；本地執業資格是否承認 NBCC 學分須自行查核。課程含 Level 1 培訓介紹環節。",
+  "verify_needed": true,
+  "verify_reason": "來源頁無標示發布日期；活動日期、免費、線上形式及報名連結已核實",
+  "brief_zh": [
+    "2027 年 1 月 13 日美東 12:00–13:30 線上直播（港澳 1 月 14 日 01:00–02:30），免費",
+    "辨識伴侶權力失衡與責任不對等的臨床訊號",
+    "「Joining through the truth」：對質傷害行為同時維持治療聯盟",
+    "全程直播出席可獲 1 個 NBCC CE 學分；錄影不計學分"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "伴侶治療",
+    "Relational Life Therapy",
+    "Terry Real",
+    "治療中立",
+    "免費培訓"
+  ],
+  "population": [
+    "治療師",
+    "輔導員",
+    "伴侶治療工作者",
+    "關係教練"
+  ],
+  "supervision_questions": [
+    "在伴侶個案中，你如何判斷中立已變成對弱勢一方的忽視？",
+    "對質一方時，怎樣同時守住與雙方的聯盟？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Relational Life Institute",
+    "format": "線上直播（Zoom）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1 NBCC CE（全程直播出席）",
+    "language": "英文",
+    "event_date": "2027-01-13",
+    "deadline": "",
+    "audience_level": "治療師、輔導員與伴侶工作教練",
+    "topic": "伴侶治療中的中立、權力失衡與愛的對質",
+    "signup_url": "https://relationallife.com/taking-sides-january-2027/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://relationallife.com/taking-sides-january-2027/ce/",
+      "author_handle": "",
+      "author_name": "Relational Life Institute",
+      "title": "The Case for Taking Sides in Couples Therapy",
+      "content": "官方 CE 詳情頁，列明免費、時間、對象與學分規則。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-25T00:23:32+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "relational-life-taking-sides-couples-therapy-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Free registration"
+}

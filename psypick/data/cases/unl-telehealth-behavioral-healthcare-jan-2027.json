@@ -1,0 +1,75 @@
+{
+  "title_zh": "免費線上培訓：行為健康遠距服務——最佳實務與實務考量（University of Nebraska）",
+  "title_en": "Free Online Training: Telehealth in Behavioral Healthcare — Best Practices and Practical Considerations (University of Nebraska)",
+  "summary_zh": "University of Nebraska Public Policy Center 免費 3 小時 Zoom 培訓，2027 年 1 月 27 日美中時間 09:00–12:00（港澳同日 23:00 至翌日 02:00），由 Holly Roberts 與 Christian Klepper 主講：遠距行為健康服務的證據、法規與倫理（知情同意、紀錄、私隱保密）、臨床風險管理、遠距禮儀與個案參與策略，以及兒童青少年遠距服務的調適。免費參加；已申請 2.75 個心理學家繼續教育學分，全程出席才獲發。",
+  "summary_en": "Free 3-hour Zoom training from the University of Nebraska Public Policy Center on 27 January 2027, 9:00 a.m.-12:00 p.m. Central (23:00-02:00 Hong Kong time), led by Holly Roberts and Christian Klepper: evidence, legislation and ethics for telehealth in behavioral healthcare, clinical risk management, engagement strategies, and adaptations for children and adolescents. No fee; 2.75 CE credits applied for, awarded for full attendance.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "大學主辦培訓頁，屬實務與法規整理，非研究證據。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "法規部分以美國聯邦與 Nebraska 州為主，本地適用性須自行判斷；2.75 CE 學分為已申請狀態，全程出席才獲發，本地承認與否須查核。",
+  "verify_needed": true,
+  "verify_reason": "來源頁無標示發布日期；活動日期、免費、線上形式及時區（宣傳單張列明 Central）已核實",
+  "brief_zh": [
+    "2027 年 1 月 27 日美中 09:00–12:00 線上直播（港澳 23:00–翌日 02:00），免費",
+    "知情同意、紀錄、私隱保密與臨床風險管理",
+    "遠距禮儀、個案參與及遙距服務挑戰的實務策略",
+    "兒童青少年遠距服務調適；已申請 2.75 CE 學分"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "遠距治療",
+    "telehealth",
+    "行為健康",
+    "倫理",
+    "免費培訓"
+  ],
+  "population": [
+    "心理學家",
+    "行為健康專業人員",
+    "持牌精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "你的遠距服務在知情同意與私隱保密上，哪些環節最需要補強？",
+    "兒童青少年遠距會談中，你如何維持參與度與風險評估質素？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "University of Nebraska Public Policy Center",
+    "format": "線上直播（Zoom）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "2.75 CE（已申請，全程出席）",
+    "language": "英文",
+    "event_date": "2027-01-27",
+    "deadline": "",
+    "audience_level": "心理學家、行為健康及持牌精神健康專業人員",
+    "topic": "行為健康遠距服務的最佳實務、倫理與實務考量",
+    "signup_url": "https://us02web.zoom.us/webinar/register/WN_WorA5ZhfSOq7iKW29EYksQ"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://ppc.unl.edu/telehealth-behavioral-healthcare-navigating-best-practices-and-practical-considerations",
+      "author_handle": "",
+      "author_name": "University of Nebraska Public Policy Center",
+      "title": "Telehealth in Behavioral Healthcare: Navigating Best Practices and Practical Considerations",
+      "content": "官方活動頁，列明免費、對象、講者與學分申請狀態；時區見官方宣傳單張。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-25T00:23:32+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "unl-telehealth-behavioral-healthcare-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "No fee to attend this training."
+}
