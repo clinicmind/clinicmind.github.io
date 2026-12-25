@@ -117,6 +117,16 @@ module.exports = async ({ browser, shot }) => {
     const a = t.includes('Jaroszewski AC, Jonathan GK, Jones GM, Patel A, Jacoby RJ, Wilhelm S. Randomized'), b = t.includes('Liu L, Lin Y. Personality traits');
     return [a && b && !errs.length, `Jaroszewski 等六人 ${a}；Liu、Lin ${b}；錯誤 ${errs.join('；') || 0}`];
   });
+  await step('四處更正和核對說明，中英文', async () => {
+    const seed = {}; const { ctx, page, errs } = await open(`${U}research.html?lang=zh`); const r = await page.content(); const zf = await page.locator('#foot').innerText();
+    await page.goto(`${U}research.html?lang=en`, { waitUntil: 'load' }); const ef = await page.locator('#foot').innerText();
+    await page.goto(`${U}town.html?lang=zh`, { waitUntil: 'load' }); const t = await page.content();
+    await page.goto(`${BASE}/`, { waitUntil: 'load' }); const secs = await page.locator('main section, section').count(); const h1 = await page.locator('h1').first().innerText(); await pic(page, '16-home'); await ctx.close();
+    const must = ['AB 489：AI 不得暗示', 'AB 489: AI must not imply', '每年向州政府的防止自殺辦公室匯報', "state's Office of Suicide Prevention", '並沒有用得明顯較多', 'did not use it noticeably more', '十多倍（不同版本寫 14 或 16 倍）', '14 or 16 times', '正在逐項核對原文', 'still checking each one'];
+    const gone = ['向公共衞生部門匯報', 'to the public health department', '於 2026 年 12 月 18 日核對', 'checked on 18 December 2026', 'up to 14-fold', '本來孤獨的人用得較多', 'Lonelier people may simply'];
+    const miss = must.filter((x) => !r.includes(x)), left = gone.filter((x) => r.includes(x)); const town = t.includes('並沒有用得明顯較多') && t.includes('did not use it noticeably more') && !t.includes('本來孤單的人用得較多');
+    return [!miss.length && !left.length && town && zf.includes('正在逐項核對原文') && ef.includes('still checking') && !errs.length, `欠 ${miss.join('、') || 0}；舊句仍在 ${left.join('、') || 0}；小鎮 ${town}；頁尾中英 ${zf.includes('正在逐項核對原文')}/${ef.includes('still checking')}；主站首頁「${h1.replace(/\s+/g, ' ')}」${secs} 段；錯誤 ${errs.join('；') || 0}`];
+  });
   await step('研究區：先試一關', async () => {
     const { ctx, page, errs } = await open(`${U}research.html?lang=zh`);
     await page.locator('button', { hasText: '只有五分鐘' }).click(); await page.waitForTimeout(500);
