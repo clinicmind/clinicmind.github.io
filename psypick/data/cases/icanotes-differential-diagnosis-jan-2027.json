@@ -1,0 +1,74 @@
+{
+  "title_zh": "免費線上研討會：鑑別診斷的藝術——重疊症狀與診斷遮蔽（Diane Bigler）",
+  "title_en": "Free Webinar: The Art of Differential Diagnosis (Diane Bigler)",
+  "summary_zh": "ICANotes 免費 1 小時線上研討會，2027 年 1 月 28 日美東時間 12:00（港澳 1 月 29 日 01:00），由 Diane Bigler 主講：以個案為本，用 DSM-5-TR 準則、針對性訪談與評估結果分辨常見混淆的臨床表現，及早識別診斷遮蔽（diagnostic overshadowing），並把評估結果轉化為可辯護的治療計劃。未能直播參加者登記後會收到完整錄影。",
+  "summary_en": "A free 1-hour ICANotes live webinar on 28 January 2027, 12:00 PM ET (29 January 01:00 Macau time), led by Diane Bigler: a case-based framework using DSM-5-TR criteria, targeted interviewing and assessment findings to separate commonly confused presentations, spot diagnostic overshadowing, and turn assessment findings into defensible treatment plans. Registrants who cannot attend live receive the full recording.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦方活動頁；講者臨床經驗宣稱，未經獨立核實。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "ICANotes 為電子病歷軟件公司，活動帶產品推廣性質；頁面無標示 CE 學分，亦無發佈日期。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無標示發佈日期；活動日期、免費、線上形式及錄影安排已核實",
+  "brief_zh": [
+    "2027 年 1 月 28 日美東 12:00–13:00 線上直播（港澳 1 月 29 日 01:00–02:00），免費，登記後有錄影",
+    "內容：DSM-5-TR 鑑別常見混淆表現、診斷遮蔽、評估轉治療計劃",
+    "對象：治療師、輔導員、臨床社工、心理學家、督導及受訓臨床人員"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "鑑別診斷",
+    "DSM-5-TR",
+    "評估",
+    "診斷遮蔽"
+  ],
+  "population": [
+    "臨床心理學家",
+    "輔導員",
+    "治療師",
+    "督導",
+    "實習生"
+  ],
+  "supervision_questions": [
+    "診斷遮蔽在你手上個案中如何出現？你用甚麼程序定期覆核既有診斷？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "ICANotes",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "",
+    "language": "英文",
+    "event_date": "2027-01-28",
+    "deadline": "",
+    "audience_level": "治療師、輔導員、臨床社工、心理學家、督導及受訓臨床人員",
+    "topic": "鑑別診斷、DSM-5-TR、診斷遮蔽",
+    "signup_url": "https://www.icanotes.com/the-art-of-differential-diagnosis-webinar/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.icanotes.com/the-art-of-differential-diagnosis-webinar/",
+      "author_handle": "",
+      "author_name": "ICANotes",
+      "title": "The Art of Differential Diagnosis Webinar",
+      "content": "免費線上研討會，鑑別診斷與診斷遮蔽。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-25T13:23:57+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "icanotes-differential-diagnosis-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Free live webinar"
+}

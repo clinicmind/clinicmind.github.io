@@ -1,0 +1,62 @@
+{
+  "title_zh": "官方證據簡報：DBT 與自閉症兒童青少年情緒調節——瑞典 SBU 系統檢索（2026）",
+  "title_en": "SBU Evidence Brief: DBT-Based Interventions and Emotion Regulation in Autistic Youth (2026)",
+  "summary_zh": "瑞典醫療科技評估機構 SBU 2026 年 12 月 16 日發表證據簡報：系統檢索 Medline、Scopus 與 PsycInfo，問心理治療對 ADHD、自閉症或臨界智力功能兒童、青少年及年輕成人（0–25 歲）情緒不穩定症狀的效果。只找到一項中等偏倚風險的系統性回顧可報告（Fan 等 2026，DBT 類介入與自閉症）：相關 3 項 RCT、n = 127，DBT 組情緒調節能力改善顯著優於常規治療或心理教育支持（SMD = -0.89，95% CI -1.67 至 -0.10）；另一項高偏倚風險回顧不予報告。原回顧作者提醒異質性高，須更嚴謹方法學審視。",
+  "summary_en": "Sweden's SBU published this evidence brief on 16 December 2026: a systematic search of Medline, Scopus and PsycInfo on psychological treatment for emotional instability in children, adolescents and young adults (aged 0-25) with ADHD, autism or borderline intellectual functioning. Only one systematic review at moderate risk of bias was reportable (Fan et al. 2026, DBT-based interventions in autism): 3 relevant RCTs, n = 127, with DBT associated with significantly greater improvement in emotion regulation capacity than treatment as usual or psychoeducation support (SMD = -0.89, 95% CI -1.67 to -0.10); a second review at high risk of bias was not reported. The review authors caution that heterogeneity requires further methodological scrutiny.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 4,
+  "evidence_note": "官方機構系統檢索簡報，轉述一項中等偏倚風險系統性回顧（3 RCT，n = 127）；證據基礎薄弱。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "簡報為二手轉述而非原始統合分析；相關 RCT 只有 3 項、總樣本 127 人，信賴區間寬，異質性高；問題涵蓋 ADHD 與臨界智力功能，但可報告證據只涉自閉症群體。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "SBU 系統檢索三個資料庫，只有一項中等偏倚風險回顧可報告，另一項高偏倚不報告",
+    "DBT 類介入（3 RCT，n = 127）情緒調節改善 SMD = -0.89（95% CI -1.67 至 -0.10）",
+    "原作者提醒異質性高，結論須謹慎"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "自閉症",
+    "情緒調節",
+    "系統性回顧",
+    "SBU"
+  ],
+  "population": [
+    "臨床心理學家",
+    "輔導員",
+    "SEN 專業人員",
+    "青少年工作者"
+  ],
+  "supervision_questions": [
+    "面對 n = 127 的證據基礎，你會如何向家長說明 DBT 對自閉症青少年情緒調節的確定程度？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.sbu.se/en/publications/responses-from-the-sbu-enquiry-service/treatment-of-emotional-instability-in-children-adolescents-and-young-adults-with-adhd-autism-and-borderline-intellectual-functioning/",
+      "author_handle": "",
+      "author_name": "SBU (Swedish Agency for Health Technology Assessment and Assessment of Social Services)",
+      "title": "Treatment of emotional instability in children, adolescents, and young adults with ADHD, autism, and borderline intellectual functioning",
+      "content": "官方證據簡報：DBT 與自閉症青少年情緒調節，3 RCT n = 127。",
+      "posted_at": "2026-12-16T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-25T13:23:57+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "sbu-dbt-autism-emotion-regulation-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "One relevant systematic review"
+}

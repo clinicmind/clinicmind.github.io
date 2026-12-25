@@ -1,0 +1,61 @@
+{
+  "title_zh": "研究：埃及少女與母親配對的 DBT-A 六個月介入——情緒調節與母親育兒壓力（2026）",
+  "title_en": "DBT for Adolescents in Egyptian Female Adolescent-Mother Dyads: Emotion Dysregulation Outcomes (2026)",
+  "summary_zh": "Middle East Current Psychiatry 2026 年 12 月 21 日發表：單臂前瞻介入研究（無對照），埃及開羅 Ain Shams 大學青少年門診招募 22 對少女—母親配對，21 對完成六個月 DBT-A 課程（每週個人治療約 50–60 分鐘＋每週兩小時多家庭技巧訓練）。完成後少女與母親的情緒調節、人際功能與正念均有顯著改善，母親育兒壓力顯著下降；治療前母親情緒失調與育兒壓力正相關，少女與母親情緒失調之間則無顯著關聯。無對照組，改善不能歸因於介入本身。",
+  "summary_en": "Published in Middle East Current Psychiatry on 21 December 2026: a single-arm prospective uncontrolled study at Ain Shams University adolescent outpatient clinics in Cairo enrolled 22 adolescent-mother dyads, of whom 21 completed the six-month DBT-A program (weekly 50-60 minute individual therapy plus weekly two-hour multifamily skills training). Emotion regulation, interpersonal functioning and mindfulness improved significantly in both adolescents and mothers, and maternal parenting stress fell significantly; before treatment maternal emotion dysregulation correlated positively with parenting stress, while adolescent and maternal dysregulation were not significantly associated. Without a control group, improvement cannot be attributed to the intervention itself.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "單臂無對照研究，21 對完成；前後比較，屬初步證據。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "單臂無對照設計、樣本小（21 對）、單一中心、無長期跟進；時間效應與同期藥物（61.9% 少女有服精神科藥物）均可解釋部分改善，不可作療效結論。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "22 對少女—母親配對入組，21 對完成六個月 DBT-A（個人治療＋多家庭技巧訓練）",
+    "少女與母親情緒調節、人際功能、正念均顯著改善；母親育兒壓力顯著下降",
+    "治療前母親情緒失調與育兒壓力相關；母女情緒失調彼此無顯著關聯"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT-A",
+    "青少年",
+    "多家庭技巧訓練",
+    "育兒壓力"
+  ],
+  "population": [
+    "臨床心理學家",
+    "輔導員",
+    "治療師",
+    "青少年工作者"
+  ],
+  "supervision_questions": [
+    "在青少年 DBT 中同時量度母親結果，會如何改變你對家庭參與的安排？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://link.springer.com/article/10.1186/s43045-026-00709-z",
+      "author_handle": "",
+      "author_name": "Middle East Current Psychiatry",
+      "title": "Dialectical Behavior Therapy in the management of emotion dysregulation in a sample of Egyptian female adolescents/mothers dyad: an interventional study",
+      "content": "DBT-A 單臂研究，21 對少女—母親完成六個月課程。",
+      "posted_at": "2026-12-21T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-25T13:23:57+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "dbt-a-egyptian-adolescent-mother-dyads-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "21 completed the six-month"
+}
