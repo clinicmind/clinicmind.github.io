@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const ref = JSON.parse(fs.readFileSync(path.join(__dirname, '../request.json'), 'utf8')).previewRef;
 const BASE = ref ? 'http://127.0.0.1:8080/psypick/' : 'https://clinicmind.github.io/psypick/';
-const PAGES = [['#/conferences', '會議'], ['#/family/events', '親子活動'], ['#/bounty', '賞金獵人'], ['#/family', '親子首頁'], ['#/training', '培訓'], ['#/', '首頁']];
+const PAGES = [['#/conferences', '會議'], ['#/family/events', '親子活動'], ['#/bounty', '賞金獵人'], ['#/family', '親子首頁'], ['#/training', '培訓'], ['#/', '首頁'], ['#/all', '全部清單']];
 module.exports = async ({ browser, visit, overflow }) => {
   const rows = [];
   const look = async (hash, width, day) => {

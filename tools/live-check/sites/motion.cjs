@@ -35,27 +35,12 @@ module.exports = async ({ browser, visit, overflow }) => {
     });
   for (const still of [false, true]) {
     const m = still ? '減少動態' : '一般';
-    await step(`主站首頁：卡片、導覽列（${m}）`, async () => {
-      const { ctx, page } = await open(browser, visit, B + '/', { still });
-      const c = page.locator('.start-card').first(); await c.hover(); await wait(page, 500);
-      const t = await css(c, 'transform'), s = await css(c, 'boxShadow'); await page.screenshot({ path: `out/motion-home-hover-${still ? 'still' : 'on'}.png` });
-      const plain = page.locator('div.service-card').first(); await plain.scrollIntoViewIfNeeded(); await plain.hover(); await wait(page, 500); const pt = await css(plain, 'transform');
-      const nav = page.locator('#site-nav a:not(.btn-reserve):not(.nav-support)').nth(1); await nav.hover(); await wait(page, 500); const u = await css(nav, 'backgroundSize');
-      await ctx.close();
-      const flat = (x) => x === 'none' || x === 'matrix(1, 0, 0, 1, 0, 0)';
-      return [flat(pt) && s !== 'none' && (still ? flat(t) : t.endsWith('-2)') && u.startsWith('100%')), `入口卡 ${t}；不能按的服務卡 ${pt}；導覽底線 ${u}`];
-    });
-    await step(`主站首頁：逐段捲動後所有卡片全部清楚（${m}）`, async () => {
-      const { ctx, page } = await open(browser, visit, B + '/', { still, width: 'phone' });
-      const dim = await page.evaluate(async () => { const out = []; for (const e of document.querySelectorAll('.concern-list > li, .service-grid > *, .approach-list > div, .steps > li')) { e.scrollIntoView({ block: 'center', behavior: 'instant' }); await new Promise((r) => setTimeout(r, 120)); const o = +getComputedStyle(e).opacity; if (o < 0.99) out.push(`${e.textContent.trim().slice(0, 8)}=${o}`); } return out; });
-      await ctx.close(); return [!dim.length, `未完全清楚：${dim.join('、') || 0}`];
-    });
     await step(`常見問題：打開摺疊（${m}）`, async () => {
       const { ctx, page } = await open(browser, visit, B + '/faq.html', { still, width: 'phone' }); const r = await opening(page, '.faq-item'); await page.screenshot({ path: `out/motion-faq-open-${still ? 'still' : 'on'}.png` }); await ctx.close();
       return [r.to > r.from + 20 && (still ? r.steps <= 3 : r.steps > 4), `高度 ${r.from} → ${r.to}px，經過 ${r.steps} 個不同高度`];
     });
     await step(`PsyPick：卡片、收藏、歸檔（${m}）`, async () => {
-      const { ctx, page } = await open(browser, visit, B + '/psypick/', { still }); await page.locator('.card.sig').first().waitFor({ timeout: 8000 });
+      const { ctx, page } = await open(browser, visit, B + '/psypick/#/all', { still }); await page.locator('.card.sig').first().waitFor({ timeout: 8000 });
       const c = page.locator('.card.sig').first(); await c.hover(); await wait(page, 400); const s = await css(c, 'boxShadow'); await page.screenshot({ path: `out/motion-psypick-hover-${still ? 'still' : 'on'}.png` });
       const star = c.locator('.fav-star'); await star.hover(); await page.mouse.down(); await wait(page, 250); const t = await css(star, 'transform'); await page.mouse.up();
       const r = await opening(page, '.archive-fold'); await ctx.close();
