@@ -153,7 +153,7 @@ fieldset.choice input { width: 1.1rem; height: 1.1rem; accent-color: var(--prima
 .cta-button { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; background-color: var(--primary-text); color: var(--white); padding: 0.7rem 2rem; border-radius: 10px; font-weight: bold; letter-spacing: 0.06em; }
 .nb { display: inline-block; }
 
-/* === 首頁：五段（2026-12 總計劃） ===
+/* === 首頁：五段 ===
    一句話、一篇安放片刻、凌晨 1:47、預約、求助。每段只有一個主要按鈕。 */
 .h-in { max-width: 34rem; margin: 0 auto; padding: 0 20px; }
 main > section p { line-height: 1.85; }

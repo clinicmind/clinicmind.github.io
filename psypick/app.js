@@ -372,7 +372,7 @@
   function renderWeekly() {
     var w = WEEKLY || {}, today = localToday();
     var items = (w.items || []).filter(function (it) { return (!it.until || it.until >= today) && DATA.cases.some(function (c) { return c.slug === it.slug; }); }).slice(0, 3);
-    var age = w.week_of ? -dayDiff(w.week_of) : 99, stale = age > 6 || age < 0;
+    var age = w.week_of ? -dayDiff(w.week_of) : 99, stale = age > 6 || age < -1; // 星期日換上下一週的三則，當天就用新一週的日期
     var slot = { read: "wkRead", join: "wkJoin", practise: "wkPractise" };
     var head = '<h1 class="wk-title">' + t(stale ? "wkOld" : "wkTitle") + "</h1>" +
       (w.week_of && items.length ? '<p class="wk-range">' + esc(stale ? t("wkPicked", { a: wkDay(w.week_of) }) : t("wkRange", { a: wkDay(w.week_of), b: wkDay(w.week_of, 6) })) + "</p>" : "") +

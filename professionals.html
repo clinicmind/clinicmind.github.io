@@ -162,7 +162,7 @@
         var n = new Date(), p = function (x) { return (x < 10 ? "0" : "") + x; }, today = n.getFullYear() + "-" + p(n.getMonth() + 1) + "-" + p(n.getDate());
         var items = (w.items || []).filter(function (i) { return !i.until || i.until >= today; }).slice(0, 3);
         if (!items.length) return;
-        var age = (Date.parse(today) - Date.parse(w.week_of)) / 864e5, fresh = age >= 0 && age <= 6;
+        var age = (Date.parse(today) - Date.parse(w.week_of)) / 864e5, fresh = age >= -1 && age <= 6;
         title.textContent = fresh ? "本週三則" : "最近三則";
         var slot = { read: "讀一篇", join: "上一堂", practise: "練一次" };
         items.forEach(function (i) {
