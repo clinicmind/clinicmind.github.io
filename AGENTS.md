@@ -44,13 +44,13 @@
 
 ### 本週三則（PsyPick 首頁）
 
-首頁只放三則：`read` 讀一篇、`join` 上一堂、`practise` 練一次。完整清單在 `#/all`。每週日由 Claude 換 `psypick/data/weekly.json`，Muse 可以提名，不直接改。
+首頁只放三則：`read` 讀一篇、`join` 上一堂、`practise` 練一次。完整清單在 `#/all`。每週日由 Muse 換 `psypick/data/weekly.json`，直接上架，不用逐次批准（Gu 2026-12-25：PsyPick 全部交 Muse 跟進和營運）。
 
 1. 只從已上架的條目選。三則都要當天開原網頁核對：日期、時間（換成澳門時間）、費用、語言、作者或主辦者。核對不到的事實不寫，換另一則。
 2. `week_of` 寫下一個星期一的日期（星期日換上，當天就會顯示新一週），`checked` 寫核對那天。活動一定要寫 `until`（舉行日或截止日），過後會自己收起。
 3. `body_zh`、`why_zh` 用完整句子，各不多於約 70 字。「為甚麼揀它」說它對臨床工作者有甚麼用，也說清楚限制。英文欄一起更新。
-4. 沒有好的就放兩則或一則，不要湊數。漏了更新不用趕：過了那個星期，頁面會自己改稱「最近三則」。
-5. 跑 `build.py` 和 `validate.py`（規則 (m)），全過才推送。推送後用手機寬度看一次首頁和 `/professionals.html`（同一個檔案餵兩頁）。
+4. 不重複前四週用過的（`git log -p -4 -- psypick/data/weekly.json` 看得到）。沒有好的就放兩則或一則，不要湊數。漏了更新不用趕：過了那個星期，頁面會自己改稱「最近三則」。
+5. 跑 `build.py` 和 `validate.py`（規則 (m)），全過才推送。推送前用本機版和手機寬度（390）看一次首頁和 `/professionals.html`（同一個檔案餵兩頁），推送後在真站再看一次。
 
 ### inbox v2 格式
 
@@ -133,7 +133,7 @@ inbox 紀錄（巡查存檔）另有 `evidence_quote`、`page_date`、`source`�
 ## 6. 檢查閘
 
 - 部署流程 `.github/workflows/pages.yml`：推送到 `main` 後先跑 `build.py` 產生索引，再跑 `validate.py`，全過才部署。檢查失敗就不部署，真網站不變。
-- `validate.py` 規則：(a) 所有 JSON 可解析；(b) index 的 slug 與 case 檔一一對應；(c) 沒有 `kind=deal`、沒有 `deal_platforms`、family 主題沒有「優惠」；(d) 在架培訓形式不含「實體／現場／面授」，除非同時含「線上」；(e) 每則有來源網址；(f) `generated_at` 不早於上一個提交；(g) 任一集合數量比上一個提交減少超過 5 項而提交訊息沒有 `[remove]` 就失敗；(h) 2026-11-20 之後的新條目必須有 `evidence_quote` 且不多於 40 字；(i) 培訓 `event_date` 必須是 ISO 日期、空白或「隨選」（警告）；(j) 迷幻藥／氯胺酮相關條目不可以有 `poster` 欄位；(k) `first_seen_at` 在 2026-11-24 之後的新條目，`category` 必須是「研究與證據／臨床實務／AI 與倫理／進修培訓」之一（舊條目只警告）；(m) `weekly.json` 要有 1 至 3 則，每則在索引內，標題、內容、理由齊全並以完整句子結尾，有 `week_of` 和 `checked`，有舉行日期的要有 `until`。
+- `validate.py` 規則：(a) 所有 JSON 可解析；(b) index 的 slug 與 case 檔一一對應；(c) 沒有 `kind=deal`、沒有 `deal_platforms`、family 主題沒有「優惠」；(d) 在架培訓形式不含「實體／現場／面授」，除非同時含「線上」；(e) 每則有來源網址；(f) `generated_at` 不早於上一個提交；(g) 任一集合數量比上一個提交減少超過 5 項而提交訊息沒有 `[remove]` 就失敗；(h) 2026-11-20 之後的新條目必須有 `evidence_quote` 且不多於 40 字；(i) 培訓 `event_date` 必須是 ISO 日期、空白或「隨選」（警告）；(j) 迷幻藥／氯胺酮相關條目不可以有 `poster` 欄位；(k) `first_seen_at` 在 2026-11-24 之後的新條目，`category` 必須是「研究與證據／臨床實務／AI 與倫理／進修培訓」之一（舊條目只警告）；(l) 賞金獵人（`kind=bounty`）必須有 `bounty` 物件和 `reward`，親子活動（`kind=activity`）必須有 `activity.date_start`；(m) `weekly.json` 要有 1 至 3 則，每則在索引內，標題、內容、理由齊全並以完整句子結尾，有 `week_of` 和 `checked`，有舉行日期的要有 `until`。
 - (f)、(g) 在部署時自動和真站現在的版本比較（`validate.py` 自己取，不用改 workflow）。被擋下後再推一次也不會過；確定要大量刪除時，先通知 Gu，再在提交訊息加 `[remove]`。本地跑時不做這兩項，除非給 `--prev-dir` 與 `--message`。測試：`python3 tools/test_validate_baseline.py`。鐵則 2 仍然要守。
 - `tools/linkcheck.py` 每週自動跑一次：失效連結只報告，不自動下架。
 - 把檢查交給腳本做，不要把幾百 KB 的 JSON 讀入對話。這是最大的 token 節省。
@@ -146,11 +146,12 @@ inbox 紀錄（巡查存檔）另有 `evidence_quote`、`page_date`、`source`�
 | 週二、五 09:00 | PsyPick 巡查 | Muse（cron `psypick-daily-patrol`） |
 | 週二、五 10:21 | IG 海報＋存圖＋寫 `poster` 欄位 | Muse（cron `psypick-free-training-ig-poster`） |
 | 週二、五 15:00 | 人物巡查 | Muse（cron `psypick-figure-patrol`） |
-| 每週日 | 換「本週三則」（`weekly.json`） | Claude |
+| 每週日 | 換「本週三則」（`weekly.json`） | Muse（2026-12-27 起） |
 | 每日（自動） | `build.py` 按日期自動歸檔過期條目 | Actions |
 | 每週一（自動） | 連結檢查 | Actions |
 | 每週五 | 週報：新增數、下架數、待查證數、證據摘句覆蓋率、失效連結數 | Muse |
 | 每月 1 日 | 月度檢查：隨選培訓重新核實、賞金獵人重新核實、會議 `last_checked` 更新、分類與標籤是否仍然合用；連同月度報告交 Gu | Muse |
+| 每週一 | 只看網站有沒有壞，不逐則覆核內容 | Claude |
 | 每季 | 檢視：來源清單增刪、人物名單、過期規則是否要調整 | Gu 與 Muse |
 
 ## 8. 匯報格式（每次上架後）
@@ -179,7 +180,7 @@ inbox 紀錄（巡查存檔）另有 `evidence_quote`、`page_date`、`source`�
 
 ## 10. 什麼時候找 Claude
 
-Muse 做日常維護。以下情況建議交 Claude 做，或請 Claude 覆核：
+PsyPick 由 Muse 獨立營運：收集、核對、上架、更正、下架和每週三則都不用等 Claude 或 Gu 逐次批准。只有以下情況交 Claude 做，或請 Claude 覆核：
 
 1. 修改 `validate.py`、`build.py` 的邏輯。
 2. 修改 `app.js` 的路由或資料結構。
