@@ -1,0 +1,74 @@
+{
+  "title_zh": "免費線上培訓：點樣談文化身份——評估與治療中的社會文化身份（Jeff Winer）",
+  "title_en": "Free Online Training: Broaching and Integrating Sociocultural Identities into Assessment and Treatment (Jeff Winer)",
+  "summary_zh": "Boston Child Study Center 免費 1 小時 Zoom 培訓，2027 年 1 月 14 日美東時間 12:00–13:00（港澳 1 月 15 日 01:00–02:00），由 Jeff Winer 博士主講：以文化謙遜與交織性視角開啟文化與身份對話，用 ADDRESSING 框架等實務工具，透過臨床案例加強治療關係、指導個案概念化與個人化照顧。免費參加，1.0 CE 學分。",
+  "summary_en": "Free 1-hour Zoom training from Boston Child Study Center on 14 January 2027, 12:00-1:00 p.m. ET (15 January 01:00-02:00 Hong Kong time), led by Jeff Winer, PhD, on culturally responsive assessment and treatment, cultural humility, intersectionality and the ADDRESSING framework. Free, 1.0 CE credit.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦官方 CE 頁列明日期、Zoom 形式與內容；免費與 1.0 CE 見主辦官方 LinkedIn 帖。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "CE 認可範圍以主辦說明為準，本地認可須自行查證；港澳為凌晨時段。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "2027 年 1 月 14 日美東 12:00–13:00 Zoom 線上舉行（港澳 1 月 15 日 01:00–02:00），免費，1.0 CE",
+    "主題：文化謙遜、交織性、ADDRESSING 框架",
+    "入門程度，臨床案例示範"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "文化謙遜",
+    "評估",
+    "個案概念化",
+    "免費培訓"
+  ],
+  "population": [
+    "心理學家",
+    "輔導員",
+    "社工",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "談文化身份時，你最怕講錯邊一句？",
+    "ADDRESSING 框架邊一格係你評估時最常漏？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Boston Child Study Center",
+    "format": "線上直播（Zoom）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1.0 CE",
+    "language": "英文",
+    "event_date": "2027-01-14",
+    "deadline": "",
+    "audience_level": "精神健康專業人員（入門）",
+    "topic": "社會文化身份、文化謙遜與評估治療",
+    "signup_url": "https://bostonchildstudycenter.com/ce/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.linkedin.com/posts/boston-child-study-center_join-us-in-january-for-a-free-continuing-activity-7538600028005683200-UGy1",
+      "author_handle": "",
+      "author_name": "Boston Child Study Center",
+      "title": "Broaching and Integrating Sociocultural Identities into Assessment and Treatment",
+      "content": "主辦官方帖，列明免費、時間與 1.0 CE；內容詳情見官方 CE 頁 https://bostonchildstudycenter.com/ce/",
+      "posted_at": "2026-12-15T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-28T00:26:08+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "bcsc-broaching-sociocultural-identities-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Register for free"
+}

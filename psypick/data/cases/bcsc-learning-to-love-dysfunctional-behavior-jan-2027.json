@@ -1,0 +1,73 @@
+{
+  "title_zh": "免費線上培訓：愛上「失功能」行為背後的智慧（Michael Hollander）",
+  "title_en": "Free Online Training: Learning to Love Dysfunctional Behavior (Michael Hollander)",
+  "summary_zh": "Boston Child Study Center 免費 1 小時 Zoom 培訓，2027 年 1 月 21 日美東時間 12:00–13:00（港澳 1 月 22 日 01:00–02:00），由 DBT 專家 Michael Hollander 博士主講：辨識看似無效或自毀行為入面的「智慧核心」，覺察治療停滯時自己何時抽離，以同理與慈悲加強治療關係。中階程度，免費參加，1.0 CE 學分。",
+  "summary_en": "Free 1-hour Zoom training from Boston Child Study Center on 21 January 2027, 12:00-1:00 p.m. ET (22 January 01:00-02:00 Hong Kong time), led by DBT expert Michael Hollander, PhD, on the kernel of wisdom in seemingly ineffective or self-destructive behaviour. Intermediate level, free, 1.0 CE credit.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦官方 CE 頁列明日期、Zoom 形式與內容；免費與 1.0 CE 見主辦官方 LinkedIn 帖。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "CE 認可範圍以主辦說明為準，本地認可須自行查證；港澳為凌晨時段。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "2027 年 1 月 21 日美東 12:00–13:00 Zoom 線上舉行（港澳 1 月 22 日 01:00–02:00），免費，1.0 CE",
+    "主題：行為的「智慧核心」、治療停滯與治療師抽離",
+    "中階程度，臨床案例示範"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "治療關係",
+    "免費培訓"
+  ],
+  "population": [
+    "心理學家",
+    "輔導員",
+    "社工",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "邊類個案行為最令你想抽離？",
+    "「智慧核心」點樣改變你嘅介入選擇？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Boston Child Study Center",
+    "format": "線上直播（Zoom）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1.0 CE",
+    "language": "英文",
+    "event_date": "2027-01-21",
+    "deadline": "",
+    "audience_level": "精神健康專業人員（中階）",
+    "topic": "DBT、失功能行為的智慧核心與治療關係",
+    "signup_url": "https://bostonchildstudycenter.com/ce/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.linkedin.com/posts/boston-child-study-center_bostonchildstudycenter-dbt-dialecticalbehaviortherapy-activity-7541491572408954880-ERmx",
+      "author_handle": "",
+      "author_name": "Boston Child Study Center",
+      "title": "Learning to Love Dysfunctional Behavior",
+      "content": "主辦官方帖，列明免費、時間與 1.0 CE；內容詳情見官方 CE 頁 https://bostonchildstudycenter.com/ce/",
+      "posted_at": "2026-12-23T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-28T00:26:08+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "bcsc-learning-to-love-dysfunctional-behavior-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Free to attend"
+}
