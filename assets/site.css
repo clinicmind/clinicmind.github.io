@@ -66,8 +66,9 @@ main section:nth-of-type(even) .newsletter { background: var(--secondary-color);
 .newsletter h3 { color: var(--primary-text); margin: 0 0 0.4rem; }
 .nl-form { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.9rem; }
 .nl-form input[type="email"] { flex: 1 1 220px; min-width: 0; padding: 0.65rem 0.8rem; border: 1px solid #C9C3B8; border-radius: 6px; font: inherit; }
-.nl-form button { padding: 0.65rem 1.4rem; border: 0; border-radius: 6px; background: var(--primary-text); color: #fff; font: inherit; cursor: pointer; }
-.nl-form button:hover { background: var(--accent-text); }
+.nl-form button, .nl-form a { padding: 0.65rem 1.4rem; border: 0; border-radius: 6px; background: var(--primary-text); color: #fff; font: inherit; cursor: pointer; }
+.nl-form a { text-decoration: none; }
+.nl-form button:hover, .nl-form a:hover { background: var(--accent-text); }
 .nl-note { font-size: 0.88rem; color: var(--text-light); margin-top: 0.7rem; }
 
 /* 標誌「臨床心語 ClinicMind」不換行；中等寬度時縮小，讓導覽列放得下 */
@@ -187,7 +188,7 @@ main h3, .lib h3 { font-family: var(--cm-font-display); font-weight: 600; }
 
 /* 按鈕與連結：滑過時加深成深森林綠 */
 a:hover { color: var(--cm-forest-deep); }
-.btn-reserve:hover, .cta-button:hover, .nl-form button:hover, .talk-btn:hover, .scale-btn:hover { background-color: var(--cm-forest-deep) !important; }
+.btn-reserve:hover, .cta-button:hover, .nl-form button:hover, .nl-form a:hover, .talk-btn:hover, .scale-btn:hover { background-color: var(--cm-forest-deep) !important; }
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible { outline-color: var(--cm-forest-deep); }
 
 /* 頁尾：深森林綠底、米白字（對比 8:1 以上） */
@@ -269,10 +270,10 @@ main > .inner .lede { color: var(--text-light); margin-bottom: 0.6rem; }
     }
 
     /* 按鈕：按下去有一點點回應 */
-    :is(.cta-button, .cta-secondary, .btn-reserve, .topic-chips a, .nl-form button, .finder button, .talk-btn) {
+    :is(.cta-button, .cta-secondary, .btn-reserve, .topic-chips a, .nl-form :is(button, a), .finder button, .talk-btn) {
         transition: color var(--cm-dur-fast) var(--cm-ease), background-color var(--cm-dur-fast) var(--cm-ease), border-color var(--cm-dur-fast) var(--cm-ease), transform var(--cm-dur-fast) var(--cm-ease);
     }
-    :is(.cta-button, .cta-secondary, .btn-reserve, .topic-chips a, .nl-form button, .finder button, .talk-btn):active { transform: scale(0.98); }
+    :is(.cta-button, .cta-secondary, .btn-reserve, .topic-chips a, .nl-form :is(button, a), .finder button, .talk-btn):active { transform: scale(0.98); }
 
     /* 導覽列：底線由左至右劃出 */
     @media (min-width: 769px) {
