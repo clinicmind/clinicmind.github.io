@@ -1,0 +1,74 @@
+{
+  "title_zh": "免費線上培訓：DBT-A 多家庭技巧組點樣提升成效（Alec Miller）",
+  "title_en": "Free Online Training: Enhancing DBT-A Outcomes Using Multi-Family Skills Groups (Alec Miller)",
+  "summary_zh": "Boston Child Study Center 免費 1 小時 Zoom 培訓，2027 年 2 月 4 日美東時間 12:00–13:00（港澳 2 月 5 日 01:00–02:00），由 DBT-A 共同創立者 Alec Miller 博士主講：以影片示範講解如何向青少年與照顧者介紹多家庭技巧組、建立治療承諾，並一同教授 DBT 技巧，支援有自殺意念及其他複雜臨床需要的青少年。入門程度，免費參加，1.0 CE 學分。",
+  "summary_en": "Free 1-hour Zoom training from Boston Child Study Center on 4 February 2027, 12:00-1:00 p.m. ET (5 February 01:00-02:00 Hong Kong time), led by DBT-A co-developer Alec Miller, PsyD, with video demonstrations on orienting teens and caregivers to multi-family skills groups, building commitment, and teaching DBT skills together. Introductory level, free, 1.0 CE credit.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦官方 CE 頁列明日期、Zoom 形式與內容；免費與 1.0 CE 見主辦官方 LinkedIn 帖。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "CE 認可範圍以主辦說明為準，本地認可須自行查證；港澳為凌晨時段。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "2027 年 2 月 4 日美東 12:00–13:00 Zoom 線上舉行（港澳 2 月 5 日 01:00–02:00），免費，1.0 CE",
+    "主題：DBT-A 多家庭技巧組、青少年與照顧者共同學習",
+    "入門程度，附影片示範"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "DBT-A",
+    "青少年",
+    "免費培訓"
+  ],
+  "population": [
+    "心理學家",
+    "輔導員",
+    "社工",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "多家庭組入面，青少年同照顧者節奏唔同步時點處理？",
+    "建立治療承諾時，你最常用邊一招？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "Boston Child Study Center",
+    "format": "線上直播（Zoom）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1.0 CE",
+    "language": "英文",
+    "event_date": "2027-02-04",
+    "deadline": "",
+    "audience_level": "精神健康專業人員（入門）",
+    "topic": "DBT-A、多家庭技巧組與青少年治療",
+    "signup_url": "https://bostonchildstudycenter.com/ce/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://bostonchildstudycenter.com/ce/",
+      "author_handle": "",
+      "author_name": "Boston Child Study Center",
+      "title": "Enhancing DBT-A Outcomes Using Multi-Family Skills Groups",
+      "content": "主辦官方 CE 頁列明日期、Zoom 形式與內容；免費與 1.0 CE 見主辦官方 LinkedIn 帖（2026-12-23）。",
+      "posted_at": "2026-12-23T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-29T00:25:15+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "bcsc-dbt-a-multi-family-skills-feb-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Free to attend"
+}

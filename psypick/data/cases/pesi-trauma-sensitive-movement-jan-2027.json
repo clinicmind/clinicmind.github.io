@@ -1,0 +1,75 @@
+{
+  "title_zh": "免費線上培訓：將身體運動帶入創傷治療（Manuela Mischke-Reeds）",
+  "title_en": "Free Online Training: Bringing Movement into Trauma Treatment (Manuela Mischke-Reeds)",
+  "summary_zh": "PESI 免費全日線上培訓，2027 年 1 月 20 日美東時間 09:00–17:00（港澳 1 月 20 日 22:00 至 1 月 21 日 06:00），由 Hakomi 高級培訓師 Manuela Mischke-Reeds 主講：追蹤姿勢、呼吸與手勢等身體訊號，學習創傷敏感運動四大原則（安全、節奏、涵容、資源），並以治療師自身身體作共同調節工具。免費參加，報名後可免費重溫錄影 3 日；CE 學分需另購。",
+  "summary_en": "Free full-day online training from PESI on 20 January 2027, 9:00 a.m.-5:00 p.m. ET (20 January 22:00 to 21 January 06:00 Hong Kong time), led by Hakomi senior trainer Manuela Mischke-Reeds on tracking posture, breath and gesture, the four principles of trauma-sensitive movement, and using the therapist's body for co-regulation. Free, with 3-day free recording access; CE credit costs extra.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦報名頁列明免費、日期時間、線上形式、錄影安排與專業對象；CE 另購。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "CE 需另購且本地認可須自行查證；港澳為夜間至清晨時段，可用 3 日錄影重溫。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "2027 年 1 月 20 日美東 09:00–17:00 線上舉行（港澳 1 月 20 日 22:00 至翌日 06:00），免費，錄影免費重溫 3 日",
+    "主題：身體訊號追蹤、創傷敏感運動四大原則、共同調節",
+    "CE 學分需另購，免費座位不包 CE"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "創傷治療",
+    "身體取向",
+    "Hakomi",
+    "免費培訓"
+  ],
+  "population": [
+    "輔導員",
+    "社工",
+    "心理學家",
+    "心理治療師",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "個案講「冇乜事」但身體收縮時，你會點樣回應？",
+    "你用自己身體做共同調節工具時，界線喺邊？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "PESI",
+    "format": "線上直播（全日）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "CE 需另購",
+    "language": "英文",
+    "event_date": "2027-01-20",
+    "deadline": "",
+    "audience_level": "精神健康專業人員",
+    "topic": "創傷治療、身體取向與創傷敏感運動",
+    "signup_url": "https://thetherapytap.com/bringing-movement-into-trauma-treatment/"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://thetherapytap.com/bringing-movement-into-trauma-treatment/",
+      "author_handle": "",
+      "author_name": "PESI / The Therapy Tap",
+      "title": "Bringing Movement into Trauma Treatment: A One-Day Introduction to Trauma-Sensitive Movement",
+      "content": "報名頁列明免費全日線上培訓、日期時間、講師、內容大綱、錄影安排與對象；報名後於 PESI 完成登記。",
+      "posted_at": "2026-12-29T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-29T00:25:15+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "pesi-trauma-sensitive-movement-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "completely FREE"
+}
