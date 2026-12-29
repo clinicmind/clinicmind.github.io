@@ -40,6 +40,16 @@ h1,h2,h3{line-height:1.12;margin:0}
 .dot{width:9px;height:9px;border-radius:50%;background:#2b5361}
 .dot.on{background:var(--paper)}.dot.cur{background:var(--pink);box-shadow:0 0 0 3px rgba(255,111,97,.25)}
 /* title */
+[data-s=title] .brand{margin-right:auto}
+.backhub{display:flex;align-items:center;gap:6px;min-height:44px;min-width:30px}.backhub i{font-style:normal;font-size:26px;line-height:1;margin-top:-4px}
+.self{background:var(--bg2);border-left:4px solid var(--teal);border-radius:10px;padding:11px 15px;font-size:15.5px;line-height:1.55;margin:0 0 18px;max-width:38em}
+.self a,.self button{color:var(--sky);font-weight:700}
+.self button{background:none;border:0;padding:4px 0;margin:-4px 0;text-decoration:underline;display:inline}
+.opening{padding-block:26px 4px}.opening h2{font-size:clamp(22px,3vw,28px)}.opening>p{margin:6px 0 0;color:var(--soft)}
+.howto{border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin:10px 0}
+.howto summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}
+.howto summary:before{content:"";width:9px;height:9px;margin-right:12px;border:solid var(--teal);border-width:0 3px 3px 0;transform:rotate(-45deg);flex:none}
+.howto[open] summary:before{transform:rotate(45deg)}
 .hero{position:relative;overflow:hidden;background:var(--deep)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(28px,5vw,64px)}
 .kicker{color:var(--teal);font-weight:700;font-size:15px;margin-bottom:10px}
@@ -52,13 +62,13 @@ h1,h2,h3{line-height:1.12;margin:0}
 .btn.ghost:hover{border-color:var(--soft)}
 .note{font-size:14px;color:var(--soft);margin-top:14px;max-width:40em}
 .scene{width:100%;height:auto;display:block;border-radius:18px}
-.acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;padding-block:28px 8px}
+.acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;padding-block:14px 8px}
 .act{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:left}
 .act:hover{border-color:var(--soft)}
 .act .n{color:var(--teal);font-weight:800;font-size:14px}
 .act h3{font-size:21px;margin:4px 0 6px}
 .act p{margin:0;color:var(--soft);font-size:15px}
-.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding-block:22px 40px}
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding-block:10px 18px}
 .how div{border-top:2px solid var(--line);padding-top:10px;font-size:15px;color:var(--soft)}
 .how b{display:block;color:var(--ink);font-size:16px;margin-bottom:2px}
 /* case */
@@ -196,14 +206,18 @@ h1,h2,h3{line-height:1.12;margin:0}
 @keyframes breathe{50%{opacity:.75}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media (max-width:860px){.hero .wrap,.grid2,.file{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:repeat(2,minmax(0,1fr))}.score{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr) auto}.row .mine{grid-column:1/-1;order:3;color:var(--soft)}}
-@media (max-width:600px){.bar{position:static}.dots{display:none!important}}
+@media (max-width:860px){.hero .wrap{padding:0;gap:0;max-width:none}.hero .pic{order:-1}.hero .pic{height:clamp(170px,48.5vw,330px);overflow:hidden}.hero .scene{height:auto;margin-top:-11.5vw;border-radius:0}.hero .txt{padding:16px max(16px,4vw) 24px}.hero h1{font-size:clamp(33px,8.4vw,48px)}.hero p.lead{margin:10px 0 14px}.kicker{margin-bottom:6px}}
+@media (max-width:600px){.bar{position:static}.dots{display:none!important}
+.backhub span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+[data-s=title] .bar .wrap{flex-wrap:nowrap;gap:8px;padding-block:6px}[data-s=title] .brand{margin-right:auto;white-space:nowrap}[data-s=title] .tools{flex-wrap:nowrap;flex:none}[data-s=title] #libBtn,[data-s=title] #sndBtn{display:none}[data-s=title] .tb{white-space:nowrap;padding:6px 10px}[lang=en] [data-s=title] .brand{white-space:normal;font-size:15.5px;line-height:1.1;padding:2px 0;flex:1 1 0;text-align:left}
+.hero .cta .btn{flex:1 1 100%}}
 @media (max-width:520px){.meters{order:3;flex-basis:100%}.brand{font-size:16px}.tb{padding:6px 10px}}
 </style>
 </head>
 <body>
 <header class="bar">
   <div class="wrap">
-    <a class="backhub" href="index.html" id="backHub">‹ 人間燈火</a><button class="brand" id="home" type="button">證據值班夜</button>
+    <a class="backhub" href="index.html" id="backHub"><i aria-hidden="true">‹</i><span>人間燈火</span></a><button class="brand" id="home" type="button">證據值班夜</button>
     <div class="dots" id="dots" aria-hidden="true"></div>
     <div class="meters" id="meters" aria-label="Meters"></div>
     <span class="insight" id="insight"></span>
@@ -232,11 +246,16 @@ const UI = {
   sndOn:{zh:`雨聲：開`,en:`Rain: on`}, sndOff:{zh:`雨聲：關`,en:`Rain: off`},
   safety:{zh:`安全`,en:`Safety`}, benefit:{zh:`成效`,en:`Benefit`}, trust:{zh:`信任`,en:`Trust`},
   insight:{zh:`洞察`,en:`Insight`},
-  kicker:{zh:`AI 與心理健康 · 2024 至 2026 年最新研究`,en:`AI and mental health · research from 2024 to 2026`},
+  kicker:{zh:`給臨床心理學家、研究者和進階讀者`,en:`For clinicians, researchers and keen readers`},
   title:{zh:`證據值班夜`,en:`Evidence Night Shift`},
-  lead:{zh:`你剛接手海灣市心理健康中心的「AI 審核」夜更。每晚都有人帶着 AI 方案上門：初創公司、醫院、記者、議員。你要揭開證據卡、估研究結果、揀最安全的回應，然後決定。每個結局都由真實研究決定。`,en:`You have just taken over the AI review night shift at Bay City's mental health centre. Every night someone arrives with an AI proposal: a start-up, a hospital, a reporter, a legislator. Open evidence cards, predict what the studies found, pick the safest chatbot reply, then decide. Real studies decide every outcome.`},
+  lead:{zh:`夜更只有你一個人。有人帶着 AI 心理健康方案來敲門，你要先看證據，再決定。`,en:`You're alone on the night shift. Someone knocks with an AI mental health proposal. Weigh the evidence first, then decide.`},
   start:{zh:`開始值班`,en:`Start the shift`}, resume:{zh:`繼續上次進度`,en:`Resume`}, restart:{zh:`由頭再玩`,en:`Start over`},
-  note:{zh:`約 60 分鐘，可從任何一幕開始 · 情境和人物是虛構的，研究和數字是真實的，每項都附原始文獻。本遊戲涉及自殺念頭和精神病的討論，不含任何方法描述。教育用途，不能代替專業評估或治療。`,en:`About 60 minutes; start from any act · The setting and characters are fictional; the studies and numbers are real, each with its source. The game discusses suicidal thoughts and psychosis, with no description of methods. For education only, not a substitute for professional assessment or care.`},
+  note:{zh:`約 60 分鐘，可由任何一幕開始。情境和人物是虛構的。教育用途，不能代替專業評估或治療。`,en:`About 60 minutes; start from any act. The setting and characters are fictional. For education only, not a substitute for professional assessment or care.`},
+  selfQ:{zh:`為自己而來？`,en:`Here for yourself?`},
+  selfA:{zh:`這裏談到自殺念頭和精神病的研究，不含任何方法描述。照顧自己的小練習，在`,en:`These rounds discuss research on suicidal thoughts and psychosis, with no description of methods. For small ways to look after yourself, go to `},
+  selfTown:{zh:`燈火小鎮`,en:`Lamplight Town`}, selfB:{zh:`。此刻很難受，可以按`,en:`. If tonight is hard, press `}, selfC:{zh:`。`,en:`.`},
+  actsT:{zh:`六幕，由哪一幕開始都可以`,en:`Six acts; start anywhere`}, actsP:{zh:`2024 至 2026 年，AI 與心理健康的研究。`,en:`Research on AI and mental health, 2024 to 2026.`},
+  howT:{zh:`怎樣玩`,en:`How it works`},
   how:[
     {b:{zh:`揭開證據`,en:`Open the evidence`},t:{zh:`每個方案有五張證據卡，但今晚只夠時間看三張。揀關鍵的看。`,en:`Each proposal has five evidence cards, and tonight you only have time for three. Choose the ones that matter.`}},
     {b:{zh:`先估再看`,en:`Predict first`},t:{zh:`有些關卡會先請你估研究結果，答完才揭曉。`,en:`Some rounds ask you to guess the result before it is revealed.`}},
@@ -1170,7 +1189,7 @@ function chrome(){
   document.documentElement.lang = S.lang===`zh` ? `zh-Hant` : `en`;
   document.title = T(UI.brand);
   $(`home`).textContent = T(UI.brand);
-  $(`backHub`).textContent = S.lang===`zh` ? `‹ 人間燈火` : `‹ Lamplight`; $(`backHub`).href = `index.html?lang=${S.lang}`;
+  $(`backHub`).querySelector(`span`).textContent = S.lang===`zh` ? `人間燈火` : `Lamplight`; document.body.dataset.s = S.screen; $(`backHub`).href = `index.html?lang=${S.lang}`;
   $(`libBtn`).textContent = T(UI.lib);
   $(`helpBtn`).textContent = T(UI.help);
   $(`langBtn`).textContent = T(UI.langBtn);
@@ -1225,12 +1244,15 @@ const SCENE = () => `<svg class="scene" viewBox="0 0 520 420" role="img" aria-la
 function renderTitle(){
   const started = S.log.length>0 && S.log.length<CASES.length;
   $(`app`).innerHTML = `<section class="hero"><div class="wrap">
-    <div><div class="kicker">${esc(T(UI.kicker))}</div><h1>${esc(T(UI.title))}</h1><p class="lead">${esc(T(UI.lead))}</p>
-    <div class="cta">${started?`<button class="btn" id="resume" type="button">${esc(T(UI.resume))}</button><button class="btn ghost" id="start" type="button">${esc(T(UI.restart))}</button>`:`<button class="btn" id="start" type="button">${esc(T(UI.start))}</button><button class="btn ghost" id="taste" type="button">${esc(T({zh:`只有五分鐘？先試一關`,en:`Five minutes? Try one round`}))}</button>`}<button class="btn ghost" id="toLab" type="button">${esc(T(LABUI.title))}</button></div>
+    <div class="txt"><div class="kicker">${esc(T(UI.kicker))}</div><h1>${esc(T(UI.title))}</h1><p class="lead">${esc(T(UI.lead))}</p>
+    <p class="self"><b>${esc(T(UI.selfQ))}</b>${S.lang===`zh`?``:` `}${esc(T(UI.selfA))}<a href="town.html?lang=${S.lang}">${esc(T(UI.selfTown))}</a>${esc(T(UI.selfB))}<button type="button" id="helpTitle">${esc(T(UI.help))}</button>${esc(T(UI.selfC))}</p>
+    <div class="cta">${started?`<button class="btn" id="resume" type="button">${esc(T(UI.resume))}</button><button class="btn ghost" id="start" type="button">${esc(T(UI.restart))}</button>`:`<button class="btn" id="start" type="button">${esc(T(UI.start))}</button><button class="btn ghost" id="taste" type="button">${esc(T({zh:`只有五分鐘？先試一關`,en:`Five minutes? Try one round`}))}</button>`}</div>
     <p class="note">${esc(T(UI.note))}</p></div>
-    <div>${SCENE()}</div></div></section>
-    <section class="wrap"><div class="acts">${ACTS.map((a,i)=>`<button class="act" type="button" data-act="${i}"><span class="n">${esc(fmt(T(UI.actN),{n:i+1}))}</span><h3>${esc(T(a.t))}</h3><p>${esc(T(a.p))}</p></button>`).join(``)}</div>
-    <div class="how">${UI.how.map(h=>`<div><b>${esc(T(h.b))}</b>${esc(T(h.t))}</div>`).join(``)}</div></section>`;
+    <div class="pic">${SCENE()}</div></div></section>
+    <section class="wrap opening"><h2>${esc(T(UI.actsT))}</h2><p>${esc(T(UI.actsP))}</p><div class="acts">${ACTS.map((a,i)=>`<button class="act" type="button" data-act="${i}"><span class="n">${esc(fmt(T(UI.actN),{n:i+1}))}</span><h3>${esc(T(a.t))}</h3><p>${esc(T(a.p))}</p></button>`).join(``)}</div>
+    <details class="howto"><summary>${esc(T(UI.howT))}</summary><div class="how">${UI.how.map(h=>`<div><b>${esc(T(h.b))}</b>${esc(T(h.t))}</div>`).join(``)}</div></details>
+    <div class="cta" style="padding-block:10px 40px"><button class="btn ghost" id="toLab" type="button">${esc(T(LABUI.title))}</button><button class="btn ghost" id="libTitle" type="button">${esc(T(UI.lib))}</button></div></section>`;
+  $(`helpTitle`).onclick = openHelp; $(`libTitle`).onclick = openLib;
   $(`start`).onclick = () => { const keep = {lang:S.lang,sound:S.sound}; S = Object.assign(fresh(),keep); goAct(0) };
   if($(`resume`)) $(`resume`).onclick = () => { S.screen=`case`; render() };
   if($(`taste`)) $(`taste`).onclick = () => { const keep = {lang:S.lang,sound:S.sound}; S = Object.assign(fresh(),keep); S.ci = CASES.length-1; S.seenAct = CASES[S.ci].act; resetCase(); S.screen = `case`; S.taste = true; render() };

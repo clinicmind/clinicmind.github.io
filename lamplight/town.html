@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#141a33;--bg2:#1d2547;--bg3:#262f58;--deep:#0d1226;--ink:#f6f1e7;--soft:#b9bfd8;--mute:#8d93b3;--lamp:#ffc46b;--lamp2:#ffdf9e;--rose:#ff8fa3;--teal:#7fe0cf;--sky:#9cc8ff;--line:#343e70;--ok:#8fe3a8;
+:root{color-scheme:dark;--bg:#161434;--bg2:#232050;--bg3:#322d66;--deep:#100d2c;--ink:#f8f3ea;--soft:#c6c3df;--mute:#a19dc4;--lamp:#ffc46b;--lamp2:#ffdf9e;--rose:#ff8fa3;--teal:#7fe0cf;--sky:#a9e3ff;--line:#453f7a;--ok:#8fe3a8;
 --f:"Figtree","Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
@@ -30,54 +30,67 @@ h1,h2,h3{line-height:1.15;margin:0}
 .wrap{max-width:1100px;margin:0 auto;padding:0 max(16px,4vw)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 /* bar */
-.bar{position:sticky;top:0;z-index:30;background:rgba(13,18,38,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
-.bar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding-block:8px}
-.back{font-size:14px;color:var(--soft);text-decoration:none;padding:10px 0}
+.bar{position:sticky;top:0;z-index:30;background:rgba(16,13,44,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:8px;padding-block:6px}
+.back{font-size:14px;color:var(--soft);text-decoration:none;min-height:44px;min-width:30px;display:flex;align-items:center;gap:6px;white-space:nowrap}
+.back i{font-style:normal;font-size:26px;line-height:1;margin-top:-4px}
+@media (max-width:600px){.back span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
 .back:hover{color:var(--ink)}
-.brand{font-weight:900;font-size:19px;background:none;border:0;padding:6px 0;min-height:44px;letter-spacing:.03em}
+.brand{font-weight:900;font-size:19px;background:none;border:0;padding:6px 0;min-height:44px;letter-spacing:.03em;margin-right:auto;text-align:left;white-space:nowrap}
+@media (max-width:480px){[lang=en] .brand{white-space:normal;font-size:16px;line-height:1.1;padding:2px 0;letter-spacing:0;flex:1 1 0}}
+@media (max-width:380px){.tb{padding:6px 10px!important}}
 .brand span{color:var(--lamp)}
-.lamps{font-size:14px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-right:auto}
+.lamps{position:absolute;z-index:2;top:12px;right:max(16px,4vw);display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px 6px 11px;border-radius:999px;border:1px solid var(--line);background:rgba(18,15,46,.86);font-size:14.5px;color:var(--ink)}
+.lamps:hover{border-color:var(--lamp)}
 .lamps b{color:var(--lamp);font-size:16px}
-.tools{display:flex;gap:6px;flex-wrap:wrap}
-.tb{min-height:44px;padding:6px 13px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);font-size:14px}
+.tools{display:flex;gap:6px;flex:none}
+.tb{min-height:44px;padding:6px 13px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);font-size:14px;white-space:nowrap}
+.tico{width:22px;height:22px;flex:none}
+.litico{width:15px;height:15px;vertical-align:-2px;margin-right:3px}
+.ftools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.ftools .tb{display:flex;align-items:center;gap:7px;color:var(--ink)}
 .tb:hover{border-color:var(--soft)}
 .tb.help{background:var(--rose);border-color:var(--rose);color:#3a0d17;font-weight:800}
 /* town */
 .townwrap{position:relative;background:var(--deep)}
-.town{display:block;width:100%;height:auto;max-height:62vh}
-@media (max-width:760px){.townscroll{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}.town{width:1200px;max-height:none}}
+.town{display:block;width:100%;height:auto;max-height:50vh}
+@media (max-width:760px){.townscroll{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}.town{width:936px;max-height:none}.townlbl{padding-top:34px;padding-bottom:10px}}
 .num summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 .win{transition:fill .8s ease}
 .win.on{cursor:pointer}
 .win.on{fill:var(--lamp)}
 .win.new{animation:glow 1.6s ease 2}
 @keyframes glow{50%{fill:#fff7d6}}
-.townlbl{position:absolute;left:0;right:0;bottom:0;padding:18px max(16px,4vw) 14px;background:linear-gradient(transparent,rgba(13,18,38,.9));pointer-events:none}
-.townlbl .wrap{padding:0}
-.townlbl p{margin:0;color:var(--soft);font-size:15px}
+.townlbl{position:absolute;left:0;right:0;bottom:0;padding:18px 0 14px;background:linear-gradient(transparent,rgba(16,13,44,.94) 62%);pointer-events:none}
+.townlbl p{margin:0;color:var(--ink);font-size:15px;line-height:1.5}
+.townlbl p{text-wrap:pretty}
+.win.next{fill:#a9e3ff}
+.hit{fill:transparent;cursor:pointer}
 .townlbl b{color:var(--lamp2)}
 /* hero */
-.hero{padding-block:26px 6px}
+.hero{padding-block:16px 6px}
 .kicker{color:var(--lamp);font-weight:800;font-size:15px;margin-bottom:6px}
-.hero h1{font-size:clamp(34px,5.4vw,54px);font-weight:900;word-break:keep-all;overflow-wrap:anywhere}
-.lead{font-size:clamp(17px,1.7vw,19px);color:#dfe2f0;max-width:40em;margin:12px 0 0}
-.tonight{margin-top:20px;background:linear-gradient(135deg,#2c2a55,#3a2d4f);border:1px solid #4d4478;border-radius:18px;padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
+.hero h1{font-size:clamp(29px,5vw,50px);font-weight:900;line-height:1.22;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+.lead{font-size:clamp(17px,1.7vw,19px);color:#dfe2f0;max-width:40em;margin:26px 0 0}
+.tonight{margin-top:14px;background:linear-gradient(135deg,#2c2a55,#3a2d4f);border:1px solid #4d4478;border-radius:18px;padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
 .tonight .tx{flex:1 1 320px}
 .tonight .lab{font-size:13px;font-weight:800;color:var(--lamp);letter-spacing:.06em}
 .tonight h2{font-size:22px;margin:4px 0 2px}
 .tonight p{margin:0;color:var(--soft);font-size:15px}
+@media (max-width:600px){.tonight{padding:14px 16px 16px;gap:10px}.tonight .tx{flex:1 1 100%}.tonight .btn{flex:1 1 100%}}
 .btn{min-height:48px;padding:10px 22px;border-radius:14px;border:0;background:var(--lamp);color:#2d1d00;font-weight:800;font-size:17px}
 .btn:hover{background:var(--lamp2)}
 .btn.ghost{background:transparent;border:1.5px solid var(--line);color:var(--ink);font-weight:600}
 .btn.ghost:hover{border-color:var(--soft)}
 .btn:disabled{opacity:.45;cursor:not-allowed}
-.stations{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;padding-block:22px 10px}
-.st{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:18px;text-align:left;display:flex;flex-direction:column;gap:6px}
+.stations{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:12px;padding-block:14px 10px}
+.st{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:15px 16px;text-align:left;display:grid;grid-template-columns:68px minmax(0,1fr);column-gap:15px;align-items:start}
 .st:hover{border-color:var(--lamp);transform:translateY(-2px)}
 .st{transition:transform .2s,border-color .2s}
-.st .ic{font-size:26px;line-height:1}
+.st .ic{grid-row:1/span 3;line-height:0}
+.ico{width:68px;height:68px;display:block}
 .st h3{font-size:20px}
-.st p{margin:0;color:var(--soft);font-size:15px;flex:1}
+.st p{margin:4px 0 5px;color:var(--soft);font-size:15px;line-height:1.5}
 .st .pr{font-size:13px;color:var(--mute)}
 .st .pr b{color:var(--lamp2)}
 .why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding-block:14px 30px}
@@ -199,12 +212,9 @@ footer a{color:var(--soft)}
 </head>
 <body>
 <header class="bar"><div class="wrap">
-  <a class="back" href="index.html" id="backLink">‹ 人間燈火</a>
+  <a class="back" href="index.html" id="backLink"><i aria-hidden="true">‹</i><span>人間燈火</span></a>
   <button class="brand" id="home"><span>燈火</span>小鎮</button>
-  <div class="lamps" id="lamps" aria-live="polite"></div>
   <div class="tools">
-    <button class="tb" id="bookBtn"></button>
-    <button class="tb" id="sndBtn" aria-pressed="false"></button>
     <button class="tb" id="langBtn"></button>
     <button class="tb help" id="helpBtn">需要支援</button>
   </div>
@@ -212,7 +222,7 @@ footer a{color:var(--soft)}
 <main id="app" tabindex="-1"></main>
 <div class="sr" id="live" aria-live="polite"></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"><div class="sheetbox" id="sheetBox"></div></div>
-<footer><div class="wrap" id="foot"></div></footer>
+<footer><div class="wrap"><div class="ftools"><button class="tb" id="bookBtn"></button><button class="tb" id="sndBtn" aria-pressed="false"></button></div><div id="foot"></div></div></footer>
 <script>
 /* 燈火小鎮 content.  Every finding below comes from /mnt/project-files/ai-mental-health-game/zone2/verify-*.json
    or from the research zone's already-verified references. Keep wording plain; keep caveats honest. */
@@ -732,9 +742,28 @@ try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} };
 const T = o => o == null ? `` : (typeof o === `string` ? o : (o[S.lang] ?? o.zh));
 
+/* 手畫圖示：每個都是小鎮的一扇窗，和「凌晨 1:47」用同一組顏色和人物畫法（沒有五官、平塗、暖燈對冷光）。全部原創。 */
+const ICO = (() => {
+  const f = (bg, body) => `<svg class="ico" viewBox="0 0 72 72" aria-hidden="true" focusable="false"><svg x="7" y="7" width="58" height="58" viewBox="7 7 58 58"><rect x="5" y="5" width="62" height="62" fill="${bg}"/>${body}</svg><rect x="4.5" y="4.5" width="63" height="63" rx="11" fill="none" stroke="#7f6bb3" stroke-width="5"/></svg>`;
+  return {
+    // 估一估：枱燈下一張反轉了的紙牌，上面有問號
+    pred: f(`#4a2f55`, `<circle cx="36" cy="38" r="25" fill="#ffc46b" opacity=".22"/><path d="M19 27l17-7 12 30-17 7Z" fill="#b97636"/><path d="M27 17.5l24 1.5q1.6.2 1.5 1.8l-2.2 33q-.2 1.6-1.8 1.5l-24-1.6q-1.6-.1-1.5-1.7l2.2-33q.2-1.6 1.8-1.5Z" fill="#fff0cd"/><path d="M31.5 30.5q.4-6.5 7-6.3 6.3.5 5.8 6-.3 3.6-4 5.4-2.3 1.2-2.6 4.4" fill="none" stroke="#4a2f55" stroke-width="4.6" stroke-linecap="round"/><circle cx="37.2" cy="47.3" r="2.9" fill="#4a2f55"/>`),
+    // 誰在討好你：一部發光的電話，遞上一枝花
+    spot: f(`#1f2f5c`, `<circle cx="28" cy="36" r="24" fill="#6fb9ee" opacity=".3"/><g transform="rotate(-8 27 38)"><rect x="15" y="16" width="24" height="42" rx="5.5" fill="#12102e"/><rect x="18" y="20.5" width="18" height="31" rx="2" fill="#a9e3ff"/><path d="M22 34q5 6.5 10 0" fill="none" stroke="#1f2f5c" stroke-width="3" stroke-linecap="round"/><circle cx="22.5" cy="28.5" r="1.9" fill="#1f2f5c"/><circle cx="31.5" cy="28.5" r="1.9" fill="#1f2f5c"/></g><path d="M37 47q8 4 12-4" fill="none" stroke="#12102e" stroke-width="5" stroke-linecap="round"/><path d="M49.5 54Q48 42 51 31" fill="none" stroke="#5fae8b" stroke-width="3.4" stroke-linecap="round"/><path d="M50 46q7-1 8.5-6.5-7 0-8.5 6.5Z" fill="#5fae8b"/><g fill="#ff8fa3"><circle cx="51.5" cy="19.5" r="5"/><circle cx="57.3" cy="24.2" r="5"/><circle cx="54.8" cy="31" r="5"/><circle cx="47.8" cy="30.6" r="5"/><circle cx="45.8" cy="23.8" r="5"/></g><circle cx="51.4" cy="25.8" r="4" fill="#ffdf9e"/>`),
+    // 我和 AI 的關係：一個人在黑暗裏，臉上只有電話的光
+    check: f(`#17163a`, `<circle cx="50" cy="42" r="23" fill="#6fb9ee" opacity=".38"/><path d="M9 65V59Q11 44 25 41.5 38 42 41 55l1 10Z" fill="#e9e4f2"/><path d="M9 65V59Q11 44 25 41.5 17 50 18 65Z" fill="#bdb6d4"/><rect x="22" y="34" width="8" height="10" rx="3" fill="#c9936f"/><circle cx="28" cy="27" r="11" fill="#e8b796"/><path d="M12.5 42Q9 14.5 28 13.5 40.5 15 39.5 26 33.5 20.5 25.5 22 21.5 27 23 41 17 45 12.5 42Z" fill="#4a3d6b"/><path d="M29 56Q38 60 46 51" fill="none" stroke="#d8d2e6" stroke-width="7" stroke-linecap="round"/><rect x="44" y="32" width="12" height="20" rx="3" transform="rotate(14 50 42)" fill="#12102e"/><rect x="45.3" y="34" width="8" height="15.5" rx="1.5" transform="rotate(14 50 42)" fill="#d8f1ff"/>`),
+    // 一分鐘練習室：一隻圓鐘亮起一分鐘，旁邊一口慢慢呼出的氣
+    prac: f(`#174a50`, `<circle cx="30" cy="32" r="21" fill="#2b7468"/><circle cx="30" cy="32" r="17" fill="#f6e3b8"/><path d="M30 32V15A17 17 0 0 1 44.7 23.5Z" fill="#ffb547"/><path d="M30 32V20.5M30 32l8.5-5" fill="none" stroke="#174a50" stroke-width="3.6" stroke-linecap="round"/><circle cx="30" cy="32" r="2.8" fill="#174a50"/><path d="M17 58H45Q53 57.5 52.5 51 51 46 46.5 48.5" fill="none" stroke="#bff0e4" stroke-width="4" stroke-linecap="round"/><path d="M50 60.5h3Q60.5 60 60 53.5" fill="none" stroke="#7fe0cf" stroke-width="3.6" stroke-linecap="round"/>`),
+    // 人間任務：門打開了，暖光照到街上
+    quest: f(`#27466a`, `<rect x="21" y="13" width="30" height="45" rx="2" fill="#15142f"/><rect x="24" y="16" width="24" height="42" fill="#ffc46b"/><circle cx="39" cy="30" r="9" fill="#fff0cd" opacity=".75"/><path d="M24 58H48L60 65H12Z" fill="#ffc46b" opacity=".55"/><path d="M24 16L37 21V62.5L24 58Z" fill="#c26a4b"/><path d="M27.3 23l6.3 2.2v11L27.3 34.8Z" fill="#a4523a"/><circle cx="33.8" cy="42.5" r="1.9" fill="#ffdf9e"/><path d="M7 58h14M51 58h14" stroke="#15142f" stroke-width="3"/>`),
+    lit: `<svg class="litico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1" y="1" width="14" height="14" rx="3" fill="#ffc46b"/><path d="M8 1v14M1 5.8h14" stroke="#4a2f55" stroke-width="1.6"/><rect x=".8" y=".8" width="14.4" height="14.4" rx="3" fill="none" stroke="#fff0cd" stroke-width="1"/></svg>`,
+    book: `<svg class="tico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6.5Q8.5 4 3 4.5V18.5Q8.5 18 12 20.5 15.5 18 21 18.5V4.5Q15.5 4 12 6.5Z" fill="#fff0cd"/><path d="M12 6.5V20.5" stroke="#4a2f55" stroke-width="1.8"/><path d="M5.5 8.5q2.5-.2 4.5.8M5.5 12q2.5-.2 4.5.8" stroke="#b97636" stroke-width="1.5" fill="none" stroke-linecap="round"/><rect x="14.3" y="8.2" width="4.4" height="5.2" rx=".8" fill="#ffb547"/></svg>`,
+    moon: `<svg class="tico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.5 3.5A7.5 7.5 0 1 0 19 13.5 6.5 6.5 0 0 1 12.5 3.5Z" fill="#fff0cd"/><path d="M15.5 6.5q2.5.2 4.5-1M16.5 9.8q2 .2 3.5-.6" stroke="#a9e3ff" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg>`,
+  };
+})();
 const U = {
   title:{zh:`燈火小鎮`,en:`Lamplight Town`},
-  back:{zh:`‹ 人間燈火`,en:`‹ Lamplight`},
+  back:{zh:`人間燈火`,en:`Lamplight`},
   book:{zh:`燈火圖鑑`,en:`Lamp book`},
   sndOn:{zh:`夜聲：開`,en:`Night sounds: on`}, sndOff:{zh:`夜聲：關`,en:`Night sounds: off`},
   lang:{zh:`English`,en:`繁體中文`},
@@ -747,11 +776,11 @@ const U = {
   go:{zh:`開始`,en:`Start`},
   allLit:{zh:`你已點亮全部窗戶。天快亮了。每一站都可以重玩。`,en:`You've lit every window. Dawn is coming. Every station can be replayed.`},
   st:{
-   pred:{ic:`🔮`,t:{zh:`估一估`,en:`Guess first`},d:{zh:`先猜，再看研究怎麼說。人常常估錯別人有多喜歡自己。`,en:`Guess, then see what research found. We often misjudge how much others like us.`}},
-   spot:{ic:`🪞`,t:{zh:`誰在討好你？`,en:`Who's flattering you?`},d:{zh:`三個 AI 回應，哪一個真心幫你，哪一個只是順着你？`,en:`Three AI replies: which one truly helps, and which just agrees?`}},
-   check:{ic:`🧭`,t:{zh:`我和 AI 的關係`,en:`Me and my AI`},d:{zh:`八條問題，看看 AI 在你生活裏的位置。不是診斷。`,en:`Eight questions on where AI sits in your life. Not a diagnosis.`}},
-   prac:{ic:`🫧`,t:{zh:`一分鐘練習室`,en:`One-minute room`},d:{zh:`呼吸、為情緒命名、對自己好一點。每個練習都附研究和注意事項。`,en:`Breathing, naming feelings, kindness to yourself. Each comes with its evidence and cautions.`}},
-   quest:{ic:`🏮`,t:{zh:`人間任務`,en:`Quests`},d:{zh:`走出畫面，做一件連結真人的小事。`,en:`Step off the screen and do one small thing that connects you with people.`}},
+   pred:{ic:ICO.pred,t:{zh:`估一估`,en:`Guess first`},d:{zh:`先猜，再看研究怎麼說。人常常估錯別人有多喜歡自己。`,en:`Guess, then see what research found. We often misjudge how much others like us.`}},
+   spot:{ic:ICO.spot,t:{zh:`誰在討好你？`,en:`Who's flattering you?`},d:{zh:`三個 AI 回應，哪一個真心幫你，哪一個只是順着你？`,en:`Three AI replies: which one truly helps, and which just agrees?`}},
+   check:{ic:ICO.check,t:{zh:`我和 AI 的關係`,en:`Me and my AI`},d:{zh:`八條問題，看看 AI 在你生活裏的位置。不是診斷。`,en:`Eight questions on where AI sits in your life. Not a diagnosis.`}},
+   prac:{ic:ICO.prac,t:{zh:`一分鐘練習室`,en:`One-minute room`},d:{zh:`呼吸、為情緒命名、對自己好一點。每個練習都附研究和注意事項。`,en:`Breathing, naming feelings, kindness to yourself. Each comes with its evidence and cautions.`}},
+   quest:{ic:ICO.quest,t:{zh:`人間任務`,en:`Quests`},d:{zh:`走出畫面，做一件連結真人的小事。`,en:`Step off the screen and do one small thing that connects you with people.`}},
   },
   done:{zh:n=>`已完成 <b>${n}</b>`,en:n=>`<b>${n}</b> done`},
   why:[{t:{zh:`以研究為本`,en:`Built on research`},d:{zh:`來自哈佛、MIT Media Lab、史丹福等研究，每項附原始出處。`,en:`From Harvard, MIT Media Lab, Stanford and more, each with its original source.`}},
@@ -882,50 +911,57 @@ const litNote = id => `<div class="lit"><span class="bulb"></span><span>${T(U.ne
 function rng(seed){ let s = seed; return () => (s = (s*16807) % 2147483647) / 2147483647; }
 function townSVG(){
   const W = 1200, H = 470, r = rng(7), n = S.lit.length, dawn = n >= DAWN;
-  let out = `<svg class="town" viewBox="0 0 ${W} ${H}" role="group" aria-label="${esc(T({zh:`夜裏的小鎮，已有 ${n} 扇窗亮着燈`,en:`A town at night with ${n} lit windows`}))}"><defs>
-   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${dawn?`#3b3f7a`:`#0b1030`}"/><stop offset=".7" stop-color="${dawn?`#c9849a`:`#1d2350`}"/><stop offset="1" stop-color="${dawn?`#ffcf9e`:`#2a2c5c`}"/></linearGradient>
+  let out = `<svg class="town" viewBox="0 112 ${W} 340" role="group" aria-label="${esc(T({zh:`夜裏的小鎮，已有 ${n} 扇窗亮着燈`,en:`A town at night with ${n} lit windows`}))}"><defs>
+   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${dawn?`#5d86bd`:`#0d1238`}"/><stop offset=".7" stop-color="${dawn?`#c9849a`:`#2a2a68`}"/><stop offset="1" stop-color="${dawn?`#ffcf9e`:`#5a3f78`}"/></linearGradient>
    <radialGradient id="moon"><stop offset="0" stop-color="#fff8e0"/><stop offset="1" stop-color="#fff8e0" stop-opacity="0"/></radialGradient>
+   <radialGradient id="phoneG"><stop offset="0" stop-color="#a9e3ff" stop-opacity=".95"/><stop offset=".4" stop-color="#6fb9ee" stop-opacity=".4"/><stop offset="1" stop-color="#6fb9ee" stop-opacity="0"/></radialGradient>
    <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter></defs>
    <rect width="${W}" height="${H}" fill="url(#sky)"/>`;
-  for (let i=0;i<70;i++){ const x = r()*W, y = r()*H*.5; out += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(r()*1.3+.3).toFixed(2)}" fill="#fff" opacity="${(r()*.6+.2).toFixed(2)}"/>`; }
-  out += `<circle cx="1010" cy="86" r="70" fill="url(#moon)" opacity=".5"/><circle cx="1010" cy="86" r="30" fill="#fff4d6"/>`;
-  if (n >= 35) out += `<line x1="180" y1="60" x2="300" y2="110" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".8"><animate attributeName="opacity" values="0;.9;0" dur="5s" repeatCount="indefinite"/></line>`;
-  out += `<path d="M0 360 Q300 330 600 352 T1200 340 V${H} H0Z" fill="#141a3a"/>`;
+  for (let i=0;i<70;i++){ const x = r()*W, y = 112+r()*130; out += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(r()*1.3+.3).toFixed(2)}" fill="#fff" opacity="${(r()*.6+.2).toFixed(2)}"/>`; }
+  out += `<circle cx="527" cy="178" r="62" fill="url(#moon)" opacity=".5"/><circle cx="527" cy="178" r="27" fill="#fff0cd"/><circle cx="518" cy="171" r="5" fill="#eedcb0"/><circle cx="536" cy="186" r="3.4" fill="#eedcb0"/>`;
+  if (n >= 35) out += `<line x1="170" y1="126" x2="280" y2="166" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".8"><animate attributeName="opacity" values="0;.9;0" dur="5s" repeatCount="indefinite"/></line>`;
+  out += `<path d="M0 360 Q300 330 600 352 T1200 340 V${H} H0Z" fill="#1d1a42"/>`;
   // buildings
   const B = [[20,150,110],[140,95,170],[245,130,120],[385,70,200],[465,120,150],[595,90,230],[695,140,140],[845,85,190],[940,120,130],[1070,110,175]];
-  let wi = 0; const lights = [];
+  let wi = 0; const nextId = n < WINS.length ? dayPick() : ``; // tonight's window: phone light until it is done, as in 凌晨 1:47
   B.forEach(([x,w,h],bi) => {
     const top = 380-h, cols = Math.max(2,Math.floor((w-18)/26)), rows = Math.max(2,Math.floor((h-30)/34));
-    out += `<rect x="${x}" y="${top}" width="${w}" height="${h+90}" rx="4" fill="${bi%2?`#232a55`:`#1c2249`}"/>`;
-    if (bi%3===0) out += `<polygon points="${x-6},${top} ${x+w/2},${top-34} ${x+w+6},${top}" fill="#1a2047"/>`;
+    out += `<rect x="${x}" y="${top}" width="${w}" height="${h+90}" rx="4" fill="${bi%2?`#27466a`:`#3a2f63`}"/><rect x="${x+w-7}" y="${top}" width="7" height="${h+90}" fill="${bi%2?`#3d678f`:`#564685`}"/>`;
+    for (let rr=1; rr<rows+1; rr++) out += `<path d="M${x} ${top+10+rr*34}h${w-7}" stroke="${bi%2?`#1d3655`:`#2d2450`}" stroke-width="2.4"/>`;
+    if (bi===2||bi===8) out += `<path d="M${x+20} ${top}v-12M${x+46} ${top}v-12" stroke="#15142f" stroke-width="4"/><rect x="${x+14}" y="${top-34}" width="38" height="24" rx="4" fill="#8d8cae"/><path d="M${x+14} ${top-22}h38" stroke="#6b6a90" stroke-width="2.4"/>`; // water tank
+    if (bi===5||bi===7) out += `<path d="M${x+22} ${top}v-26M${x+13} ${top-22}h18M${x+16} ${top-14}h12" stroke="#6b6a90" stroke-width="2.6" stroke-linecap="round"/>`; // aerial
+    if (bi%3===0) out += `<polygon points="${x-6},${top} ${x+w/2},${top-34} ${x+w+6},${top}" fill="#2d2450"/>`;
     for (let rr=0; rr<rows; rr++) for (let cc=0; cc<cols; cc++){
       const wx = x + 12 + cc*((w-24)/cols) + 3, wy = top + 18 + rr*34, ww = Math.min(16,(w-24)/cols-6);
       if (wi < SLOTS.length && !SLOTS[wi]) wi++;
       else if (wi < SLOTS.length){
         const id = SLOTS[wi], on = isLit(id), nw = id === S.newest;
-        if (on) lights.push(`<rect x="${(wx-4).toFixed(1)}" y="${wy-4}" width="${(ww+8).toFixed(1)}" height="28" fill="#ffc46b" opacity=".35" filter="url(#gl)"/>`);
-        out += `<rect class="win${on?` on`:``}${nw?` new`:``}" data-w="${id}" x="${wx.toFixed(1)}" y="${wy}" width="${ww.toFixed(1)}" height="20" rx="2" fill="#2e3566" ${on?`tabindex="0" role="button" aria-label="${esc(T(ITEM[id].t))}"`:`aria-hidden="true"`}><title>${on?esc(T(ITEM[id].story)):esc(T({zh:`還未亮`,en:`Not lit yet`}))}</title></rect>`;
+        if (on) out += `<rect x="${(wx-4).toFixed(1)}" y="${wy-4}" width="${(ww+8).toFixed(1)}" height="28" fill="#ffc46b" opacity=".4" filter="url(#gl)"/>`;
+        if (id === nextId && !on) out += `<circle cx="${(wx+ww/2).toFixed(1)}" cy="${wy+10}" r="30" fill="url(#phoneG)"/>`;
+        out += `<rect class="win${on?` on`:``}${nw?` new`:``}${id===nextId&&!on?` next`:``}" data-w="${id}" x="${wx.toFixed(1)}" y="${wy}" width="${ww.toFixed(1)}" height="20" rx="2" fill="#1a1a3d" stroke="#15142f" stroke-width="1.6" ${on?`tabindex="0" role="button" aria-label="${esc(T(ITEM[id].t))}"`:`aria-hidden="true"`}><title>${on?esc(T(ITEM[id].story)):esc(T({zh:`還未亮`,en:`Not lit yet`}))}</title></rect>${on?`<rect class="hit" data-w="${id}" x="${(wx-5).toFixed(1)}" y="${wy-6}" width="${(ww+10).toFixed(1)}" height="33" aria-hidden="true"/>`:``}`; // a wider area to tap
         wi++;
+      } else { // no item behind this one: closed shutters, painted like the wall, so it is not read as an unlit window
+        out += `<rect x="${wx.toFixed(1)}" y="${wy}" width="${ww.toFixed(1)}" height="20" rx="2" fill="${bi%2?`#31557e`:`#483b78`}"/><path d="M${wx.toFixed(1)} ${wy+5}h${ww.toFixed(1)}m-${ww.toFixed(1)} 5h${ww.toFixed(1)}m-${ww.toFixed(1)} 5h${ww.toFixed(1)}" stroke="${bi%2?`#27466a`:`#3a2f63`}" stroke-width="1.6"/>`;
       }
     }
   });
-  out = out.replace(`<path d="M0 360`, lights.join(``) + `<path d="M0 360`);
   // street lamps
-  if (n >= 8) for (let x=60;x<W;x+=180) out += `<rect x="${x}" y="392" width="3" height="46" fill="#3a4170"/><circle cx="${x+1.5}" cy="390" r="6" fill="#ffd89a"/><circle cx="${x+1.5}" cy="390" r="18" fill="#ffd89a" opacity=".18"/>`;
+  if (n >= 8) for (let x=60;x<W;x+=180) out += `<rect x="${x}" y="392" width="3" height="46" fill="#15142f"/><circle cx="${x+1.5}" cy="390" r="6" fill="#ffd89a"/><circle cx="${x+1.5}" cy="390" r="18" fill="#ffd89a" opacity=".18"/>`;
   if (n >= 20) { let p = ``; for (let k=0;k<9;k++){ const x = 395+k*22, y = 312+Math.sin(k/8*Math.PI)*16; p += `<circle cx="${x}" cy="${y.toFixed(1)}" r="5" fill="${k%2?`#ff8fa3`:`#ffc46b`}"/>`; } out += `<path d="M390 310 Q485 345 590 310" stroke="#555c8f" fill="none"/>` + p; }
-  out += `<rect y="438" width="${W}" height="${H-438}" fill="#10142e"/></svg>`;
+  out += `<rect y="438" width="${W}" height="${H-438}" fill="#100d2c"/></svg>`;
   return out;
 }
 
 /* ---------- chrome ---------- */
+const lampsHTML = () => ICO.book + `<span>${U.lamps[S.lang](S.lit.length)}</span>`;
 function bar(){
   document.documentElement.lang = S.lang === `zh` ? `zh-Hant` : `en`;
   document.title = T(U.title);
-  $(`#backLink`).textContent = T(U.back); $(`#backLink`).href = `index.html?lang=${S.lang}`;
+  $(`#backLink span`).textContent = T(U.back); $(`#backLink`).href = `index.html?lang=${S.lang}`;
   $(`#home`).innerHTML = S.lang === `zh` ? `<span>燈火</span>小鎮` : `<span>Lamplight</span> Town`;
-  $(`#lamps`).innerHTML = U.lamps[S.lang](S.lit.length);
-  $(`#bookBtn`).textContent = T(U.book);
-  $(`#sndBtn`).textContent = T(S.snd ? U.sndOn : U.sndOff); $(`#sndBtn`).setAttribute(`aria-pressed`, S.snd);
+  if ($(`#lamps`)) $(`#lamps`).innerHTML = lampsHTML();
+  $(`#bookBtn`).innerHTML = ICO.book + esc(T(U.book));
+  $(`#sndBtn`).innerHTML = ICO.moon + esc(T(S.snd ? U.sndOn : U.sndOff)); $(`#sndBtn`).setAttribute(`aria-pressed`, S.snd);
   $(`#langBtn`).textContent = T(U.lang);
   $(`#helpBtn`).textContent = T(U.help);
   $(`#foot`).innerHTML = `${esc(T(U.foot))} · <a href="https://clinicmind.github.io/">clinicmind.github.io</a> · <a href="https://www.instagram.com/clinicmind/">Instagram</a> · <a href="https://www.threads.com/@clinicmind">Threads</a><br>${esc(T(U.count))}`;
@@ -960,23 +996,23 @@ function home(){
   const ms = Object.entries(U.milestones[S.lang]).filter(([k])=>n>=+k).pop();
   const prog = {pred:countDone(PRED)+`/`+PRED.length, spot:countDone(SPOT)+`/`+SPOT.length, check:(isLit(`c-check`)?1:0)+`/1`, prac:countDone(PRAC)+`/`+PRAC.length, quest:countDone(QUEST)+`/`+QUEST.length};
   $(`#app`).innerHTML = `
-  <section class="townwrap"><div class="townscroll" id="ts">${townSVG()}</div><div class="townlbl"><div class="wrap"><p>${S.newest && ITEM[S.newest] ? `<b>${esc(T(U.newLamp))}</b>${esc(T(ITEM[S.newest].story))}` : `${ms?`<b>${esc(ms[1])}</b> `:``}${esc(n ? T({zh:`點一下亮着的窗，看看裏面的故事。`,en:`Tap a lit window to see its story.`}) : T({zh:`鎮上的人都睡了。做一件小事，第一扇窗就會亮起來。`,en:`The town is asleep. Do one small thing and the first window lights up.`}))}`}</p></div></div></section>
+  <section class="townwrap"><button class="lamps" id="lamps" data-go="book">${lampsHTML()}</button><div class="townscroll" id="ts">${townSVG()}</div><div class="townlbl"><div class="wrap"><p>${S.newest && ITEM[S.newest] ? `<b>${esc(T(U.newLamp))}</b>${esc(T(ITEM[S.newest].story))}` : `${ms?`<b>${esc(ms[1])}</b> `:``}${esc(n ? T({zh:`點一下亮着的窗，看看裏面的故事。`,en:`Tap a lit window to see its story.`}) : T({zh:`夜深了，有一扇窗還亮着手機的光。做完今晚這件小事，它就會變成暖燈。`,en:`It is late, and one window still glows with phone light. Do this one small thing and it turns warm.`}))}`}</p></div></div></section>
   <div class="wrap">
    <section class="hero">
     <div class="kicker">${esc(T(U.kicker))}</div>
     <h1>${esc(T(U.h1))}</h1>
-    <p class="lead">${esc(T(U.lead))}</p>
     <div class="tonight">
      <div class="tx"><div class="lab">${esc(T(U.tonight))}</div><h2>${esc(T(ti.t))}</h2><p>${n>=WINS.length?esc(T(U.allLit)):esc(T(ti.sub||ti.d||ti.q||ti.user||``)).slice(0,90)}</p></div>
      <button class="btn" data-open="${tid}">${esc(T(U.go))}</button>
     </div>
+    <p class="lead">${esc(T(U.lead))}</p>
    </section>
    <section class="stations">
     ${[`pred`,`spot`,`check`,`prac`,`quest`].map(k=>`<button class="st" data-go="${k==='prac'?'pracList':k==='quest'?'questList':k}"><span class="ic" aria-hidden="true">${U.st[k].ic}</span><h3>${esc(T(U.st[k].t))}</h3><p>${esc(T(U.st[k].d))}</p><span class="pr">${U.done[S.lang](prog[k])}</span></button>`).join(``)}
    </section>
    <section class="why">${U.why.map(w=>`<div><h4>${esc(T(w.t))}</h4><p>${esc(T(w.d))}</p></div>`).join(``)}</section>
   </div>`;
-  const ts = $(`#ts`), nw = $(`.win.new`) || $(`.win.on`); if (ts && nw && ts.scrollWidth > ts.clientWidth) ts.scrollLeft = +nw.getAttribute(`x`)/1200*ts.scrollWidth - ts.clientWidth/2;
+  const ts = $(`#ts`), nw = $(`.win.new`) || $(`.win.next`) || $(`.win.on`); if (ts && nw && ts.scrollWidth > ts.clientWidth) ts.scrollLeft = +nw.getAttribute(`x`)/1200*ts.scrollWidth - ts.clientWidth/2;
   if (S.newest) { setTimeout(()=>{ S.newest = null; save(); }, 3500); }
 }
 
@@ -1093,7 +1129,7 @@ function check(){
 /* ---------- practices ---------- */
 function pracList(){
   $(`#app`).innerHTML = `<div class="wrap panel">${crumb(T(U.st.prac.t))}<h2 style="font-size:28px;margin-bottom:6px">${esc(T(U.st.prac.t))}</h2><p style="color:var(--soft);margin-top:0">${esc(T(U.st.prac.d))}</p>
-   <div class="grid">${PRAC.map(p=>`<button class="mini" data-go="prac" data-a="${p.id}"><h3>${esc(T(p.t))}</h3><p>${esc(T(p.sub))}</p>${isLit(p.id)?`<span class="done">✦ ${esc(T({zh:`已點亮`,en:`Lit`}))}</span>`:``}</button>`).join(``)}</div></div>`;
+   <div class="grid">${PRAC.map(p=>`<button class="mini" data-go="prac" data-a="${p.id}"><h3>${esc(T(p.t))}</h3><p>${esc(T(p.sub))}</p>${isLit(p.id)?`<span class="done">${ICO.lit} ${esc(T({zh:`已點亮`,en:`Lit`}))}</span>`:``}</button>`).join(``)}</div></div>`;
 }
 let TIMERS = [];
 const clearTimers = () => { TIMERS.forEach(clearTimeout); TIMERS = []; };
@@ -1149,7 +1185,7 @@ function labelWords(){
 /* ---------- quests ---------- */
 function questList(){
   $(`#app`).innerHTML = `<div class="wrap panel">${crumb(T(U.st.quest.t))}<h2 style="font-size:28px;margin-bottom:6px">${esc(T(U.st.quest.t))}</h2><p style="color:var(--soft);margin-top:0">${esc(T(U.st.quest.d))}</p>
-   <div class="grid">${QUEST.map(q=>`<button class="mini" data-go="quest" data-a="${q.id}"><h3>${esc(T(q.t))}</h3><p>${esc(T(q.d))}</p>${isLit(q.id)?`<span class="done">✦ ${esc(T({zh:`已點亮`,en:`Lit`}))}</span>`:``}</button>`).join(``)}</div></div>`;
+   <div class="grid">${QUEST.map(q=>`<button class="mini" data-go="quest" data-a="${q.id}"><h3>${esc(T(q.t))}</h3><p>${esc(T(q.d))}</p>${isLit(q.id)?`<span class="done">${ICO.lit} ${esc(T({zh:`已點亮`,en:`Lit`}))}</span>`:``}</button>`).join(``)}</div></div>`;
 }
 function quest(id){
   const q = QUEST.find(x=>x.id===id);
@@ -1229,7 +1265,7 @@ function riskWatch(){
 document.addEventListener(`click`, e => {
   const g = e.target.closest(`[data-go]`); if (g){ go(g.dataset.go, ...(g.dataset.a?[g.dataset.a]:[])); return; }
   const o = e.target.closest(`[data-open]`); if (o){ openItem(o.dataset.open); return; }
-  const w = e.target.closest(`.win.on`); if (w){ const it = ITEM[w.dataset.w]; $(`#live`).textContent = T(it.story); showWin(it); return; }
+  const w = e.target.closest(`.win.on,.hit`); if (w){ const it = ITEM[w.dataset.w]; $(`#live`).textContent = T(it.story); showWin(it); return; }
   if (e.target.closest(`[data-help]`)) openHelp();
 });
 document.addEventListener(`keydown`, e => {
