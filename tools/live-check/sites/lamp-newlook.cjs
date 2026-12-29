@@ -9,7 +9,7 @@ module.exports = async ({ browser, shot: snap }) => {
     const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: w < 700 ? 2 : 1, isMobile: w < 700, hasTouch: w < 700, reducedMotion: reduced ? 'reduce' : 'no-preference' });
     await ctx.addInitScript((s) => { for (const [k, v] of Object.entries(s)) if (localStorage.getItem(k) === null) localStorage.setItem(k, v); }, seed);
     const page = await ctx.newPage(); page.setDefaultTimeout(6000); const errs = [];
-    page.on('pageerror', (e) => errs.push(e.message)); page.on('console', (m) => { if (m.type() === 'error' && !/404|ERR_/.test(m.text())) errs.push(m.text()); });
+    page.on('pageerror', (e) => errs.push(e.message)); page.on('console', (m) => { if (m.type() === 'error' && !/404|ERR_/.test(m.text()) && !(req.previewRef && /cloudflareinsights[.]com/.test(m.text()))) /* 預覽位址不是正式網域，計數服務會拒絕；正式網站照查 */ errs.push(m.text()); });
     await page.goto(url, { waitUntil: 'load', timeout: 25000 }); await page.evaluate(() => Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 4000))])); await page.waitForTimeout(250); return { ctx, page, errs };
   };
   const step = async (name, fn) => { try { const [ok, e] = await fn(); rows.push({ step: `新版 ${name}`, result: ok ? 'PASS' : 'FAIL', evidence: e }); } catch (x) { rows.push({ step: `新版 ${name}`, result: 'UNKNOWN', evidence: x.message.split('\n')[0] }); } };
@@ -41,7 +41,7 @@ module.exports = async ({ browser, shot: snap }) => {
     })),
     ...['town', 'research'].flatMap((f) => [[390, 844], [768, 1024], [1440, 900]].map(([w, h]) => () => step(`${f} ${w} 按鈕高度和橫向捲動`, async () => {
       const { ctx, page, errs } = await open(`${B}/${f}.html?lang=zh`, { w, h, seed: { 'lamplight.town.v1': lit(10) } });
-      const low = await page.evaluate(() => [...document.querySelectorAll('button,summary')].filter((e) => e.offsetParent && !e.closest('svg') && e.getBoundingClientRect().height < 43.5 && e.id !== 'helpTitle').map((e) => e.textContent.trim().slice(0, 14)));
+      const low = await page.evaluate(() => [...document.querySelectorAll('button,summary')].filter((e) => e.offsetParent && !e.closest('svg') && e.getBoundingClientRect().height < 43.5).map((e) => e.textContent.trim().slice(0, 14)));
       const over = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth); await shot(page, `${f}-lit-${w}`); await ctx.close();
       return [!low.length && over <= 0 && !errs.length, `矮按鈕 ${low.join('、') || 0}；多出 ${over}；錯誤 ${errs.join('；') || 0}`];
     }))),
