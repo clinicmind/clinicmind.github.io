@@ -1,0 +1,257 @@
+{
+ "at": "2026-12-29T00:57:29.022Z",
+ "secs": 86,
+ "note": "live: new look of town and research",
+ "rows": [
+  {
+   "step": "新版 求助號碼、標題求助鍵的 Tab 和 Esc、危機字眼 research en",
+   "result": "PASS",
+   "evidence": "號碼 18111、23892222、28261126、28525222、28960000；走到後面 0；Esc 後焦點 helpTitle、停用 0；紅框 不適用；錯誤 0"
+  },
+  {
+   "step": "新版 求助號碼、標題求助鍵的 Tab 和 Esc、危機字眼 research zh",
+   "result": "PASS",
+   "evidence": "號碼 18111、23892222、28261126、28525222、28960000；走到後面 0；Esc 後焦點 helpTitle、停用 0；紅框 不適用；錯誤 0"
+  },
+  {
+   "step": "新版 求助號碼、標題求助鍵的 Tab 和 Esc、危機字眼 town en",
+   "result": "PASS",
+   "evidence": "號碼 18111、23820000、23892222、28261126、28525222、28960000；走到後面 0；Esc 後焦點 helpBtn、停用 0；紅框 0→1；錯誤 0"
+  },
+  {
+   "step": "新版 小鎮第一屏 zh 390×664",
+   "result": "PASS",
+   "evidence": "頂部高 57、互相遮住 false、求助右邊 374；標題 y 369、按鈕底 604；橫向多出 0；錯誤 0"
+  },
+  {
+   "step": "新版 求助號碼、標題求助鍵的 Tab 和 Esc、危機字眼 town zh",
+   "result": "PASS",
+   "evidence": "號碼 18111、23820000、23892222、28261126、28525222、28960000；走到後面 0；Esc 後焦點 helpBtn、停用 0；紅框 0→1；錯誤 0"
+  },
+  {
+   "step": "新版 小鎮第一屏 zh 360×640",
+   "result": "PASS",
+   "evidence": "頂部高 57、互相遮住 false、求助右邊 344；標題 y 369、按鈕底 629；橫向多出 0；錯誤 0"
+  },
+  {
+   "step": "新版 小鎮第一屏 en 390×664",
+   "result": "PASS",
+   "evidence": "頂部高 57、互相遮住 false、求助右邊 374；標題 y 369、按鈕底 604；橫向多出 0；錯誤 0"
+  },
+  {
+   "step": "新版 小鎮第一屏 en 360×640",
+   "result": "PASS",
+   "evidence": "頂部高 57、互相遮住 false、求助右邊 344；標題 y 369、按鈕底 629；橫向多出 0；錯誤 0"
+  },
+  {
+   "step": "新版 研究區第一屏 zh 390×664",
+   "result": "PASS",
+   "evidence": "頂部高 57；提示 y 405–499、開始 y 517–565；多出 0；錯誤 0"
+  },
+  {
+   "step": "新版 研究區第一屏 zh 360×640",
+   "result": "PASS",
+   "evidence": "頂部高 57；提示 y 390–508、開始 y 526–574；多出 0；錯誤 0"
+  },
+  {
+   "step": "新版 研究區第一屏 en 360×640",
+   "result": "PASS",
+   "evidence": "頂部高 57；提示 y 417–584、開始 y 602–650；多出 0；錯誤 0"
+  },
+  {
+   "step": "新版 研究區第一屏 en 390×664",
+   "result": "PASS",
+   "evidence": "頂部高 57；提示 y 432–574、開始 y 592–640；多出 0；錯誤 0"
+  },
+  {
+   "step": "新版 town 768 按鈕高度和橫向捲動",
+   "result": "PASS",
+   "evidence": "矮按鈕 0；多出 0；錯誤 0"
+  },
+  {
+   "step": "新版 town 390 按鈕高度和橫向捲動",
+   "result": "PASS",
+   "evidence": "矮按鈕 0；多出 0；錯誤 0"
+  },
+  {
+   "step": "新版 town 1440 按鈕高度和橫向捲動",
+   "result": "PASS",
+   "evidence": "矮按鈕 0；多出 0；錯誤 0"
+  },
+  {
+   "step": "新版 research 768 按鈕高度和橫向捲動",
+   "result": "PASS",
+   "evidence": "矮按鈕 0；多出 0；錯誤 0"
+  },
+  {
+   "step": "新版 research 390 按鈕高度和橫向捲動",
+   "result": "PASS",
+   "evidence": "矮按鈕 0；多出 0；錯誤 0"
+  },
+  {
+   "step": "新版 research 1440 按鈕高度和橫向捲動",
+   "result": "PASS",
+   "evidence": "矮按鈕 0；多出 0；錯誤 0"
+  },
+  {
+   "step": "新版 小鎮：只用鍵盤到求助和開始",
+   "result": "PASS",
+   "evidence": "‹人間燈火 → 燈火小鎮 → English → 需要支援 → 已點亮 0 / 55 → 還未亮還未亮還未亮還 → 開始"
+  },
+  {
+   "step": "新版 減少動態：沒有動畫",
+   "result": "PASS",
+   "evidence": "動畫 0"
+  },
+  {
+   "step": "新版 小鎮：點窗、圖鑑、夜聲、求助、練習、任務、危機字眼",
+   "result": "PASS",
+   "evidence": "窗 55、亮 10、點窗 1（可按範圍 20×26）；圖鑑 55；夜聲：開；熱線 6；紅框 1→0；錯誤 0"
+  },
+  {
+   "step": "新版 研究區：求助、小鎮連結、圖書館、設計實驗室、先試一關、離開首頁後頂部",
+   "result": "PASS",
+   "evidence": "熱線 5；連結 town.html?lang=zh；研究 102；實驗室 9 項；怎樣玩 true；關卡內仍有圖書館 true；錯誤 0"
+  },
+  {
+   "step": "求助視窗 town zh",
+   "result": "PASS",
+   "evidence": "走到後面 0 次，在視窗內 12 次；Esc 後開着 false、焦點 helpBtn、仍停用 0；錯誤 0"
+  },
+  {
+   "step": "求助視窗 town en",
+   "result": "PASS",
+   "evidence": "走到後面 0 次，在視窗內 12 次；Esc 後開着 false、焦點 helpBtn、仍停用 0；錯誤 0"
+  },
+  {
+   "step": "求助視窗 research zh",
+   "result": "PASS",
+   "evidence": "走到後面 0 次，在視窗內 8 次；Esc 後開着 false、焦點 helpBtn、仍停用 0；錯誤 0"
+  },
+  {
+   "step": "求助視窗 research en",
+   "result": "PASS",
+   "evidence": "走到後面 0 次，在視窗內 8 次；Esc 後開着 false、焦點 helpBtn、仍停用 0；錯誤 0"
+  },
+  {
+   "step": "更正 research.html",
+   "result": "PASS",
+   "evidence": "中文 20 處、其他 29 處；欠 0；舊句仍在 0"
+  },
+  {
+   "step": "更正 town.html",
+   "result": "PASS",
+   "evidence": "中文 5 處、其他 16 處；欠 0；舊句仍在 0"
+  },
+  {
+   "step": "更正 index.html",
+   "result": "PASS",
+   "evidence": "中文 1 處、其他 1 處；欠 0；舊句仍在 0"
+  },
+  {
+   "step": "入口 zh",
+   "result": "PASS",
+   "evidence": "102 項 true；多出 0px；錯誤 0"
+  },
+  {
+   "step": "入口 en",
+   "result": "PASS",
+   "evidence": "102 studies true；多出 0px；錯誤 0"
+  },
+  {
+   "step": "主站文章頁",
+   "result": "PASS",
+   "evidence": "102 項 true；多出 0px；錯誤 0"
+  },
+  {
+   "step": "主站首頁",
+   "result": "PASS",
+   "evidence": "字數 1495，開頭「跳到主要內容 臨床心語 ClinicMind 選單 臨床心理學家的線上諮商 」；多出 0px；錯誤 0"
+  },
+  {
+   "step": "燈火 第一屏看齊三個選擇（390×844）",
+   "result": "PASS",
+   "evidence": "底邊 653、737、822，畫面高 844；標題 2 行；錯誤 0"
+  },
+  {
+   "step": "燈火 路線甲、鏡頭過對面街、茶餐廳、危機字眼、六條熱線、複製、傳了",
+   "result": "PASS",
+   "evidence": "鏡頭 x 16.6 → 81.5（寬 1084.8）→ 736.3；紅框 1→0；熱線 6；Esc true；複製「這麼久才回覆，不好意思。…」；兩扇窗都亮了；小鎮 已點亮 2 / 55 扇窗、捲到 281、多出 0px；錯誤 0"
+  },
+  {
+   "step": "燈火 路線乙：不傳、等到天亮，清晨變亮",
+   "result": "PASS",
+   "evidence": "07:40；晨光 1,1,1,1,1,1,1；夜色 0,0；錯誤 0"
+  },
+  {
+   "step": "燈火 英文版走完，內文沒有中文",
+   "result": "PASS",
+   "evidence": "中文 0；錯誤 0"
+  },
+  {
+   "step": "燈火 只用鍵盤由第一屏到「兩扇窗都亮了」",
+   "result": "PASS",
+   "evidence": "兩扇窗都亮了；沒有焦點框的位置 0；錯誤 0"
+  },
+  {
+   "step": "燈火 連續快按，鏡頭仍停在對的一幕",
+   "result": "PASS",
+   "evidence": "鏡頭中心 600（街道是 600）；錯誤 0"
+  },
+  {
+   "step": "燈火 減少動態：鏡頭直接切到阿欣",
+   "result": "PASS",
+   "evidence": "0.5 秒後鏡頭 x=736.3"
+  },
+  {
+   "step": "燈火 安靜動效：按鈕和門有回應，求助視窗沒有；減少動態時全部沒有",
+   "result": "PASS",
+   "evidence": "按鈕 matrix(0.98, 0, 0, 0.98, 0, 0)、門升 -2px、光暈 rgb(255, 196, 107) 0px 0px 0px 1.5px, rg、求助視窗 none｜減少動態：按鈕 none、門 none、光暈 none、求助視窗 none；錯誤 0"
+  },
+  {
+   "step": "燈火 研究圖書館：兩條補回的論文作者",
+   "result": "PASS",
+   "evidence": "Jaroszewski 等六人 true；Liu、Lin true；錯誤 0"
+  },
+  {
+   "step": "燈火 四處更正和核對說明，中英文",
+   "result": "PASS",
+   "evidence": "欠 0；舊句仍在 0；小鎮 true；頁尾中英 true/true；主站首頁「「我知道說了也沒用，事情已經發生了。」」5 段；錯誤 0"
+  },
+  {
+   "step": "燈火 研究區：先試一關",
+   "result": "PASS",
+   "evidence": "兩個按鈕都見到；錯誤 0"
+  },
+  {
+   "step": "燈火 研究圖書館：五項更正的引用",
+   "result": "PASS",
+   "evidence": "欠 0；錯誤 0"
+  },
+  {
+   "step": "燈火 研究圖書館：逐個搜尋五項更正",
+   "result": "PASS",
+   "evidence": "Heinz 1 項（10.1056/AIoa2400802）；McBain 3 項（10.1176/appi.ps.20250086、10.1001/jamanetworkopen.2025.42281、10.1001/jamapediatrics.2026.2015）；relational lens 1 項（10.1145/3772318.3790558）；Koegel 1 項（10.1007/s10803-025-06734-x）；Gadhachanda 1 項（10.1080/07448481.2026.2773048）；錯誤 0"
+  },
+  {
+   "step": "燈火 拿下的題目「50% 對 75% 道歉」不再出現，點亮過的人不受影響",
+   "result": "PASS",
+   "evidence": "已點亮 2 / 55 扇窗；窗 55、亮 2；小鎮還有這題 false、研究區 false；原研究仍在 true；錯誤 0"
+  },
+  {
+   "step": "燈火 index.html 四個寬度：橫向捲動、按鈕高度、錯誤",
+   "result": "PASS",
+   "evidence": "360：多出 0px、矮按鈕 0、錯誤 0｜390：多出 0px、矮按鈕 0、錯誤 0｜768：多出 0px、矮按鈕 0、錯誤 0｜1440：多出 0px、矮按鈕 0、錯誤 0"
+  },
+  {
+   "step": "燈火 town.html 四個寬度：橫向捲動、按鈕高度、錯誤",
+   "result": "PASS",
+   "evidence": "360：多出 0px、矮按鈕 0、錯誤 0｜390：多出 0px、矮按鈕 0、錯誤 0｜768：多出 0px、矮按鈕 0、錯誤 0｜1440：多出 0px、矮按鈕 0、錯誤 0"
+  },
+  {
+   "step": "燈火 research.html 四個寬度：橫向捲動、按鈕高度、錯誤",
+   "result": "PASS",
+   "evidence": "360：多出 0px、矮按鈕 0、錯誤 0｜390：多出 0px、矮按鈕 0、錯誤 0｜768：多出 0px、矮按鈕 0、錯誤 0｜1440：多出 0px、矮按鈕 0、錯誤 0"
+  }
+ ]
+}
