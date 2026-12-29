@@ -1,0 +1,71 @@
+{
+  "title_zh": "免費線上培訓：兒童強迫症的症狀與評估（Sara Conley）",
+  "title_en": "Free Live Webinar: Childhood OCD — Symptoms and Assessment (Sara Conley)",
+  "summary_zh": "NOCD Academy 免費 2 小時線上直播，2027 年 1 月 26 日美西時間 8:00–10:00（港澳 1 月 27 日凌晨 0:00–2:00），由兒童青少年服務總監 Sara Conley 博士主講：兒童強迫症診斷準則與標示（specifiers）、當代研究、臨床晤談與實證評估工具。入門程度，對象為心理學家、社工、輔導員、婚姻家庭治療師及其他精神健康專業人員；2 CE 學分。報名需開 NOCD Academy 帳戶，活動開始前 30 分鐘截止；全程直播參加者其後可看錄影。",
+  "summary_en": "A free 2-hour live webinar from NOCD Academy on 26 January 2027, 8:00-10:00am PT (27 January 00:00-02:00 Macau time), led by Sara Conley, PhD, Director of Child and Adolescent Services: diagnostic criteria and specifiers for childhood OCD, contemporary research, clinical interviewing and evidence-based assessment tools. Introductory level for psychologists, social workers, counselors, marriage and family therapists and other mental health professionals; 2 CE credits. Registration requires a NOCD Academy account and closes 30 minutes before the event.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 1,
+  "evidence_note": "主辦方課程頁列明日期、免費、CE 與對象；頁面無發布日期。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "入門課程不構成 OCD 專長認證；CE 認可視乎執照司法管轄區，港澳專業人員要自行確認。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無註明發佈日期；活動日期、免費、線上形式及截止安排已核實",
+  "brief_zh": [
+    "2027 年 1 月 26 日美西 8:00–10:00 直播（港澳 1 月 27 日凌晨 0:00–2:00），免費，2 CE",
+    "主題：兒童 OCD 診斷準則、標示與實證評估工具",
+    "報名需開帳戶，開始前 30 分鐘截止"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "兒童心理",
+    "強迫症",
+    "評估",
+    "免費培訓"
+  ],
+  "population": [
+    "臨床工作者",
+    "兒童青少年"
+  ],
+  "supervision_questions": [
+    "兒童 OCD 評估中，怎樣區分發展常態儀式與臨床強迫症狀？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "NOCD Academy",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "2 CE 學分",
+    "language": "英文",
+    "event_date": "2027-01-26",
+    "deadline": "",
+    "audience_level": "心理學家、社工、輔導員、婚姻家庭治療師及其他精神健康專業人員（入門）",
+    "topic": "兒童強迫症的症狀與評估",
+    "signup_url": "https://www.nocdacademy.com/courses/childhood-ocd-symptoms-and-assessment-january"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.nocdacademy.com/courses/childhood-ocd-symptoms-and-assessment-january",
+      "author_handle": "",
+      "author_name": "NOCD Academy",
+      "title": "Childhood OCD: Symptoms and Assessment",
+      "content": "NOCD Academy 免費 2 小時線上直播，2027 年 1 月 26 日美西時間 8:00–10:00（港澳 1 月 27 日凌晨 0:00–2:00），由兒童青少年服務總監 Sara Conley 博士主講：兒童強迫症診斷準則與標示（specifiers）、當代研究、臨床晤談與實證評估工具。入門程度，對象為心理學家、社工、輔導員、婚姻家庭治療師及其他精神健康專業人員；2 CE 學分。報名需開 NOCD Academy 帳戶，活動開始前 30 分鐘截止；全程直播參加者其後可看錄影。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2026-12-29T00:58:37+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "nocd-childhood-ocd-symptoms-assessment-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "January 26, 2027"
+}

@@ -1,0 +1,63 @@
+{
+  "title_zh": "指引：APA 第 29 分會 AI 與心理治療工作組建議——先推理、後問模型",
+  "title_en": "APA Division 29 work group recommendations on AI and psychotherapy: reason first, then consult the model",
+  "summary_zh": "ABPP 2026 年 12 月 16 日轉載 APA 第 29 分會（心理治療促進學會）2026 年 AI 與心理治療工作組報告的反思與建議濃縮版。報告橫跨實務、督導、教育培訓與研究四個範疇，提出三個評估準則：對治療聯盟的影響、是否保留臨床人員問責、是否尊重個案敘事完整性。實務建議包括先獨立推理再諮詢模型、把 AI 產出當批判對象而非草稿、嚴格去識別化、直接詢問個案使用通用 AI 的情況；主要風險為自動化偏差、技能退化、文化偏差與私隱威脅。",
+  "summary_en": "On 16 December 2026 ABPP reprinted a condensed adaptation of the APA Division 29 (Society for the Advancement of Psychotherapy) 2026 work group report on AI and psychotherapy, spanning practice, supervision, education and research. It proposes three evaluation criteria: effect on the therapeutic alliance, preservation of clinician accountability, and respect for the patient's narrative integrity. Practice guidance includes reasoning independently before consulting a model, treating AI output as an object of critique, rigorous de-identification, and asking patients directly about their own AI use.",
+  "category": "AI 與倫理",
+  "kind": "practice",
+  "evidence_level": 0,
+  "evidence_note": "專業學會工作組報告的濃縮轉載，屬專家共識與指引，非實證研究。",
+  "ethics_flags": [
+    "私隱",
+    "問責",
+    "自動化偏差"
+  ],
+  "psych_concepts": [],
+  "caution": "屬美國專業組織指引，港澳法規與機構政策可能不同；完整報告 2026 年 9 月 7 日已發布，今次是濃縮轉載。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "三準則：治療聯盟、臨床問責、個案敘事完整性",
+    "先推理後問模型，避免 AI 產出成為錨點",
+    "直接問個案有否用通用 AI 處理心理健康問題"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "AI 倫理",
+    "心理治療",
+    "督導",
+    "APA"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "督導中怎樣示範對 AI 產出的批判修訂，而非只展示成品？",
+    "哪些個案資料即使去識別化，仍豐富到有再識別風險？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://abpp.org/newsletter-post/reflections-and-recommendations-on-the-2026-report-of-the-society-for-the-advancement-of-psychotherapy-work-group-on-ai-and-psychotherapy/",
+      "author_handle": "",
+      "author_name": "ABPP (Gavazzi & Cooper)",
+      "title": "Reflections and Recommendations on the 2026 Report of the Society for the Advancement of Psychotherapy Work Group on AI and Psychotherapy",
+      "content": "ABPP 2026 年 12 月 16 日轉載 APA 第 29 分會（心理治療促進學會）2026 年 AI 與心理治療工作組報告的反思與建議濃縮版。報告橫跨實務、督導、教育培訓與研究四個範疇，提出三個評估準則：對治療聯盟的影響、是否保留臨床人員問責、是否尊重個案敘事完整性。實務建議包括先獨立推理再諮詢模型、把 AI 產出當批判對象而非草稿、嚴格去識別化、直接詢問個案使用通用 AI 的情況；主要風險為自動化偏差、技能退化、文化偏差與私隱威脅。",
+      "posted_at": "2026-12-16T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-29T00:58:37+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "apa-div29-ai-psychotherapy-recommendations-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Date created: December 16, 2026"
+}

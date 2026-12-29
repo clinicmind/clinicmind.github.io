@@ -1,0 +1,63 @@
+{
+  "title_zh": "研究：AI 個人化「巔峰體驗」音頻即時降低負面基模（n=182，MIT Media Lab）",
+  "title_en": "AI-generated personalized peak experiences reduce state-level negativity schema (n=182, JMIR AI)",
+  "summary_zh": "《JMIR AI》2026 年 12 月 22 日刊出隨機盲法研究（作者包括 MIT Media Lab 的 Pattie Maes）：182 名一般成人聆聽卓別靈《大獨裁者》演說原版、中性 AI 複製版，或針對負面／悲觀基模改寫的 AI 複製版。針對基模的版本即時降低負面基模的幅度約為中性版兩倍，調整基線後仍顯著；三版都提升情緒喚起，寒顫（aesthetic chills）帶來普遍好處但不解釋針對版的優勢。效果只量度即時反應、樣本非臨床個案，作者明言屬初步結果。",
+  "summary_en": "Published 22 December 2026 in JMIR AI, this randomized blinded study (including MIT Media Lab's Pattie Maes) gave 182 general-population adults Chaplin's Great Dictator speech, a neutral AI clone, or an AI clone rewritten to target the negativity/pessimism schema. The schema-specific clone reduced state negativity roughly twice as much as the neutral clone, remaining significant after baseline adjustment; all versions raised arousal, and chills conferred a general benefit but did not explain the targeted advantage. Effects were immediate only, in a non-clinical sample.",
+  "category": "AI 與倫理",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "隨機盲法三臂研究（n=182），只量度單次聆聽後即時狀態，非臨床樣本、無跟進。",
+  "ethics_flags": [
+    "利益衝突披露",
+    "AI 生成內容披露"
+  ],
+  "psych_concepts": [],
+  "caution": "即時狀態改變不等於基模或症狀的持久改變；一般成人樣本不可推論到臨床個案，AI 複製聲音亦涉及同意與披露問題。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "針對基模改寫的 AI 音頻，負面基模即時降幅約為中性版兩倍",
+    "寒顫有普遍好處，但不中介針對版的優勢",
+    "作者含商業利益：研究團隊成員共同創辦相關公司（見原文披露）"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "AI",
+    "基模治療",
+    "MIT Media Lab",
+    "情緒"
+  ],
+  "population": [
+    "成人",
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "用 AI 生成針對個案基模的內容，知情同意要交代甚麼？",
+    "即時情緒提升與治療改變之間，督導上怎樣避免混淆？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://ai.jmir.org/2026/1/e57317",
+      "author_handle": "",
+      "author_name": "JMIR AI (Schoeller et al.)",
+      "title": "Targeting Early Maladaptive Schemas With AI-Generated Personalized Peak Experiences: Randomized, Blinded Study of State-Level Negativity Reduction in a General-Population Sample",
+      "content": "《JMIR AI》2026 年 12 月 22 日刊出隨機盲法研究（作者包括 MIT Media Lab 的 Pattie Maes）：182 名一般成人聆聽卓別靈《大獨裁者》演說原版、中性 AI 複製版，或針對負面／悲觀基模改寫的 AI 複製版。針對基模的版本即時降低負面基模的幅度約為中性版兩倍，調整基線後仍顯著；三版都提升情緒喚起，寒顫（aesthetic chills）帶來普遍好處但不解釋針對版的優勢。效果只量度即時反應、樣本非臨床個案，作者明言屬初步結果。",
+      "posted_at": "2026-12-22T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-29T00:58:37+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "jmir-ai-personalized-peak-experience-schemas-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "published 22.Dec.2026"
+}
