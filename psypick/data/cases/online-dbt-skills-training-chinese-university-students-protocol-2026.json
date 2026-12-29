@@ -1,0 +1,65 @@
+{
+  "title_zh": "研究方案：全線上 DBT 技巧訓練對中國大學生情緒失調——隨機對照試驗方案（2026）",
+  "title_en": "Online DBT Skills Training vs Psychoeducation for Chinese University Students: RCT Protocol (2026)",
+  "summary_zh": "《Frontiers in Psychiatry》2026 年 12 月 18 日刊登研究方案（尚無結果）：四川大學華西醫院團隊計劃招募 100 名 18–25 歲、情緒失調（DERS ≥ 80）的中國大學生，隨機分派至 8 週全線上完整四模組 DBT 技巧訓練組，或頻率、時長、形式配對的心理教育對照組（每週一次、90 分鐘）。主要結果為第 8 週 DERS 總分變化，另跟進至介入後 24 週。試驗註冊 ChiCTR2600123868。",
+  "summary_en": "Frontiers in Psychiatry (18 Dec 2026) study protocol, no results yet: West China Hospital, Sichuan University plans to recruit 100 Chinese university students aged 18–25 with emotion dysregulation (DERS ≥ 80), randomised 1:1 to an 8-week fully online complete four-module DBT skills training group or a matched psychoeducation control (weekly, 90 minutes). Primary outcome is DERS total change at week 8, with follow-up to 24 weeks post-intervention. Registered as ChiCTR2600123868.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 2,
+  "evidence_note": "同儕審查期刊刊登的研究方案，只有設計、未有結果；證據等級按前導處理，成效未證實。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "這是研究方案，不是結果報告：目前不能說線上 DBT 技巧訓練有效。參加者與帶領者無法盲法，結果全屬自評；單中心、非臨床大學生樣本，推論至臨床個案須謹慎。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "計劃招募 100 名 18–25 歲大學生，DERS ≥ 80，1:1 隨機分派",
+    "8 週全線上完整四模組 DBT 技巧訓練 vs 配對心理教育（每週一次、90 分鐘）",
+    "主要結果第 8 週 DERS 變化；跟進至介入後 12 週及 24 週；註冊 ChiCTR2600123868"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "辯證行為治療",
+    "技巧訓練",
+    "大學生",
+    "情緒失調",
+    "研究方案",
+    "線上介入"
+  ],
+  "population": [
+    "臨床心理學家",
+    "輔導員",
+    "心理治療師",
+    "督導"
+  ],
+  "supervision_questions": [
+    "大學輔導服務資源有限時，全線上完整四模組 DBT 技巧訓練同心理教育，邊樣值得先投放？需要甚麼證據先決定？",
+    "非臨床學生樣本的結果，點樣先可以謹慎咁借用到臨床個案？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1990074/pdf",
+      "author_handle": "",
+      "author_name": "Frontiers in Psychiatry (Wang et al.)",
+      "title": "Online dialectical behavior therapy skills training versus psychoeducation for improving emotion dysregulation in Chinese university students: a study protocol for a randomized controlled trial",
+      "content": "DOI: 10.3389/fpsyt.2026.1990074，2026-12-18 刊登。",
+      "posted_at": "2026-12-18T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2026-12-29T13:24:37+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "online-dbt-skills-training-chinese-university-students-protocol-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "A total of 100 university students"
+}
