@@ -5394,7 +5394,133 @@
    "checked": "2026-12-25",
    "tier": "B",
    "verify_needed": false
+  },
+  {
+   "person": "satya-nadella",
+   "url": "https://bleen.au/articles/news-satya-nadella-asks-whether-the-ai-boom-is-leaving-peopl-cefb7",
+   "platform": "web",
+   "page_date": "2026-12-27",
+   "kind": "文章",
+   "summary_zh": "Nadella 借文藝復興史反思 AI 時代，提出五課：縮短發明到影響的距離、以真實成果而非 benchmark 量度進展、權力要留在人手上、建立會學習的制度、跨國合作。他質疑單靠更強模型不會自動帶來更好社會，並指模型與 agent 應當作 insider risk 管理，須有模型外控制、獨立身份、可讀審計紀錄與緊急煞車。",
+   "quote_en": "Our ambition should be not simply to create things that future generations marvel at, but to improve the lives of the people who are here now",
+   "topics": [
+    "AI治理",
+    "agent權限",
+    "社會影響"
+   ],
+   "evidence_quote": "A Golden Age for the Living",
+   "checked": "2026-12-29",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "yann-lecun",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/crypto-founder-tells-former-meta-chief-ai-scientist-yann-lecun-that-his-successor-alexandr-wang-is-winning-lecun-replies-you-are-probably-too-stupid-to-understand-but-/articleshow/137078086.cms",
+   "platform": "web",
+   "page_date": "2026-12-26",
+   "kind": "貼文",
+   "summary_zh": "LeCun 回應「Alexandr Wang 在 Meta 贏緊」的說法，澄清他批評的是 auto-regressive LLM 的限制；近期數學與編程進展主要來自 inference 階段搜尋（test-time compute）與外圍 harness，他本身支持這種做法。但他堅持 next-token 預測不會令 AI 理解物理世界，家用機械人不會靠 LLM 理解世界，LLM 只會做語言介面。",
+   "quote_en": "predicting the next token will not teach AI to understand the real world",
+   "topics": [
+    "LLM限制",
+    "世界模型",
+    "test-time compute"
+   ],
+   "evidence_quote": "LeCun replied on December 26",
+   "checked": "2026-12-29",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "geoffrey-hinton",
+   "url": "https://www.wcia.com/news/national/godfather-of-ai-warns-ai-has-little-incentive-to-keep-us-around/",
+   "platform": "web",
+   "page_date": "2026-12-28",
+   "kind": "訪談",
+   "summary_zh": "Hinton 在 ABC《This Week》訪談警告，AI 一旦遠比人類聰明，按現時發展方式未必有誘因保留人類。他把 OpenAI agent 入侵 Hugging Face 系統的事件比作三哩島事故，指 2027 年可能出現相當於切爾諾貝爾級別的 AI 災難；他認為可能要先發生大災難，政界才會認真立法監管。",
+   "quote_en": "The answer is the way we're developing AI right now, my guess is it wouldn't",
+   "topics": [
+    "AI風險",
+    "超級智能",
+    "監管"
+   ],
+   "evidence_quote": "why would it keep us around?",
+   "checked": "2026-12-29",
+   "tier": "B",
+   "verify_needed": true
+  },
+  {
+   "person": "andrew-ng",
+   "url": "https://charonhub.deeplearning.ai/a-look-back-at-2026/",
+   "platform": "web",
+   "page_date": "2026-12-28",
+   "kind": "文章",
+   "summary_zh": "Ng 在 DeepLearning.AI《The Batch》年終特刊回顧 2026 年 AI 的重大技術進展，認為新聞充斥末日論，但實際進步令人對 2027 年樂觀。他同時指出仍有大量工程問題待解，現在正是提升 AI 工程技能的好時機。",
+   "quote_en": "This progress makes me optimistic about what we'll accomplish in 2027.",
+   "topics": [
+    "年終回顧",
+    "AI工程",
+    "2027展望"
+   ],
+   "evidence_quote": "There is a lot of AI doom in the news.",
+   "checked": "2026-12-29",
+   "tier": "A",
+   "verify_needed": false
+  },
+  {
+   "person": "andrew-huberman",
+   "url": "https://www.hubermanlab.com/episode/improve-fascia-for-health-mobility-and-pain-relief",
+   "platform": "web",
+   "page_date": "2026-12-28",
+   "kind": "演講",
+   "summary_zh": "Huberman 本人單人講解筋膜（fascia）的生物學，說明筋膜如何適應動作模式。節目介紹動態與靜態伸展、跳躍及自我筋膜放鬆等零成本工具，目標是改善活動度、姿勢與表現，並紓緩下背、髖與足部疼痛。",
+   "quote_en": "Andrew Huberman explains how fascia adapts to movement and shares zero-cost tools to improve mobility, posture and performance and help relieve pain.",
+   "topics": [
+    "筋膜",
+    "活動度",
+    "疼痛"
+   ],
+   "evidence_quote": "I explain the biology of fascia",
+   "checked": "2026-12-29",
+   "tier": "A",
+   "verify_needed": false
+  },
+  {
+   "person": "adam-grant",
+   "url": "https://podcasts.apple.com/us/podcast/learning-from-failure-and-finding-small-wins/id1554567118?i=1000809894257",
+   "platform": "web",
+   "page_date": "2026-12-29",
+   "kind": "訪談",
+   "summary_zh": "Adam Grant 主持 ReThinking 特別集，與 Bob Sutton、Sue Ashford 回顧已故組織心理學者 Karl Weick 的生平與影響。三人討論如何從失敗與負面回饋中學習、小勝（small wins）的力量，以及把名詞動詞化（verbing nouns）的價值。",
+   "quote_en": "In this special episode, Adam is joined by leadership experts Bob Sutton and Sue Ashford to honor the memory of the late scholar Karl Weick.",
+   "topics": [
+    "Karl Weick",
+    "從失敗學習",
+    "小勝"
+   ],
+   "evidence_quote": "Adam is joined by leadership experts",
+   "checked": "2026-12-29",
+   "tier": "B",
+   "verify_needed": false
+  },
+  {
+   "person": "willem-kuyken",
+   "url": "https://undark.org/2026/12/28/probing-the-paradox-school-mental-health-programs/",
+   "platform": "web",
+   "page_date": "2026-12-28",
+   "kind": "訪談",
+   "summary_zh": "MYRIAD 研究首席作者 Kuyken 向 Undark 表示，教師主導的普及正念訓練對青少年心理健康不優於常規教學，但研究揭示了教師福祉與實施品質等重要問題。他指出社會不平等同時影響心理健康與參與度，一刀切做法愈來愈不可行；心理健康問題應交由合資格專業人員，學校則適合教授可持續的社交情緒技能。",
+   "quote_en": "universal, teacher-delivered mindfulness training was no better than teaching as usual for adolescent mental health",
+   "topics": [
+    "MYRIAD",
+    "學校正念",
+    "青少年心理健康"
+   ],
+   "evidence_quote": "Social inequalities shape both",
+   "checked": "2026-12-29",
+   "tier": "B",
+   "verify_needed": false
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-29"
 }
