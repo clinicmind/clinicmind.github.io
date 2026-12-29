@@ -1,0 +1,125 @@
+{
+ "version": 2,
+ "run_at": "2026-12-29T00:21:00+00:00",
+ "items": [
+  {
+   "type": "case",
+   "slug": "pesi-trauma-sensitive-movement-jan-2027",
+   "title_zh": "免費線上培訓：將身體運動帶入創傷治療（Manuela Mischke-Reeds）",
+   "title_en": "Free Online Training: Bringing Movement into Trauma Treatment (Manuela Mischke-Reeds)",
+   "summary_zh": "PESI 免費全日線上培訓，2027 年 1 月 20 日美東時間 09:00–17:00（港澳 1 月 20 日 22:00 至 1 月 21 日 06:00），由 Hakomi 高級培訓師 Manuela Mischke-Reeds 主講：追蹤姿勢、呼吸與手勢等身體訊號，學習創傷敏感運動四大原則（安全、節奏、涵容、資源），並以治療師自身身體作共同調節工具。免費參加，報名後可免費重溫錄影 3 日；CE 學分需另購。",
+   "summary_en": "Free full-day online training from PESI on 20 January 2027, 9:00 a.m.-5:00 p.m. ET (20 January 22:00 to 21 January 06:00 Hong Kong time), led by Hakomi senior trainer Manuela Mischke-Reeds on tracking posture, breath and gesture, the four principles of trauma-sensitive movement, and using the therapist's body for co-regulation. Free, with 3-day free recording access; CE credit costs extra.",
+   "category": "進修培訓",
+   "kind": "training",
+   "evidence_hint": "個人經驗或評論",
+   "evidence_note": "主辦報名頁列明免費、日期時間、線上形式、錄影安排與專業對象；CE 另購。",
+   "evidence_quote": "completely FREE",
+   "page_date": "2026-12-29",
+   "brief_zh": [
+    "2027 年 1 月 20 日美東 09:00–17:00 線上舉行（港澳 1 月 20 日 22:00 至翌日 06:00），免費，錄影免費重溫 3 日",
+    "主題：身體訊號追蹤、創傷敏感運動四大原則、共同調節",
+    "CE 學分需另購，免費座位不包 CE"
+   ],
+   "caution": "CE 需另購且本地認可須自行查證；港澳為夜間至清晨時段，可用 3 日錄影重溫。",
+   "supervision_questions": [
+    "個案講「冇乜事」但身體收縮時，你會點樣回應？",
+    "你用自己身體做共同調節工具時，界線喺邊？"
+   ],
+   "tags": [
+    "創傷治療",
+    "身體取向",
+    "Hakomi",
+    "免費培訓"
+   ],
+   "population": [
+    "輔導員",
+    "社工",
+    "心理學家",
+    "心理治療師",
+    "精神健康專業人員"
+   ],
+   "verify_needed": false,
+   "verify_reason": "",
+   "ethics_flags": [],
+   "model_names": [],
+   "source": {
+    "url": "https://thetherapytap.com/bringing-movement-into-trauma-treatment/",
+    "title": "Bringing Movement into Trauma Treatment: A One-Day Introduction to Trauma-Sensitive Movement",
+    "author_name": "PESI / The Therapy Tap",
+    "content": "報名頁列明免費全日線上培訓、日期時間、講師、內容大綱、錄影安排與對象；報名後於 PESI 完成登記。"
+   },
+   "training": {
+    "provider": "PESI",
+    "format": "線上直播（全日）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "CE 需另購",
+    "language": "英文",
+    "event_date": "2027-01-20",
+    "deadline": "",
+    "audience_level": "精神健康專業人員",
+    "topic": "創傷治療、身體取向與創傷敏感運動",
+    "signup_url": "https://thetherapytap.com/bringing-movement-into-trauma-treatment/"
+   }
+  },
+  {
+   "type": "case",
+   "slug": "bcsc-dbt-a-multi-family-skills-feb-2027",
+   "title_zh": "免費線上培訓：DBT-A 多家庭技巧組點樣提升成效（Alec Miller）",
+   "title_en": "Free Online Training: Enhancing DBT-A Outcomes Using Multi-Family Skills Groups (Alec Miller)",
+   "summary_zh": "Boston Child Study Center 免費 1 小時 Zoom 培訓，2027 年 2 月 4 日美東時間 12:00–13:00（港澳 2 月 5 日 01:00–02:00），由 DBT-A 共同創立者 Alec Miller 博士主講：以影片示範講解如何向青少年與照顧者介紹多家庭技巧組、建立治療承諾，並一同教授 DBT 技巧，支援有自殺意念及其他複雜臨床需要的青少年。入門程度，免費參加，1.0 CE 學分。",
+   "summary_en": "Free 1-hour Zoom training from Boston Child Study Center on 4 February 2027, 12:00-1:00 p.m. ET (5 February 01:00-02:00 Hong Kong time), led by DBT-A co-developer Alec Miller, PsyD, with video demonstrations on orienting teens and caregivers to multi-family skills groups, building commitment, and teaching DBT skills together. Introductory level, free, 1.0 CE credit.",
+   "category": "進修培訓",
+   "kind": "training",
+   "evidence_hint": "個人經驗或評論",
+   "evidence_note": "主辦官方 CE 頁列明日期、Zoom 形式與內容；免費與 1.0 CE 見主辦官方 LinkedIn 帖。",
+   "evidence_quote": "Free to attend",
+   "page_date": "2026-12-23",
+   "brief_zh": [
+    "2027 年 2 月 4 日美東 12:00–13:00 Zoom 線上舉行（港澳 2 月 5 日 01:00–02:00），免費，1.0 CE",
+    "主題：DBT-A 多家庭技巧組、青少年與照顧者共同學習",
+    "入門程度，附影片示範"
+   ],
+   "caution": "CE 認可範圍以主辦說明為準，本地認可須自行查證；港澳為凌晨時段。",
+   "supervision_questions": [
+    "多家庭組入面，青少年同照顧者節奏唔同步時點處理？",
+    "建立治療承諾時，你最常用邊一招？"
+   ],
+   "tags": [
+    "DBT",
+    "DBT-A",
+    "青少年",
+    "免費培訓"
+   ],
+   "population": [
+    "心理學家",
+    "輔導員",
+    "社工",
+    "精神健康專業人員"
+   ],
+   "verify_needed": false,
+   "verify_reason": "",
+   "ethics_flags": [],
+   "model_names": [],
+   "source": {
+    "url": "https://bostonchildstudycenter.com/ce/",
+    "title": "Enhancing DBT-A Outcomes Using Multi-Family Skills Groups",
+    "author_name": "Boston Child Study Center",
+    "content": "主辦官方 CE 頁列明日期、Zoom 形式與內容；免費與 1.0 CE 見主辦官方 LinkedIn 帖（2026-12-23）。"
+   },
+   "training": {
+    "provider": "Boston Child Study Center",
+    "format": "線上直播（Zoom）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1.0 CE",
+    "language": "英文",
+    "event_date": "2027-02-04",
+    "deadline": "",
+    "audience_level": "精神健康專業人員（入門）",
+    "topic": "DBT-A、多家庭技巧組與青少年治療",
+    "signup_url": "https://bostonchildstudycenter.com/ce/"
+   }
+  }
+ ]
+}
