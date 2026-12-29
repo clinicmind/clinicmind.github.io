@@ -142,7 +142,7 @@ module.exports = async ({ browser, shot }) => {
   });
   await step('研究圖書館：五項更正的引用', async () => {
     const { ctx, page, errs } = await open(`${U}research.html?lang=zh`);
-    await page.locator('#libBtn').click(); await page.waitForTimeout(500);
+    await page.locator('#libBtn:visible, #libTitle:visible').first().click(); await page.waitForTimeout(500);
     const t = await page.evaluate(() => document.body.innerText);
     const want = ['Randomized trial of a generative AI chatbot', 'Evaluation of alignment between large language models', 'relational lens. CHI 2026', 'Using artificial intelligence to improve empathetic statements', 'Gadhachanda KR'];
     const miss = want.filter((w) => !t.includes(w));
@@ -151,7 +151,7 @@ module.exports = async ({ browser, shot }) => {
   });
   await step('研究圖書館：逐個搜尋五項更正', async () => {
     const { ctx, page, errs } = await open(`${U}research.html?lang=zh`); const out = []; let ok = true;
-    await page.locator('#libBtn').click();
+    await page.locator('#libBtn:visible, #libTitle:visible').first().click();
     for (const [q, n] of [['Heinz', 1], ['McBain', 3], ['relational lens', 1], ['Koegel', 1], ['Gadhachanda', 1]]) { await page.locator('#libSearch').fill(q); await page.waitForTimeout(250); const d = await page.locator('#sheetBox li, #sheet li, dialog li').allInnerTexts(); const doi = [...new Set(d.join(' ').match(/10\.\d{4,}\/\S+/g) ?? [])]; if (doi.length !== n) ok = false; out.push(`${q} ${doi.length} 項（${doi.join('、')}）`); }
     await ctx.close(); return [ok && !errs.length, `${out.join('；')}；錯誤 ${errs.join('；') || 0}`];
   });
