@@ -1,0 +1,64 @@
+{
+  "title_zh": "研究：巴基斯坦 DBT 與 STEPPS 先導隨機試驗——兩者可行，組間無顯著差異（2026）",
+  "title_en": "Feasibility and Preliminary Outcomes of DBT and STEPPS for Borderline Personality Disorder in Pakistan: A Pilot Randomized Trial (2026)",
+  "summary_zh": "巴基斯坦首個 DBT 與 STEPPS 隨機試驗（Clinical and Counselling Psychology Review，2026-12-31）：55 人篩選，40 名 15–35 歲邊緣型人格障礙參加者隨機分入 DBT（n=20）或 STEPPS（n=20）。出席率 DBT 86.9%、STEPPS 82.8%，90.0% 參加至少 75% 節數；兩組 BPD 症狀均下降（DBT d=1.03、STEPPS d=0.74），但治療後組間調整差異不顯著（所有 p ≥ .292），生活質素兩組均無顯著改變。作者強調無未治療對照組，改變不能歸因於治療，需要足夠檢定力的對照試驗。",
+  "summary_en": "Pakistan's first randomized trial of DBT and STEPPS (Clinical and Counselling Psychology Review, 2026-12-31): of 55 people screened, 40 aged 15-35 with borderline personality disorder were randomized to DBT (n=20) or STEPPS (n=20). Attendance was 86.9% for DBT and 82.8% for STEPPS, with 90.0% attending at least 75% of sessions. BPD symptoms decreased in both arms (DBT d=1.03; STEPPS d=0.74), but adjusted between-arm differences after treatment were not significant (all p >= .292) and quality of life did not change significantly in either arm. The authors stress that without an untreated group, changes cannot be attributed to treatment, and a fully powered controlled trial is required.",
+  "category": "研究與證據",
+  "kind": "research",
+  "evidence_level": 3,
+  "evidence_note": "先導隨機試驗（n=40），無未治療對照組；可行性證據，療效未確立。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "先導試驗樣本細（每組 n=20）且無未治療對照組，前後改變不能歸因於治療；自我報告量表為烏爾都語版，內部一致性 α=.72–.92。單一國家門診情境，外推需謹慎。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "55 人篩選，40 名 15–35 歲 BPD 參加者隨機分入 DBT（n=20）或 STEPPS（n=20），40 人全部完成前後評估。",
+    "出席率 DBT 86.9%、STEPPS 82.8%；36 人（90.0%）出席至少 75% 節數。",
+    "BPD 症狀兩組均下降（DBT d=1.03、STEPPS d=0.74）；人際問題與認知再評價兩組經 Holm 校正後改善。",
+    "只有 DBT 在衝動、anger-in、anger-out 顯著改善；只有 STEPPS 在解離改善；生活質素兩組均無顯著改變。",
+    "治療後組間調整差異不顯著（所有 p ≥ .292）；18 人（45.0%）治療期間自傷，3 人有預備性自殺行為，無自殺企圖或嚴重不良事件。"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "DBT",
+    "STEPPS",
+    "邊緣型人格障礙",
+    "先導隨機試驗",
+    "文化適應"
+  ],
+  "population": [
+    "臨床心理學家",
+    "心理治療師",
+    "輔導員"
+  ],
+  "supervision_questions": [
+    "在資源有限的門診情境，DBT 與 STEPPS 的可行性證據如何影響轉介與排隊安排？",
+    "先導試驗組間無差異時，臨床上應如何向個案說明兩種治療的選擇？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://journals.umt.edu.pk/index.php/CCPR/article/view/9124",
+      "author_handle": "",
+      "author_name": "Clinical and Counselling Psychology Review",
+      "title": "Feasibility and Preliminary Outcomes of DBT and STEPPS for Individuals Aged 15–35 Years with Borderline Personality Disorder in Pakistan: A Pilot Randomized Trial",
+      "content": "期刊官方文章頁；DOI 10.32350/ccpr.82.07，2026-12-31 出版。",
+      "posted_at": "2026-12-31T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2027-01-01T13:23:26+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "dbt-stepps-pakistan-pilot-randomized-trial-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "no randomized trials of either"
+}
