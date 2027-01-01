@@ -4047,7 +4047,7 @@
         "how_to_join": "電郵共同研究員",
         "contact": "wc583@shp.rutgers.edu",
         "location": "網上（遙距）",
-        "last_checked": "2026-12-23",
+        "last_checked": "2027-01-01",
         "caution": ""
       },
       "url": "https://www.dbsalliance.org/mental-health-education/current-research-studies/",
@@ -4055,7 +4055,7 @@
       "org": "Rutgers University（經 DBSA 研究招募頁刊登）",
       "slug": "exploring-the-lived-experiences-of-spousal-caregivers-of-par",
       "created_at": "2026-10-01T09:34:02+00:00",
-      "ended": false
+      "ended": true
     },
     {
       "kind": "article",
@@ -4759,7 +4759,7 @@
         "how_to_join": "微信掃描海報上的二維碼進入小程序參與",
         "contact": "2883 7001 趙姑娘／李先生",
         "location": "網上（微信小程序）",
-        "last_checked": "2026-10-01",
+        "last_checked": "2027-01-01",
         "caution": "本中心對活動的舉辦有最終決定權及解釋權（海報原文）。"
       },
       "url": "https://www.facebook.com/mfesc28837001/",
@@ -4767,7 +4767,7 @@
       "org": "澳門循道衛理聯合教會社會服務處 氹仔家庭成長軒",
       "slug": "parenting-game-and-sharing-lucky-draw-taipa-family-education",
       "created_at": "2026-10-01T09:15:01+00:00",
-      "ended": false
+      "ended": true
     },
     {
       "kind": "bounty",
@@ -4808,7 +4808,7 @@
         "how_to_join": "掃描海報二維碼填寫線上問卷",
         "contact": "2835 8963 陳小姐",
         "location": "網上",
-        "last_checked": "2026-10-01",
+        "last_checked": "2027-01-01",
         "caution": "主辦單位保留章程之解釋權、修改權及決定權（海報原文）。"
       },
       "url": "https://www.myf.org.mo/member/view/8",
@@ -4816,7 +4816,7 @@
       "org": "澳門中華新青年協會",
       "slug": "survey-on-healthy-lifestyle-practices-of-macau-youth",
       "created_at": "2026-10-01T09:15:01+00:00",
-      "ended": false
+      "ended": true
     },
     {
       "kind": "activity",
