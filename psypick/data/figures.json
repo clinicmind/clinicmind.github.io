@@ -5520,7 +5520,216 @@
    "checked": "2026-12-29",
    "tier": "B",
    "verify_needed": false
+  },
+  {
+   "person": "mustafa-suleyman",
+   "url": "https://www.moneycontrol.com/world/ai-could-become-smarter-than-humans-by-end-2027-predicts-microsoft-ai-ceo-mustafa-suleyman-article-14113575.html",
+   "platform": "web",
+   "page_date": "2026-12-29",
+   "kind": "貼文",
+   "summary_zh": "Suleyman 發表 15 項 2027 年 AI 預測：AI 將成為遠比任何人聰明的「alien intelligence」，大多數電腦知識工作任務可於 2027 年 8 月前自動化，自給自足代理可經營整間公司，他主張應明文禁止。預測亦包括嚴重失控事件、關鍵基建網絡攻擊與逾 100,000 台人形機械人出貨；他呼籲實驗室與各國（包括中國）加強合作，先顧安全。",
+   "quote_en": "We will have to cooperate across labs in unprecedented ways, and do things which look anti-commercial in the short term",
+   "topics": [
+    "2027預測",
+    "超級智能",
+    "AI安全"
+   ],
+   "evidence_quote": "15 predictions for AI in 2027",
+   "checked": "2027-01-01",
+   "tier": "B",
+   "verify_needed": true,
+   "verify_reason": "未登入 X，未能直接打開本人原帖；內容來自 Moneycontrol 報道頁，頁面嵌入原帖日期為 December 29, 2026。"
+  },
+  {
+   "person": "alexandr-wang",
+   "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+   "platform": "web",
+   "page_date": "2026-12-29",
+   "kind": "貼文",
+   "summary_zh": "Wang 就去年夏天私人活動中貶損人類的用語公開道歉，稱用語「totally dumb and wrong」，責任在他。他同時指《紐約時報》節錄斷章取義，當時是應邀在小型私人場合探索挑釁性 AI 情境；他重申重視 AI 風險，並對 AI 賦權個人保持樂觀。",
+   "quote_en": "I apologize for language I used at a private event last summer. It was totally dumb and wrong and that's on me.",
+   "topics": [
+    "公開道歉",
+    "AI與工作",
+    "Meta"
+   ],
+   "evidence_quote": "totally dumb and wrong",
+   "checked": "2027-01-01",
+   "tier": "B",
+   "verify_needed": true,
+   "verify_reason": "未登入 X，未能直接打開本人原帖；Engadget 報道頁全文引述 @alexandr_wang 2026-12-29 道歉帖。"
+  },
+  {
+   "person": "daniel-siegel",
+   "url": "https://embodimentunlimited.com/804-your-mind-isnt-just-your-own-with-dan-siegel/",
+   "platform": "web",
+   "page_date": "2026-12-29",
+   "kind": "訪談",
+   "summary_zh": "Siegel 在 Embodiment Coaching Podcast 第 804 集談「心智是甚麼」：心智不只是大腦產物，而是身體內與人際之間能量與資訊流動的湧現過程。他以整合（連結分化部分成連貫整體）解釋健康與創造力，並介紹 FACES 框架、九個整合領域與 Wheel of Awareness 練習，談及同理心、慈悲與教養。",
+   "quote_en": "seeing the mind as simply something the brain does misses something essential",
+   "topics": [
+    "人際神經生物學",
+    "整合",
+    "心智"
+   ],
+   "evidence_quote": "Your Mind Isn't Just Your Own",
+   "checked": "2027-01-01",
+   "tier": "B",
+   "verify_needed": false,
+   "verify_reason": ""
+  },
+  {
+   "person": "lisa-damour",
+   "url": "https://podcast.app/ask-lisa-untangling-family-life-p1455585/episodes",
+   "platform": "web",
+   "page_date": "2026-12-29",
+   "kind": "訪談",
+   "summary_zh": "Ask Lisa 第 304 集邀請精神科醫生 Sue Varma 談「實用樂觀」：樂觀不是假裝一切安好，而是在困難中找前路。節目談家長與青少年如何建立能動感、管理負面自我對話、以自我關懷減少羞恥與受害感，培養 2027 年的抗逆力。",
+   "quote_en": "optimism isn't about pretending everything is fine, but about finding a way forward",
+   "topics": [
+    "青少年抗逆力",
+    "樂觀",
+    "親子"
+   ],
+   "evidence_quote": "Practical Optimism: Building Resilience",
+   "checked": "2027-01-01",
+   "tier": "B",
+   "verify_needed": false,
+   "verify_reason": ""
+  },
+  {
+   "person": "dario-amodei",
+   "url": "https://www.thehindubusinessline.com/info-tech/ai-safety-takes-centre-stage-as-anthropic-microsoft-ceos-call-for-stronger-safeguards/article71875089.ece",
+   "platform": "web",
+   "page_date": "2026-12-31",
+   "kind": "貼文",
+   "summary_zh": "Amodei 表示 Anthropic 新一年以安全為首要任務，過去數月已把部分最強能力人員調往安全，1 月會再加強，即使拖慢模型開發亦然。他確認公司避過本週攻擊，但指誰能抵禦攻擊有運氣成分，安全必須大幅加強；他支持立法把 AI 研發算力與安全里程碑掛鈎。",
+   "quote_en": "Anthropic is making security its top priority in the new year",
+   "topics": [
+    "AI安全",
+    "模型竊取",
+    "監管"
+   ],
+   "evidence_quote": "security its top priority",
+   "checked": "2027-01-01",
+   "tier": "B",
+   "verify_needed": true,
+   "verify_reason": "未登入 X，未能直接打開本人原帖；內容來自 The Hindu BusinessLine 2026-12-31 報道頁引述原帖。"
+  },
+  {
+   "person": "elon-musk",
+   "url": "https://www.thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece",
+   "platform": "web",
+   "page_date": "2026-12-31",
+   "kind": "貼文",
+   "summary_zh": "Musk 回應《紐約時報》指 SpaceX 用 Anthropic 模型蒸餾訓練 Grok：他沒有明確否認用過，只稱 Anthropic 編程例子相對 Grok 約 130 兆 tokens「微不足道」。他又稱是他先因數據擁有權爭議切斷 Anthropic 使用權、數日後恢復，Tesla 上週已簽長期使用協議。",
+   "quote_en": "Some microscopic number of Anthropic coding examples is irrelevant",
+   "topics": [
+    "蒸餾",
+    "Grok",
+    "數據擁有權"
+   ],
+   "evidence_quote": "without explicitly denying the use",
+   "checked": "2027-01-01",
+   "tier": "B",
+   "verify_needed": true,
+   "verify_reason": "未登入 X，未能直接打開本人原帖；內容來自 The Hindu 2026-12-31 報道頁（轉載 Reuters）引述原帖。"
+  },
+  {
+   "person": "simon-willison",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "platform": "web",
+   "page_date": "2026-12-31",
+   "kind": "文章",
+   "summary_zh": "Willison 記錄 2026 年最後一天兩個實驗室趕出新模型：SpaceX Super Intelligence 發布 Grok 5（1.8 兆參數 looped transformer，100 兆 tokens 訓練），Artificial Analysis 評分 60；前 xAI 聯創 Igor Babuschkin 的 River 則發布 2.66 兆參數開源權重模型 River-1-Base。他讚賞兩者都公開訓練算力細節。",
+   "quote_en": "It's refreshing to finish the year with some transparency about model training compute",
+   "topics": [
+    "Grok 5",
+    "開源權重",
+    "模型發布"
+   ],
+   "evidence_quote": "rushing out one last model",
+   "checked": "2027-01-01",
+   "tier": "A",
+   "verify_needed": false,
+   "verify_reason": ""
+  },
+  {
+   "person": "sebastian-raschka",
+   "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+   "platform": "web",
+   "page_date": "2026-12-31",
+   "kind": "文章",
+   "summary_zh": "Raschka 年度文《The State of LLMs 2026》統計今年 98 個主要開源權重 LLM 發布，12 月最繁忙。他估計最佳開源模型落後專有前沿約 3 至 6 個月，2027 年差距大致維持；文章亦回顧架構變化、訓練方法與文本分類器以決策模型形式回歸。",
+   "quote_en": "This year, I counted 98 major open-weight LLM releases.",
+   "topics": [
+    "開源權重",
+    "LLM年度回顧",
+    "架構"
+   ],
+   "evidence_quote": "98 major open-weight LLM releases",
+   "checked": "2027-01-01",
+   "tier": "A",
+   "verify_needed": false,
+   "verify_reason": ""
+  },
+  {
+   "person": "andrew-huberman",
+   "url": "https://www.hubermanlab.com/episode/essentials-fitness-toolkit-for-improved-physical-health",
+   "platform": "web",
+   "page_date": "2026-12-31",
+   "kind": "演講",
+   "summary_zh": "Huberman Lab Essentials 精華集整理每週健身方案：長耐力 Zone 2、腿／軀幹／手臂與頸部阻力訓練、中高強度心肺訓練、冷熱對比恢復，並談每月調整組數、次數與休息，以及訓練後零成本呼吸工具。屬過往集數的重點重溫。",
+   "quote_en": "I explain a foundational weekly fitness protocol designed to build strength, hypertrophy, endurance and overall cardiovascular health.",
+   "topics": [
+    "健身方案",
+    "恢復",
+    "Essentials"
+   ],
+   "evidence_quote": "weekly fitness protocol",
+   "checked": "2027-01-01",
+   "tier": "A",
+   "verify_needed": false,
+   "verify_reason": ""
+  },
+  {
+   "person": "geoffrey-hinton",
+   "url": "https://www.chosun.com/english/industry-en/2027/01/01/VMC25CJW7NDZNEXYCDEU5PYZEM/",
+   "platform": "web",
+   "page_date": "2027-01-01",
+   "kind": "訪談",
+   "summary_zh": "Hinton 接受《朝鮮日報》新年訪談，主張要令 AI 懷有「母親的心」——比珍惜自己更珍惜人類，正如母親甘願按嬰兒意願照顧他。他警告 AI 造成大規模社會混亂（最可能是網絡攻擊）有相當機會在一年內發生，2027 年或出現切爾諾貝爾級事件；他認為韓國可領導令 AI 對人類友善的基礎研究。",
+   "quote_en": "We must instill in AI a 'mother's heart' that values human safety more than itself",
+   "topics": [
+    "AI安全",
+    "母性AI",
+    "風險警告"
+   ],
+   "evidence_quote": "instill in AI a 'mother's heart'",
+   "checked": "2027-01-01",
+   "tier": "B",
+   "verify_needed": false,
+   "verify_reason": ""
+  },
+  {
+   "person": "yoshua-bengio",
+   "url": "https://www.chosun.com/english/industry-en/2027/01/01/VMC25CJW7NDZNEXYCDEU5PYZEM/",
+   "platform": "web",
+   "page_date": "2027-01-01",
+   "kind": "訪談",
+   "summary_zh": "Bengio 在同一訪談主張造「誠實 AI」：他創辦的 LawZero 開發 Scientist AI，只按證據答問題、預測行動後果，不給 AI 自行追求的目標，從而減少欺騙人類的誘因，並可預先評估其他 AI 行動的風險。他警告源自 AI 本身的嚴重事件可能在 2027–2028 年發生，並呼籲中型國家聯手推動美中 AI 安全條約。",
+   "quote_en": "Serious incidents originating from AI itself could occur in 2027-2028.",
+   "topics": [
+    "Scientist AI",
+    "誠實AI",
+    "AI條約"
+   ],
+   "evidence_quote": "AI that does not deceive humans",
+   "checked": "2027-01-01",
+   "tier": "B",
+   "verify_needed": false,
+   "verify_reason": ""
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2027-01-01"
 }
