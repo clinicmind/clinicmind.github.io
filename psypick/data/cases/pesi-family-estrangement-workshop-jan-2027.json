@@ -69,5 +69,11 @@
   "tier": "live",
   "deadline_soon": false,
   "related": [],
-  "evidence_quote": "Register Today — No Cost!"
+  "evidence_quote": "Register Today — No Cost!",
+  "poster": {
+    "src": "posters/pesi-family-estrangement-workshop-jan-2027.svg",
+    "alt": "免費線上培訓海報：家庭疏離與斷聯臨床修復工作坊，Joshua Coleman 主講，1月7日香港時間 23:00 起",
+    "style": "journal-cover（D 期刊特輯封面風）",
+    "made": "2027-01-01"
+  }
 }

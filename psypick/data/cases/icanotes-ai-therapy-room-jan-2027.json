@@ -72,5 +72,11 @@
   "tier": "live",
   "deadline_soon": false,
   "related": [],
-  "evidence_quote": "Free live webinar"
+  "evidence_quote": "Free live webinar",
+  "poster": {
+    "src": "posters/icanotes-ai-therapy-room-jan-2027.svg",
+    "alt": "免費線上研討會海報：治療室中的 AI——文件、同意與責任，October Boyles 主講，1月7日香港時間 02:00 起",
+    "style": "journal-cover（D 期刊特輯封面風）",
+    "made": "2027-01-01"
+  }
 }

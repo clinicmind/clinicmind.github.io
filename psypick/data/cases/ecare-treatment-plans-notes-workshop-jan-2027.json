@@ -67,5 +67,11 @@
   "tier": "live",
   "deadline_soon": false,
   "related": [],
-  "evidence_quote": "Registration is free"
+  "evidence_quote": "Registration is free",
+  "poster": {
+    "src": "posters/ecare-treatment-plans-notes-workshop-jan-2027.svg",
+    "alt": "免費線上培訓海報：治療計劃與個案紀錄工作坊，Dr. Patterson 主講，1月7日香港時間 23:00 起",
+    "style": "journal-cover（D 期刊特輯封面風）",
+    "made": "2027-01-01"
+  }
 }
