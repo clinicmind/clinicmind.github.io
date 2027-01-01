@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:25:15+00:00",
+  "generated_at": "2027-01-01T03:01:38+00:00",
   "config": {
     "site_name_zh": "知心選",
     "site_name_en": "PsyPick",
@@ -111,6 +111,375 @@
     "featured_top_n": 8
   },
   "cases": [
+    {
+      "slug": "anna-freud-boxing-peer-mentoring-southwark-2026",
+      "title_zh": "英國兒童心理：Anna Freud 與 In Your Corner 以拳擊加朋輩導師做早期支援（11 至 18 歲）",
+      "title_en": "Anna Freud and In Your Corner: Boxing and Peer Mentoring for Early Support",
+      "summary_zh": "Anna Freud 與 In Your Corner 在倫敦 Southwark 合辦 12 週小組，13 名 11 至 18 歲青少年以非接觸拳擊結合情緒支援，朋輩導師受訓以心智化（mentalizing）技巧聆聽與陪伴。計劃面向未達專科門檻的青少年，可經學校、地方政府或兒童服務轉介；2027 及 2028 年將再辦兩期朋輩導師組別。",
+      "summary_en": "Anna Freud and In Your Corner ran a 12-week Southwark group for 13 young people aged 11-18 combining non-contact boxing with emotional support and peer mentors trained in mentalizing; two more mentor cohorts follow in 2027 and 2028.",
+      "category": "臨床實務",
+      "kind": "practice",
+      "model_names": [],
+      "tags": [
+        "英國",
+        "兒童心理",
+        "朋輩支援",
+        "心智化",
+        "早期介入"
+      ],
+      "first_seen_at": "2027-01-01T00:59:57+00:00",
+      "evidence_level": 2,
+      "population": [
+        "兒童青少年",
+        "臨床工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.annafreud.org",
+      "date": "2026-12-29T00:00:00+00:00"
+    },
+    {
+      "slug": "taiwan-mental-health-support-age-12-2027",
+      "title_zh": "台灣政策：心理健康支持方案 2027 年起下修至 12 歲，每人每年 3 次免費心理諮商",
+      "title_en": "Taiwan Mental Health Support Scheme Lowers Age to 12 from 2027",
+      "summary_zh": "台灣衛福部宣布，「青壯世代心理健康支持方案」自 2027 年 1 月 1 日起由 15 至 45 歲向下延伸至 12 歲，投入新台幣 4.3 億元，每人每年 3 次免費心理諮商。配套包括強化高風險個案轉銜、建立兒少心理諮商知情同意能力評估指引（不會因沒有家長同意書便拒於門外），以及擴展通訊心理諮商與偏遠地區服務。",
+      "summary_en": "Taiwan's Ministry of Health and Welfare lowers its mental health support scheme from ages 15-45 to age 12 from 1 January 2027, with NT$430 million funding and three free counselling sessions per person per year, plus referral, consent-guideline and tele-counselling measures.",
+      "category": "臨床實務",
+      "kind": "practice",
+      "model_names": [],
+      "tags": [
+        "台灣",
+        "心理健康政策",
+        "兒少心理健康",
+        "免費心理諮商"
+      ],
+      "first_seen_at": "2027-01-01T00:59:57+00:00",
+      "evidence_level": 0,
+      "population": [
+        "兒童青少年",
+        "臨床工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "www.rti.org.tw",
+      "date": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "slug": "ucep-functional-behavioural-analysis-online-jan-2027",
+      "title_zh": "線上培訓：功能行為分析及其應用（FBA）工作坊（1 月 9 及 16 日，廣東話）",
+      "title_en": "Online Workshop: Functional Behavioural Analysis and Its Application (9 & 16 Jan 2027)",
+      "summary_zh": "情緒健康輔導服務（UCEP）2027 年 1 月 9 日及 16 日上午 9:30 至下午 1:00 以 Zoom 線上舉辦功能行為分析（FBA）工作坊，由臨床心理學家黃玫芳博士以廣東話授課，講解以行為動機分析設計介入策略，特別針對自閉症譜系與 ADHD 等特殊學習需要相關的問題行為。對象為輔導員、社工、治療師、教師及助人專業工作者，費用正價 HK$1,800。",
+      "summary_en": "UCEP runs a Cantonese Zoom workshop on Functional Behavioural Analysis on 9 and 16 January 2027, 9:30am-1:00pm, led by clinical psychologist Dr Rose Wong, for counsellors, social workers, therapists and educators; regular fee HK$1,800.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "功能行為分析",
+        "FBA",
+        "特殊教育需要",
+        "線上培訓",
+        "香港"
+      ],
+      "first_seen_at": "2027-01-01T00:59:57+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "ucep.org.hk",
+      "date": "2027-01-01T00:59:57+00:00",
+      "training": {
+        "provider": "情緒健康輔導服務 Emotional Health & Counselling Service (UCEP)",
+        "format": "線上授課 (Zoom)",
+        "price": "正價 HK$1,800",
+        "price_tier": "其他",
+        "ce_credits": "",
+        "language": "廣東話",
+        "event_date": "2027-01-09",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "ecare-late-identified-autism-jan-2027",
+      "title_zh": "免費線上培訓：遲發現成人自閉症——辨識與支援（Christina Marsack-Topolewski）",
+      "title_en": "Free Online Training: Late-Identified Adult Autism — Recognition and Support (Christina Marsack-Topolewski)",
+      "summary_zh": "eCare Behavioral Health Institute 免費 6 小時線上工作坊，2027 年 1 月 21 日美東時間 10:00–17:30（港澳 1 月 21 日 23:00 至 1 月 22 日 06:30），由 Christina Marsack-Topolewski, PhD, LMSW 主講：辨識成人自閉症（包括掩飾表現）、與焦慮抑鬱 ADHD 等共病之別、篩查與評估考量、遲發現後的解脫悲傷與身份轉變，以及工作關係親職與日常生活支援策略。中級程度，對象為服務成人的持牌精神健康專業人員；直播免費，錄影與 6 CE 屬付費 Premium Pass。",
+      "summary_en": "Free 6-hour live online workshop from eCare Behavioral Health Institute on 21 January 2027, 10:00 a.m.-5:30 p.m. ET (21 January 23:00 to 22 January 06:30 Hong Kong time), led by Christina Marsack-Topolewski, PhD, LMSW: recognising autism in adults including masking, co-occurring anxiety, depression and ADHD, screening and assessment considerations, relief, grief and identity shifts after late identification, and support across work, relationships, parenting and daily living. Intermediate level for licensed mental health professionals who see adults; live attendance is free, recording and 6 CEs require the paid Premium Pass.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "自閉症",
+        "成人",
+        "神經多樣性",
+        "免費培訓"
+      ],
+      "first_seen_at": "2027-01-01T00:24:26+00:00",
+      "evidence_level": 0,
+      "population": [
+        "心理學家",
+        "輔導員",
+        "社工",
+        "心理治療師",
+        "精神健康專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "webinar.ecarebehavioralinstitute.com",
+      "date": "2027-01-01T00:24:26+00:00",
+      "training": {
+        "provider": "eCare Behavioral Health Institute",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "6 CE 屬付費 Premium Pass",
+        "language": "英文",
+        "event_date": "2027-01-21",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "engagedminds-equine-assisted-psychotherapy-jan-2027",
+      "title_zh": "免費線上培訓：馬群的力量——馬輔助心理治療入門（Cara Wilkerson）",
+      "title_en": "Free Online Training: The Power of the Herd — Equine-Assisted Psychotherapy (Cara Wilkerson)",
+      "summary_zh": "EngagedMinds 免費 1 小時線上直播，2027 年 1 月 14 日美東時間 18:30–19:30（港澳 1 月 15 日 07:30–08:30），由 Cara Wilkerson, MS, LMFT 主講：馬如何回應身體語言、情緒狀態與關係動態，馬輔助心理治療與學習（EAP/EAL）如何支援情緒覺察、神經系統調節與連結，以及不同模式與會談實際樣貌。對象為所有精神健康專業人員，初至中級；1 CE 學分，錄影於直播後 2 小時內提供、保留 90 日。",
+      "summary_en": "Free 1-hour live webinar from EngagedMinds on 14 January 2027, 6:30-7:30 p.m. EST (15 January 07:30-08:30 Hong Kong time), led by Cara Wilkerson, MS, LMFT: how horses respond to body language, emotional states and relational dynamics, and how equine-assisted psychotherapy and learning can support emotional awareness, nervous-system regulation and connection. For all mental health professionals, beginner to intermediate; 1 CE credit, recording available within 2 hours for 90 days.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "馬輔助治療",
+        "體驗式治療",
+        "創傷治療",
+        "免費培訓"
+      ],
+      "first_seen_at": "2027-01-01T00:24:26+00:00",
+      "evidence_level": 0,
+      "population": [
+        "心理治療師",
+        "輔導員",
+        "社工",
+        "精神健康專業人員"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "courses.engagedmindsce.com",
+      "date": "2027-01-01T00:24:26+00:00",
+      "training": {
+        "provider": "EngagedMinds Continuing Education",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "1 CE（全程直播出席）",
+        "language": "英文",
+        "event_date": "2027-01-14",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
+    {
+      "slug": "burden-of-autonomy-genai-therapeutic-users-ethics-2026",
+      "title_zh": "研究：用生成式 AI 做情緒支援的人擔心甚麼——「自主的負擔」與責任轉移（2026）",
+      "title_en": "The Burden of Autonomy: Ethical Concerns Among Active Therapeutic Users of Generative AI (2026)",
+      "summary_zh": "《Psychological Services》2026 年 12 月 14 日先行刊登研究：270 名來自 29 個國家、反覆用 ChatGPT 做情緒與心理健康支援的使用者（59.6% 女性、27.0% 有已診斷心理健康狀況），經主題分析歸納出四類倫理憂慮——資訊準確性、能力與責任、 不公平影響、數據保護。作者指出，AI 缺乏主觀情感經驗與同理能力，令責任轉移到使用者身上，單靠個人 AI 素養承擔不了，須有制度層面的政策與倫理指引。",
+      "summary_en": "Psychological Services (ahead of print, 14 Dec 2026): 270 repeat ChatGPT users from 29 countries who used it for emotional and mental health support (59.6% female; 27.0% with diagnosed mental health conditions) raised four ethical concern themes — information accuracy, competency and liability, unfair influences, and data protection. The authors argue that AI's lack of subjective emotional experience shifts liability onto users, a burden individual AI literacy alone cannot carry; system-level policy is needed.",
+      "category": "AI 與倫理",
+      "kind": "research",
+      "model_names": [
+        "ChatGPT"
+      ],
+      "tags": [
+        "生成式AI",
+        "AI倫理",
+        "ChatGPT",
+        "使用者觀點",
+        "責任界線"
+      ],
+      "first_seen_at": "2026-12-29T13:24:37+00:00",
+      "evidence_level": 2,
+      "population": [
+        "臨床心理學家",
+        "輔導員",
+        "心理治療師",
+        "督導"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "www.ovid.com",
+      "date": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "slug": "online-dbt-skills-training-chinese-university-students-protocol-2026",
+      "title_zh": "研究方案：全線上 DBT 技巧訓練對中國大學生情緒失調——隨機對照試驗方案（2026）",
+      "title_en": "Online DBT Skills Training vs Psychoeducation for Chinese University Students: RCT Protocol (2026)",
+      "summary_zh": "《Frontiers in Psychiatry》2026 年 12 月 18 日刊登研究方案（尚無結果）：四川大學華西醫院團隊計劃招募 100 名 18–25 歲、情緒失調（DERS ≥ 80）的中國大學生，隨機分派至 8 週全線上完整四模組 DBT 技巧訓練組，或頻率、時長、形式配對的心理教育對照組（每週一次、90 分鐘）。主要結果為第 8 週 DERS 總分變化，另跟進至介入後 24 週。試驗註冊 ChiCTR2600123868。",
+      "summary_en": "Frontiers in Psychiatry (18 Dec 2026) study protocol, no results yet: West China Hospital, Sichuan University plans to recruit 100 Chinese university students aged 18–25 with emotion dysregulation (DERS ≥ 80), randomised 1:1 to an 8-week fully online complete four-module DBT skills training group or a matched psychoeducation control (weekly, 90 minutes). Primary outcome is DERS total change at week 8, with follow-up to 24 weeks post-intervention. Registered as ChiCTR2600123868.",
+      "category": "研究與證據",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "DBT",
+        "辯證行為治療",
+        "技巧訓練",
+        "大學生",
+        "情緒失調",
+        "研究方案",
+        "線上介入"
+      ],
+      "first_seen_at": "2026-12-29T13:24:37+00:00",
+      "evidence_level": 2,
+      "population": [
+        "臨床心理學家",
+        "輔導員",
+        "心理治療師",
+        "督導"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.frontiersin.org",
+      "date": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "slug": "apa-div29-ai-psychotherapy-recommendations-2026",
+      "title_zh": "指引：APA 第 29 分會 AI 與心理治療工作組建議——先推理、後問模型",
+      "title_en": "APA Division 29 work group recommendations on AI and psychotherapy: reason first, then consult the model",
+      "summary_zh": "ABPP 2026 年 12 月 16 日轉載 APA 第 29 分會（心理治療促進學會）2026 年 AI 與心理治療工作組報告的反思與建議濃縮版。報告橫跨實務、督導、教育培訓與研究四個範疇，提出三個評估準則：對治療聯盟的影響、是否保留臨床人員問責、是否尊重個案敘事完整性。實務建議包括先獨立推理再諮詢模型、把 AI 產出當批判對象而非草稿、嚴格去識別化、直接詢問個案使用通用 AI 的情況；主要風險為自動化偏差、技能退化、文化偏差與私隱威脅。",
+      "summary_en": "On 16 December 2026 ABPP reprinted a condensed adaptation of the APA Division 29 (Society for the Advancement of Psychotherapy) 2026 work group report on AI and psychotherapy, spanning practice, supervision, education and research. It proposes three evaluation criteria: effect on the therapeutic alliance, preservation of clinician accountability, and respect for the patient's narrative integrity. Practice guidance includes reasoning independently before consulting a model, treating AI output as an object of critique, rigorous de-identification, and asking patients directly about their own AI use.",
+      "category": "AI 與倫理",
+      "kind": "practice",
+      "model_names": [],
+      "tags": [
+        "AI 倫理",
+        "心理治療",
+        "督導",
+        "APA"
+      ],
+      "first_seen_at": "2026-12-29T00:58:37+00:00",
+      "evidence_level": 0,
+      "population": [
+        "臨床工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "abpp.org",
+      "date": "2026-12-16T00:00:00+00:00"
+    },
+    {
+      "slug": "jmir-ai-personalized-peak-experience-schemas-2026",
+      "title_zh": "研究：AI 個人化「巔峰體驗」音頻即時降低負面基模（n=182，MIT Media Lab）",
+      "title_en": "AI-generated personalized peak experiences reduce state-level negativity schema (n=182, JMIR AI)",
+      "summary_zh": "《JMIR AI》2026 年 12 月 22 日刊出隨機盲法研究（作者包括 MIT Media Lab 的 Pattie Maes）：182 名一般成人聆聽卓別靈《大獨裁者》演說原版、中性 AI 複製版，或針對負面／悲觀基模改寫的 AI 複製版。針對基模的版本即時降低負面基模的幅度約為中性版兩倍，調整基線後仍顯著；三版都提升情緒喚起，寒顫（aesthetic chills）帶來普遍好處但不解釋針對版的優勢。效果只量度即時反應、樣本非臨床個案，作者明言屬初步結果。",
+      "summary_en": "Published 22 December 2026 in JMIR AI, this randomized blinded study (including MIT Media Lab's Pattie Maes) gave 182 general-population adults Chaplin's Great Dictator speech, a neutral AI clone, or an AI clone rewritten to target the negativity/pessimism schema. The schema-specific clone reduced state negativity roughly twice as much as the neutral clone, remaining significant after baseline adjustment; all versions raised arousal, and chills conferred a general benefit but did not explain the targeted advantage. Effects were immediate only, in a non-clinical sample.",
+      "category": "AI 與倫理",
+      "kind": "research",
+      "model_names": [],
+      "tags": [
+        "AI",
+        "基模治療",
+        "MIT Media Lab",
+        "情緒"
+      ],
+      "first_seen_at": "2026-12-29T00:58:37+00:00",
+      "evidence_level": 3,
+      "population": [
+        "成人",
+        "臨床工作者"
+      ],
+      "hero_media": null,
+      "verify_needed": false,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": true,
+      "source_domain": "ai.jmir.org",
+      "date": "2026-12-22T00:00:00+00:00"
+    },
+    {
+      "slug": "nocd-childhood-ocd-symptoms-assessment-jan-2027",
+      "title_zh": "免費線上培訓：兒童強迫症的症狀與評估（Sara Conley）",
+      "title_en": "Free Live Webinar: Childhood OCD — Symptoms and Assessment (Sara Conley)",
+      "summary_zh": "NOCD Academy 免費 2 小時線上直播，2027 年 1 月 26 日美西時間 8:00–10:00（港澳 1 月 27 日凌晨 0:00–2:00），由兒童青少年服務總監 Sara Conley 博士主講：兒童強迫症診斷準則與標示（specifiers）、當代研究、臨床晤談與實證評估工具。入門程度，對象為心理學家、社工、輔導員、婚姻家庭治療師及其他精神健康專業人員；2 CE 學分。報名需開 NOCD Academy 帳戶，活動開始前 30 分鐘截止；全程直播參加者其後可看錄影。",
+      "summary_en": "A free 2-hour live webinar from NOCD Academy on 26 January 2027, 8:00-10:00am PT (27 January 00:00-02:00 Macau time), led by Sara Conley, PhD, Director of Child and Adolescent Services: diagnostic criteria and specifiers for childhood OCD, contemporary research, clinical interviewing and evidence-based assessment tools. Introductory level for psychologists, social workers, counselors, marriage and family therapists and other mental health professionals; 2 CE credits. Registration requires a NOCD Academy account and closes 30 minutes before the event.",
+      "category": "進修培訓",
+      "kind": "training",
+      "model_names": [],
+      "tags": [
+        "兒童心理",
+        "強迫症",
+        "評估",
+        "免費培訓"
+      ],
+      "first_seen_at": "2026-12-29T00:58:37+00:00",
+      "evidence_level": 1,
+      "population": [
+        "臨床工作者",
+        "兒童青少年"
+      ],
+      "hero_media": null,
+      "verify_needed": true,
+      "hot_score": 0.0,
+      "featured_at": null,
+      "mention_count": 1,
+      "tier": "live",
+      "has_ethics_flags": false,
+      "source_domain": "www.nocdacademy.com",
+      "date": "2026-12-29T00:58:37+00:00",
+      "training": {
+        "provider": "NOCD Academy",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "2 CE 學分",
+        "language": "英文",
+        "event_date": "2027-01-26",
+        "deadline": ""
+      },
+      "deadline_soon": false
+    },
     {
       "slug": "pesi-trauma-sensitive-movement-jan-2027",
       "title_zh": "免費線上培訓：將身體運動帶入創傷治療（Manuela Mischke-Reeds）",
@@ -948,7 +1317,13 @@
         "event_date": "2027-01-06",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true,
+      "poster": {
+        "src": "posters/icanotes-ai-therapy-room-jan-2027.svg",
+        "alt": "免費線上研討會海報：治療室中的 AI——文件、同意與責任，October Boyles 主講，1月7日香港時間 02:00 起",
+        "style": "journal-cover（D 期刊特輯封面風）",
+        "made": "2027-01-01"
+      }
     },
     {
       "slug": "sentio-eft-deliberate-practice-goldman-vaz",
@@ -1224,7 +1599,7 @@
         "event_date": "2027-01-06",
         "deadline": ""
       },
-      "deadline_soon": false,
+      "deadline_soon": true,
       "poster": {
         "src": "posters/ecare-when-therapy-isnt-working-jan-2027.svg",
         "alt": "免費線上工作坊海報：治療無進展時點樣重新啟動，Diane Bigler 主講，1月6日香港時間 23:00 起",
@@ -1775,7 +2150,7 @@
         "event_date": "2027-01-07",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "daseinanalysis-ethics-first-philosophy-seminars-2027",
@@ -2048,7 +2423,13 @@
         "event_date": "2027-01-07",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true,
+      "poster": {
+        "src": "posters/ecare-treatment-plans-notes-workshop-jan-2027.svg",
+        "alt": "免費線上培訓海報：治療計劃與個案紀錄工作坊，Dr. Patterson 主講，1月7日香港時間 23:00 起",
+        "style": "journal-cover（D 期刊特輯封面風）",
+        "made": "2027-01-01"
+      }
     },
     {
       "slug": "phoenix-older-adults-substance-use-jan-2027",
@@ -2575,7 +2956,7 @@
         "event_date": "2027-01-06",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "nocd-generalized-anxiety-disorder-jan-2027",
@@ -2665,7 +3046,7 @@
         "event_date": "2027-01-08",
         "deadline": "報名已關閉"
       },
-      "deadline_soon": false
+      "deadline_soon": true
     },
     {
       "slug": "cdp-cbt-suicide-prevention-jan-2027",
@@ -3870,7 +4251,13 @@
         "event_date": "2027-01-07",
         "deadline": ""
       },
-      "deadline_soon": false
+      "deadline_soon": true,
+      "poster": {
+        "src": "posters/pesi-family-estrangement-workshop-jan-2027.svg",
+        "alt": "免費線上培訓海報：家庭疏離與斷聯臨床修復工作坊，Joshua Coleman 主講，1月7日香港時間 23:00 起",
+        "style": "journal-cover（D 期刊特輯封面風）",
+        "made": "2027-01-01"
+      }
     },
     {
       "slug": "ecare-rethinking-dsm-5-tr-dec-2026",
@@ -4102,7 +4489,7 @@
       "hot_score": 0.0,
       "featured_at": null,
       "mention_count": 1,
-      "tier": "live",
+      "tier": "archive",
       "has_ethics_flags": false,
       "source_domain": "webinar.ecarebehavioralinstitute.com",
       "date": "2026-12-04T00:30:58+00:00",
@@ -4116,7 +4503,7 @@
         "event_date": "2026-12-29",
         "deadline": ""
       },
-      "deadline_soon": true,
+      "deadline_soon": false,
       "poster": {
         "src": "posters/ecare-regret-guilt-shame-dec-2026.svg",
         "alt": "免費線上培訓海報：後悔、內疚與羞恥——喪親治療點分辨，Christina Zampitella 主講，12月29日香港時間 23:00 起",
@@ -14716,7 +15103,7 @@
         "event_date": "隨選",
         "deadline": "2027-01-07（課程到期日）"
       },
-      "deadline_soon": false,
+      "deadline_soon": true,
       "poster": {
         "src": "posters/identifying-early-signs-of-psychosis-in-adolescents-and-youn.svg",
         "alt": "識別青少年及年輕成人精神病早期徵兆",
