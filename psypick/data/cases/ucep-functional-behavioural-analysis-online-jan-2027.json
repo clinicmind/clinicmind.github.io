@@ -1,0 +1,71 @@
+{
+  "title_zh": "線上培訓：功能行為分析及其應用（FBA）工作坊（1 月 9 及 16 日，廣東話）",
+  "title_en": "Online Workshop: Functional Behavioural Analysis and Its Application (9 & 16 Jan 2027)",
+  "summary_zh": "情緒健康輔導服務（UCEP）2027 年 1 月 9 日及 16 日上午 9:30 至下午 1:00 以 Zoom 線上舉辦功能行為分析（FBA）工作坊，由臨床心理學家黃玫芳博士以廣東話授課，講解以行為動機分析設計介入策略，特別針對自閉症譜系與 ADHD 等特殊學習需要相關的問題行為。對象為輔導員、社工、治療師、教師及助人專業工作者，費用正價 HK$1,800。",
+  "summary_en": "UCEP runs a Cantonese Zoom workshop on Functional Behavioural Analysis on 9 and 16 January 2027, 9:30am-1:00pm, led by clinical psychologist Dr Rose Wong, for counsellors, social workers, therapists and educators; regular fee HK$1,800.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦方培訓頁，日期、費用、對象照原頁；頁面無發布日期。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "收費培訓；報名經 Google Form，原頁擷取文字未顯示表單連結，報名前請向主辦方確認名額與付款方式。",
+  "verify_needed": true,
+  "verify_reason": "原頁無發布日期；報名 Google Form 連結未在擷取文字顯示，signup_url 暫用主辦方課程頁。",
+  "brief_zh": [
+    "1 月 9 及 16 日上午 Zoom 線上，廣東話",
+    "主題：FBA 與 SEN 學生行為技巧",
+    "正價 HK$1,800（早鳥 HK$1,650 至 11 月 30 日已過）"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "功能行為分析",
+    "FBA",
+    "特殊教育需要",
+    "線上培訓",
+    "香港"
+  ],
+  "population": [
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "FBA 的行為功能假設如何在個案紀錄中寫得可驗證？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "情緒健康輔導服務 Emotional Health & Counselling Service (UCEP)",
+    "format": "線上授課 (Zoom)",
+    "price": "正價 HK$1,800",
+    "price_tier": "其他",
+    "ce_credits": "",
+    "language": "廣東話",
+    "event_date": "2027-01-09",
+    "deadline": "",
+    "audience_level": "輔導員、社工、治療師、教師、教育工作者、醫護人員、助人專業工作者及其學生",
+    "topic": "功能行為分析及其應用（FBA）、SEN 學生行為",
+    "signup_url": "https://ucep.org.hk/services/courses.htm"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://ucep.org.hk/services/courses.htm",
+      "author_handle": "",
+      "author_name": "情緒健康輔導服務（UCEP）",
+      "title": "情緒健康輔導服務 Emotional Health & Counselling Service",
+      "content": "主辦方官方課程頁。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2027-01-01T00:59:57+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "ucep-functional-behavioural-analysis-online-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "2027年1月9日 及 1月16日（星期六）"
+}

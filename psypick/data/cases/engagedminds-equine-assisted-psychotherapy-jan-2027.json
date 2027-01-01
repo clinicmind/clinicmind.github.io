@@ -1,0 +1,74 @@
+{
+  "title_zh": "免費線上培訓：馬群的力量——馬輔助心理治療入門（Cara Wilkerson）",
+  "title_en": "Free Online Training: The Power of the Herd — Equine-Assisted Psychotherapy (Cara Wilkerson)",
+  "summary_zh": "EngagedMinds 免費 1 小時線上直播，2027 年 1 月 14 日美東時間 18:30–19:30（港澳 1 月 15 日 07:30–08:30），由 Cara Wilkerson, MS, LMFT 主講：馬如何回應身體語言、情緒狀態與關係動態，馬輔助心理治療與學習（EAP/EAL）如何支援情緒覺察、神經系統調節與連結，以及不同模式與會談實際樣貌。對象為所有精神健康專業人員，初至中級；1 CE 學分，錄影於直播後 2 小時內提供、保留 90 日。",
+  "summary_en": "Free 1-hour live webinar from EngagedMinds on 14 January 2027, 6:30-7:30 p.m. EST (15 January 07:30-08:30 Hong Kong time), led by Cara Wilkerson, MS, LMFT: how horses respond to body language, emotional states and relational dynamics, and how equine-assisted psychotherapy and learning can support emotional awareness, nervous-system regulation and connection. For all mental health professionals, beginner to intermediate; 1 CE credit, recording available within 2 hours for 90 days.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦課程頁列明免費、日期時間、線上直播、專業對象、1 CE 與錄影安排。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "CE 須全程直播出席，本地認可須自行查證；報名經 CE-Go 平台。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無標示發布日期；活動日期、免費、線上形式、對象及錄影安排已核實",
+  "brief_zh": [
+    "2027 年 1 月 14 日美東 18:30–19:30 線上直播（港澳 1 月 15 日 07:30–08:30），免費，1 CE",
+    "主題：馬輔助心理治療與學習、神經系統調節、非語言溝通",
+    "錄影直播後 2 小時內提供，保留 90 日；CE 須全程直播出席"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "馬輔助治療",
+    "體驗式治療",
+    "創傷治療",
+    "免費培訓"
+  ],
+  "population": [
+    "心理治療師",
+    "輔導員",
+    "社工",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "非語言線索喺你嘅會談入面，你通常點樣運用？",
+    "體驗式介入嘅安全與界線，你會點樣評估？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "EngagedMinds Continuing Education",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1 CE（全程直播出席）",
+    "language": "英文",
+    "event_date": "2027-01-14",
+    "deadline": "",
+    "audience_level": "所有精神健康專業人員（初至中級）",
+    "topic": "馬輔助心理治療與學習入門",
+    "signup_url": "https://courses.engagedmindsce.com/free-the-power-of-the-herd-an-introduction-to-equine-assisted-psychotherapy-and-learning"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://courses.engagedmindsce.com/free-the-power-of-the-herd-an-introduction-to-equine-assisted-psychotherapy-and-learning",
+      "author_handle": "",
+      "author_name": "EngagedMinds Continuing Education",
+      "title": "FREE: The Power of the Herd: An Introduction to Equine Assisted Psychotherapy and Learning",
+      "content": "主辦課程頁列明免費、時間、講師、學習目標、專業對象與 CE 規則。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2027-01-01T00:24:26+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "engagedminds-equine-assisted-psychotherapy-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "All mental health professionals welcome."
+}

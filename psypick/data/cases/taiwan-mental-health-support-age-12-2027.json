@@ -1,0 +1,62 @@
+{
+  "title_zh": "台灣政策：心理健康支持方案 2027 年起下修至 12 歲，每人每年 3 次免費心理諮商",
+  "title_en": "Taiwan Mental Health Support Scheme Lowers Age to 12 from 2027",
+  "summary_zh": "台灣衛福部宣布，「青壯世代心理健康支持方案」自 2027 年 1 月 1 日起由 15 至 45 歲向下延伸至 12 歲，投入新台幣 4.3 億元，每人每年 3 次免費心理諮商。配套包括強化高風險個案轉銜、建立兒少心理諮商知情同意能力評估指引（不會因沒有家長同意書便拒於門外），以及擴展通訊心理諮商與偏遠地區服務。",
+  "summary_en": "Taiwan's Ministry of Health and Welfare lowers its mental health support scheme from ages 15-45 to age 12 from 1 January 2027, with NT$430 million funding and three free counselling sessions per person per year, plus referral, consent-guideline and tele-counselling measures.",
+  "category": "臨床實務",
+  "kind": "practice",
+  "evidence_level": 0,
+  "evidence_note": "政府政策報道（央廣轉述衛福部心理健康司說明），非研究證據；金額與次數照原頁。",
+  "ethics_flags": [
+    "自殺報道"
+  ],
+  "psych_concepts": [],
+  "caution": "此為台灣方案，港澳讀者不適用；報道提及自殺統計，轉述時避免渲染方法與細節。台灣求助：生命線 1995。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "2027 年 1 月 1 日起適用年齡下修至 12 歲",
+    "每人每年 3 次免費心理諮商，經費新台幣 4.3 億元",
+    "配套：高風險轉銜、兒少知情同意指引、通訊諮商擴展"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "台灣",
+    "心理健康政策",
+    "兒少心理健康",
+    "免費心理諮商"
+  ],
+  "population": [
+    "兒童青少年",
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "兒少知情同意與家長參與如何平衡？",
+    "3 次免費諮商後的高風險轉銜責任由誰跟進？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.rti.org.tw/news?uid=3&pid=1060022",
+      "author_handle": "",
+      "author_name": "Rti 中央廣播電臺",
+      "title": "兒少自殺死亡呈上升趨勢 2027元旦起免費心理諮商下修至12歲",
+      "content": "衛福部政策宣布之報道，數字照原頁。",
+      "posted_at": "2026-12-28T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2027-01-01T00:59:57+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "taiwan-mental-health-support-age-12-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "自明年1月1日起將服務向下延伸至12歲國中階段"
+}

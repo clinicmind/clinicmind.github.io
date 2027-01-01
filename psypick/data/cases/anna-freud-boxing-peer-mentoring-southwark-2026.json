@@ -1,0 +1,61 @@
+{
+  "title_zh": "英國兒童心理：Anna Freud 與 In Your Corner 以拳擊加朋輩導師做早期支援（11 至 18 歲）",
+  "title_en": "Anna Freud and In Your Corner: Boxing and Peer Mentoring for Early Support",
+  "summary_zh": "Anna Freud 與 In Your Corner 在倫敦 Southwark 合辦 12 週小組，13 名 11 至 18 歲青少年以非接觸拳擊結合情緒支援，朋輩導師受訓以心智化（mentalizing）技巧聆聽與陪伴。計劃面向未達專科門檻的青少年，可經學校、地方政府或兒童服務轉介；2027 及 2028 年將再辦兩期朋輩導師組別。",
+  "summary_en": "Anna Freud and In Your Corner ran a 12-week Southwark group for 13 young people aged 11-18 combining non-contact boxing with emotional support and peer mentors trained in mentalizing; two more mentor cohorts follow in 2027 and 2028.",
+  "category": "臨床實務",
+  "kind": "practice",
+  "evidence_level": 2,
+  "evidence_note": "機構計劃報道，含參加者與家長回饋；無對照組成效數據，不宜作療效宣稱。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "計劃規模小、無成效對照數據；拳擊元素須由合資格教練帶領並做風險評估，不可直接移植為治療處方。",
+  "verify_needed": false,
+  "verify_reason": "",
+  "brief_zh": [
+    "12 週、13 名 11 至 18 歲青少年、非接觸拳擊加情緒支援",
+    "朋輩導師受心智化技巧訓練",
+    "面向未達專科門檻者，經學校等轉介"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "英國",
+    "兒童心理",
+    "朋輩支援",
+    "心智化",
+    "早期介入"
+  ],
+  "population": [
+    "兒童青少年",
+    "臨床工作者"
+  ],
+  "supervision_questions": [
+    "朋輩導師的界線、保密與升級轉介如何督導？",
+    "運動型小組如何篩選不適合參加的青少年？"
+  ],
+  "original_prompt": "",
+  "training": null,
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://www.annafreud.org/news/young-people-in-southwark-get-early-mental-health-support-through-boxing-and-peer-mentoring/",
+      "author_handle": "",
+      "author_name": "Anna Freud",
+      "title": "Young People in Southwark Get Early Mental Health Support Through Boxing and Peer Mentoring",
+      "content": "機構官方新聞稿，數字照原頁；不轉載參加者姓名。",
+      "posted_at": "2026-12-29T00:00:00+00:00"
+    }
+  ],
+  "first_seen_at": "2027-01-01T00:59:57+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "anna-freud-boxing-peer-mentoring-southwark-2026",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "combined boxing and emotional support"
+}

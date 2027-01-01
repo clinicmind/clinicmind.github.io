@@ -1,0 +1,75 @@
+{
+  "title_zh": "免費線上培訓：遲發現成人自閉症——辨識與支援（Christina Marsack-Topolewski）",
+  "title_en": "Free Online Training: Late-Identified Adult Autism — Recognition and Support (Christina Marsack-Topolewski)",
+  "summary_zh": "eCare Behavioral Health Institute 免費 6 小時線上工作坊，2027 年 1 月 21 日美東時間 10:00–17:30（港澳 1 月 21 日 23:00 至 1 月 22 日 06:30），由 Christina Marsack-Topolewski, PhD, LMSW 主講：辨識成人自閉症（包括掩飾表現）、與焦慮抑鬱 ADHD 等共病之別、篩查與評估考量、遲發現後的解脫悲傷與身份轉變，以及工作關係親職與日常生活支援策略。中級程度，對象為服務成人的持牌精神健康專業人員；直播免費，錄影與 6 CE 屬付費 Premium Pass。",
+  "summary_en": "Free 6-hour live online workshop from eCare Behavioral Health Institute on 21 January 2027, 10:00 a.m.-5:30 p.m. ET (21 January 23:00 to 22 January 06:30 Hong Kong time), led by Christina Marsack-Topolewski, PhD, LMSW: recognising autism in adults including masking, co-occurring anxiety, depression and ADHD, screening and assessment considerations, relief, grief and identity shifts after late identification, and support across work, relationships, parenting and daily living. Intermediate level for licensed mental health professionals who see adults; live attendance is free, recording and 6 CEs require the paid Premium Pass.",
+  "category": "進修培訓",
+  "kind": "training",
+  "evidence_level": 0,
+  "evidence_note": "主辦活動頁列明免費直播、日期時間、線上形式、專業對象與 Premium Pass 付費升級。",
+  "ethics_flags": [],
+  "psych_concepts": [],
+  "caution": "錄影與 6 CE 需付費 Premium Pass；本工作坊不培訓正式自閉症評估，本地認可須自行查證。",
+  "verify_needed": true,
+  "verify_reason": "活動頁無標示發布日期；活動日期、免費、線上形式、對象及付費升級已核實",
+  "brief_zh": [
+    "2027 年 1 月 21 日美東 10:00–17:30 線上直播（港澳 23:00–翌日 06:30），免費 6 小時",
+    "主題：成人自閉症辨識、掩飾、共病、身份轉變與支援策略",
+    "錄影與 6 CE 屬付費 Premium Pass，免費座位只包直播"
+  ],
+  "brief_en": [],
+  "model_names": [],
+  "tags": [
+    "自閉症",
+    "成人",
+    "神經多樣性",
+    "免費培訓"
+  ],
+  "population": [
+    "心理學家",
+    "輔導員",
+    "社工",
+    "心理治療師",
+    "精神健康專業人員"
+  ],
+  "supervision_questions": [
+    "個案多年掩飾之下，你點樣分辨自閉症與焦慮抑鬱？",
+    "遲發現之後嘅身份重整，你會點樣陪伴？"
+  ],
+  "original_prompt": "",
+  "training": {
+    "provider": "eCare Behavioral Health Institute",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "6 CE 屬付費 Premium Pass",
+    "language": "英文",
+    "event_date": "2027-01-21",
+    "deadline": "",
+    "audience_level": "服務成人的持牌精神健康專業人員（中級）",
+    "topic": "遲發現成人自閉症的辨識與支援",
+    "signup_url": "https://webinar.ecarebehavioralinstitute.com/january-21st-2027-webinar-b"
+  },
+  "posts": [
+    {
+      "platform": "web",
+      "url": "https://webinar.ecarebehavioralinstitute.com/january-21st-2027-webinar-b",
+      "author_handle": "",
+      "author_name": "eCare Behavioral Health Institute",
+      "title": "Free Late-Identified Autism Workshop for Therapists",
+      "content": "主辦活動頁列明免費直播、時間、講師、內容大綱、對象與 Premium Pass 安排。",
+      "posted_at": ""
+    }
+  ],
+  "first_seen_at": "2027-01-01T00:24:26+00:00",
+  "hero_media": null,
+  "include": true,
+  "reject_reason": "",
+  "slug": "ecare-late-identified-autism-jan-2027",
+  "featured_at": null,
+  "hot_score": 0.0,
+  "tier": "live",
+  "deadline_soon": false,
+  "related": [],
+  "evidence_quote": "Watch LIVE for free"
+}
